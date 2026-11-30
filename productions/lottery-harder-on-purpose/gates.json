@@ -1,0 +1,20 @@
+{
+  "gates": [
+    {
+      "gate": "3_script",
+      "file": "03_script.json",
+      "sha256": "b17c3e1814158b367620551075d415e4f00f7b41154deeecce5d3398b4e04448",
+      "decided_by": "orchestrator (delegated by user)",
+      "at": "2026-11-27T01:10:37Z",
+      "note": "user 2026-11-27: 'i trst u, proceed to next step when u get it'. Opus script + GLM two-part line check (65 OK, 2 rewords applied), maths pass verified, listener fixes applied, changed lines re-checked OK; 1,054 words"
+    },
+    {
+      "gate": "3_script",
+      "file": "03_script.json",
+      "sha256": "d916019fb37a6a3b7fffe80d485a9c9322c7b89e8c1b0f533627a365965e0976",
+      "decided_by": "orchestrator (delegated by user)",
+      "at": "2026-11-27T06:18:00Z",
+      "note": "re-recorded: packaging job added packaging.description_footer (helpline line) only; all 68 narration lines identical to the voiced/filmed text (checked against film/brief/lines.json)"
+    }
+  ]
+}

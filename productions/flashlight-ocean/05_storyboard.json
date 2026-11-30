@@ -1,0 +1,659 @@
+{
+  "title": "What If You Shine a Flashlight at the Bottom of the Ocean?",
+  "script": "03_script.json",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "duration_seconds": 62.0,
+  "templates": {
+    "lens_closeup": "Extreme close-up of the flashlight lens igniting; diver visor reflected in the glass. Props: igniteAt, mood, center, radius.",
+    "pov_beam": "First-person flashlight shot. Props: mode, lens, aim, spread, range, snowCount, snowSeed, zoom, zoomAbout, macro (giant lit flake), label, eyes, tremor.",
+    "wide_diver": "Establishing wide of the tiny diver and cone in a huge black frame with a big readout. Props: readout, scale, mood, at.",
+    "diver_moment": "Third-person reaction beat with the red filter sliding over the lens. Props: mood, filterAt, scale, at.",
+    "flip_transition": "POV to REVERSE flip made of the beam's own rings blooming and closing like an iris onto the animal window. Props: lens, aim, to.",
+    "creature_view": "Reverse shot. The window (shape, size, position, full-bleed) and the Vision filter (blue monochrome, red channel, none, glow map) change per animal. Props: subject (sparks, star_grows, fish_flee, grenadier, shrimp_swarm, shrimp_vision, ghost_beam, loosejaw_reveal, loosejaw_dual, loosejaw_strike), text.",
+    "eyes_reveal": "Pull-back from one huge eye to rings of eyes around the diver. Props: zoomFrom, pullSeconds, mood, rings, seed.",
+    "end_card": "Hanging review card plus the diver's reaction. Props: stars, headline, mood."
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "line_ids": [
+        "L01"
+      ],
+      "est_seconds": 1.8,
+      "template": "lens_closeup",
+      "composition": "Extreme close-up, centred high: a dead dark lens in a huge flashlight head, your visor face faintly reflected in it. At the click the lens ignites cream and hard concentric rings flare outward across the frame.",
+      "motion": "0-0.6 s black. 0.6 s click: lens fills, five rings expand and thin out over 20 frames; the reflected face goes calm to shocked.",
+      "assets": [
+        "FlashlightHead",
+        "Diver(reflection)"
+      ],
+      "on_screen_text": "",
+      "sfx": "click, low hum starts",
+      "transition_in": "hard cut from black",
+      "transition_out": "cut",
+      "still_at": 1.3,
+      "template_props": {
+        "igniteAt": 0.6,
+        "mood": [
+          "calm",
+          "shocked"
+        ]
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S02",
+      "line_ids": [
+        "L02"
+      ],
+      "est_seconds": 6.4,
+      "template": "pov_beam",
+      "composition": "Low diagonal macro: your hand in the lower-left corner, the beam raking up to the right, and one giant lit flake of marine snow hanging in the cone, ringed and named.",
+      "motion": "Cone sweeps 6 degrees; the giant flake drifts down the beam; ring and label wipe in at 3.9 s with the narration; slow 7% push.",
+      "assets": [
+        "PovHand",
+        "Beam",
+        "MarineSnow",
+        "Label"
+      ],
+      "on_screen_text": "MARINE SNOW",
+      "sfx": "soft flake ticks",
+      "transition_in": "hard cut",
+      "transition_out": "cut",
+      "still_at": 4.6,
+      "template_props": {
+        "lens": [
+          230,
+          1480
+        ],
+        "aim": [
+          38,
+          32
+        ],
+        "spread": 22,
+        "range": 1500,
+        "zoom": [
+          1,
+          1.07
+        ],
+        "zoomAbout": [
+          700,
+          800
+        ],
+        "macro": {
+          "dist": 900,
+          "r": 150,
+          "driftPerSecond": 14
+        },
+        "label": {
+          "text": "MARINE SNOW",
+          "at": 3.9,
+          "x": 300,
+          "y": 380,
+          "size": 96
+        }
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S03",
+      "line_ids": [
+        "L03"
+      ],
+      "est_seconds": 2.6,
+      "template": "wide_diver",
+      "composition": "A diver (scale 0.5 shrinking to 0.38) with a yellow double ring marking him, a tiny cone, and a huge depth readout in a black frame. Scale is the loneliness.",
+      "motion": "The diver shrinks 0.36 to 0.24 over the shot; readout wipes in.",
+      "assets": [
+        "Diver",
+        "Beam",
+        "MarineSnow",
+        "Label"
+      ],
+      "on_screen_text": "3,682 M",
+      "sfx": "low drone, sweeping air",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.8,
+      "template_props": {
+        "readout": "3,682 M",
+        "scale": [
+          0.36,
+          0.24
+        ],
+        "mood": "calm"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S04",
+      "line_ids": [
+        "L04"
+      ],
+      "est_seconds": 3.0,
+      "template": "pov_beam",
+      "composition": "Back in POV from the lower right: the beam swings across the black and comes to rest at the far left edge, lighting nothing.",
+      "motion": "Aim sweeps 42 degrees left over 3 s, ease in-out; 10% push at the end.",
+      "assets": [
+        "PovHand",
+        "Beam",
+        "MarineSnow"
+      ],
+      "on_screen_text": "",
+      "sfx": "drone drops out; silence for a half beat",
+      "transition_in": "cut",
+      "transition_out": "into flip_transition (S05)",
+      "still_at": 2.6,
+      "template_props": {
+        "lens": [
+          800,
+          1500
+        ],
+        "aim": [
+          -20,
+          -62
+        ],
+        "spread": 17,
+        "range": 1300,
+        "zoom": [
+          1.02,
+          1.12
+        ],
+        "zoomAbout": [
+          540,
+          900
+        ],
+        "tremor": 2
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S05",
+      "line_ids": [],
+      "est_seconds": 1.4,
+      "template": "flip_transition",
+      "composition": "The beam's own light is the transition: your lens blooms into six hard concentric rings (cream, gold, yellow) that fill the frame, then close like an iris onto the animal's round window, turning blue as they close, with the diver's light as a far disc inside.",
+      "motion": "Bloom: six hard-edged bands, gold at the rim to white at the core, no outlines, expanding from the lens over 0.4 s with three outline pulses; close: the bands collapse like an iris with a small overshoot onto the animal's round window, recolouring warm to blue.",
+      "assets": [
+        "PovHand",
+        "Beam",
+        "FlashlightDisc",
+        "Rings"
+      ],
+      "on_screen_text": "",
+      "sfx": "whoosh into a muffled underwater thump",
+      "transition_in": "POV beam",
+      "transition_out": "creature_view (S06)",
+      "still_at": 0.55,
+      "template_props": {
+        "lens": [
+          800,
+          1500
+        ],
+        "aim": -62,
+        "to": {
+          "cx": 540,
+          "cy": 980,
+          "r": 500
+        }
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S06",
+      "line_ids": [
+        "L05"
+      ],
+      "est_seconds": 4.8,
+      "template": "creature_view",
+      "composition": "A big round window set low (centre y 980, radius 500), all in blue monochrome: blinking blue bioluminescence, and one steady far flashlight disc. Dark flakes drift over the rim in the foreground.",
+      "motion": "Dots blink on seeded cycles; larger ones pulse a ring; slow 5% push inside the fixed rim; foreground flakes drift.",
+      "assets": [
+        "Window",
+        "Vision(blue)",
+        "Sparks",
+        "FlashlightDisc",
+        "Foreground"
+      ],
+      "on_screen_text": "",
+      "sfx": "tiny glassy blips",
+      "transition_in": "iris from S05",
+      "transition_out": "window opens up (S07)",
+      "still_at": 2.2,
+      "template_props": {
+        "subject": "sparks"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S07",
+      "line_ids": [
+        "L06"
+      ],
+      "est_seconds": 4.8,
+      "template": "creature_view",
+      "composition": "The window blows open to full-bleed as the flashlight, seen head-on, swells to a blinding blue sun: bezel rings, wedge rays and a clear outlined silhouette of your fist gripping the flashlight barrel and forearm. The holding hand is a plain flat fist (palm, four knuckles, thumb, sleeve).",
+      "motion": "Window radius 500 to full-bleed over 3.4 s; disc radius 22 to 380 px and drifts to centre; blue tint rises; headline wipes in.",
+      "assets": [
+        "Window",
+        "Vision(blue)",
+        "FlashlightDisc",
+        "Label"
+      ],
+      "on_screen_text": "BUILT FOR BLUE",
+      "sfx": "rising shimmer pad",
+      "transition_in": "continues",
+      "transition_out": "cut on action (S08)",
+      "still_at": 3.8,
+      "template_props": {
+        "subject": "star_grows",
+        "text": "BUILT FOR BLUE"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S08",
+      "line_ids": [
+        "L07"
+      ],
+      "est_seconds": 3.0,
+      "template": "creature_view",
+      "composition": "Full-bleed and diagonal: a huge flashlight disc upper right, a fanged deep-sea fish low left. At 0.5 s it startles (yellow burst lines), turns and bolts down-left out of frame. The holding hand is a plain flat fist (palm, four knuckles, thumb, sleeve).",
+      "motion": "Idle bob, startle, flip direction, quadratic ease-in exit; tail 18 degrees; jaw opens.",
+      "assets": [
+        "Vision(blue)",
+        "Fangtooth",
+        "FlashlightDisc"
+      ],
+      "on_screen_text": "",
+      "sfx": "tail snap, whoosh",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.1,
+      "template_props": {
+        "subject": "fish_flee"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S09",
+      "line_ids": [
+        "L08"
+      ],
+      "est_seconds": 2.6,
+      "template": "creature_view",
+      "composition": "A wide elliptical window (centre y 980): a big-eyed long-tailed fish, huge in frame, eyelid half down, hardly drifting, while the disc glares behind it.",
+      "motion": "6 px bob; eyelid breathes 4%; 7% push.",
+      "assets": [
+        "Window(ellipse)",
+        "Vision(blue)",
+        "Grenadier",
+        "FlashlightDisc"
+      ],
+      "on_screen_text": "",
+      "sfx": "one flat low note",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.4,
+      "template_props": {
+        "subject": "grenadier"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S10",
+      "line_ids": [
+        "L09"
+      ],
+      "est_seconds": 4.8,
+      "template": "creature_view",
+      "composition": "Full-bleed, vertical: a towering dark vent chimney crowded with large pale shrimp; the disc arrives top right and the white patch on each shrimp's back flares.",
+      "motion": "Disc grows 0.3-1.3 s; patches flare with a pop 0.9-1.8 s; legs wiggle; 6% push.",
+      "assets": [
+        "Chimney",
+        "VentShrimp",
+        "FlashlightDisc",
+        "Label"
+      ],
+      "on_screen_text": "VENT SHRIMP",
+      "sfx": "soft crackling",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 3.2,
+      "template_props": {
+        "subject": "shrimp_swarm",
+        "text": "VENT SHRIMP"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S11",
+      "line_ids": [
+        "L10"
+      ],
+      "est_seconds": 2.6,
+      "template": "creature_view",
+      "composition": "The shrimp's own view: no picture at all. A smeared field of flat brightness contours, bright blob upper right, with two dim ones below. The words JUST LIGHT sit across it.",
+      "motion": "Contours swell from 50% to 100% brightness; headline wipes in.",
+      "assets": [
+        "GlowMap",
+        "Label"
+      ],
+      "on_screen_text": "JUST LIGHT",
+      "sfx": "low thud, glassy ring",
+      "transition_in": "cut",
+      "transition_out": "cut to the diver (S12)",
+      "still_at": 1.5,
+      "template_props": {
+        "subject": "shrimp_vision",
+        "text": "JUST LIGHT"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S12",
+      "line_ids": [
+        "L11"
+      ],
+      "est_seconds": 2.2,
+      "template": "diver_moment",
+      "composition": "Third person: the diver, big, left of centre, the flashlight raised. His visor eyes look at the lens as a red filter slides across; the cone turns red and he settles into a smug grin.",
+      "motion": "Filter slides in 8 frames at 0.6 s; eyes dart then settle; blink; small drift.",
+      "assets": [
+        "Diver",
+        "Beam",
+        "MarineSnow"
+      ],
+      "on_screen_text": "",
+      "sfx": "filter click, hum drops a tone",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.5,
+      "template_props": {
+        "mood": [
+          "calm",
+          "smug"
+        ],
+        "filterAt": 0.6,
+        "scale": 1.4,
+        "at": [
+          440,
+          1180
+        ]
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S13",
+      "line_ids": [
+        "L12"
+      ],
+      "est_seconds": 2.6,
+      "template": "creature_view",
+      "composition": "A tall rounded-rectangle window of blue monochrome. Your red beam is invisible to this eye; only a dashed outline hints at it, and a lanternfish swims straight through.",
+      "motion": "Fish glides right to left; sparks blink; nothing reacts.",
+      "assets": [
+        "Window(rrect)",
+        "Vision(blue)",
+        "Lanternfish",
+        "Beam(ghost)"
+      ],
+      "on_screen_text": "",
+      "sfx": "sudden quiet",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.4,
+      "template_props": {
+        "subject": "ghost_beam"
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S14",
+      "line_ids": [
+        "L13"
+      ],
+      "est_seconds": 1.6,
+      "template": "creature_view",
+      "composition": "Almost black: one huge loosejaw head slides in from the right, its red light organ igniting under its eye, and a red cone starts to sweep left.",
+      "motion": "Head slides 140 px; organ lights over 12 frames; cone fades in.",
+      "assets": [
+        "Loosejaw",
+        "Beam(red)"
+      ],
+      "on_screen_text": "",
+      "sfx": "single tick, then a held tone",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 1.1,
+      "template_props": {
+        "subject": "loosejaw_reveal"
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S15",
+      "line_ids": [
+        "L14"
+      ],
+      "est_seconds": 5.4,
+      "template": "creature_view",
+      "composition": "A diagonal split of the same scene through two eyes. Above the seam: blue-only (sparks and a lanternfish, the red fish and its cone vanish). Below: red-only, where the loosejaw and its red cone light a small crustacean.",
+      "motion": "Cone sweeps 86 to 100 degrees; sparks blink above; seam is a yellow line; headline wipes in.",
+      "assets": [
+        "Vision(blue)",
+        "Vision(red)",
+        "Loosejaw",
+        "Lanternfish",
+        "Crustacean",
+        "Beam(red)"
+      ],
+      "on_screen_text": "SEES RED",
+      "sfx": "warm low hum",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "still_at": 3.5,
+      "template_props": {
+        "subject": "loosejaw_dual",
+        "text": "SEES RED"
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S16",
+      "line_ids": [
+        "L15"
+      ],
+      "est_seconds": 2.6,
+      "template": "creature_view",
+      "composition": "Red-only macro: the loosejaw's head fills the left of the frame, jaw swinging wide, as the crustacean hangs unaware in its red beam.",
+      "motion": "Camera push 12%; the head slides 110 px; jaw 6 to 46 degrees.",
+      "assets": [
+        "Vision(red)",
+        "Loosejaw",
+        "Crustacean",
+        "Beam(red)"
+      ],
+      "on_screen_text": "",
+      "sfx": "soft snap",
+      "transition_in": "cut",
+      "transition_out": "cut to POV (S17)",
+      "still_at": 2.1,
+      "template_props": {
+        "subject": "loosejaw_strike"
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S17",
+      "line_ids": [
+        "L16"
+      ],
+      "est_seconds": 2.6,
+      "template": "pov_beam",
+      "composition": "POV from the lower left, beam angled to the upper right. Pairs of glowing eyes open in the dark all around the cone, one by one.",
+      "motion": "Eyes pop open staggered 0.3 s; slow push.",
+      "assets": [
+        "PovHand",
+        "Beam",
+        "MarineSnow",
+        "EyePair"
+      ],
+      "on_screen_text": "",
+      "sfx": "soft bell per pair of eyes, held tone",
+      "transition_in": "cut",
+      "transition_out": "cut into extreme eye close-up (S18)",
+      "still_at": 2.3,
+      "template_props": {
+        "lens": [
+          250,
+          1520
+        ],
+        "aim": [
+          22,
+          26
+        ],
+        "spread": 16,
+        "range": 1400,
+        "zoom": [
+          1.02,
+          1.1
+        ],
+        "zoomAbout": [
+          600,
+          800
+        ],
+        "eyes": [
+          {
+            "x": 160,
+            "y": 420,
+            "size": 34,
+            "at": 0.3
+          },
+          {
+            "x": 420,
+            "y": 260,
+            "size": 28,
+            "at": 0.6
+          },
+          {
+            "x": 900,
+            "y": 820,
+            "size": 40,
+            "at": 0.9
+          },
+          {
+            "x": 930,
+            "y": 420,
+            "size": 30,
+            "at": 1.2,
+            "color": "#FF3D52"
+          },
+          {
+            "x": 110,
+            "y": 900,
+            "size": 48,
+            "at": 1.4
+          },
+          {
+            "x": 820,
+            "y": 260,
+            "size": 34,
+            "at": 1.6,
+            "color": "#C8F59A"
+          },
+          {
+            "x": 520,
+            "y": 210,
+            "size": 24,
+            "at": 1.8
+          },
+          {
+            "x": 960,
+            "y": 1180,
+            "size": 38,
+            "at": 2.0
+          }
+        ]
+      },
+      "caption_zone": "low"
+    },
+    {
+      "id": "S18",
+      "line_ids": [
+        "L17"
+      ],
+      "est_seconds": 2.6,
+      "template": "eyes_reveal",
+      "composition": "Start inside one huge eye with the tiny star in its iris; pull back to rings of eyes around the big suited diver, who turns shocked.",
+      "motion": "Pull-back 6.5x to 1x, ease in-out 1.9 s; eyes pop open on their rings; diver mood worried then shocked, one blink.",
+      "assets": [
+        "EyePair",
+        "Diver",
+        "Beam"
+      ],
+      "on_screen_text": "",
+      "sfx": "swell, then cut to silence",
+      "transition_in": "cut",
+      "transition_out": "hard cut to end card (S19)",
+      "still_at": 2.3,
+      "template_props": {
+        "zoomFrom": 6.5,
+        "pullSeconds": 1.6,
+        "mood": [
+          "worried",
+          "shocked"
+        ],
+        "rings": 4
+      },
+      "caption_zone": "high"
+    },
+    {
+      "id": "S19",
+      "line_ids": [
+        "L18"
+      ],
+      "est_seconds": 4.6,
+      "template": "end_card",
+      "composition": "A huge cream review card fills the top of the frame, a round eye as the reviewer avatar, one big yellow star slammed in (screen shake), four empty, and 'Too bright.' in very large type. The diver, now big (scale 1.45), switches his light off and looks up, sheepish, filling the lower half.",
+      "motion": "Card drops in with overshoot; the first star pops and swells 35%; headline wipes in at 1.5 s; beam dims at 1.1 s.",
+      "assets": [
+        "EndCard",
+        "Diver",
+        "EyePair"
+      ],
+      "on_screen_text": "1 STAR / Too bright.",
+      "sfx": "bright ding, then silence",
+      "transition_in": "hard cut",
+      "transition_out": "end (hold)",
+      "still_at": 3.2,
+      "template_props": {
+        "stars": 1,
+        "headline": "Too bright.",
+        "mood": "sheepish",
+        "headlineAt": 1.5
+      },
+      "caption_zone": "none"
+    }
+  ],
+  "caption_rule": "Captions go where the subject isn't: each scene sets caption_zone low | high | none | y.",
+  "revision_3_notes": [
+    "S01 hook with premise title and 0.35 s ignite",
+    "S02 diagonal macro with ragged tumbling flake, ticking depth readout, beam swings off to empty black",
+    "S03 diver 0.62 to 0.3 pull-away, no readout",
+    "S05 eye-in-profile insert, pupil push, hard black cut, window blinks open",
+    "S06 blinking window, burst pulses, lanternfish crossing",
+    "S07 diver-silhouette blue sun, BLUE ONLY",
+    "S08/S09/S14 reaction bubbles",
+    "S11 brightness field blows out then collapses (eye damage, Herring et al. 1999)",
+    "S12 anticipation beats",
+    "S15 loosejaw x1.6, oblivious lanternfish crossing the blue half",
+    "S16 jaw anticipation, snap on 'coming', camera punch",
+    "S17 filter flips back to white (click) with eyelid open",
+    "S19 click-off to black for a seamless loop"
+  ]
+}

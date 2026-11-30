@@ -1,0 +1,290 @@
+[
+  {
+    "id": "S1",
+    "url": "https://illustrated-physics.com/essays/the-corridor-of-mirrors-that-turns-green/",
+    "title": "The corridor of mirrors that turns green",
+    "publisher": "Illustrated Physics",
+    "accessed": "2026-11-23",
+    "supports": ["C4", "C5", "C6", "C12", "C13", "C20", "C21", "C70", "C71", "C74", "C76"]
+  },
+  {
+    "id": "S2",
+    "url": "https://micro.magnet.fsu.edu/primer/lightandcolor/mirrorsintro.html",
+    "title": "Mirrors and Reflection — Molecular Expressions Optical Microscopy Primer",
+    "publisher": "Florida State University",
+    "accessed": "2026-11-23",
+    "supports": ["C2", "C3", "C4", "C8"]
+  },
+  {
+    "id": "S3",
+    "url": "https://www.photonics.com/Articles/Mirrors_Coating_Choice_Makes_a_Difference/a25501",
+    "title": "Mirrors: Coating Choice Makes a Difference",
+    "publisher": "Photonics Handbook, Photonics Media",
+    "accessed": "2026-11-23",
+    "supports": ["C8", "C24"]
+  },
+  {
+    "id": "S4",
+    "url": "https://en.wikipedia.org/wiki/Mirror",
+    "title": "Mirror",
+    "publisher": "Wikipedia",
+    "accessed": "2026-11-23",
+    "supports": ["C3", "C20", "C21", "C25", "C74", "C76"]
+  },
+  {
+    "id": "S5",
+    "url": "https://en.wikipedia.org/wiki/Infinity_mirror",
+    "title": "Infinity mirror",
+    "publisher": "Wikipedia",
+    "accessed": "2026-11-23",
+    "supports": ["C9", "C10", "C11", "C12", "C13", "C18", "C22", "C23", "C70", "C71", "C76"]
+  },
+  {
+    "id": "S7",
+    "url": "https://sky-lights.org/2020/05/25/qa-infinity-mirrors/",
+    "title": "Q&A: Infinity Mirrors",
+    "publisher": "Sky Lights",
+    "accessed": "2026-11-23",
+    "supports": ["C1", "C7", "C11", "C24"]
+  },
+  {
+    "id": "S8",
+    "url": "https://lafeber.com/vet/basic-information-for-veiled-chameleon/",
+    "title": "Basic Information Sheet: Veiled Chameleon",
+    "publisher": "LafeberVet",
+    "accessed": "2026-11-23",
+    "supports": ["C15", "C17"]
+  },
+  {
+    "id": "S9",
+    "url": "https://lafeber.com/vet/basic-information-for-the-panther-chameleon/",
+    "title": "Basic Information Sheet: Panther Chameleon",
+    "publisher": "LafeberVet",
+    "accessed": "2026-11-23",
+    "supports": ["C16"]
+  },
+  {
+    "id": "S10",
+    "url": "https://www.mnhn.fr/en/the-panther-chameleon",
+    "title": "The panther chameleon",
+    "publisher": "Muséum national d'Histoire naturelle",
+    "accessed": "2026-11-23",
+    "supports": []
+  },
+  {
+    "id": "S11",
+    "url": "https://www.nature.com/articles/ncomms7368",
+    "title": "Photonic crystals cause active colour change in chameleons",
+    "publisher": "Nature Communications 6:6368 (Teyssier et al. 2015)",
+    "accessed": "2026-11-23",
+    "supports": ["C26", "C27", "C28", "C29", "C30", "C34", "C66", "C77"]
+  },
+  {
+    "id": "S12",
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+    "title": "Selection for Social Signalling Drives the Evolution of Chameleon Colour Change",
+    "publisher": "PLoS Biology 6(1):e25 (Stuart-Fox & Moussalli 2008)",
+    "accessed": "2026-11-23",
+    "supports": ["C10", "C11", "C18", "C19", "C22", "C31", "C32", "C33", "C68", "C72", "C73"]
+  },
+  {
+    "id": "S13",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871380/",
+    "title": "Chameleons communicate with complex colour changes during contests: different body regions convey different information",
+    "publisher": "Biology Letters 9:20130892 (Ligon & McGraw 2013)",
+    "accessed": "2026-11-23",
+    "supports": ["C47", "C49", "C66", "C72"]
+  },
+  {
+    "id": "S14",
+    "url": "https://doi.org/10.1093/beheco/ary076",
+    "title": "A chorus of color: hierarchical and graded information content of rapid color change signals in chameleons",
+    "publisher": "Behavioral Ecology 29(5):1075-1087 (Ligon & McGraw 2018)",
+    "accessed": "2026-11-23",
+    "supports": ["C50"]
+  },
+  {
+    "id": "S15",
+    "url": "https://journals.biologists.com/jeb/article/218/13/2097/16371",
+    "title": "Eye movements in chameleons are not truly independent",
+    "publisher": "Journal of Experimental Biology 218:2097 (2015)",
+    "accessed": "2026-11-23",
+    "supports": ["C36", "C37", "C38", "C66", "C79"]
+  },
+  {
+    "id": "S16",
+    "url": "https://link.springer.com/article/10.1007/s003590050182",
+    "title": "Binocular vision and accommodation in prey-catching chameleons",
+    "publisher": "Journal of Comparative Physiology A 182:319-330 (Ott et al. 1998)",
+    "accessed": "2026-11-23",
+    "supports": ["C39", "C40"]
+  },
+  {
+    "id": "S17",
+    "url": "https://doi.org/10.1007/s002210100774",
+    "title": "Chameleons have independent eye movements but synchronise both eyes during saccadic prey tracking",
+    "publisher": "Experimental Brain Research 139:173-179 (Ott 2001)",
+    "accessed": "2026-11-23",
+    "supports": ["C39"]
+  },
+  {
+    "id": "S18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16025336/",
+    "title": "The cone photoreceptors and visual pigments of chameleons",
+    "publisher": "Journal of Comparative Physiology A 191:925-932 (Bowmaker, Loew & Ott 2005)",
+    "accessed": "2026-11-23",
+    "supports": ["C25", "C41", "C42"]
+  },
+  {
+    "id": "S19",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1560317/",
+    "title": "Testing game theory models: fighting ability and decision rules in chameleon contests",
+    "publisher": "Proceedings of the Royal Society B (Stuart-Fox 2006)",
+    "accessed": "2026-11-23",
+    "supports": ["C48", "C66"]
+  },
+  {
+    "id": "S20",
+    "url": "https://www.nationalgeographic.com/animals/article/animals-chameleons-reptiles-science-colors",
+    "title": "Here's What Happens When a Chameleon Looks in a Mirror",
+    "publisher": "National Geographic (Langley 2016)",
+    "accessed": "2026-11-23",
+    "supports": ["C44", "C45", "C46", "C66"]
+  },
+  {
+    "id": "S21",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167576/",
+    "title": "The functional basis for variable antipredatory behavioral strategies in the chameleon Chamaeleo calyptratus",
+    "publisher": "Journal of Experimental Biology 225:jeb242955 (Drown, Liebl & Anderson 2022)",
+    "accessed": "2026-11-23",
+    "supports": ["C43", "C66", "C69"]
+  },
+  {
+    "id": "S22",
+    "url": "https://oaj.fupress.net/index.php/ah/article/view/1846",
+    "title": "Mirrored images but not silicone models trigger aggressive responses in male Common wall lizards",
+    "publisher": "Acta Herpetologica (Scali et al. 2019)",
+    "accessed": "2026-11-23",
+    "supports": ["C51"]
+  },
+  {
+    "id": "S23",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0172041",
+    "title": "The effects of dopamine receptor 1 and 2 agonists and antagonists on sexual and aggressive behaviors in male green anoles",
+    "publisher": "PLoS ONE (Smith & Kabelik 2017)",
+    "accessed": "2026-11-23",
+    "supports": ["C54"]
+  },
+  {
+    "id": "S24",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872145/",
+    "title": "Neural and endocrine responses to social stress differ during actual and virtual aggressive interactions or physiological sign stimuli",
+    "publisher": "Behavioural Processes 182:104294 (Korzan, Summers & Summers 2020)",
+    "accessed": "2026-11-23",
+    "supports": ["C53"]
+  },
+  {
+    "id": "S25",
+    "url": "https://millerlab.ca/labsite/docs/pubs/2025_Miller.pdf",
+    "title": "Evidence for Sentience in Reptiles",
+    "publisher": "Journal of Consciousness Studies 32(3-4):7-33 (Miller 2025)",
+    "accessed": "2026-11-23",
+    "supports": ["C56", "C75"]
+  },
+  {
+    "id": "S26",
+    "url": "https://doi.org/10.1163/1568539x-00003718",
+    "title": "Reinstating reptiles: from clueless creatures to esteemed models of cognitive biology",
+    "publisher": "Behaviour 158(12-13):1057-1076 (De Meester & Baeckens 2021)",
+    "accessed": "2026-11-23",
+    "supports": ["C55", "C75"]
+  },
+  {
+    "id": "S27",
+    "url": "https://link.springer.com/article/10.1007/s10071-023-01751-8",
+    "title": "Geckos differentiate self from other using both skin and faecal chemicals: evidence towards self-recognition?",
+    "publisher": "Animal Cognition 26(3):1011-1019 (Szabo & Ringler 2023)",
+    "accessed": "2026-11-23",
+    "supports": ["C57"]
+  },
+  {
+    "id": "S28",
+    "url": "https://www.exoticpetvet.com/panther-chameleon-care.html",
+    "title": "Panther Chameleon Care",
+    "publisher": "ExoticPetVet",
+    "accessed": "2026-11-23",
+    "supports": ["C14", "C58", "C59"]
+  },
+  {
+    "id": "S29",
+    "url": "https://chameleonacademy.com/glass-chameleon-cages/",
+    "title": "Glass Chameleon Cages",
+    "publisher": "Chameleon Academy",
+    "accessed": "2026-11-23",
+    "supports": ["C14", "C60", "C61", "C78"]
+  },
+  {
+    "id": "S30",
+    "url": "https://chameleonacademy.com/cage-feedback-from-chameleon/",
+    "title": "Maintenance: Cage Feedback From Your Chameleon",
+    "publisher": "Chameleon Academy",
+    "accessed": "2026-11-23",
+    "supports": ["C35", "C61", "C66", "C78"]
+  },
+  {
+    "id": "S31",
+    "url": "https://sa-chameleons.com/chameleon-cage",
+    "title": "Choosing the best cage for your chameleon",
+    "publisher": "SA Chameleons",
+    "accessed": "2026-11-23",
+    "supports": ["C61", "C67", "C72"]
+  },
+  {
+    "id": "S32",
+    "url": "https://helpfulguides.com/jacksons-chameleons-facts-housing-diet-care-health-supplies/",
+    "title": "Everything You Should Know about Jackson's Chameleons",
+    "publisher": "HelpfulGuides",
+    "accessed": "2026-11-23",
+    "supports": ["C65"]
+  },
+  {
+    "id": "S33",
+    "url": "https://www.chameleonforums.com/threads/glass-terrarium-reflection-solution.66021/",
+    "title": "Glass Terrarium Reflection Solution",
+    "publisher": "Chameleon Forums",
+    "accessed": "2026-11-23",
+    "supports": ["C62", "C63", "C64"]
+  },
+  {
+    "id": "S34",
+    "url": "https://doi.org/10.1007/s10164-021-00690-6",
+    "title": "Subjective resource value affects aggressive behavior independently of resource-holding-potential and color morphs in male common wall lizard",
+    "publisher": "Journal of Ethology 39(2):179-189 (Sacchi et al. 2021)",
+    "accessed": "2026-11-23",
+    "supports": ["C52"]
+  },
+  {
+    "id": "S35",
+    "url": "https://dragonstrand.com/concerns-about-solid-clear-sides/",
+    "title": "Q&A: Concerns about solid, clear sides",
+    "publisher": "Dragon Strand",
+    "accessed": "2026-11-23",
+    "supports": ["C61"]
+  },
+  {
+    "id": "S37",
+    "url": "https://doi.org/10.1016/S0042-6989(01)00111-0",
+    "title": "Chameleon eye position obeys Listing's law",
+    "publisher": "Vision Research 41(17):2245-2251 (Sándor, Frens & Henn 2001)",
+    "accessed": "2026-11-23",
+    "supports": ["C36"]
+  },
+  {
+    "id": "S36",
+    "url": "https://doi.org/10.1242/jeb.107854",
+    "title": "Arginine vasotocin, steroid hormones and social behavior in the green anole lizard (Anolis carolinensis)",
+    "publisher": "Journal of Experimental Biology 217:3670-3676 (Dunham & Wilczynski 2014)",
+    "accessed": "2026-11-23",
+    "supports": ["C54"]
+  }
+]

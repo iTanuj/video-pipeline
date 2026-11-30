@@ -1,0 +1,905 @@
+{
+ "topics": [
+  {
+   "topic": "deep sea / ocean",
+   "videos": 2,
+   "channels": 2,
+   "median": 435065,
+   "p90": 785754,
+   "top_share": 0.9
+  },
+  {
+   "topic": "space scale & simulation",
+   "videos": 8,
+   "channels": 8,
+   "median": 214754,
+   "p90": 727480,
+   "top_share": 0.7
+  },
+  {
+   "topic": "evolution & animals",
+   "videos": 4,
+   "channels": 4,
+   "median": 197447,
+   "p90": 625660,
+   "top_share": 0.56
+  },
+  {
+   "topic": "sleep & dreams",
+   "videos": 1,
+   "channels": 1,
+   "median": 181043,
+   "p90": 181043,
+   "top_share": 1.0
+  },
+  {
+   "topic": "survival / extreme",
+   "videos": 2,
+   "channels": 2,
+   "median": 146560,
+   "p90": 161634,
+   "top_share": 0.55
+  },
+  {
+   "topic": "human body hypotheticals",
+   "videos": 23,
+   "channels": 18,
+   "median": 142285,
+   "p90": 927929,
+   "top_share": 0.6
+  },
+  {
+   "topic": "physics thought experiments",
+   "videos": 1,
+   "channels": 1,
+   "median": 66129,
+   "p90": 66129,
+   "top_share": 1.0
+  }
+ ],
+ "formats": {
+  "second-person body constraint": 16,
+  "pest / creature retaliation": 3,
+  "timeline decomposition": 2,
+  "scale / numbers in title": 2,
+  "serialised 'every X'": 0
+ },
+ "breakouts": [
+  {
+   "channel": "Labour North West",
+   "cid": "UCogWWxTwoeMeFlI_vN7g5ag",
+   "subs": 18,
+   "views": 99000,
+   "mult": 5500.0,
+   "age": 24.29,
+   "title": "Why do we need a Mayor for Cheshire and Warrington? Dan Price on what a Mayor will do for the area.",
+   "median": 34000
+  },
+  {
+   "channel": "Aquasure Zimbabwe",
+   "cid": "UCNI1aXq1QXi6aW5QhvO0M4A",
+   "subs": 55,
+   "views": 210000,
+   "mult": 3818.2,
+   "age": 8.17,
+   "title": "The Science of Hydration & Essential Minerals | Dr. Ndatenda Irene Mudenge",
+   "median": 145500
+  },
+  {
+   "channel": "AreYouInterested",
+   "cid": "UCodcxRdeFz4zItWEf7U6CKA",
+   "subs": 767,
+   "views": 625000,
+   "mult": 814.9,
+   "age": 18.12,
+   "title": "What Happens If You Spray Vinegar on an Ant Colony?",
+   "median": 1700
+  },
+  {
+   "channel": "Body Affects",
+   "cid": "UCBf1RV36Mfc5f1bTyOX1hwA",
+   "subs": 306,
+   "views": 154000,
+   "mult": 503.3,
+   "age": 2.9,
+   "title": "What Happens If You Never Poop Again?",
+   "median": 138
+  },
+  {
+   "channel": "SHIN",
+   "cid": "UC5guvAnYaXjPB76qzUJGeUw",
+   "subs": 64,
+   "views": 27000,
+   "mult": 421.9,
+   "age": 26.93,
+   "title": "What Happens If You Leave a Cockroach Trapped in a Jar Overnight?",
+   "median": 141
+  },
+  {
+   "channel": "OnlyJasonCanDo",
+   "cid": "UC0ONWdMxzGtZwoFiKDBAOeg",
+   "subs": 648,
+   "views": 257000,
+   "mult": 396.6,
+   "age": 10.86,
+   "title": "Ocarina of Time\u2013Style Interactive Ground Fog in Godot",
+   "median": 5200
+  },
+  {
+   "channel": "Stickman Explainer ",
+   "cid": "UC6GtmnFwZsXchw3kf6QxtaQ",
+   "subs": 218,
+   "views": 82000,
+   "mult": 376.1,
+   "age": 6.8,
+   "title": "What Happens to a Body After 20 Years in the Ground? #Decomposition  #HumanBody #Biology #Explained",
+   "median": 276
+  },
+  {
+   "channel": "Hold Tight",
+   "cid": "UCplKn4oID7qmkek2SO8LP5A",
+   "subs": 413,
+   "views": 155000,
+   "mult": 375.3,
+   "age": 3.24,
+   "title": "What Happens If You Stayed on a Toilet Forever?",
+   "median": 1400
+  },
+  {
+   "channel": "NourishWise Daily",
+   "cid": "UC3wKaqtp9s5d8BPQKGM-WVQ",
+   "subs": 718,
+   "views": 259000,
+   "mult": 360.7,
+   "age": 30,
+   "title": "AFTER YOU EAT PISTACHIOS: THIS IS WHAT REALLY HAPPENS TO YOUR BODY",
+   "median": 387
+  },
+  {
+   "channel": "THE HIDDEN HOW",
+   "cid": "UCdoADxH99WXAZ10EsaiwqOg",
+   "subs": 447,
+   "views": 130000,
+   "mult": 290.8,
+   "age": 6.89,
+   "title": "What Happens If You Never Showered Again?",
+   "median": 4700
+  },
+  {
+   "channel": "WHAT It will happen.",
+   "cid": "UC_tdpbd1gLKDYIk_0HJst2g",
+   "subs": 312,
+   "views": 90000,
+   "mult": 288.5,
+   "age": 6.05,
+   "title": "What Happens If You Had No Bones In Your Body?",
+   "median": 1977
+  },
+  {
+   "channel": "Data  Pulse",
+   "cid": "UCNkJ0Z3P090lwl_Il7sq_aA",
+   "subs": 375,
+   "views": 103000,
+   "mult": 274.7,
+   "age": 6.51,
+   "title": "What Happens If You Never Blinked Your Eyes Again?",
+   "median": 1000
+  },
+  {
+   "channel": "Benscaqe",
+   "cid": "UCnKgP8DFQubleJ0FM4Sis_Q",
+   "subs": 37,
+   "views": 10000,
+   "mult": 270.3,
+   "age": 6.31,
+   "title": "What Happens to Your Body If You Never Sleep?",
+   "median": 5029
+  },
+  {
+   "channel": "Zyka",
+   "cid": "UCg-soUU832BmCuk2UBkh-Ig",
+   "subs": 11800,
+   "views": 2800000,
+   "mult": 237.3,
+   "age": 30,
+   "title": "What Really Happens to a Spider After You Throw It Outside?",
+   "median": 80000
+  },
+  {
+   "channel": "Subject Zero",
+   "cid": "UCMYV8ahKQIRopF9g4YmYJ_Q",
+   "subs": 435,
+   "views": 89000,
+   "mult": 204.6,
+   "age": 6.66,
+   "title": "What If Men Could Give Birth?",
+   "median": 1500
+  },
+  {
+   "channel": "Visual Mathematics Lab",
+   "cid": "UCtZchqYOJCjt4BEEm-mT0-Q",
+   "subs": 790,
+   "views": 160000,
+   "mult": 202.5,
+   "age": 22.34,
+   "title": "How Close Can Circles Get to Math Symbols?",
+   "median": 26000
+  },
+  {
+   "channel": "Sakis Space Toons",
+   "cid": "UCDOgO1-kWSiDPBHAu5B3qyA",
+   "subs": 1270,
+   "views": 251000,
+   "mult": 197.6,
+   "age": 19.47,
+   "title": "Feludar Goyendagiri- London e Feluda Trailer | Sakis Space",
+   "median": 431
+  },
+  {
+   "channel": "Kravexa",
+   "cid": "UCU2ZDEg996X4jsCrTv6cpVA",
+   "subs": 20300,
+   "views": 3700000,
+   "mult": 182.3,
+   "age": 30,
+   "title": "I Forced ChatGPT to Name Every Human on Earth \ud83d\ude02",
+   "median": 21500
+  },
+  {
+   "channel": "SAYMON GAMING 2.0",
+   "cid": "UCgDoLlofypVIGjf2CO8hyQw",
+   "subs": 718,
+   "views": 127000,
+   "mult": 176.9,
+   "age": 10.19,
+   "title": "What Happens If Your Teeth Grow Every Day for 1 Year?",
+   "median": 929
+  },
+  {
+   "channel": "Body From Start to Finish",
+   "cid": "UC8tNvLyrZ8J1qp7zKHXbF4A",
+   "subs": 529,
+   "views": 76000,
+   "mult": 143.7,
+   "age": 7.9,
+   "title": "What Happens If You Grew a New Tooth Every Day? (Day 1 to Year 100)",
+   "median": 10000
+  },
+  {
+   "channel": "Benchmark Data",
+   "cid": "UCa27V2XecctyUKeUBv-sWgg",
+   "subs": 6190,
+   "views": 827000,
+   "mult": 133.6,
+   "age": 18.05,
+   "title": "What Happens If You Never Brush Your Teeth Again?",
+   "median": 102000
+  },
+  {
+   "channel": "Memes ok",
+   "cid": "UCw4zV1zerSIgQzsLzZxNvqQ",
+   "subs": 1700,
+   "views": 225000,
+   "mult": 132.4,
+   "age": 5.1,
+   "title": "2011 Jupiter Incident Meme Explained \ud83d\udc80 | The Keys Are Chasing Me, O Algo & CaseOh",
+   "median": 4950
+  },
+  {
+   "channel": "Thomas Scientific",
+   "cid": "UCahsc0G8TvuRbGzJtXLmnpg",
+   "subs": 680,
+   "views": 78000,
+   "mult": 114.7,
+   "age": 23.93,
+   "title": "125 Years of Reproducible Science",
+   "median": 24000
+  },
+  {
+   "channel": "Timebound",
+   "cid": "UCS1wU6D2QcveLA9XFOfevfA",
+   "subs": 5050,
+   "views": 520000,
+   "mult": 103.0,
+   "age": 30,
+   "title": "How a Human Baby Develops From Week 1 to Birth",
+   "median": 19000
+  },
+  {
+   "channel": "Ironclock",
+   "cid": "UCx-xygr-IXaa0qlgKUWAknw",
+   "subs": 3990,
+   "views": 367000,
+   "mult": 92.0,
+   "age": 7.9,
+   "title": "What Happens If You Stayed On The Toilet Forever? \ud83d\udebd",
+   "median": 132000
+  },
+  {
+   "channel": "TheCat's Feral Facts",
+   "cid": "UCjffi3QQ4klBo0FyGDIoqHg",
+   "subs": 344,
+   "views": 23000,
+   "mult": 66.9,
+   "age": 18.47,
+   "title": "What If You Stopped Trying To Control Everything?",
+   "median": 757
+  },
+  {
+   "channel": "007 Method",
+   "cid": "UCtIsEgk_D7YSJF634oVlZtQ",
+   "subs": 7020,
+   "views": 469000,
+   "mult": 66.8,
+   "age": 28.13,
+   "title": "How to Become a Completely Different Person in 2027",
+   "median": 27000
+  },
+  {
+   "channel": "World Compare 3D",
+   "cid": "UCpRbW31PYzfOYs6t5-0XhUg",
+   "subs": 1020,
+   "views": 51000,
+   "mult": 50.0,
+   "age": 11.51,
+   "title": "How BIG Are All Ben 10 Aliens? (Smallest to Biggest!)",
+   "median": 1100
+  },
+  {
+   "channel": "Time in Motion",
+   "cid": "UCxib2micXeiBiK6pQdHbAwQ",
+   "subs": 771,
+   "views": 38000,
+   "mult": 49.3,
+   "age": 8.86,
+   "title": "What Happens If You Stayed in a Bath Forever? \ud83d\udec1",
+   "median": 6900
+  },
+  {
+   "channel": "K12",
+   "cid": "UCk3_MRqYDBGzuZEK2HFfd1g",
+   "subs": 23900,
+   "views": 913000,
+   "mult": 38.2,
+   "age": 30,
+   "title": "The Real Story of Medusa | Greek Mythology Explained",
+   "median": 631500
+  },
+  {
+   "channel": "Sawwqib Codes",
+   "cid": "UC5JwHy2IjQ2VuzhmbzYdH1Q",
+   "subs": 484,
+   "views": 18000,
+   "mult": 37.2,
+   "age": 18.22,
+   "title": "How to Make Animated Videos Using Google Antigravity for FREE | Sawwqib Codes",
+   "median": 381
+  },
+  {
+   "channel": "Weena Lozano",
+   "cid": "UCKsWBQ-e8GHVpAPiABJI-Gw",
+   "subs": 389,
+   "views": 11000,
+   "mult": 28.3,
+   "age": 12.56,
+   "title": "Universe Size Comparison REMASTERED!",
+   "median": 2350
+  },
+  {
+   "channel": "NewGuess",
+   "cid": "UCVIK7aNZC5s_C6GZktGa2Yw",
+   "subs": 5460,
+   "views": 108000,
+   "mult": 19.8,
+   "age": 6.05,
+   "title": "Science's Downfall Final Minute \"Panic\" The Battle Bricks Animation (Inktober 2026 Animation #7",
+   "median": 2900
+  },
+  {
+   "channel": "Jellychanxx",
+   "cid": "UC7eHcKmvhJuAf6sfY9ma68A",
+   "subs": 813,
+   "views": 16000,
+   "mult": 19.7,
+   "age": 13.65,
+   "title": "How to use keyflow! [Explained for people who know how to tween]",
+   "median": 1400
+  },
+  {
+   "channel": "Kethaldo",
+   "cid": "UCYoP-uPXbMRBl1SAgR2Bo3g",
+   "subs": 21600,
+   "views": 363000,
+   "mult": 16.8,
+   "age": 15.3,
+   "title": "Speedrunners Skipped Most of Ocarina of Time Remake in just a Week",
+   "median": 32000
+  },
+  {
+   "channel": "I am Usa-chan the Rabbit \ud83d\udc30",
+   "cid": "UCT1UMbXJy9mI7fm_KgG9-pw",
+   "subs": 29600,
+   "views": 396000,
+   "mult": 13.4,
+   "age": 9.84,
+   "title": "Can Rabbits Really Be THIS Affectionate?!",
+   "median": 20000
+  },
+  {
+   "channel": "HDRsaputra",
+   "cid": "UCaLQK9jRHbJHUJeDKSWopAw",
+   "subs": 52400,
+   "views": 583000,
+   "mult": 11.1,
+   "age": 16.3,
+   "title": "Aha jiggle physics power creep is Huge",
+   "median": 4050
+  },
+  {
+   "channel": "Xavork",
+   "cid": "UC4NgfN6hG7N6K2sBUEdD-Fg",
+   "subs": 118000,
+   "views": 1300000,
+   "mult": 11.0,
+   "age": 28.17,
+   "title": "What Happens Inside Your Body When a Bone Breaks?",
+   "median": 53000
+  },
+  {
+   "channel": "Body Decoded ",
+   "cid": "UCCjlia2EdAUH8_bgPsiND3g",
+   "subs": 506,
+   "views": 4800,
+   "mult": 9.5,
+   "age": 30,
+   "title": "What Happens to Your Body While You Sleep",
+   "median": 73
+  },
+  {
+   "channel": "Popendo",
+   "cid": "UC0bzByXkzT_ExYSDjLMn0mw",
+   "subs": 20300,
+   "views": 181000,
+   "mult": 8.9,
+   "age": 15.92,
+   "title": "What Happens If You CLICK on 'Let's not use it' in Tomodachi Life: Living the Dream?",
+   "median": 8800
+  },
+  {
+   "channel": "Point of You",
+   "cid": "UCQrdEjJa3XUVEo9qiruCUvQ",
+   "subs": 4740,
+   "views": 33000,
+   "mult": 7.0,
+   "age": 11.28,
+   "title": "Would You Survive a Black Hole That Eats Earth? \ud83d\udd73\ufe0f #animation",
+   "median": 989
+  },
+  {
+   "channel": "olidiaferreira",
+   "cid": "UCdKdX8kVlbIw2GqHIBacuVQ",
+   "subs": 293,
+   "views": 1800,
+   "mult": 6.1,
+   "age": 13.67,
+   "title": "ASMR Sleeping in a Giant Cotton Candy Bed \u2601\ufe0f\ud83c\udf6d (Fluffy Sugar Tingles & Sleep quys please subscribe",
+   "median": 572
+  },
+  {
+   "channel": "Kovex Reports",
+   "cid": "UCh9Sg_hFS2DUAMFPdEgGyMw",
+   "subs": 10300,
+   "views": 50000,
+   "mult": 4.9,
+   "age": 2.98,
+   "title": "Jin and Hattie Divorce Explained | What's Really Going On?",
+   "median": 1600
+  },
+  {
+   "channel": "DREAM STREAM ",
+   "cid": "UCovWf7qAWO1n8T80rKOrBSA",
+   "subs": 11200,
+   "views": 52000,
+   "mult": 4.6,
+   "age": 30,
+   "title": "MISS UNIVERSE 2026 TOP 10 FINALISTS PREDICTION | Miss India | Miss Philippines | Miss Ecuador ",
+   "median": 3150
+  },
+  {
+   "channel": "Australian National Maritime Museum",
+   "cid": "UCsYyx10-hRLipjic7ikE13g",
+   "subs": 5810,
+   "views": 20000,
+   "mult": 3.4,
+   "age": 10.52,
+   "title": "Ocean Photographer of the Year 2026",
+   "median": 2900
+  }
+ ],
+ "risers": [
+  {
+   "channel": "Ironclock",
+   "cid": "UCx-xygr-IXaa0qlgKUWAknw",
+   "subs": 3990,
+   "hits": 11,
+   "seq": [
+    6300,
+    132000,
+    39000,
+    288000,
+    64000,
+    367000
+   ],
+   "title": "What Happens If You Got Stuck In A ZombieLand? \ud83e\udddf\u200d\u2640\ufe0f"
+  },
+  {
+   "channel": "Benchmark Data",
+   "cid": "UCa27V2XecctyUKeUBv-sWgg",
+   "subs": 6190,
+   "hits": 9,
+   "seq": [
+    2800,
+    327000,
+    160000,
+    37000,
+    29000,
+    608000
+   ],
+   "title": "What Happens If You Couldn't Stop Pooping?"
+  },
+  {
+   "channel": "Zyka",
+   "cid": "UCg-soUU832BmCuk2UBkh-Ig",
+   "subs": 11800,
+   "hits": 9,
+   "seq": [
+    17000,
+    92000,
+    68000,
+    798000,
+    100000,
+    3400
+   ],
+   "title": "What Happens If an Ant Brings Its Friends and the Food Is Gone?"
+  },
+  {
+   "channel": "ROX 1111",
+   "cid": "UCDNQq2BmFdsM4LYaOSabtGA",
+   "subs": 6770,
+   "hits": 8,
+   "seq": [
+    38000,
+    34000,
+    2000,
+    63000,
+    439000,
+    39000
+   ],
+   "title": "How Godzilla Was Born \ud83d\udc40 | Godzilla Minus Zero | 3D Animation"
+  },
+  {
+   "channel": "Timebound",
+   "cid": "UCS1wU6D2QcveLA9XFOfevfA",
+   "subs": 5050,
+   "hits": 7,
+   "seq": [
+    20000,
+    9300,
+    13000,
+    3100,
+    3000,
+    10000
+   ],
+   "title": "How a Dead Body Decomposes Over Time"
+  },
+  {
+   "channel": "Sammy123 700",
+   "cid": "UCT8wiQerDm5zQg7IzRudj4w",
+   "subs": 41300,
+   "hits": 6,
+   "seq": [
+    118000,
+    348000,
+    9800,
+    214000,
+    280000,
+    135000
+   ],
+   "title": "Titan Tv Man 1.0 Vs G-apple | sakadung apple"
+  },
+  {
+   "channel": "Memes ok",
+   "cid": "UCw4zV1zerSIgQzsLzZxNvqQ",
+   "subs": 1700,
+   "hits": 6,
+   "seq": [
+    2500,
+    225000,
+    2400,
+    10000,
+    6000,
+    3900
+   ],
+   "title": "2011 Jupiter Incident Meme Explained \ud83d\udc80 | The Keys Are Chasing Me, O Algo & CaseOh"
+  },
+  {
+   "channel": "ECA HealthCare Inc",
+   "cid": "UCenToyXE2VNskZWrK_Xo_yQ",
+   "subs": 7070,
+   "hits": 6,
+   "seq": [
+    1900,
+    23000,
+    1800,
+    28000,
+    32000,
+    42000
+   ],
+   "title": "Moving Past Single-Molecule NAD+ Precursors: The Power of NR-AKG Synergy | Senolyte\u2122 NRAKG by ECA"
+  },
+  {
+   "channel": "baejin cafe",
+   "cid": "UCk4dLKwvBN_xyZquuO064zQ",
+   "subs": 0,
+   "hits": 5,
+   "seq": [
+    25000,
+    69000,
+    85000,
+    78000,
+    120000,
+    37000
+   ],
+   "title": "MAIN CHARACTER: be in your absolute PRIME"
+  },
+  {
+   "channel": "Kravexa",
+   "cid": "UCU2ZDEg996X4jsCrTv6cpVA",
+   "subs": 20300,
+   "hits": 5,
+   "seq": [
+    4800,
+    7300,
+    32000,
+    21000,
+    7200,
+    13000
+   ],
+   "title": "I Banned ChatGPT From Using Spaces\u2026 It Failed Instantly! \ud83d\ude02"
+  },
+  {
+   "channel": "K12",
+   "cid": "UCk3_MRqYDBGzuZEK2HFfd1g",
+   "subs": 23900,
+   "hits": 4,
+   "seq": [
+    546000,
+    717000,
+    913000,
+    337000
+   ],
+   "title": "Anne of Cleves: The Queen Who Won the Breakup | Henry VIII's Fourth Wife"
+  },
+  {
+   "channel": "DenkWissen ",
+   "cid": "UCMnp947tLppJRkfFOXhCuMQ",
+   "subs": 11400,
+   "hits": 4,
+   "seq": [
+    64,
+    301,
+    706,
+    66000,
+    4000,
+    3900
+   ],
+   "title": "Never Argue With Someone Who Always Needs to Be Right (Do This Instead)"
+  },
+  {
+   "channel": "Waseem Ashraf Qureshi",
+   "cid": "UCI1tP-IDZ-tuiaY63ldc-qw",
+   "subs": 13800,
+   "hits": 4,
+   "seq": [
+    150,
+    11000,
+    501000,
+    14000,
+    78000,
+    405
+   ],
+   "title": "Meet Sara, Ted's Co-Presenter | Enercap"
+  },
+  {
+   "channel": "Player7",
+   "cid": "UCk_lK7VPDFyTdfM_WhNv_LA",
+   "subs": 131000,
+   "hits": 3,
+   "seq": [
+    721,
+    39000,
+    2600,
+    1900,
+    31000,
+    1200000
+   ],
+   "title": "What happens when Lucia finds out about Mandy?"
+  },
+  {
+   "channel": "Botanko Gaming",
+   "cid": "UCmCpDIy3nWfyjO0NURyoanA",
+   "subs": 5020,
+   "hits": 3,
+   "seq": [
+    4100,
+    254000,
+    256000,
+    11000,
+    16000,
+    4400
+   ],
+   "title": "What Happens If You Throw an NPC Off a Building in GTA 6?"
+  },
+  {
+   "channel": "Kethaldo",
+   "cid": "UCYoP-uPXbMRBl1SAgR2Bo3g",
+   "subs": 21600,
+   "hits": 3,
+   "seq": [
+    7600,
+    159000,
+    363000,
+    22000,
+    32000,
+    191000
+   ],
+   "title": "How Boss Rush Broke Ocarina of Time Remake"
+  },
+  {
+   "channel": "LVTech",
+   "cid": "UCXQCwmsu_OmHhw9XtLZOX6w",
+   "subs": 4010,
+   "hits": 3,
+   "seq": [
+    1600,
+    8400,
+    161000,
+    6100,
+    17000,
+    5000
+   ],
+   "title": "What Happens If You Drop An iPhone 5 Into A Spinning Fan Blade (FAIL), Will It Survive?"
+  },
+  {
+   "channel": "Visual Mathematics Lab",
+   "cid": "UCtZchqYOJCjt4BEEm-mT0-Q",
+   "subs": 790,
+   "hits": 3,
+   "seq": [
+    41000,
+    160000,
+    2100,
+    2100,
+    46000,
+    24000
+   ],
+   "title": "How Close Can Circles Get to Math Symbols?"
+  },
+  {
+   "channel": "Lootward",
+   "cid": "UCGrRpiIVL_r4ASsGaI_JK3A",
+   "subs": 58000,
+   "hits": 3,
+   "seq": [
+    2000,
+    10000,
+    11000,
+    777,
+    19000,
+    59000
+   ],
+   "title": "You Can Actually Open a Portal to Original VICE CITY in GTA 6"
+  },
+  {
+   "channel": "THE HIDDEN HOW",
+   "cid": "UCdoADxH99WXAZ10EsaiwqOg",
+   "subs": 447,
+   "hits": 3,
+   "seq": [
+    4500,
+    4900,
+    55000,
+    22000,
+    130000,
+    61000
+   ],
+   "title": "What Happens If You Never Washed Your Hair?"
+  },
+  {
+   "channel": "NumberWorld Adventure",
+   "cid": "UC0ov_ys4GwhgqaM5CZOeivA",
+   "subs": 790,
+   "hits": 3,
+   "seq": [
+    76,
+    123,
+    1100,
+    1000,
+    2800,
+    726
+   ],
+   "title": "Square Numbers and Prime Numbers Explained! || Numberblocks || @Numberworld_Adventure"
+  },
+  {
+   "channel": "Quiz Turtle",
+   "cid": "UCmGyqeop1Sd4p7ik3DzuXVQ",
+   "subs": 2640,
+   "hits": 3,
+   "seq": [
+    23000,
+    7900,
+    3100,
+    51000,
+    9600,
+    101000
+   ],
+   "title": "If You Never Stopped Farting in This Situation? |Comparison"
+  },
+  {
+   "channel": "007 Method",
+   "cid": "UCtIsEgk_D7YSJF634oVlZtQ",
+   "subs": 7020,
+   "hits": 3,
+   "seq": [
+    108,
+    27000,
+    16000,
+    126000,
+    469000,
+    3800
+   ],
+   "title": "How to Get Ahead of 99% of People Before 2027"
+  }
+ ],
+ "fading": [
+  {
+   "channel": "BBC Earth",
+   "subs": 14600000,
+   "median": 52300,
+   "seq": [
+    8600,
+    96000,
+    98000,
+    181000
+   ]
+  },
+  {
+   "channel": "Zanar",
+   "subs": 1650000,
+   "median": 214,
+   "seq": [
+    35,
+    394,
+    226,
+    335
+   ]
+  },
+  {
+   "channel": "BeardBear",
+   "subs": 1620000,
+   "median": 15000,
+   "seq": [
+    13000,
+    17000,
+    22000,
+    54000
+   ]
+  }
+ ],
+ "stats": {
+  "videos": 197,
+  "hot_videos": 111,
+  "channels": 133,
+  "profiled": 133
+ }
+}

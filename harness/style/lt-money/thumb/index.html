@@ -1,0 +1,174 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-money thumbnail template (1280x720). window.build(props) draws one thumbnail and returns
+     { errors, warnings } from the brand checks (BRAND.md §4, §7, punctuation rule). Props schema: README.md. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+* { margin: 0; padding: 0; } html, body { overflow: hidden; background: #EAE8E3; } svg { position: absolute; left: 0; top: 0; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; white-space: pre; }
+</style></head>
+<body>
+<svg id="s" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="logos.js"></script>
+<script>
+const W = 1280, H = 720, ACC = '#FF5A1F', NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('s');
+const GROUNDS = {
+  page:  { bg: '#EAE8E3', ink: '#111214', g2: '#8C8A85', g1: '#C9C6BF', panel: '#FFFFFF', tile: 'ink' },
+  paper: { bg: '#FFFFFF', ink: '#111214', g2: '#8C8A85', g1: '#C9C6BF', panel: '#EAE8E3', tile: 'ink' },
+  night: { bg: '#0D1015', ink: '#F3F0EA', g2: '#A9A59C', g1: '#5E636B', panel: '#1B1F25', tile: 'paper' },
+};
+// fixed zones (BRAND.md §4): badge top-left 120 px at 40 px (+16 px clear space); YouTube timestamp bottom-right 220x80
+const BADGE = { x: 40, y: 40, w: 120, h: 120 }, BADGE_CLEAR = { x: 24, y: 24, w: 152, h: 152 }, TS = { x: 1060, y: 640, w: 220, h: 80 };
+const M = 48, R = W - M, HEAD_X = 192;            // content margins; HEAD_X = first column right of the badge
+let G, boxes, accents, texts, warnings;
+const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const plain = s => String(s).replace(/\*/g, '');
+const cv = document.createElement('canvas').getContext('2d');
+// ink metrics of a string (actual glyph bounds, not the em box)
+function ink(s, size, w = 900, ls = -0.02) {
+  cv.font = `${w} ${size}px Archivo`; cv.letterSpacing = (ls * size) + 'px';
+  const m = cv.measureText(plain(s));
+  return { l: m.actualBoundingBoxLeft, r: m.actualBoundingBoxRight, a: m.actualBoundingBoxAscent, d: m.actualBoundingBoxDescent, w: m.actualBoundingBoxLeft + m.actualBoundingBoxRight };
+}
+// largest size (<= max) at which s is at most width px wide
+const fit = (s, width, max, w = 900, ls = -0.02) => Math.min(max, 100 * width / ink(s, 100, w, ls).w);
+const reg = (name, b) => { boxes.push({ name, ...b }); return b; };
+// text with *accent* markup, placed by its INK box: X = ink left edge, base = baseline. Returns the ink box.
+function text(p, str, X, base, size, { w = 900, fill = G.ink, ls = -0.02, name = 'text' } = {}) {
+  const m = ink(str, size, w, ls);
+  const t = el('text', { x: X + m.l, y: base, 'font-size': size, 'font-weight': w, 'letter-spacing': (ls * size) + 'px', fill }, p);
+  String(str).split('*').forEach((s, i) => {
+    if (!s) return; const sp = el('tspan', {}, t); sp.textContent = s;
+    if (i % 2) { sp.setAttribute('fill', ACC); accents.push(`${name}: "${s}"`); }
+  });
+  texts.push({ name, str: plain(str), size });
+  return reg(name, { x: X, y: base - m.a, w: m.w, h: m.a + m.d });
+}
+function badge() {
+  const tile = G.tile, bg = tile === 'ink' ? '#121417' : '#F3F0EA', fg = tile === 'ink' ? '#F3F0EA' : '#121417';
+  el('rect', { x: BADGE.x, y: BADGE.y, width: BADGE.w, height: BADGE.h, rx: BADGE.w * 0.16, fill: bg }, svg);
+  const L = window.LT_LOGOS.a, tmp = el('g', {}, svg); for (const q of L.parts) el('path', { d: q.d }, tmp);
+  const b = tmp.getBBox(); tmp.remove(); const S = BADGE.w * 0.78 / b.width;
+  const x = BADGE.x + (BADGE.w - b.width * S) / 2, y = BADGE.y + (BADGE.h - b.height * S) / 2;
+  const g = el('g', { transform: `translate(${x - b.x * S} ${y - b.y * S}) scale(${S})` }, svg);
+  for (const q of L.parts) el('path', { d: q.d, fill: q.role === 'ink' ? fg : ACC }, g);   // the fulcrum: the brand's one allowed second orange
+}
+
+// ---------- objects (drawn into a region {x, y, w, h}) ----------
+const OBJECTS = {
+  // The $2 ticket card (paper, ink border, "ONE PLAY", giant price) + optional odds bar running out of it:
+  // ink length = before/after of the bar, accent = the added stretch (the change). o: {price, label, before, after, bar}
+  ticket(p, r, o) {
+    const ch = r.h, cw = Math.min(r.w, ch * (o.bar === false ? 1.6 : 1.5)), x = r.x, y = r.y;
+    el('rect', { x, y, width: cw, height: ch, fill: G === GROUNDS.night ? '#F3F0EA' : '#FFFFFF', stroke: '#111214', 'stroke-width': 5 }, p);
+    reg('ticket', { x, y, w: cw, h: ch });
+    const pad = ch * 0.09;
+    if (o.label !== '') { const ls = Math.max(28, ch * 0.08); const lm = ink(o.label || 'ONE PLAY', ls, 700, 0.1);
+      text(p, o.label || 'ONE PLAY', x + pad, y + pad + lm.a, ls, { w: 700, ls: 0.1, fill: '#111214', name: 'ticket label' }); }
+    const ps = fit(o.price || '$2', cw - 2 * pad, ch * 0.66, 900, -0.045), pm = ink(o.price || '$2', ps, 900, -0.045);
+    text(p, o.price || '$2', x + pad, y + ch - pad - pm.d, ps, { ls: -0.045, fill: '#111214', name: 'ticket price' });
+    if (o.bar === false) return;
+    const bh = Math.max(36, ch * 0.13), by = y + ch / 2 - bh / 2, bx = x + cw, L = r.x + r.w - bx;
+    const k = (o.before && o.after) ? o.before / o.after : 0.6, L0 = L * k;
+    el('rect', { x: bx, y: by, width: L0 + 1, height: bh, fill: G.ink }, p);
+    el('rect', { x: bx + L0, y: by, width: L - L0, height: bh, fill: ACC }, p);
+    accents.push('ticket: odds bar stretch');
+    reg('odds bar', { x: bx, y: by, w: L, h: bh });
+  },
+  // The store sign: an ink frame, a small label, the amount (use *markup* for the accent). o: {label, amount}
+  sign(p, r, o) {
+    const sw = 8; el('rect', { x: r.x + sw / 2, y: r.y + sw / 2, width: r.w - sw, height: r.h - sw, fill: G.panel, stroke: G.ink, 'stroke-width': sw }, p);
+    reg('sign', r);
+    const pad = 36, ls = 30, lm = ink(o.label || 'JACKPOT', ls, 700, 0.1);
+    text(p, o.label || 'JACKPOT', r.x + pad, r.y + pad + lm.a, ls, { w: 700, ls: 0.1, name: 'sign label' });
+    const s = fit(o.amount, r.w - 2 * pad, (r.h - 2 * pad - ls) * 0.9), am = ink(o.amount, s);
+    text(p, o.amount, r.x + pad, r.y + r.h - pad - am.d, s, { name: 'sign amount' });
+  },
+};
+
+// ---------- layouts ----------
+function headline(str, max = 120) {   // one line right of the badge, ink centred on the badge's centre line
+  const s = fit(str, R - HEAD_X, max), m = ink(str, s);
+  return text(svg, str, HEAD_X, BADGE.y + BADGE.h / 2 + (m.a - m.d) / 2, s, { name: 'headline' });
+}
+const LAYOUTS = {
+  // (a) huge number (+ unit on the same baseline) and a short phrase under it; optional kicker right of the badge
+  number(P) {
+    if (P.kicker) { const s = fit(P.kicker, R - HEAD_X, 56, 700, 0.06), m = ink(P.kicker, s, 700, 0.06);
+      text(svg, P.kicker, HEAD_X, BADGE.y + BADGE.h / 2 + (m.a - m.d) / 2, s, { w: 700, ls: 0.06, fill: G.g2, name: 'kicker' }); }
+    const TOP = 196, BOT = 612;
+    let s = P.size || 330, n, u, us = 0, ps, pm, gap;
+    for (let k = 0; k < 40; k++) {
+      n = ink(P.number, s, 900, -0.045);
+      if (P.unit) { us = fit(P.unit, R - M - n.w - 0.08 * s, 0.42 * s); u = ink(P.unit, us); }
+      ps = P.phrase ? fit(P.phrase, R - M, 0.52 * s) : 0; pm = P.phrase ? ink(P.phrase, ps) : { a: 0, d: 0 };
+      gap = P.phrase ? 0.14 * s : 0;
+      if (n.a + n.d + gap + pm.a + pm.d <= BOT - TOP && n.w < R - M) break; s *= 0.96;
+    }
+    const total = n.a + n.d + gap + pm.a + pm.d, top = TOP + (BOT - TOP - total) / 2, nb = top + n.a;
+    text(svg, P.number, M, nb, s, { ls: -0.045, name: 'number' });
+    if (P.unit) text(svg, P.unit, M + n.w + 0.08 * s, nb, us, { name: 'unit' });
+    if (P.phrase) text(svg, P.phrase, M, nb + n.d + gap + pm.a, ps, { name: 'phrase' });
+  },
+  // (b) before -> after split: headline right of the badge, two panels, an arrow between; mark the change with *...*
+  split(P) {
+    if (P.headline) headline(P.headline, P.headlineSize || 120);
+    const y0 = 196, y1 = 612, gapX = 88, pw = (R - M - gapX) / 2;
+    [[P.before, M], [P.after, M + pw + gapX]].forEach(([side, x], i) => {
+      el('rect', { x, y: y0, width: pw, height: y1 - y0, fill: G.panel }, svg); reg(`panel ${i}`, { x, y: y0, w: pw, h: y1 - y0 });
+      const pad = 36;
+      if (side.label) { const lm = ink(side.label, 30, 700, 0.08); text(svg, side.label, x + pad, y0 + pad + lm.a, 30, { w: 700, ls: 0.08, fill: G.g2, name: `label ${i}` }); }
+      const vs = fit(side.value, pw - 2 * pad, P.valueSize || 240, 900, -0.045), vm = ink(side.value, vs, 900, -0.045), vb = y1 - pad - vm.d;
+      text(svg, side.value, x + pad, vb, vs, { ls: -0.045, name: `value ${i}` });
+      if (side.pre) { const s = Math.min(76, vs * 0.4), m = ink(side.pre, s, 800); text(svg, side.pre, x + pad, vb - vm.a - 0.12 * vs - m.d, s, { w: 800, name: `pre ${i}` }); }
+      if (side.strike) { const sy = vb - vm.a * 0.45; el('rect', { x: x + pad - 12, y: sy - 5, width: vm.w + 24, height: 10, fill: G.ink }, svg); }
+    });
+    const ay = (y0 + y1) / 2, ax0 = M + pw + 18, ax1 = M + pw + gapX - 18, hw = 22;
+    el('path', { d: `M${ax0} ${ay} L${ax1 - hw} ${ay} M${ax1 - hw - 4} ${ay - hw} L${ax1} ${ay} L${ax1 - hw - 4} ${ay + hw}`, stroke: G.g2, 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'square', 'stroke-linejoin': 'miter' }, svg);
+  },
+  // (c) one object + 2-4 words: 1-2 lines right of the badge on top, the object across the band below
+  object(P) {
+    const lines = P.lines || [], max = P.size || 150;
+    const s = Math.min(...lines.map(l => fit(l, R - HEAD_X, max)));
+    let y = 44;
+    lines.forEach((l, i) => { const m = ink(l, s); text(svg, l, HEAD_X, y + m.a, s, { name: `line ${i + 1}` }); y += m.a + m.d + 0.16 * s; });
+    const top = Math.max(y + 24, 196), r = { x: M, y: top, w: R - M, h: 612 - top };
+    const o = P.object || {}, f = OBJECTS[o.type];
+    if (!f) throw new Error(`unknown object.type "${o.type}" (have: ${Object.keys(OBJECTS).join(', ')})`);
+    f(svg, o.region ? { ...r, ...o.region } : r, o);
+  },
+};
+
+// ---------- checks ----------
+const hit = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+function strings(v, out = []) { if (typeof v === 'string') out.push(v); else if (v && typeof v === 'object') for (const k in v) strings(v[k], out); return out; }
+const WORD_FIELDS = { number: ['kicker', 'number', 'unit', 'phrase'], split: ['headline'], object: ['lines'] };
+function check(P) {
+  const errors = [];
+  for (const s of strings(P)) if (/[‒-―]/.test(s)) errors.push(`dash in "${s}": no em/en dashes (use · , : or .)`);
+  if (accents.length !== 1) errors.push(`exactly one orange element allowed, found ${accents.length}: ${accents.join('; ') || 'none (mark one word/number with *...*)'}`);
+  for (const b of boxes) {
+    if (hit(b, TS)) errors.push(`${b.name} enters the bottom-right 220x80 timestamp zone`);
+    if (hit(b, BADGE_CLEAR)) errors.push(`${b.name} enters the badge's clear space (top-left 176x176)`);
+    if (b.x < 0 || b.y < 0 || b.x + b.w > W || b.y + b.h > H) errors.push(`${b.name} leaves the frame`);
+  }
+  const words = strings((WORD_FIELDS[P.layout] || []).map(k => P[k])).join(' ').split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w));
+  if (words.length > 4) errors.push(`${words.length} headline words (${words.join(' ')}); max 4`);
+  for (const t of texts) if (t.size < 28) warnings.push(`${t.name} "${t.str}" is ${t.size.toFixed(0)} px (< 7 px at 320x180)`);
+  return errors;
+}
+
+window.build = P => {
+  svg.innerHTML = ''; boxes = []; accents = []; texts = []; warnings = [];
+  G = GROUNDS[P.ground || 'page']; if (!G) return { errors: [`unknown ground "${P.ground}"`], warnings };
+  document.body.style.background = G.bg; el('rect', { width: W, height: H, fill: G.bg }, svg);
+  const f = LAYOUTS[P.layout]; if (!f) return { errors: [`unknown layout "${P.layout}" (have: ${Object.keys(LAYOUTS).join(', ')})`], warnings };
+  try { f(P); } catch (e) { return { errors: [String(e.message || e)], warnings }; }
+  badge();
+  if (P.guides) for (const z of [TS, BADGE_CLEAR]) el('rect', { x: z.x, y: z.y, width: z.w, height: z.h, fill: 'none', stroke: '#00A3FF', 'stroke-width': 2, 'stroke-dasharray': '8 6' }, svg);
+  return { errors: check(P), warnings };
+};
+window.DUR = 1; window.render = () => {};
+document.fonts.load("900 100px 'Archivo'").then(() => document.fonts.load("700 30px 'Archivo'")).then(() => document.fonts.ready).then(() => { window.READY = true; });
+</script>
+</body></html>

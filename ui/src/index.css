@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0c0e;
+  --color-panel: #14161a;
+  --color-panel-2: #1a1d22;
+  --color-line: #2a2e35;
+  --color-muted: #9aa0aa;
+  --color-accent: #ffb454;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: var(--color-ink);
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eceef1;
+}
+
+.stage-label {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.stage:hover .stage-label,
+.stage:focus .stage-label,
+.stage:focus-within .stage-label {
+  opacity: 1;
+}

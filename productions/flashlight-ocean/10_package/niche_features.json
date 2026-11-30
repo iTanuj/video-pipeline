@@ -1,0 +1,29 @@
+{
+  "slug": "flashlight-ocean",
+  "mode": "no-llm",
+  "srt_cue_count": 46,
+  "srt_mismatches": [],
+  "niche": {
+    "source": "/Users/tanuj/Projects/video-pipeline/.cache/niche-scan/harvest-2026-11-21-month.jsonl",
+    "rows": 20145,
+    "tokens": 65752
+  },
+  "reference_title": {
+    "title": "What If You Shine a Flashlight at the Bottom of the Ocean?",
+    "chars": 58,
+    "words": 12,
+    "front_loaded": true,
+    "starts_with_what_if": true,
+    "niche_overlap": 7.3902,
+    "niche_overlap_raw": 7.3902,
+    "matched_terms": [
+      "shine",
+      "bottom",
+      "ocean",
+      "bottom ocean"
+    ],
+    "banned_hits": [],
+    "duplicate_of_hook": false
+  },
+  "out_dir": "/Users/tanuj/Projects/video-pipeline-v2/productions/flashlight-ocean/10_package"
+}

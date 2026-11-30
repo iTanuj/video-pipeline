@@ -1,0 +1,347 @@
+{
+  "channel": "Lever Theory",
+  "generated": "2026-11-26",
+  "job": "pilot_money_s2",
+  "format": "long-form 6-9 min, landscape, lt-money style",
+  "round": 2,
+  "supersedes": "research/pilot_money/shortlist.md",
+  "rejection_that_set_the_bar": "Round 1 rejected by the user: all topics are well known to viewers.",
+  "bar": [
+    "surprise: a money-video regular still says wait, what; the lever is done TO the viewer",
+    "proof: primary source opened for every core claim; allegations labelled",
+    "demand: live search shows 100k+ views on adjacent content and no big channel owns this exact mechanism",
+    "drawable in lt-money: numbers, grids, ledgers, pictograms, no faces, no logos as art"
+  ],
+  "screening_note": "Broad-framing videos get 100k-6.5M views; the exact hidden-mechanism explainers get 6-68 views. Titles therefore use the broad framing and the mechanism is paid out inside the video.",
+  "competition_method": "yt-dlp --flat-playlist -J --playlist-end 10 \"ytsearch10:<words>\", top 5 in search order, 2 phrasings per topic plus 1 broad adjacent query; NaN means YouTube returned no view count",
+  "ranking": ["one-shared-number", "cash-price", "your-price", "harder-jackpot", "two-rates"],
+  "topics": [
+    {
+      "id": "one-shared-number",
+      "rank": 1,
+      "title": "Your Rent Was Set by a Number You Never Saw",
+      "thumbnail_text": "SAME NUMBER, 50 TOWERS",
+      "thumbnail_picture": "Twelve identical towers on a Swiss grid, each with the same rent tag; one orange line runs from all twelve to a single laptop.",
+      "promise": "Rent in thousands of buildings moved together, because the software read every landlord's leases at once.",
+      "lever": "When competing landlords send their real rents into one model, the number that comes back is a market rent set by a cartel that never meets.",
+      "why_fresh": "Viewers know rents are high. Almost none know the renewal number was computed from a competitor's lease-level data, updated nightly, or that the federal case ended in November 2025 with a monitor, no fine and no admission.",
+      "source_idea": "new idea (mine)",
+      "hook": "In 2024 the Justice Department sued a software company over the way apartments get priced. The allegation is narrow and strange: competing landlords sent their real rents into one model, and the model sent a number back to all of them. Your rent was in that set.",
+      "loops": [
+        {"id": "Q1", "question": "How can software know my landlord's costs?", "planted": "0:40", "paid": "3:10"},
+        {"id": "Q2", "question": "Why does the recommended rent go up when occupancy falls?", "planted": "1:20", "paid": "5:20"},
+        {"id": "Q3", "question": "What did the November 2025 settlement actually change?", "planted": "0:15", "paid": "6:40"}
+      ],
+      "chapters": [
+        {"title": "The renewal letter", "rehook": "That number was not calculated from your building alone."},
+        {"title": "What the complaint says", "rehook": "The filing names the data: effective rent, discounts, occupancy, lease dates."},
+        {"title": "The nightly upload", "rehook": "Every night each landlord's leases went in; every morning a price came out."},
+        {"title": "Avoid the race to the bottom", "rehook": "That phrase is in the government's own release, quoting the company."},
+        {"title": "November 2025", "rehook": "The fix was data rules and a monitor. No fine, no admission."},
+        {"title": "The number you can still check", "rehook": "You can ask what your renewal was based on. Here is the sentence to use."}
+      ],
+      "ending": "The government did not prove that rents fell by a number. It proved the inputs were shared. That is the lever: competition needs landlords not to know each other's prices, and the software knew all of them.",
+      "key_claims": [
+        {"claim": "DOJ and eight states sued RealPage on 2024-08-23 under Sherman Act sections 1 and 2", "source": "DOJ press release", "url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters", "figure": "8 states plus DOJ; M.D.N.C. No. 1:24-cv-00710"},
+        {"claim": "Complaint alleges competing landlords share nonpublic lease-level data, updated nightly, to generate recommendations for rivals", "source": "DOJ complaint", "url": "https://www.justice.gov/atr/media/1365471/dl", "figure": "paragraphs 15-19 of 115"},
+        {"claim": "RealPage share of commercial revenue management software", "source": "DOJ Middle District of NC press release", "url": "https://www.justice.gov/usao-mdnc/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american", "figure": "approximately 80%"},
+        {"claim": "RealPage executive quoted by DOJ on landlords not competing", "source": "DOJ press release", "url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters", "figure": "there is greater good in everybody succeeding versus essentially trying to compete against one another in a way that actually keeps the entire industry down"},
+        {"claim": "Proposed final judgment bars runtime use of competitors' nonpublic data, ages training data 12 months, bans geography narrower than state, imposes a monitor", "source": "DOJ settlement release 2025-11-24", "url": "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and", "figure": "12 months; state level; court-appointed monitor"},
+        {"claim": "RealPage denies wrongdoing and pays no penalty", "source": "RealPage statement", "url": "https://www.realpage.com/news/realpage-reaches-settlement-with-us-department-of-justice", "figure": "no financial penalties, damages, or findings or admissions of liability"}
+      ],
+      "competition": [
+        {"query": "realpage rent algorithm landlords", "top5": [
+          {"title": "What Is RealPage? DOJ Sues Software Firm Using Algorithm Enabling Landlords to Fix High Rents", "channel": "Democracy Now!", "views": 36846},
+          {"title": "BREAKING: DOJ Sues RealPage for Rent Manipulation", "channel": "The Property Files", "views": 280},
+          {"title": "The Algorithm That Raised Rent Across America (RealPage Scandal Explained)", "channel": "Careless", "views": 205},
+          {"title": "Why Is Rent So Expensive? Inside the RealPage Rent Algorithm", "channel": "Greed Explained", "views": 21},
+          {"title": "Did an Algorithm Raise Your Rent? How to Check (and Claim Your Share)", "channel": "Sand That Thinks", "views": 6}
+        ]},
+        {"query": "landlords collude rent algorithm lawsuit", "top5": [
+          {"title": "LAWSUIT: CORPORATE Landlords COLLUDED On Rent Hikes With Algorithms", "channel": "Breaking Points", "views": 97510},
+          {"title": "What Is RealPage? DOJ Sues Software Firm Using Algorithm Enabling Landlords to Fix High Rents", "channel": "Democracy Now!", "views": 36846},
+          {"title": "Is Your Rent Unfairly Raised by Algorithms?", "channel": "Uncivil Law", "views": 3671},
+          {"title": "Algorithmic Collusion | Antitrust Law | RealPage case", "channel": "Krusha Bhatt", "views": 67},
+          {"title": "The Secret Algorithm Jacking Up Your Rent", "channel": "The Antitrust Insider", "views": 55}
+        ]},
+        {"query": "why is rent so expensive (adjacent)", "top5": [
+          {"title": "Why everyday life suddenly feels So Expensive?", "channel": "Zero1 by Zerodha", "views": 845486},
+          {"title": "Why Is the Rent So Damn High? The Real Reason Will Shock You", "channel": "More Perfect Union", "views": 841335},
+          {"title": "The Real Reason Your Rent Is So High", "channel": "Foundation for Economic Education", "views": 199367},
+          {"title": "WHY are Bengaluru RENT PRICES increasing?", "channel": "Finshots TV", "views": 73939}
+        ]}
+      ],
+      "competition_verdict": "Demand proven at the broad framing; the exact mechanism is unowned; the top on-topic item is a news clip, not an explainer.",
+      "demand_signal": "Breaking Points 97,510 on the lawsuit; why-is-rent-so-expensive 841,335 and 199,367",
+      "visuals": [
+        "40 identical towers on a Swiss grid with one repeated rent tag; a single orange line to a postage-stamp laptop",
+        "A nightly ledger of leases with a shared column ticking to yes in orange while a clock runs",
+        "The settlement checklist: six lines, three struck, monitor circled in pencil"
+      ],
+      "risk": "Allegations vs findings. Script says the DOJ alleges for all pre-settlement facts, notes the court has not ruled on the merits, and gives RealPage's denial verbatim. No claim about how much rents rose. Company named in plain text, no logo drawn. Landlord defendants remain in separate litigation.",
+      "score": 5,
+      "score_reason": "One mechanism, a federal filing, an ending with a date, and a visual system that is a grid by nature."
+    },
+    {
+      "id": "cash-price",
+      "rank": 2,
+      "title": "The Bill That's Cheaper If You Don't Use Insurance",
+      "thumbnail_text": "$1,600 CASH",
+      "thumbnail_picture": "Two receipts side by side: INSURANCE $5,000 and CASH $1,600, an orange pencil ring around the smaller total.",
+      "promise": "Hospitals publish two prices for the same procedure, and sometimes the one without your insurance card is lower.",
+      "lever": "The rate your insurer negotiated is not the lowest price in the building; the hospital's own cash price can sit below it, and the gap survives because you never see both columns.",
+      "why_fresh": "The standard story is that insurance gets you a discount. The price-transparency files say something narrower: the same hospital quotes a cash payer less than it quotes the insurer, and in about one case in seven less than every insurer it deals with.",
+      "source_idea": "new idea (mine)",
+      "hook": "Every US hospital has to publish a file listing its cash price for a colonoscopy and the price it agreed with each insurer. Pull the file and read the two columns. In a lot of hospitals the second number is the bigger one.",
+      "loops": [
+        {"id": "Q1", "question": "Why would a hospital charge an insurer more than a person off the street?", "planted": "0:35", "paid": "3:40"},
+        {"id": "Q2", "question": "What does my deductible have to do with which column I pay?", "planted": "0:20", "paid": "4:30"},
+        {"id": "Q3", "question": "When does cash lose?", "planted": "1:10", "paid": "5:30"}
+      ],
+      "chapters": [
+        {"title": "Two columns", "rehook": "One building, one procedure, two totals, and you are only ever shown one."},
+        {"title": "The rule that published them", "rehook": "Since January 2021 the file has been public. Almost nobody reads it."},
+        {"title": "Who sets each number", "rehook": "One is negotiated with an insurer; the other the hospital writes alone."},
+        {"title": "Not always", "rehook": "Across all procedures cash is usually higher. That is the part the thumbnail leaves out."},
+        {"title": "The deductible test", "rehook": "Insurance only beats cash after the deductible is gone."},
+        {"title": "The sentence to use", "rehook": "Ask for the cash price in writing before the procedure is scheduled."}
+      ],
+      "ending": "Two prices, one building, and the cheaper one is the one nobody offers you. The lever is not a discount. It is which column you are allowed to see.",
+      "key_claims": [
+        {"claim": "CMS Hospital Price Transparency rule (effective 2021-01-01) requires hospitals to post payer-specific negotiated prices and discounted cash prices", "source": "JAMA Health Forum, Dec 2024", "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2827713", "figure": "70 CMS-specified shoppable services"},
+        {"claim": "Share of hospitals whose cash price is below all of their commercial prices", "source": "JAMA Health Forum, Dec 2024", "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2827713", "figure": "15% of hospitals"},
+        {"claim": "Share of US health care spending that is shoppable", "source": "JAMA Health Forum, Dec 2024", "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2827713", "figure": "approximately 40%"},
+        {"claim": "Cash below median commercial negotiated price, with colonoscopy example", "source": "Health Affairs 2023, Wang et al., figures as reported by Johns Hopkins Carey", "url": "https://carey.jhu.edu/news/hospital-care-cost-less-cash-copay", "figure": "almost half of cases; median negotiated $5,000 or more vs median cash about $1,600"},
+        {"claim": "Counter-finding: cash prices average above negotiated prices across procedures", "source": "Hospital Price Transparency in the US, PMC9464687", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464687", "figure": "+52% (95% CI 49-54%) across 14 procedures at 1,599 hospitals"},
+        {"claim": "Size of the affected population", "source": "JAMA Network Open 2021", "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2787285", "figure": "26 million uninsured; nearly one third of US workers in high-deductible plans"}
+      ],
+      "competition": [
+        {"query": "paying cash at hospital cheaper than insurance", "top5": [
+          {"title": "Is Health Insurance a Scam? The Truth About Paying Cash for Medical Care", "channel": "Antonio J. Webb, M.D.", "views": 12469},
+          {"title": "The pros and cons of paying with cash for medical care", "channel": "NBC News", "views": 8046},
+          {"title": "Why paying cash for medical bills could be better than using insurance", "channel": "WSLS 10", "views": 3764},
+          {"title": "Insurance vs. Self Pay", "channel": "Direct Performance Physical Therapy", "views": 1019},
+          {"title": "MRI Is 10x CHEAPER with Cash payment?", "channel": "Moses Lake Professional Pharmacy", "views": 79}
+        ]},
+        {"query": "hospital bill cash price negotiate", "top5": [
+          {"title": "Never Pay a Hospital Bill Without Doing These 3 Things", "channel": "Tyler Gardner", "views": 468666},
+          {"title": "Insurance-Hospital Price Negotiations", "channel": "AHealthcareZ", "views": 6659},
+          {"title": "How to Negotiate a Hospital Bill Before You Pay a Dime", "channel": "Practical Edit", "views": 51},
+          {"title": "Claims Billing, Pre-Negotiating and Cash Price", "channel": "cost BENEFITS analysis", "views": 12},
+          {"title": "How to Negotiate a Hospital Bill - and Ask for the Cash Price", "channel": "American Hospital Prices", "views": 9}
+        ]},
+        {"query": "why hospital bills cost more with insurance (adjacent)", "top5": [
+          {"title": "The real reason American health care is so expensive", "channel": "Vox", "views": 6545381},
+          {"title": "Why Medical Bills In The US Are So Expensive", "channel": "CNBC", "views": 3904074},
+          {"title": "Why Medical Bills In The U.S. Are Out Of Control", "channel": "CNBC", "views": 414829}
+        ]}
+      ],
+      "competition_verdict": "Enormous adjacent demand and no owner of the two-column comparison; the 468k video is a bill-negotiation how-to, not this mechanism.",
+      "demand_signal": "Vox 6,545,381 and CNBC 3,904,074 on why bills are high; cash-vs-insurance on-topic max 12,469",
+      "visuals": [
+        "Two receipts for the same procedure code, the delta drawn as an orange bar between the totals",
+        "1,000 hospital squares, 15% turning orange, pencil note cash below every insurer",
+        "A 5,000 dollar deductible column filling to the top before a cent of insurance pays"
+      ],
+      "risk": "Not medical or financial advice. Every comparison is qualified as shoppable, non-emergency, before the deductible; the 52% counter-finding stays in the script; close on ask for the cash price in writing, never on dropping coverage. Hospitals described by category, not named as cheaters.",
+      "score": 5,
+      "score_reason": "Biggest surprise in the set that still survives in one sentence, with the strongest demand numbers, but the mechanism is a comparison rather than a single lever."
+    },
+    {
+      "id": "your-price",
+      "rank": 3,
+      "title": "Two Carts, Same Groceries, Different Price",
+      "thumbnail_text": "SAME CART",
+      "thumbnail_picture": "Two identical shopping carts with price tags $41 and $53, an orange circle on the $12 gap.",
+      "promise": "Retailers buy a per-person guess at what you will pay, and one state just made them admit it on the price tag.",
+      "lever": "Your price is a forecast of your willingness to pay, assembled from your clicks, your location and your last abandoned cart, and it is not the price the next person sees.",
+      "why_fresh": "Different people pay different prices is an old rumour. The new part is paper: the FTC obtained the vendors' own documents in 2025 and New York now requires the sentence THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA next to the price.",
+      "source_idea": "seed angle, verified (FTC surveillance-pricing study)",
+      "hook": "New York now requires a label on some prices, and it reads: this price was set by an algorithm using your personal data. That is the first time a government has made the mechanism say its own name out loud.",
+      "loops": [
+        {"id": "Q1", "question": "What data does it actually use?", "planted": "0:30", "paid": "2:50"},
+        {"id": "Q2", "question": "Why does the same cart cost more on your phone than on your laptop?", "planted": "1:15", "paid": "4:10"},
+        {"id": "Q3", "question": "Does the label change what you pay?", "planted": "0:10", "paid": "6:10"}
+      ],
+      "chapters": [
+        {"title": "The label", "rehook": "One sentence, required by law, in the same font as the price."},
+        {"title": "What the FTC found in the documents", "rehook": "The agency asked eight middlemen for their files. It got mouse movements."},
+        {"title": "The inputs", "rehook": "Location, browsing, returns, abandonment, one at a time."},
+        {"title": "The pharmacy example", "rehook": "The regular customer is the one who does not get the coupon."},
+        {"title": "The law and its hole", "rehook": "New York wrote an exception list. Read the exceptions."},
+        {"title": "What you can still compare", "rehook": "Two devices, two prices, one screenshot."}
+      ],
+      "ending": "The price was never a fact about the product. It was a guess about you, sold to the seller. New York's label is the first time the guess has to introduce itself.",
+      "key_claims": [
+        {"claim": "FTC 6(b) orders sent to eight intermediaries in July 2024", "source": "FTC press release", "url": "https://www.ftc.gov/news-events/news/press-releases/2024/07/ftc-issues-orders-eight-companies-seeking-information-surveillance-pricing", "figure": "8 companies: Mastercard, Revionics, Bloomreach, JPMorgan Chase, Task Software, PROS, Accenture, McKinsey"},
+        {"claim": "Staff perspective names the inputs including mouse movements and unpurchased cart items", "source": "FTC press release 2025-01-17", "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer", "figure": "precise location, demographics, mouse movements, unpurchased cart items"},
+        {"claim": "FTC staff on the end of same-price-for-everyone", "source": "FTC Office of Technology blog 2025-01-17", "url": "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2025/01/surveillance-pricing-update-work-ahead", "figure": "every click, every mouse move, and every choice made on the way to every purchase is now catalogued"},
+        {"claim": "The staff document is not a finding of illegality and uses hypothetical examples", "source": "FTC 6(b) research summaries (PDF)", "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/p246202_surveillancepricing6bstudy_researchsummaries_redacted.pdf", "figure": "does not reflect or suggest any assessment as to whether anyone has engaged in illegal conduct"},
+        {"claim": "New York disclosure law in effect 2025-11-10 with fixed statutory sentence and penalty", "source": "NYS GBS 349-a and NY AG alert", "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-warns-new-yorkers-about-algorithmic-pricing-new-law-takes", "figure": "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA; $1,000 per violation"},
+        {"claim": "NYC council approved a full ban on 2026-11-12 with escalating penalties", "source": "NYC Council press release", "url": "https://council.nyc.gov/press/2026/11/12/3339/", "figure": "$150 / $300 / $1,000; effective 120 days after enactment; awaiting mayor at time of writing"}
+      ],
+      "competition": [
+        {"query": "surveillance pricing same product different price", "top5": [
+          {"title": "How I Tricked Big Tech's AI Pricing Algorithms to Save $8,793", "channel": "Chris the Producer", "views": 1402265},
+          {"title": "Why Are You Paying More for the Same Product? Surveillance Pricing and New York's Ban Explained", "channel": "Vajiram and Ravi", "views": 3679},
+          {"title": "Same Product, Different Price: Surveillance Pricing Explained", "channel": "Sileo Inc", "views": 105},
+          {"title": "Same Product, Different Price? Surveillance Pricing Explained", "channel": "USA / Behind the Price", "views": 9},
+          {"title": "Surveillance Pricing Explained: Same Cart, Different Price", "channel": "Under the Margin", "views": 6}
+        ]},
+        {"query": "why you pay more than the person next to you online", "top5": [
+          {"title": "Your Grocery App Is Charging You More Than the Person Next to You", "channel": "Retailure", "views": 231},
+          {"title": "Why You're Paying More Than the Person Next to You", "channel": "The Uncovered Context", "views": 116},
+          {"title": "Why You Might Be Paying More Than The Person Next To You", "channel": "The Uncovered Context", "views": 59},
+          {"title": "How Stores Charge You More Than The Person Next To You (And It's Completely Legal)", "channel": "KDN_Finance", "views": 18}
+        ]}
+      ],
+      "competition_verdict": "One 1.4M adjacent video proves appetite; every on-topic explainer is under 4k and the 2025-26 law changes are barely covered.",
+      "demand_signal": "Chris the Producer 1,402,265 on gaming pricing algorithms; on-topic max 3,679",
+      "visuals": [
+        "One cart drawn twice, tags $41 and $53, delta as an orange bar",
+        "An input ledger of twelve rows ticking to a check, the last row blank and labelled guess",
+        "The statutory sentence set small, then the price set giant, then the sentence again"
+      ],
+      "risk": "The FTC study is not an enforcement finding: script says FTC staff described and hypothetical examples, and never says a named retailer charges a specific person more. New York's rule is under constitutional challenge, so say in effect and under challenge. Date the NYC bill, which was awaiting the mayor.",
+      "score": 4,
+      "score_reason": "Top-tier surprise and a real law as the third act, but the proof is a staff perspective, which caps how hard the claim can land."
+    },
+    {
+      "id": "harder-jackpot",
+      "rank": 4,
+      "title": "They Made the Jackpot Harder to Win on Purpose",
+      "thumbnail_text": "1 IN 292M",
+      "thumbnail_picture": "A giant orange 292,201,338, a small crossed-out 175,223,510 in pencil, and a $2 ticket at the bottom.",
+      "promise": "In 2015 Powerball added ten numbers and removed nine, and the jackpot got 67% harder to win, for the sign.",
+      "lever": "A lottery sells exactly one number, the jackpot, so it lengthens your odds until the jackpot is big enough to make you buy, and pays for the bigger sign with the prizes you had a real chance at.",
+      "why_fresh": "The lottery is a bad bet is a known and boring take. The documented 2015 trade is not: the operators wrote that jackpots were being hit too fast, lengthened the odds 67%, made the $1M second prize twice as rare, and raised the third prize to $50,000 so the game still felt winnable.",
+      "source_idea": "seed angle, verified (Powerball 2015 matrix change)",
+      "hook": "On October 4th, 2015, Powerball added ten white balls and removed nine red ones. The jackpot got 67 percent harder to win. The ticket still cost two dollars, and the lottery said out loud why: bigger jackpots sell more tickets.",
+      "loops": [
+        {"id": "Q1", "question": "Why would a lottery make its own game harder to win?", "planted": "0:25", "paid": "3:00"},
+        {"id": "Q2", "question": "What did players get in return?", "planted": "1:05", "paid": "4:20"},
+        {"id": "Q3", "question": "How big would the jackpot have to be to be worth the ticket?", "planted": "0:40", "paid": "5:40"}
+      ],
+      "chapters": [
+        {"title": "Ten in, nine out", "rehook": "The change is two numbers: 59 became 69 and 35 became 26."},
+        {"title": "The sentence in the release", "rehook": "The reason is written in the operators' own press release."},
+        {"title": "The trade", "rehook": "Something had to be given back, and it was the third prize."},
+        {"title": "The number on the sign", "rehook": "Jackpots are the advertisement; odds are what the advertisement costs."},
+        {"title": "Break-even arithmetic", "rehook": "At $2 a ticket, the pool of all tickets costs $584 million."},
+        {"title": "What a ticket is", "rehook": "You are not buying a chance at a number. You are buying the number."}
+      ],
+      "ending": "The jackpot is not a prize the game stumbled into. It is the product, sized on purpose, and the odds are what it costs to make it big enough to sell.",
+      "key_claims": [
+        {"claim": "From 2015-10-04 white balls 59 to 69 and Powerball 35 to 26, price unchanged at $2", "source": "Louisiana Lottery release 2015-07-16", "url": "https://louisianalottery.com/powerballs-matrix-changes-to-build-bigger-jackpots", "figure": "59 to 69; 35 to 26"},
+        {"claim": "Jackpot odds and overall odds before and after", "source": "PR Newswire, Powerball to get more bounce in October", "url": "https://www.prnewswire.com/news-releases/powerball-to-get-more-bounce-in-october-300110327.html", "figure": "1-in-175.22M to 1-in-292.20M; overall 1-in-31.85 to 1-in-24.87"},
+        {"claim": "The stated reason for the change", "source": "Louisiana Lottery, quoting president Rose Hudson", "url": "https://louisianalottery.com/powerballs-matrix-changes-to-build-bigger-jackpots", "figure": "jackpots are consequently hit faster. This change will help produce those eye-popping jackpots"},
+        {"claim": "The compensation offered to players", "source": "New York Lottery release 2015-10-01", "url": "https://apps.cio.ny.gov/apps/mediacontact/public/view.cfm?parm=64E5E64F-5056-9D0B-1A15E44ADBEA765F&backButton", "figure": "third prize $10,000 to $50,000; 10X Power Play when advertised jackpot is $150M or less"},
+        {"claim": "The $1M second prize became rarer under the new matrix", "source": "New York Lottery prize chart, plus arithmetic", "url": "https://apps.cio.ny.gov/apps/mediacontact/public/view.cfm?parm=64E5E64F-5056-9D0B-1A15E44ADBEA765F&backButton", "figure": "1 in 11,688,054 new, vs about 1 in 5.15 million old (C(59,5) x 35/34)"},
+        {"claim": "Jackpots still start at $40M; drawing schedule unchanged", "source": "NC Education Lottery blog 2015-10-04", "url": "https://nclottery.com/NewsBlogDetails/2015/10/4/Changes-to-Powerball-game-start-today", "figure": "$40 million; Wed and Sat 10:59 p.m. ET"}
+      ],
+      "competition": [
+        {"query": "why lottery jackpots got bigger harder to win", "top5": [
+          {"title": "Mathematician explains the simple loophole used to win the lottery", "channel": "60 Minutes Australia", "views": 3726584},
+          {"title": "Mathematician Breaks Down the Best Ways to Win the Lottery", "channel": "WIRED", "views": 2026302},
+          {"title": "Tough 1st Year: How You Survive Winning the Lottery", "channel": "The Jackpot Whisperer", "views": 225117},
+          {"title": "This Is Why Powerball Jackpots Got BIGGER and Much HARDER To Win", "channel": "Criminal Grid", "views": 12122},
+          {"title": "Why Are Lottery Jackpots So Big Now?", "channel": "Zonomics", "views": 6202}
+        ]},
+        {"query": "powerball odds changed 2015", "top5": [
+          {"title": "$485 million Powerball to be third-largest jackpot ever", "channel": "CBS Mornings", "views": 7214},
+          {"title": "The pitfalls of Powerball: Why some states are on the losing end of the lottery system", "channel": "PBS NewsHour", "views": 4616},
+          {"title": "Powerball Winning Number Predicted Here!", "channel": "Magik Systems", "views": 2127},
+          {"title": "Powerball jackpot at $301M for drawing", "channel": "WBAL-TV 11", "views": 1824},
+          {"title": "Why You Lose at the Lottery (Even When You Win)", "channel": "Jami Hassen", "views": 6}
+        ]}
+      ],
+      "competition_verdict": "A 12.1k, 42-minute video already sits on this exact angle: demand proof and the bar to beat. The win must come from packaging and the 67 percent number, not novelty.",
+      "demand_signal": "60 Minutes Australia 3,726,584 and WIRED 2,026,302 on lottery maths; exact angle 12,122",
+      "visuals": [
+        "292,201,338 dots at one per second equals 9.3 years, drawn as a wall with one orange dot",
+        "Ten white balls dropped in, nine red pulled out, an odds bar stretching 175M to 292M",
+        "Jackpot digits growing while the odds fraction shrinks in the corner"
+      ],
+      "risk": "Gambling. No encouragement, no system, no number picks, one responsible-gambling line at the close. No unsourced claim that sales rose; the intent quote carries it. On purpose means documented design intent, not conspiracy.",
+      "score": 4,
+      "score_reason": "Clean, funny and highly drawable, but a 12k video already holds the angle and the topic carries gambling risk."
+    },
+    {
+      "id": "two-rates",
+      "rank": 5,
+      "title": "Your Car Loan Has Two Interest Rates",
+      "thumbnail_text": "DEALER PICKS",
+      "thumbnail_picture": "One loan contract with two rate boxes, 6.0% and 7.0%, and an orange arrow from the higher box to a small desk pictogram.",
+      "promise": "The bank quotes one rate; the dealer chooses the one you see, and keeps most of the difference.",
+      "lever": "The dealer is not the bank's salesman, it is a paid intermediary allowed to lift your rate above the bank's buy rate and keep most of the increase.",
+      "why_fresh": "People know dealers earn on financing. Almost nobody knows the mechanism: a discretionary markup on a rate the lender already approved, on 78% of dealer-arranged loans, worth about 43% of the buy rate, with roughly three quarters of it going to the dealer.",
+      "source_idea": "new idea (mine)",
+      "hook": "The bank approved you at six percent. You signed at seven. Nobody lied to you, and the difference went to the person who handed you the pen. That is not a rumour, it is a documented compensation structure.",
+      "loops": [
+        {"id": "Q1", "question": "If the bank set the rate, who changed it?", "planted": "0:30", "paid": "3:20"},
+        {"id": "Q2", "question": "Why is the markup bigger on worse credit?", "planted": "1:10", "paid": "4:40"},
+        {"id": "Q3", "question": "What can you do before you sit down?", "planted": "0:15", "paid": "6:00"}
+      ],
+      "chapters": [
+        {"title": "Six and seven", "rehook": "Same bank, same buyer, same day. Two numbers."},
+        {"title": "Buy rate, sell rate", "rehook": "One is the lender's floor; the other is the dealer's choice."},
+        {"title": "The reserve", "rehook": "The dealer's cut has a name, and it is not a commission."},
+        {"title": "Who it lands on", "rehook": "The markup is larger where the credit score is lower."},
+        {"title": "What the regulator did", "rehook": "One lender was allowed 2.5 points; the average harm was over $200."},
+        {"title": "The one question", "rehook": "Ask for the buy rate before you ask for the payment."}
+      ],
+      "ending": "You cannot negotiate a number you do not know exists. The second rate is the lever, and it lives in a field the dealer fills in after the bank has already said yes.",
+      "key_claims": [
+        {"claim": "Share of loans marked up and average markup size", "source": "NBER working paper w28136 (Grunewald, Lanning, Low, Salz)", "url": "https://www.nber.org/system/files/working_papers/w28136/w28136.pdf", "figure": "77.8% marked up, 0.7% marked down; average 1.08 percentage points, about 43% of the buy rate"},
+        {"claim": "Dealers receive most of the markup revenue as reserve", "source": "NBER w28136 and Philadelphia Fed presentation", "url": "https://www.philadelphiafed.org/-/media/frbp/assets/events/2021/consumer-finance/fourth-biennial-conference-on-autolending/david_low_presentation.pdf", "figure": "about 75% share; average fixed payment $70"},
+        {"claim": "Markups are larger for lower credit scores and lower incomes", "source": "NBER w28136, Table 1", "url": "https://www.nber.org/system/files/working_papers/w28136/w28136.pdf", "figure": "higher markups for low credit score and low income buyers"},
+        {"claim": "CFPB enforcement facts on permitted dealer markup", "source": "CFPB action against Fifth Third Bank", "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-fifth-third-bank-for-auto-lending-discrimination-and-illegal-credit-card-practices", "figure": "markups up to 2.5 percent; affected borrowers paid on average over $200 more"},
+        {"claim": "CFPB tells consumers the rate is negotiable and the dealer has an incentive to charge above the buy rate", "source": "CFPB ask-CFPB page", "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-negotiate-the-interest-rate-on-an-auto-loan-with-the-dealer-en-795", "figure": "may have an incentive to charge you more than the proposed buy rate"},
+        {"claim": "Most new-car loans are arranged through the dealer, not directly", "source": "NBER w28136", "url": "https://www.nber.org/system/files/working_papers/w28136/w28136.pdf", "figure": "only about 10% of new vehicle loans are direct lending"}
+      ],
+      "competition": [
+        {"query": "car dealer interest rate markup reserve", "top5": [
+          {"title": "The Hidden Interest Rate Markup Car Dealers Sneak Into Your Loan", "channel": "Behind the Car Deal", "views": 56},
+          {"title": "How Car Dealers Secretly Mark Up Your Auto Loan (And How to Stop It)", "channel": "FinanceOffer", "views": 19},
+          {"title": "Your Car Dealer Gets Paid Twice. Here's the Second Time", "channel": "Marginous", "views": 14},
+          {"title": "A 2.5% Rate Markup You Never See Earns the Dealer $2,700 on One Car Loan", "channel": "KangCINO Motivations", "views": 7},
+          {"title": "How to Beat the Car Dealership in 2026-2027", "channel": "MoneyTech Daily", "views": 2}
+        ]},
+        {"query": "how dealers make money on your car loan", "top5": [
+          {"title": "How Car Dealers Make Money on Your Car Loan (and How to Beat Them)", "channel": "Cents and Simplicity", "views": 68},
+          {"title": "How Car Dealers Make Money From Your Car Loan", "channel": "The Money Enigma", "views": 52},
+          {"title": "How Dealerships Make Money on Your Car Loan", "channel": "The Finance Office", "views": 22},
+          {"title": "The Car Machine, Episode 2: How Dealers Make Money On Your Car Loan", "channel": "Wealth Decoded", "views": 6},
+          {"title": "How Car Dealers Make Money on Your Loan Rate", "channel": "MarbleHorse", "views": 6}
+        ]},
+        {"query": "how car dealerships make money (adjacent)", "top5": [
+          {"title": "How Used Car Dealerships Actually Make Money?", "channel": "Marcus Explains and Boss Talks Money", "views": 197363},
+          {"title": "How Car Dealerships Make Money (Explained by a Former Car Dealer)", "channel": "CarEdge", "views": 182302},
+          {"title": "How Car Dealerships REALLY Make Their Money (It's Not the Car)", "channel": "Explaining Economics Like You're Five", "views": 17529},
+          {"title": "How Car Dealerships Make Money (And How Much Dealers Make On Cars)", "channel": "Car Help Corner", "views": 16176}
+        ]}
+      ],
+      "competition_verdict": "Proven demand at the broad framing, zero ownership of the markup mechanism, two 180k+ videos show the audience exists.",
+      "demand_signal": "Marcus Explains 197,363 and CarEdge 182,302 on dealer profit; on-topic max 68",
+      "visuals": [
+        "One contract, two rate boxes, the delta drawn as coins sliding to a desk pictogram",
+        "Amortisation ledger: $30,000 over 60 months at 6% vs 7%, $579.98 vs $594.04 a month, about $840 more in total (arithmetic, labelled)",
+        "100 loan dots, 78 turning orange, pencil note marked up"
+      ],
+      "risk": "Markup is legal and the buy rate need not be disclosed, so no crime or scam framing. No disparate-impact claim: the 2013 CFPB indirect-auto bulletin was voided by Congress in 2018. The named lender appears only in its own settled facts. Close on a question to ask, not advice to walk away.",
+      "score": 4,
+      "score_reason": "Cleanest single mechanism and a proven audience, but it is a negotiation story rather than a psychological one and the visuals are more ledger than story."
+    }
+  ],
+  "killed": [
+    {"angle": "Starbucks holds billions of customers' money (seed)", "reason": "Demand fails: six phrasings, best top-5 result 31 views, most under 20. The 10-K line is clean ($1,840.6M stored value plus current deferred revenue at 2025-09-28) but nobody watches gift-card breakage and a balance-sheet line has no lever a viewer can feel."},
+    {"angle": "Clearing cookies won't get you a cheaper flight (seed)", "reason": "The honest finding is that clearing cookies does not reliably change the fare, which inverts the surprise into nothing happens. A debunk, not a lever."},
+    {"angle": "The Was $199 that never existed (seed)", "reason": "Closest to the round-1 pricing family the user rejected. The FTC Guides Against Deceptive Pricing are guidance, not evidence of a specific practice, and the case record is a patchwork of state settlements. Needs a named case with a filing."},
+    {"angle": "Why most people overpay their taxes on purpose (seed)", "reason": "Fails surprise: the refund is an interest-free loan to the government is a cliche, and the IRS averages do not add a mechanism anyone has not heard."},
+    {"angle": "The $5 overdraft cap that Congress killed (mine)", "reason": "Strong story (CFPB final rule 2024-12-30, voided by P.L. 119-10 on 2025-05-09) but demand fails: on-topic max 13 views and the only 100k+ hit is an Indian business-overdraft explainer. Also politically framed."},
+    {"angle": "Credit card rewards are paid for by cash customers (mine)", "reason": "Competition fails: Vox 1,910,900 and CNBC 1,515,743 already own the exact mechanism."},
+    {"angle": "Your credit score sets your car insurance premium (mine)", "reason": "Demand fails as measured: top results 2,143 / 281 / 211 views and no 100k+ adjacent video in two phrasings."},
+    {"angle": "Title insurance protects the lender, not you (mine)", "reason": "Just under the bar: Ramsey 71,812 and Federal Title 42,221, no 100k+ result. Reserve for a later batch."},
+    {"angle": "A New York tax on your kitchen (convenience-of-the-employer, mine)", "reason": "Demand tops out at 66,278 (Efros Financial) and 39,407 (ABC News). Real, surprising, narrow. Reserve."}
+  ]
+}

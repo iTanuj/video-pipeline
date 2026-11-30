@@ -1,0 +1,520 @@
+{
+  "date": "2026-11-24",
+  "source_digest": "productions/_scout/2026-11-24/00_digest.md",
+  "premises": [
+    {
+      "id": "wood-frog-freezes-solid",
+      "title": "What Happens When a Wood Frog Freezes Solid",
+      "topic": "evolution & animals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "4gbXPSrve2k",
+          "channel": "AreYouInterested",
+          "views": 473000,
+          "multiple": 657,
+          "title": "What Happens If You Spray Vinegar on an Ant Colony?"
+        }
+      ],
+      "subject": "a wood frog",
+      "change": "ice freezing across its back",
+      "mechanism_claim": "A wood frog survives being frozen because its liver dumps sugar into the blood, pulling water out of its cells so the ice forms around them instead of inside them.",
+      "scenes": [
+        {
+          "beat": "Hook: a wood frog sits on frozen moss with ice freezing across its back, and nothing moves.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The frog stiffens where it sits, legs spread, body locked mid-step.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Under the skin, one gauge shows the body giving up its heat while a second needle climbs.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "A cut-away plate shows the ice sitting outside the cells and the water pulling out of them.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "The frog is a solid block on the moss, one eye still wet and open.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "Pull back from the wet eye: the whole pond thaws and the first leg kicks.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Still cold.' and the frog hops off it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A wood frog the size of a thumb sits on frozen moss with ice freezing across its back, one eye still wet."
+    },
+    {
+      "id": "pistol-shrimp-snap",
+      "title": "What Happens When a Pistol Shrimp Snaps Its Claw",
+      "topic": "evolution & animals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "XIPXI0Qwt5E",
+          "channel": "HiddenMachinery",
+          "views": 431000,
+          "multiple": 755,
+          "title": "What Happens If You Pour Salt on a Slug?"
+        }
+      ],
+      "subject": "a pistol shrimp",
+      "change": "a bubble collapsing at its claw",
+      "mechanism_claim": "A pistol shrimp fires a jet of water from its claw that collapses into a cavitation bubble, and the implosion stuns nearby animals with light and a pressure wave.",
+      "scenes": [
+        {
+          "beat": "Hook: a pistol shrimp stands in its burrow with one claw cocked like a hammer.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The claw locks open, the shrimp braces its feet, and the burrow goes quiet.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "A jet leaves the claw and tears itself into a bubble at full stretch.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "One gauge spikes as a bubble collapsing at its claw empties the water around it.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "The plate sets the shrimp and the stunned fish side by side, the fish already on its side.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "Fish drift belly-up around the burrow while the shrimp walks out to collect them.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Too loud.' and the claw clicks shut on it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A pistol shrimp braced in a sand burrow, one claw cocked wide, a bubble collapsing at its claw inside a ring of light."
+    },
+    {
+      "id": "honeybee-dance-in-the-dark",
+      "title": "What Happens When a Honeybee Dances in the Dark",
+      "topic": "brain & perception",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "J0_1A9BHlQg",
+          "channel": "CORPUS",
+          "views": 531000,
+          "multiple": 415,
+          "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+        }
+      ],
+      "subject": "a honeybee",
+      "change": "the angle of its dance",
+      "mechanism_claim": "A honeybee reports the direction of food as an angle to the sun, and on a vertical comb she measures that same angle against gravity instead.",
+      "scenes": [
+        {
+          "beat": "Hook: a honeybee lands on a dark comb and starts swinging her body in a tight figure.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The hive is pitch black, and the sun she needs to point at is outside.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "Through her eyes the comb falls away and the sky above reads as bands of light.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "She runs the dance again, and the angle of its dance leans off the vertical.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "A plate lays the dance over the comb: the angle to the sun becomes the angle to straight up.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "The bees around her read the angle, turn as one, and pour out of the entrance.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Wrong flower.' and a bee lands on it, unimpressed.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A honeybee hangs on a black comb in total darkness, her body bent into a dance, one band of sky light catching her wings."
+    },
+    {
+      "id": "octopus-matches-every-color",
+      "title": "What If a Colorblind Octopus Matched Every Color",
+      "topic": "brain & perception",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "J0_1A9BHlQg",
+          "channel": "CORPUS",
+          "views": 531000,
+          "multiple": 415,
+          "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "2fDVRWoc6vk",
+          "channel": "The If Lab",
+          "views": 742000,
+          "multiple": 473,
+          "title": "What If You Could Read Minds?"
+        }
+      ],
+      "subject": "an octopus",
+      "change": "its skin copying every color",
+      "mechanism_claim": "An octopus changes color by stretching pigment sacs in its skin with tiny muscles, while its eye carries only one kind of color receptor.",
+      "scenes": [
+        {
+          "beat": "Hook: an octopus drops onto red gravel and its skin begins copying every color at once.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "It settles on a red rock, and the red rolls across it like weather.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Through its eye the same rock is flat gray, one shade against another.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Back on the animal, the skin is still working and the eye still shows nothing.",
+          "template": "flip_transition"
+        },
+        {
+          "beat": "A plate puts one gray eye on one side and a skin packed with pigment sacs on the other.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "The octopus sinks into the rock until only a siphon and a shut eye are left.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Blends in. Boring.' and a tentacle pulls it under.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "An octopus half-sunk into red gravel, its skin copying every color in ripples, one gray eye open above the rock."
+    },
+    {
+      "id": "fingertip-grows-back",
+      "title": "What Happens If You Cut Off a Fingertip",
+      "topic": "human body hypotheticals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "TNPPcgO_Jvo",
+          "channel": "Wander Why",
+          "views": 381000,
+          "multiple": 353,
+          "title": "What If You Had Two Hearts?"
+        }
+      ],
+      "subject": "a severed fingertip",
+      "change": "new skin closing the wound",
+      "mechanism_claim": "A fingertip regrows its pad and nail when the cut leaves the nail bed intact, because cells under the nail form a blastema that rebuilds the missing tissue.",
+      "scenes": [
+        {
+          "beat": "Hook: a severed fingertip sits on a bandage, the cut end flat and clean.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The dressing keeps the wound wet, and the nail bed underneath is untouched.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "A cut-away plate shows cells dividing under the nail edge and pushing outward.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "One needle tracks the wound closing in from the rim, the other the new skin filling it.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "Top-down on the bandage: the pad rounds out and whorls appear where the flat end used to be.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "The nail slides back over the new tip and the finger looks untouched.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Grew back. Still clumsy.' and the hand drops it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A severed fingertip on a white bandage, its flat cut end ringed by new skin closing the wound inward."
+    },
+    {
+      "id": "baby-skull-seam-closes",
+      "title": "What If a Baby's Skull Never Finished Closing",
+      "topic": "human body hypotheticals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "TNPPcgO_Jvo",
+          "channel": "Wander Why",
+          "views": 381000,
+          "multiple": 353,
+          "title": "What If You Had Two Hearts?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "_4UaoCZFXsQ",
+          "channel": "What If Effect",
+          "views": 1100000,
+          "multiple": 276,
+          "title": "What If You Were Born With Infinite IQ?"
+        }
+      ],
+      "subject": "a baby's skull",
+      "change": "the gap between the plates shrinking",
+      "mechanism_claim": "A baby's skull plates stay unfused at soft seams so the head can squeeze through birth and the brain can grow, and the seams then close over the first years.",
+      "scenes": [
+        {
+          "beat": "Hook: a newborn's skull seen from above, a soft pulse beating in the gap between the plates.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The plates ride over each other as the head passes, then settle back into line.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "A plate draws the gap between the plates as a seam of soft tissue, not bone.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "One needle tracks the brain growing underneath, the other the gap between the plates shrinking.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "The crown from above goes smooth and the pulse under it fades.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "The same head as a helmet of bone, solid from ear to ear.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Soft spot. Gone.' and the card is tapped twice.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A baby's skull from above, the gap between the plates shrinking to a thin soft seam, lit from one side."
+    },
+    {
+      "id": "seal-sleeps-half-awake",
+      "title": "What Happens When a Seal Sleeps Half Awake",
+      "topic": "sleep & dreams",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "dOYLR7ECXvk",
+          "channel": "IfLoop",
+          "views": 258000,
+          "multiple": 372,
+          "title": "What If Everyone on Earth Slept for 1000 Years?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "XVryQzKy2Sw",
+          "channel": "AVA & HER TRUCK",
+          "views": 599000,
+          "multiple": 331,
+          "title": "My First Night Alone at a Truck Stop… I Couldn't Sleep"
+        }
+      ],
+      "subject": "a seal",
+      "change": "half its brain staying awake",
+      "mechanism_claim": "A seal sleeps with one half of its brain at a time, keeping the other half awake enough to surface and breathe.",
+      "scenes": [
+        {
+          "beat": "Hook: a seal floats upright with its nose above the water and one eye open.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "It has been floating there all night, and the swell keeps rolling under it.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Through its open eye the surface hangs overhead like a lid.",
+          "template": "flip_transition"
+        },
+        {
+          "beat": "A plate splits the head, one half lit and half its brain staying awake.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "From above the seal turns slowly in the water, one eye shut and one still open.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "Pull back: the whole bay of seals sleeps the same way, each with one eye open.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Slept. Kept one eye open.' and the seal nudges it away.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A seal floating upright in still water, nose clear of the surface, one eye open and one eye shut."
+    },
+    {
+      "id": "camel-hump-without-water",
+      "title": "What If a Camel Went a Week Without Water",
+      "topic": "survival / extreme",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "EEB0TJLpL-o",
+          "channel": "Outlast History",
+          "views": 923000,
+          "multiple": 343,
+          "title": "How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)"
+        }
+      ],
+      "subject": "a camel",
+      "change": "the hump shrinking",
+      "mechanism_claim": "A camel's hump holds fat rather than water, and the animal saves water by concentrating its urine and letting its body heat drift upward instead of sweating.",
+      "scenes": [
+        {
+          "beat": "Hook: a camel stands alone on a dune with the hump standing upright on its back.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Days pass with no water, and the desert light comes off the sand in sheets.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "A cut-away plate shows the hump packed with fat and no water inside it.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "One gauge tracks body heat climbing while a second needle holds the water steady.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "The hump shrinking pulls it over to one side while the animal keeps walking.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "At the well it drinks, and the hump comes back up before it lifts its head.",
+          "template": "eyes_reveal"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Hump empty. Still walking.' and a hoof prints it into the sand.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A camel alone on a dune in flat noon light, the hump shrinking and slumped to one side."
+    },
+    {
+      "id": "soap-bubble-freezes",
+      "title": "What Happens If a Soap Bubble Freezes",
+      "topic": "physics thought experiments",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 125000,
+          "multiple": null,
+          "title": "physics thought experiments"
+        }
+      ],
+      "subject": "a soap bubble",
+      "change": "the film freezing into ice",
+      "mechanism_claim": "A soap bubble freezes when ice crystals spread across the thin sheet of water held between two layers of soap molecules, leaving a shell that keeps the bubble's shape.",
+      "scenes": [
+        {
+          "beat": "Hook: a soap bubble rests on a frozen ledge with the film freezing into ice from one point.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "A white crystal opens on the surface and starts walking sideways.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "A plate peels the film into two soap skins with water held in the middle.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "One gauge tracks the cold and a second tracks the ice spreading across the curve.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "The film freezing into ice leaves a clear shell standing on the ledge.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "The shell cracks once and falls in on itself.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Froze. Then gone.' and a shard lands on it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A soap bubble on a frozen ledge with the film freezing into ice in white feathers across its curve."
+    },
+    {
+      "id": "tardigrade-dries-out",
+      "title": "What Happens When a Tardigrade Dries Out",
+      "topic": "micro world / cells",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 330000,
+          "multiple": null,
+          "title": "micro world / cells"
+        }
+      ],
+      "subject": "a tardigrade",
+      "change": "its body drying into a barrel",
+      "mechanism_claim": "A tardigrade survives drying by pulling in its legs and shrinking into a tun, while sugars and disordered proteins take the place of the water in its cells.",
+      "scenes": [
+        {
+          "beat": "Hook: a tardigrade grips a moss strand with its legs out and its body full of water.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The moss dries, the water film pulls back, and the strand goes pale.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Its body drying into a barrel folds the legs in and pulls the head down.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "A cut-away plate shows sugar and protein stacking where the water used to be.",
+          "template": "diagram_plate"
+        },
+        {
+          "beat": "One needle holds the water in the cells while the other falls with the moss.",
+          "template": "gauge_pair"
+        },
+        {
+          "beat": "A drop of water lands on the barrel and the legs reach out one after another.",
+          "template": "box_topdown"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Dry for years. Fine.' and a leg pushes it over.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A tardigrade on a dry moss strand, its body drying into a barrel with the legs folded in."
+    }
+  ]
+}

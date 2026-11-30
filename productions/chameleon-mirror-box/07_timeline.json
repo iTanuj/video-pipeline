@@ -1,0 +1,2253 @@
+{
+ "version": 1,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 51.08,
+ "audio": {
+  "src": "chameleon-mirror-box/voice.wav"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "template": "hook_closeup",
+   "start": 0.0,
+   "end": 2.21,
+   "props": {
+    "hero": "mirror_tile",
+    "center": [
+     540,
+     900
+    ],
+    "radius": 300,
+    "tilt": -8,
+    "igniteAt": 0.35,
+    "mood": [
+     "calm",
+     "calm"
+    ],
+    "title": [
+     "WHAT IF\u2026",
+     "YOU PUT A CHAMELEON",
+     "INSIDE A MIRROR BOX?"
+    ],
+    "titleHold": 1.6
+   },
+   "caption": "none",
+   "qa": {
+    "subject_rect": [
+     120,
+     540,
+     840,
+     840
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "template": "box_topdown",
+   "start": 2.21,
+   "end": 5.77,
+   "props": {
+    "hue": 0,
+    "bright": 0,
+    "copies": 0,
+    "boxHeight": 0.55,
+    "overlay": "swatch",
+    "overlayAt": 2.43,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1.06
+    ]
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     180,
+     560,
+     760,
+     700
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "template": "chameleon_flank",
+   "start": 5.77,
+   "end": 7.19,
+   "props": {
+    "hueFrom": 0,
+    "hue": 0,
+    "hueAt": 0,
+    "window": "rrect_wide",
+    "ruler": false,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 0.28,
+    "keeper": "edge",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1
+    ],
+    "slide": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     180,
+     700,
+     700,
+     460
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "template": "mirror_split",
+   "start": 7.19,
+   "end": 9.41,
+   "props": {
+    "split": "vertical",
+    "left": "wall",
+    "hue": 0,
+    "bright": 0,
+    "copyStep": 1,
+    "arrowAt": 1.03,
+    "flare": null,
+    "gaugePinned": false,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "punch": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     540,
+     540,
+     520,
+     760
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "template": "mirror_split",
+   "start": 9.41,
+   "end": 12.33,
+   "props": {
+    "split": "diagonal",
+    "left": "wall",
+    "hue": 0,
+    "bright": 0,
+    "copyStep": 1,
+    "arrowAt": 1.61,
+    "flare": null,
+    "gaugePinned": false,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "punch": 3,
+    "arrowTarget": "flank"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     420,
+     500,
+     620,
+     840
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "template": "chameleon_flank",
+   "start": 12.33,
+   "end": 14.23,
+   "props": {
+    "hueFrom": 0,
+    "hue": 0,
+    "hueAt": 0.69,
+    "window": "circle_macro",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "slide": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     500,
+     620,
+     600
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "template": "copy_fan",
+   "start": 14.23,
+   "end": 16.29,
+   "props": {
+    "hue": 0,
+    "bright": 0,
+    "copies": 3,
+    "bloomAt": 0.76,
+    "recede": false,
+    "pull": [
+     1,
+     1
+    ],
+    "keeper": "bubble",
+    "keeperMood": "calm",
+    "keeperAt": "lid"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     520,
+     840,
+     760
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "template": "chameleon_flank",
+   "start": 16.29,
+   "end": 18.11,
+   "props": {
+    "hueFrom": 0,
+    "hue": 1,
+    "hueAt": 0.96,
+    "window": "ellipse_tall",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "bubble",
+    "keeperMood": "worried",
+    "zoom": [
+     1.06,
+     1.1
+    ],
+    "slide": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     540,
+     300,
+     500,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "template": "chameleon_flank",
+   "start": 18.11,
+   "end": 20.11,
+   "props": {
+    "hueFrom": 1,
+    "hue": 3,
+    "hueSteps": [
+     {
+      "at": 0.15,
+      "from": 1,
+      "to": 2
+     },
+     {
+      "at": 1.11,
+      "from": 2,
+      "to": 3
+     }
+    ],
+    "window": "rrect_left",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1.06
+    ],
+    "slide": 40
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     620,
+     580,
+     780
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "template": "chameleon_flank",
+   "start": 20.11,
+   "end": 22.22,
+   "props": {
+    "hueFrom": 3,
+    "hue": 3,
+    "hueAt": 0,
+    "window": "band_arc",
+    "ruler": true,
+    "arc": true,
+    "arcAt": -0.02,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1
+    ],
+    "slide": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     1110,
+     340,
+     220
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "template": "glass_push",
+   "start": 22.22,
+   "end": 24.5,
+   "props": {
+    "from": 1.0,
+    "to": 2.4,
+    "hue": 3,
+    "rimAt": 1.93,
+    "keeper": "recede",
+    "endOpen": 0.36
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     300,
+     840,
+     1040
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "template": "reverse_view",
+   "start": 24.5,
+   "end": 28.39,
+   "props": {
+    "motif": "copy_pair",
+    "window": "rrect_portrait",
+    "hue": 3,
+    "bright": 0,
+    "copyStep": 1,
+    "gaugeFrom": 0,
+    "gaugeTo": 0,
+    "riseAt": 2.98,
+    "zoom": [
+     1,
+     1.35
+    ],
+    "keeper": "silhouette",
+    "eyeAt": 2.98
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     140,
+     440,
+     800,
+     1060
+    ]
+   }
+  },
+  {
+   "id": "S13",
+   "template": "gauge_pair",
+   "start": 28.39,
+   "end": 30.53,
+   "props": {
+    "hue": 3,
+    "bright": 0,
+    "huePinned": 1,
+    "brightFrom": 0.35,
+    "brightTo": 0.72,
+    "raiseAt": 0.9,
+    "keeper": "silhouette"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     620,
+     440,
+     700
+    ]
+   }
+  },
+  {
+   "id": "S14",
+   "template": "diagram_plate",
+   "start": 30.53,
+   "end": 33.14,
+   "props": {
+    "kind": "contest",
+    "hue": 3,
+    "band": "none",
+    "stepAt": 1.34,
+    "crossAt": null
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     560,
+     840,
+     760
+    ]
+   }
+  },
+  {
+   "id": "S15",
+   "template": "box_topdown",
+   "start": 33.14,
+   "end": 35.39,
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 3,
+    "boxHeight": 0.8,
+    "overlay": "copies",
+    "overlayAt": 0.95,
+    "keeper": "over",
+    "keeperMood": "worried",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1.08
+    ]
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     160,
+     420,
+     760,
+     940
+    ]
+   }
+  },
+  {
+   "id": "S16",
+   "template": "reverse_view",
+   "start": 35.39,
+   "end": 37.65,
+   "props": {
+    "motif": "gauge",
+    "window": "ellipse_low",
+    "hue": 3,
+    "bright": 0,
+    "copyStep": 1,
+    "gaugeFrom": 0,
+    "gaugeTo": 0.86,
+    "riseAt": 0.33,
+    "zoom": [
+     1,
+     1.3
+    ],
+    "keeper": "none"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     440,
+     940,
+     520,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S17",
+   "template": "mirror_split",
+   "start": 37.65,
+   "end": 39.71,
+   "props": {
+    "split": "diagonal_glass",
+    "left": "near",
+    "hue": 3,
+    "bright": 0.55,
+    "copyStep": 1,
+    "arrowAt": null,
+    "flare": 0.07,
+    "gaugePinned": true,
+    "keeper": "bubble",
+    "keeperMood": "shocked",
+    "punch": 0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     560,
+     960,
+     700
+    ]
+   }
+  },
+  {
+   "id": "S18",
+   "template": "diagram_plate",
+   "start": 39.71,
+   "end": 42.54,
+   "props": {
+    "kind": "ladder",
+    "hue": 3,
+    "band": "horizontal",
+    "stepAt": null,
+    "crossAt": 1.67
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     560,
+     960,
+     760
+    ]
+   }
+  },
+  {
+   "id": "S19",
+   "template": "box_topdown",
+   "start": 42.54,
+   "end": 44.64,
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 3,
+    "boxHeight": 1.0,
+    "overlay": "ring",
+    "overlayAt": 0.14,
+    "keeper": "bubble",
+    "keeperMood": "worried",
+    "scale": [
+     0.62,
+     0.34
+    ],
+    "pullAt": 0.0,
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     340,
+     640,
+     420,
+     640
+    ]
+   }
+  },
+  {
+   "id": "S20",
+   "template": "reverse_view",
+   "start": 44.64,
+   "end": 46.71,
+   "props": {
+    "motif": "wall_push",
+    "window": "rrect_narrow",
+    "hue": 3,
+    "bright": 0.55,
+    "copyStep": 2,
+    "gaugeFrom": 0,
+    "gaugeTo": 0,
+    "riseAt": 1.19,
+    "zoom": [
+     1,
+     1.4
+    ],
+    "keeper": "none"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     300,
+     300,
+     480,
+     900
+    ]
+   }
+  },
+  {
+   "id": "S21",
+   "template": "copy_fan",
+   "start": 46.71,
+   "end": 49.48,
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 5,
+    "bloomAt": 0.22,
+    "recede": true,
+    "pull": [
+     1,
+     0.9
+    ],
+    "keeper": "none",
+    "keeperMood": "calm"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     460,
+     960,
+     900
+    ]
+   }
+  },
+  {
+   "id": "S22",
+   "template": "box_topdown",
+   "start": 49.48,
+   "end": 51.08,
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 5,
+    "boxHeight": 1.15,
+    "overlay": "copies",
+    "overlayAt": 0.1,
+    "keeper": "off",
+    "keeperMood": "squint",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1
+    ],
+    "offAt": 1.2
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     400,
+     960,
+     960
+    ]
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "What color",
+   "start": 0.0,
+   "end": 0.46,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.0,
+     "e": 0.16
+    },
+    {
+     "w": "color",
+     "s": 0.16,
+     "e": 0.46
+    }
+   ]
+  },
+  {
+   "text": "are mirrors?",
+   "start": 0.46,
+   "end": 0.84,
+   "words": [
+    {
+     "w": "are",
+     "s": 0.46,
+     "e": 0.62
+    },
+    {
+     "w": "mirrors?",
+     "s": 0.62,
+     "e": 0.84
+    }
+   ]
+  },
+  {
+   "text": "Seal a chameleon",
+   "start": 2.21,
+   "end": 3.11,
+   "words": [
+    {
+     "w": "Seal",
+     "s": 2.21,
+     "e": 2.45
+    },
+    {
+     "w": "a",
+     "s": 2.45,
+     "e": 2.63
+    },
+    {
+     "w": "chameleon",
+     "s": 2.63,
+     "e": 3.11
+    }
+   ]
+  },
+  {
+   "text": "in a mirror",
+   "start": 3.11,
+   "end": 3.57,
+   "words": [
+    {
+     "w": "in",
+     "s": 3.11,
+     "e": 3.27
+    },
+    {
+     "w": "a",
+     "s": 3.27,
+     "e": 3.37
+    },
+    {
+     "w": "mirror",
+     "s": 3.37,
+     "e": 3.57
+    }
+   ]
+  },
+  {
+   "text": "box, and you'd",
+   "start": 3.57,
+   "end": 4.47,
+   "words": [
+    {
+     "w": "box,",
+     "s": 3.57,
+     "e": 3.97
+    },
+    {
+     "w": "and",
+     "s": 3.97,
+     "e": 4.27
+    },
+    {
+     "w": "you'd",
+     "s": 4.27,
+     "e": 4.47
+    }
+   ]
+  },
+  {
+   "text": "expect silver.",
+   "start": 4.47,
+   "end": 5.17,
+   "words": [
+    {
+     "w": "expect",
+     "s": 4.47,
+     "e": 4.79
+    },
+    {
+     "w": "silver.",
+     "s": 4.79,
+     "e": 5.17
+    }
+   ]
+  },
+  {
+   "text": "He stays green.",
+   "start": 5.77,
+   "end": 6.65,
+   "words": [
+    {
+     "w": "He",
+     "s": 5.77,
+     "e": 5.95
+    },
+    {
+     "w": "stays",
+     "s": 5.95,
+     "e": 6.25
+    },
+    {
+     "w": "green.",
+     "s": 6.25,
+     "e": 6.65,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "The walls have no",
+   "start": 7.19,
+   "end": 8.07,
+   "words": [
+    {
+     "w": "The",
+     "s": 7.19,
+     "e": 7.29
+    },
+    {
+     "w": "walls",
+     "s": 7.29,
+     "e": 7.59
+    },
+    {
+     "w": "have",
+     "s": 7.59,
+     "e": 7.85
+    },
+    {
+     "w": "no",
+     "s": 7.85,
+     "e": 8.07
+    }
+   ]
+  },
+  {
+   "text": "color to lend.",
+   "start": 8.07,
+   "end": 8.79,
+   "words": [
+    {
+     "w": "color",
+     "s": 8.07,
+     "e": 8.31
+    },
+    {
+     "w": "to",
+     "s": 8.31,
+     "e": 8.57
+    },
+    {
+     "w": "lend.",
+     "s": 8.57,
+     "e": 8.79
+    }
+   ]
+  },
+  {
+   "text": "They hand back",
+   "start": 9.41,
+   "end": 10.03,
+   "words": [
+    {
+     "w": "They",
+     "s": 9.41,
+     "e": 9.57
+    },
+    {
+     "w": "hand",
+     "s": 9.57,
+     "e": 9.81
+    },
+    {
+     "w": "back",
+     "s": 9.81,
+     "e": 10.03
+    }
+   ]
+  },
+  {
+   "text": "his own color,",
+   "start": 10.03,
+   "end": 10.79,
+   "words": [
+    {
+     "w": "his",
+     "s": 10.03,
+     "e": 10.21
+    },
+    {
+     "w": "own",
+     "s": 10.21,
+     "e": 10.43
+    },
+    {
+     "w": "color,",
+     "s": 10.43,
+     "e": 10.79
+    }
+   ]
+  },
+  {
+   "text": "one step weaker.",
+   "start": 10.99,
+   "end": 11.73,
+   "words": [
+    {
+     "w": "one",
+     "s": 10.99,
+     "e": 11.21
+    },
+    {
+     "w": "step",
+     "s": 11.21,
+     "e": 11.47
+    },
+    {
+     "w": "weaker.",
+     "s": 11.47,
+     "e": 11.73
+    }
+   ]
+  },
+  {
+   "text": "That color is mostly",
+   "start": 12.33,
+   "end": 13.31,
+   "words": [
+    {
+     "w": "That",
+     "s": 12.33,
+     "e": 12.53
+    },
+    {
+     "w": "color",
+     "s": 12.53,
+     "e": 12.79
+    },
+    {
+     "w": "is",
+     "s": 12.79,
+     "e": 13.01
+    },
+    {
+     "w": "mostly",
+     "s": 13.01,
+     "e": 13.31
+    }
+   ]
+  },
+  {
+   "text": "a message.",
+   "start": 13.31,
+   "end": 13.81,
+   "words": [
+    {
+     "w": "a",
+     "s": 13.31,
+     "e": 13.47
+    },
+    {
+     "w": "message.",
+     "s": 13.47,
+     "e": 13.81
+    }
+   ]
+  },
+  {
+   "text": "So the box reads",
+   "start": 14.23,
+   "end": 15.17,
+   "words": [
+    {
+     "w": "So",
+     "s": 14.23,
+     "e": 14.41
+    },
+    {
+     "w": "the",
+     "s": 14.41,
+     "e": 14.53
+    },
+    {
+     "w": "box",
+     "s": 14.53,
+     "e": 14.81
+    },
+    {
+     "w": "reads",
+     "s": 14.81,
+     "e": 15.17
+    }
+   ]
+  },
+  {
+   "text": "as a crowd.",
+   "start": 15.17,
+   "end": 15.73,
+   "words": [
+    {
+     "w": "as",
+     "s": 15.17,
+     "e": 15.37
+    },
+    {
+     "w": "a",
+     "s": 15.37,
+     "e": 15.49
+    },
+    {
+     "w": "crowd.",
+     "s": 15.49,
+     "e": 15.73
+    }
+   ]
+  },
+  {
+   "text": "Up from green",
+   "start": 16.29,
+   "end": 16.93,
+   "words": [
+    {
+     "w": "Up",
+     "s": 16.29,
+     "e": 16.43
+    },
+    {
+     "w": "from",
+     "s": 16.43,
+     "e": 16.65
+    },
+    {
+     "w": "green",
+     "s": 16.65,
+     "e": 16.93
+    }
+   ]
+  },
+  {
+   "text": "he goes yellow.",
+   "start": 16.93,
+   "end": 17.69,
+   "words": [
+    {
+     "w": "he",
+     "s": 16.93,
+     "e": 17.15
+    },
+    {
+     "w": "goes",
+     "s": 17.15,
+     "e": 17.35
+    },
+    {
+     "w": "yellow.",
+     "s": 17.35,
+     "e": 17.69
+    }
+   ]
+  },
+  {
+   "text": "Then orange.",
+   "start": 18.11,
+   "end": 18.65,
+   "words": [
+    {
+     "w": "Then",
+     "s": 18.11,
+     "e": 18.31
+    },
+    {
+     "w": "orange.",
+     "s": 18.31,
+     "e": 18.65
+    }
+   ]
+  },
+  {
+   "text": "Then red.",
+   "start": 19.15,
+   "end": 19.59,
+   "words": [
+    {
+     "w": "Then",
+     "s": 19.15,
+     "e": 19.27
+    },
+    {
+     "w": "red.",
+     "s": 19.27,
+     "e": 19.59,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "The change takes",
+   "start": 20.11,
+   "end": 20.75,
+   "words": [
+    {
+     "w": "The",
+     "s": 20.11,
+     "e": 20.19
+    },
+    {
+     "w": "change",
+     "s": 20.19,
+     "e": 20.49
+    },
+    {
+     "w": "takes",
+     "s": 20.49,
+     "e": 20.75
+    }
+   ]
+  },
+  {
+   "text": "a couple of minutes.",
+   "start": 20.75,
+   "end": 21.45,
+   "words": [
+    {
+     "w": "a",
+     "s": 20.75,
+     "e": 20.93
+    },
+    {
+     "w": "couple",
+     "s": 20.93,
+     "e": 21.11
+    },
+    {
+     "w": "of",
+     "s": 21.11,
+     "e": 21.25
+    },
+    {
+     "w": "minutes.",
+     "s": 21.25,
+     "e": 21.45
+    }
+   ]
+  },
+  {
+   "text": "Now look back",
+   "start": 22.22,
+   "end": 22.88,
+   "words": [
+    {
+     "w": "Now",
+     "s": 22.22,
+     "e": 22.42
+    },
+    {
+     "w": "look",
+     "s": 22.42,
+     "e": 22.62
+    },
+    {
+     "w": "back",
+     "s": 22.62,
+     "e": 22.88
+    }
+   ]
+  },
+  {
+   "text": "from inside",
+   "start": 22.88,
+   "end": 23.46,
+   "words": [
+    {
+     "w": "from",
+     "s": 22.88,
+     "e": 23.12
+    },
+    {
+     "w": "inside",
+     "s": 23.12,
+     "e": 23.46
+    }
+   ]
+  },
+  {
+   "text": "the glass.",
+   "start": 23.46,
+   "end": 23.88,
+   "words": [
+    {
+     "w": "the",
+     "s": 23.46,
+     "e": 23.62
+    },
+    {
+     "w": "glass.",
+     "s": 23.62,
+     "e": 23.88
+    }
+   ]
+  },
+  {
+   "text": "Same red.",
+   "start": 24.5,
+   "end": 25.02,
+   "words": [
+    {
+     "w": "Same",
+     "s": 24.5,
+     "e": 24.78
+    },
+    {
+     "w": "red.",
+     "s": 24.78,
+     "e": 25.02
+    }
+   ]
+  },
+  {
+   "text": "Same shape.",
+   "start": 25.3,
+   "end": 25.78,
+   "words": [
+    {
+     "w": "Same",
+     "s": 25.3,
+     "e": 25.4
+    },
+    {
+     "w": "shape.",
+     "s": 25.4,
+     "e": 25.78
+    }
+   ]
+  },
+  {
+   "text": "Same instant.",
+   "start": 26.14,
+   "end": 26.72,
+   "words": [
+    {
+     "w": "Same",
+     "s": 26.14,
+     "e": 26.34
+    },
+    {
+     "w": "instant.",
+     "s": 26.34,
+     "e": 26.72
+    }
+   ]
+  },
+  {
+   "text": "Him.",
+   "start": 27.53,
+   "end": 27.77,
+   "words": [
+    {
+     "w": "Him.",
+     "s": 27.53,
+     "e": 27.77,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Brightness runs",
+   "start": 28.39,
+   "end": 29.07,
+   "words": [
+    {
+     "w": "Brightness",
+     "s": 28.39,
+     "e": 28.77
+    },
+    {
+     "w": "runs",
+     "s": 28.77,
+     "e": 29.07
+    }
+   ]
+  },
+  {
+   "text": "on its own channel.",
+   "start": 29.07,
+   "end": 29.97,
+   "words": [
+    {
+     "w": "on",
+     "s": 29.07,
+     "e": 29.29
+    },
+    {
+     "w": "its",
+     "s": 29.29,
+     "e": 29.39
+    },
+    {
+     "w": "own",
+     "s": 29.39,
+     "e": 29.61
+    },
+    {
+     "w": "channel.",
+     "s": 29.61,
+     "e": 29.97
+    }
+   ]
+  },
+  {
+   "text": "In contests,",
+   "start": 30.53,
+   "end": 31.17,
+   "words": [
+    {
+     "w": "In",
+     "s": 30.53,
+     "e": 30.61
+    },
+    {
+     "w": "contests,",
+     "s": 30.61,
+     "e": 31.17
+    }
+   ]
+  },
+  {
+   "text": "brighter males",
+   "start": 31.61,
+   "end": 32.07,
+   "words": [
+    {
+     "w": "brighter",
+     "s": 31.61,
+     "e": 31.71
+    },
+    {
+     "w": "males",
+     "s": 31.71,
+     "e": 32.07
+    }
+   ]
+  },
+  {
+   "text": "close in.",
+   "start": 32.07,
+   "end": 32.63,
+   "words": [
+    {
+     "w": "close",
+     "s": 32.07,
+     "e": 32.35
+    },
+    {
+     "w": "in.",
+     "s": 32.35,
+     "e": 32.63
+    }
+   ]
+  },
+  {
+   "text": "So he pushes",
+   "start": 33.14,
+   "end": 33.74,
+   "words": [
+    {
+     "w": "So",
+     "s": 33.14,
+     "e": 33.28
+    },
+    {
+     "w": "he",
+     "s": 33.28,
+     "e": 33.46
+    },
+    {
+     "w": "pushes",
+     "s": 33.46,
+     "e": 33.74
+    }
+   ]
+  },
+  {
+   "text": "the display brighter.",
+   "start": 33.74,
+   "end": 34.66,
+   "words": [
+    {
+     "w": "the",
+     "s": 33.74,
+     "e": 34.0
+    },
+    {
+     "w": "display",
+     "s": 34.0,
+     "e": 34.34
+    },
+    {
+     "w": "brighter.",
+     "s": 34.34,
+     "e": 34.66
+    }
+   ]
+  },
+  {
+   "text": "The copy brightens",
+   "start": 35.39,
+   "end": 36.25,
+   "words": [
+    {
+     "w": "The",
+     "s": 35.39,
+     "e": 35.49
+    },
+    {
+     "w": "copy",
+     "s": 35.49,
+     "e": 35.77
+    },
+    {
+     "w": "brightens",
+     "s": 35.77,
+     "e": 36.25
+    }
+   ]
+  },
+  {
+   "text": "on the same frame.",
+   "start": 36.25,
+   "end": 36.97,
+   "words": [
+    {
+     "w": "on",
+     "s": 36.25,
+     "e": 36.37
+    },
+    {
+     "w": "the",
+     "s": 36.37,
+     "e": 36.49
+    },
+    {
+     "w": "same",
+     "s": 36.49,
+     "e": 36.67
+    },
+    {
+     "w": "frame.",
+     "s": 36.67,
+     "e": 36.97
+    }
+   ]
+  },
+  {
+   "text": "He cannot drive",
+   "start": 37.65,
+   "end": 38.41,
+   "words": [
+    {
+     "w": "He",
+     "s": 37.65,
+     "e": 37.77
+    },
+    {
+     "w": "cannot",
+     "s": 37.77,
+     "e": 38.03
+    },
+    {
+     "w": "drive",
+     "s": 38.03,
+     "e": 38.41
+    }
+   ]
+  },
+  {
+   "text": "his rival away.",
+   "start": 38.41,
+   "end": 39.21,
+   "words": [
+    {
+     "w": "his",
+     "s": 38.41,
+     "e": 38.61
+    },
+    {
+     "w": "rival",
+     "s": 38.61,
+     "e": 38.93
+    },
+    {
+     "w": "away.",
+     "s": 38.93,
+     "e": 39.21
+    }
+   ]
+  },
+  {
+   "text": "In other lizards,",
+   "start": 39.71,
+   "end": 40.45,
+   "words": [
+    {
+     "w": "In",
+     "s": 39.71,
+     "e": 39.83
+    },
+    {
+     "w": "other",
+     "s": 39.83,
+     "e": 40.05
+    },
+    {
+     "w": "lizards,",
+     "s": 40.05,
+     "e": 40.45
+    }
+   ]
+  },
+  {
+   "text": "a mirror",
+   "start": 40.81,
+   "end": 41.11,
+   "words": [
+    {
+     "w": "a",
+     "s": 40.81,
+     "e": 40.89
+    },
+    {
+     "w": "mirror",
+     "s": 40.89,
+     "e": 41.11
+    }
+   ]
+  },
+  {
+   "text": "settles nothing.",
+   "start": 41.11,
+   "end": 41.83,
+   "words": [
+    {
+     "w": "settles",
+     "s": 41.11,
+     "e": 41.53
+    },
+    {
+     "w": "nothing.",
+     "s": 41.53,
+     "e": 41.83
+    }
+   ]
+  },
+  {
+   "text": "There is no mirror",
+   "start": 42.54,
+   "end": 43.28,
+   "words": [
+    {
+     "w": "There",
+     "s": 42.54,
+     "e": 42.66
+    },
+    {
+     "w": "is",
+     "s": 42.66,
+     "e": 42.78
+    },
+    {
+     "w": "no",
+     "s": 42.78,
+     "e": 43.0,
+     "emph": true
+    },
+    {
+     "w": "mirror",
+     "s": 43.0,
+     "e": 43.28
+    }
+   ]
+  },
+  {
+   "text": "color to find.",
+   "start": 43.28,
+   "end": 44.12,
+   "words": [
+    {
+     "w": "color",
+     "s": 43.28,
+     "e": 43.56
+    },
+    {
+     "w": "to",
+     "s": 43.56,
+     "e": 43.84
+    },
+    {
+     "w": "find.",
+     "s": 43.84,
+     "e": 44.12
+    }
+   ]
+  },
+  {
+   "text": "Every wall is only",
+   "start": 44.64,
+   "end": 45.68,
+   "words": [
+    {
+     "w": "Every",
+     "s": 44.64,
+     "e": 44.88
+    },
+    {
+     "w": "wall",
+     "s": 44.88,
+     "e": 45.18
+    },
+    {
+     "w": "is",
+     "s": 45.18,
+     "e": 45.38
+    },
+    {
+     "w": "only",
+     "s": 45.38,
+     "e": 45.68
+    }
+   ]
+  },
+  {
+   "text": "ever him.",
+   "start": 45.68,
+   "end": 46.2,
+   "words": [
+    {
+     "w": "ever",
+     "s": 45.68,
+     "e": 45.98
+    },
+    {
+     "w": "him.",
+     "s": 45.98,
+     "e": 46.2,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Copies behind copies,",
+   "start": 46.71,
+   "end": 47.91,
+   "words": [
+    {
+     "w": "Copies",
+     "s": 46.71,
+     "e": 47.13
+    },
+    {
+     "w": "behind",
+     "s": 47.13,
+     "e": 47.43
+    },
+    {
+     "w": "copies,",
+     "s": 47.43,
+     "e": 47.91
+    }
+   ]
+  },
+  {
+   "text": "each step dimmer.",
+   "start": 48.21,
+   "end": 49.05,
+   "words": [
+    {
+     "w": "each",
+     "s": 48.21,
+     "e": 48.39
+    },
+    {
+     "w": "step",
+     "s": 48.39,
+     "e": 48.69
+    },
+    {
+     "w": "dimmer.",
+     "s": 48.69,
+     "e": 49.05
+    }
+   ]
+  },
+  {
+   "text": "All red.",
+   "start": 49.48,
+   "end": 50.68,
+   "words": [
+    {
+     "w": "All",
+     "s": 49.48,
+     "e": 49.68
+    },
+    {
+     "w": "red.",
+     "s": 49.68,
+     "e": 49.98,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/thud.wav",
+   "at": 0.0,
+   "volume": 0.8
+  },
+  {
+   "src": "sfx/sting.wav",
+   "at": 0.04,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/click.wav",
+   "at": 0.35,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 0.38,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 2.21,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 4.64,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 6.05,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 6.09,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 7.24,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 8.22,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 11.02,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 11.06,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 12.37,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 13.02,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/bell_1.wav",
+   "at": 14.99,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/bell_2.wav",
+   "at": 14.99,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/bell_3.wav",
+   "at": 14.99,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 15.21,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 17.25,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/blip_2.wav",
+   "at": 17.28,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 17.6,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 18.26,
+   "volume": 0.42
+  },
+  {
+   "src": "sfx/blip_3.wav",
+   "at": 18.29,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 19.22,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/blip_4.wav",
+   "at": 19.25,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 19.4,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 20.09,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 20.11,
+   "volume": 0.2
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 20.44,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 20.79,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 22.22,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 24.15,
+   "volume": 0.7
+  },
+  {
+   "src": "sfx/iris.wav",
+   "at": 24.29,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 24.54,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 26.24,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 27.48,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/ding.wav",
+   "at": 27.54,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 28.39,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 29.29,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 29.57,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 29.85,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 30.13,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 30.51,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 31.87,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/blip_4.wav",
+   "at": 34.09,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 34.14,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 35.72,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/ding.wav",
+   "at": 36.0,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tail_snap.wav",
+   "at": 37.72,
+   "volume": 0.75
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 37.77,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 40.69,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/crackle.wav",
+   "at": 41.38,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 42.54,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 42.54,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 42.68,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 44.7,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 45.83,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 46.93,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 47.15,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 47.37,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 47.59,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 47.81,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/bell_5.wav",
+   "at": 47.83,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 49.48,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 49.6,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 49.72,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 49.84,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 49.96,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/click_off.wav",
+   "at": 50.68,
+   "volume": 1.0
+  }
+ ],
+ "bed": {
+  "src": "sfx/wind_desert.ogg",
+  "volume": 0.08,
+  "open": 0.16,
+  "duck": [
+   [
+    0.0,
+    1.11
+   ],
+   [
+    2.21,
+    11.83
+   ],
+   [
+    12.33,
+    15.79
+   ],
+   [
+    16.29,
+    21.62
+   ],
+   [
+    22.22,
+    24.0
+   ],
+   [
+    24.5,
+    26.83
+   ],
+   [
+    27.53,
+    27.89
+   ],
+   [
+    28.39,
+    32.64
+   ],
+   [
+    33.14,
+    34.74
+   ],
+   [
+    35.39,
+    37.05
+   ],
+   [
+    37.65,
+    39.21
+   ],
+   [
+    39.71,
+    41.94
+   ],
+   [
+    42.54,
+    46.21
+   ],
+   [
+    46.71,
+    48.98
+   ],
+   [
+    49.48,
+    50.02
+   ]
+  ]
+ },
+ "palette": "mirror-box",
+ "music": {
+  "src": "music/stem.wav",
+  "volume": 1.0,
+  "open": 1.0,
+  "duck": []
+ },
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/smoking-gun/smoking_gun.mp3"
+  },
+  "crossfade": 1.0,
+  "duck": {
+   "under_voice_db": -9,
+   "attack": 0.2,
+   "release": 0.5
+  },
+  "sections": [
+   {
+    "id": "setup",
+    "track": "main",
+    "from": 0.0,
+    "to": 16.29,
+    "src_offset": 68.07,
+    "level_db": -6,
+    "lowpass_hz": 700,
+    "fade_in": 2.0,
+    "fade_out": 0.3
+   },
+   {
+    "id": "ramp1",
+    "track": "main",
+    "from": 16.29,
+    "to": 20.11,
+    "src_offset": 35.35,
+    "level_db": -6,
+    "lowpass_hz": 2500,
+    "fade_in": 0.3,
+    "fade_out": 0.3
+   },
+   {
+    "id": "ramp2",
+    "track": "main",
+    "from": 20.11,
+    "to": 22.22,
+    "src_offset": 130.8,
+    "level_db": 0,
+    "lowpass_hz": 4000,
+    "fade_in": 0.3,
+    "fade_out": 0.3
+   },
+   {
+    "id": "reverse",
+    "track": "main",
+    "from": 22.22,
+    "to": 28.39,
+    "src_offset": 5.35,
+    "level_db": -4,
+    "lowpass_hz": 500,
+    "fade_in": 0.35,
+    "fade_out": 0.4
+   },
+   {
+    "id": "contest",
+    "track": "main",
+    "from": 28.39,
+    "to": 33.14,
+    "src_offset": 144.44,
+    "level_db": -4,
+    "fade_in": 0.35,
+    "fade_out": 0.3
+   },
+   {
+    "id": "stalemate",
+    "track": "main",
+    "from": 33.14,
+    "to": 44.64,
+    "src_offset": 89.89,
+    "level_db": -4,
+    "lowpass_hz": 650,
+    "fade_in": 0.4,
+    "fade_out": 0.35
+   },
+   {
+    "id": "swell",
+    "track": "main",
+    "from": 44.64,
+    "to": 50.68,
+    "src_offset": 133.53,
+    "level_db": -3,
+    "fade_in": 0.4,
+    "fade_out": 0.15
+   }
+  ],
+  "accents": [
+   {
+    "at": 22.22,
+    "type": "drop",
+    "dur": 0.5
+   },
+   {
+    "at": 28.39,
+    "type": "swell",
+    "dur": 1.0
+   },
+   {
+    "at": 37.67,
+    "type": "drop",
+    "dur": 0.3
+   },
+   {
+    "at": 44.54,
+    "type": "swell",
+    "dur": 1.5
+   }
+  ]
+ }
+}

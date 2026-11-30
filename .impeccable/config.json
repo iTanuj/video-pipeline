@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "harness/style/lt-money/thumb/index.html"
+        ],
+        "createdAt": "2026-11-27T17:59:52.323Z",
+        "reason": "user approved lt-money style from styleframe 2026-11-26 (harness/style/APPROVALS.md); approved styles are fixed, not re-designed"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "harness/style/lt-money/frame/index.html"
+        ],
+        "createdAt": "2026-11-27T17:59:52.342Z",
+        "reason": "user approved lt-money style from styleframe 2026-11-26 (harness/style/APPROVALS.md); approved styles are fixed, not re-designed"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "harness/style/lt-money/demo/index.html"
+        ],
+        "createdAt": "2026-11-27T17:59:52.358Z",
+        "reason": "user approved lt-money style from styleframe 2026-11-26 (harness/style/APPROVALS.md); approved styles are fixed, not re-designed"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "productions/lottery-harder-on-purpose/film/index.html"
+        ],
+        "createdAt": "2026-11-27T19:58:14.694Z",
+        "reason": "finished film source built in the lt-money style the user approved 2026-11-26 (harness/style/APPROVALS.md); film already delivered"
+      }
+    ]
+  }
+}

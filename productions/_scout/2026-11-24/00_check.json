@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-24",
+  "source_report": "research/niche-scan-2026-11-24.md",
+  "document_errors": [],
+  "premises": [
+    {
+      "id": "hair-loses-its-colour",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, pov_beam, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "follicle_cut"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "pov_beam",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "owl-hears-the-exact-spot",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, flip_transition, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "ear_offset_plate",
+        "head_turn"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "flip_transition",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": true,
+      "flags": [
+        "new cast kit plus 2 effective new templates"
+      ]
+    },
+    {
+      "id": "red-cell-folds-into-crescent",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: pov_beam, diver_moment, wide_diver, end_card"
+      ],
+      "new_templates": [
+        "cell_surface"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "pov_beam",
+        "diver_moment",
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "nautilus-fills-its-chambers",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "chamber_cut"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "slinky-bottom-hangs",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "spring_fall"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "kangaroo-rat-breathes-out-water",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "nose_passage"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "fly-sees-you-swing",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, flip_transition, end_card"
+      ],
+      "new_templates": [
+        "flicker_plate"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "flip_transition",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "moon-keeps-one-face",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, pov_beam, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "spin_orbit_plate"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "pov_beam",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "dung-beetle-loses-the-sky",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "sky_band",
+        "ball_track"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": true,
+      "flags": [
+        "new cast kit plus 2 effective new templates"
+      ]
+    },
+    {
+      "id": "watch-climbs-a-mountain",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "two_clocks_plate"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    }
+  ],
+  "ok": true
+}

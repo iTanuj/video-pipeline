@@ -1,0 +1,186 @@
+[
+  {
+    "id": "S1",
+    "url": "https://www.justice.gov/archives/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
+    "title": "Justice Department Sues RealPage for Algorithmic Pricing Scheme that Harms Millions of American Renters",
+    "publisher": "U.S. Department of Justice, Office of Public Affairs",
+    "accessed": "2026-11-26",
+    "supports": ["C14"]
+  },
+  {
+    "id": "S2",
+    "url": "https://www.justice.gov/atr/media/1365471/dl",
+    "title": "Complaint, United States et al. v. RealPage, Inc., No. 1:24-cv-00710 (M.D.N.C., filed 2024-08-23), 115 pp.",
+    "publisher": "U.S. District Court, Middle District of North Carolina",
+    "accessed": "2026-11-26",
+    "supports": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C27", "C28", "C32", "C33"]
+  },
+  {
+    "id": "S3",
+    "url": "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and",
+    "title": "Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information and Alignment of Pricing Among Competitors",
+    "publisher": "U.S. Department of Justice, Office of Public Affairs",
+    "accessed": "2026-11-26",
+    "supports": ["C18"]
+  },
+  {
+    "id": "S4",
+    "url": "https://www.realpage.com/news/realpage-reaches-settlement-with-us-department-of-justice",
+    "title": "RealPage Reaches Settlement with U.S. Department of Justice Regarding Revenue Management Software",
+    "publisher": "RealPage, Inc.",
+    "accessed": "2026-11-26",
+    "supports": ["C21"]
+  },
+  {
+    "id": "S5",
+    "url": "https://www.realpagepublicpolicy.com/our-position-1",
+    "title": "Our Position: RealPage's Response to False Allegations Concerning Its Revenue Management Software",
+    "publisher": "RealPage, Inc. (public policy site)",
+    "accessed": "2026-11-26",
+    "supports": ["C13", "C22", "C39"]
+  },
+  {
+    "id": "S6",
+    "url": "https://www.justice.gov/usao-mdnc/pr/justice-department-sues-six-large-landlords-algorithmic-pricing-scheme-harms-millions",
+    "title": "Justice Department Sues Six Large Landlords for Algorithmic Pricing Scheme that Harms Millions of American Renters",
+    "publisher": "U.S. Attorney's Office, Middle District of North Carolina",
+    "accessed": "2026-11-26",
+    "supports": ["C15", "C16"]
+  },
+  {
+    "id": "S7",
+    "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-settlement-greystar-largest-us-landlord-end-its",
+    "title": "Justice Department Reaches Proposed Settlement with Greystar, the Largest U.S. Landlord, to End Its Participation in Algorithmic Pricing Scheme",
+    "publisher": "U.S. Department of Justice, Office of Public Affairs",
+    "accessed": "2026-11-26",
+    "supports": ["C16"]
+  },
+  {
+    "id": "S8",
+    "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-consent-decree-pinnacle-one-americas-largest-landlords",
+    "title": "Justice Department Reaches Proposed Consent Decree with Pinnacle, One of America's Largest Landlords, to Resolve Information Sharing and Algorithmic Coordination Claims",
+    "publisher": "U.S. Department of Justice, Office of Public Affairs",
+    "accessed": "2026-11-26",
+    "supports": ["C15"]
+  },
+  {
+    "id": "S9",
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-7-million-settlement-greystar-participating",
+    "title": "Attorney General Bonta Announces $7 Million Settlement with Greystar for Participating in an Algorithmic Rent Alignment Scheme",
+    "publisher": "California Department of Justice, Office of the Attorney General",
+    "accessed": "2026-11-26",
+    "supports": ["C17"]
+  },
+  {
+    "id": "S10",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.ncmd.99417/gov.uscourts.ncmd.99417.158.1.pdf",
+    "title": "Plaintiff States' Final Consent Judgment and Dismissal with Prejudice re Defendant Greystar Management Services, LLC (No. 1:24-cv-00710)",
+    "publisher": "U.S. District Court, Middle District of North Carolina (via CourtListener RECAP)",
+    "accessed": "2026-11-26",
+    "supports": ["C17"]
+  },
+  {
+    "id": "S11",
+    "url": "https://www.courthousenews.com/wp-content/uploads/2026/10/usdc-north-carolina-rent-software-antitrust-opinion.pdf",
+    "title": "Memorandum Opinion and Order, United States et al. v. RealPage, Inc., No. 1:24-cv-00710-WO-JGM (M.D.N.C. 2026-09-30), 71 pp.",
+    "publisher": "U.S. District Court, Middle District of North Carolina",
+    "accessed": "2026-11-26",
+    "supports": ["C19", "C20", "C23"]
+  },
+  {
+    "id": "S12",
+    "url": "https://www.realpagerentalsettlement.com/",
+    "title": "In re RealPage, Inc., Rental Software Antitrust Litigation (No. II), No. 3:23-md-03071 — court-authorized settlement website",
+    "publisher": "U.S. District Court, Middle District of Tennessee (settlement administration)",
+    "accessed": "2026-11-26",
+    "supports": ["C24", "C25"]
+  },
+  {
+    "id": "S13",
+    "url": "https://www.govinfo.gov/app/details/USCOURTS-tnmd-3_23-md-03071/USCOURTS-tnmd-3_23-md-03071-32",
+    "title": "Final Approval Order and Judgment, In re RealPage Rental Software Antitrust Litigation (No. II) (M.D. Tenn. 2026-10-15), Doc. 1619 — docket text",
+    "publisher": "U.S. Courts via GovInfo",
+    "accessed": "2026-11-26",
+    "supports": ["C24", "C25"]
+  },
+  {
+    "id": "S14",
+    "url": "https://data.aclum.org/storage/2025/01/WhiteHouse_www_whitehouse_gov_cea_written-materials_2024_12_17_the-cost-of-anticompetitive-pricing-algorithms-in-rental-housing.pdf",
+    "title": "The Cost of Anticompetitive Pricing Algorithms in Rental Housing (2024-12-17)",
+    "publisher": "White House Council of Economic Advisers (PDF copy of whitehouse.gov page)",
+    "accessed": "2026-11-26",
+    "supports": ["C29", "C30"]
+  },
+  {
+    "id": "S15",
+    "url": "https://www.axios.com/2024/12/17/realpage-rent-landlords-white-house",
+    "title": "Pricing software adds billions to rental costs, White House says",
+    "publisher": "Axios",
+    "accessed": "2026-11-26",
+    "supports": ["C40"]
+  },
+  {
+    "id": "S16",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "title": "Consumer Price Index — October 2026 (USDL-26-1685)",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "accessed": "2026-11-26",
+    "supports": ["C31"]
+  },
+  {
+    "id": "S17",
+    "url": "https://www.sf.gov/information/sec-3710c-use-and-sale-algorithmic-devices-prohibited",
+    "title": "Sec. 37.10C — Use and Sale of Algorithmic Devices Prohibited",
+    "publisher": "City and County of San Francisco",
+    "accessed": "2026-11-26",
+    "supports": ["C34"]
+  },
+  {
+    "id": "S18",
+    "url": "https://www.morganlewis.com/pubs/2026/08/algorithmic-rent-pricing-litigation-expands-under-new-state-and-local-laws",
+    "title": "Algorithmic Rent-Pricing Litigation Expands Under New State and Local Laws",
+    "publisher": "Morgan, Lewis & Bockius LLP",
+    "accessed": "2026-11-26",
+    "supports": ["C35"]
+  },
+  {
+    "id": "S19",
+    "url": "https://naahq.org/news/tracking-revenue-management-legislation-updates",
+    "title": "Tracking Revenue Management Legislation Updates (2026-08-26)",
+    "publisher": "National Apartment Association",
+    "accessed": "2026-11-26",
+    "supports": ["C35", "C38"]
+  },
+  {
+    "id": "S20",
+    "url": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv09847/653712/52/",
+    "title": "RealPage, Inc. v. James, No. 1:25-cv-09847 (S.D.N.Y. 2026-09-29), Opinion & Order (Doc. 52)",
+    "publisher": "U.S. District Court, Southern District of New York",
+    "accessed": "2026-11-26",
+    "supports": ["C36", "C37", "C43"]
+  },
+  {
+    "id": "S21",
+    "url": "https://www.velaw.com/insights/federal-court-preliminarily-enjoins-enforcement-of-section-3-of-new-yorks-algorithmic-rent-setting-law/",
+    "title": "Federal Court Preliminarily Enjoins Enforcement of Section 3 of New York's Algorithmic Rent-Setting Law",
+    "publisher": "Venable LLP",
+    "accessed": "2026-11-26",
+    "supports": ["C36"]
+  },
+  {
+    "id": "S22",
+    "url": "https://www.reuters.com/legal/government/greystar-agrees-50-million-settlement-realpage-rental-pricing-lawsuit-2025-10-02/",
+    "title": "Greystar agrees to $50 million settlement in RealPage rental pricing lawsuit",
+    "publisher": "Reuters",
+    "accessed": "2026-11-26",
+    "supports": ["C26"]
+  },
+  {
+    "id": "S23",
+    "url": "https://cowles.yale.edu/sites/default/files/2024-05/Calder-Wang-main.pdf",
+    "title": "Coordinated vs Efficient Prices: The Impact of Algorithmic Pricing on Multifamily Rental Markets (working paper, 2024-02-26)",
+    "publisher": "Cowles Foundation, Yale University (Calder-Wang & Kim, Wharton)",
+    "accessed": "2026-11-26",
+    "supports": ["C41", "C42", "C44"]
+  }
+]

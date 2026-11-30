@@ -1,0 +1,278 @@
+{
+  "channel": "Lever Theory",
+  "generated": "2026-11-26",
+  "format": "long-form 6-9 min, landscape, lt-money style",
+  "pool": "research/niches/report.md section 3 (10 ideas) plus 3 added in the same niche",
+  "competition_method": "yt-dlp --flat-playlist -J --playlist-end 10 \"ytsearch10:<title words>\", top 5 in search order; NaN means YouTube returned no view count",
+  "ranking": [
+    "why-9-99",
+    "the-3-percent-default",
+    "why-free-beats-cheap",
+    "same-ticket-card",
+    "ninety-dollar-decoy"
+  ],
+  "topics": [
+    {
+      "id": "why-9-99",
+      "rank": 1,
+      "source_idea": "new (pricing psychology)",
+      "title": "Why $9.99 Feels Cheaper Than $10",
+      "thumbnail_text": "9.99 vs 10",
+      "thumbnail_picture": "A giant orange 9 beside a black 10, one cent drawn as a speck at the baseline, a pencil ring around the 9 with the note 'read first'.",
+      "promise": "why a price one cent lower reads as a different number",
+      "lever": "The brain encodes a price from the left, anchors on the first digit, and the change from 3 to 2 does the work, not the cent.",
+      "hook": "This is nine dollars and ninety-nine cents. This is ten dollars. Most people read the first one as closer to nine - the difference is one cent, and the gap in your head is a dollar.",
+      "loops": [
+        {"id": "Q1", "question": "why the trick needs the first digit to change", "planted": "0:45", "paid": "4:20"},
+        {"id": "Q2", "question": "if it works, why isn't every price a 9", "planted": "1:30", "paid": "6:00"},
+        {"id": "Q3", "question": "what happens when both prices start with the same digit", "planted": "0:20", "paid": "3:10"}
+      ],
+      "chapters": [
+        {"title": "One cent", "rehook": "The cent isn't the trick. The digit on the left is."},
+        {"title": "Read first, add later", "rehook": "And it only happens when that first digit changes."},
+        {"title": "The catalog test", "rehook": "Three field experiments, real customers, one last digit."},
+        {"title": "New things, not old ones", "rehook": "Which tells you when a 9 is worth using - and when it isn't."},
+        {"title": "The sale sign wins", "rehook": "So the ending is a signal about the price, not a discount on it."},
+        {"title": "What you actually compared", "rehook": "You never compared 9.99 to 10. You compared 9 to 10."}
+      ],
+      "ending": "You were never comparing nine ninety-nine to ten. You were comparing nine to ten - and paying the difference.",
+      "key_claims": [
+        {"claim": "Nine-ending prices are perceived as lower only when the leftmost digit changes ($2.99 vs $3.00), across five experiments", "source": "Thomas & Morwitz, Journal of Consumer Research 32(1), 2005", "url": "https://doi.org/10.1086/429600"},
+        {"claim": "The effect grows when the two compared prices are close together (distance effect)", "source": "Thomas & Morwitz 2005, studies 2-3", "url": "https://doi.org/10.1086/429600"},
+        {"claim": "In three catalog field experiments a $9 ending raised demand by about 35%, 15% and 7%", "source": "Anderson & Simester, Quantitative Marketing and Economics 1(1), 2003", "url": "https://link.springer.com/article/10.1023/A:1023581927405"},
+        {"claim": "The $9 effect was stronger on new items than established ones (about 22% vs 10%)", "source": "Anderson & Simester 2003, study 2", "url": "https://link.springer.com/article/10.1023/A:1023581927405"},
+        {"claim": "A 'Sale' cue moved demand more than a $9 ending, and the two together added little", "source": "Anderson & Simester 2003, study 3", "url": "https://link.springer.com/article/10.1023/A:1023581927405"},
+        {"claim": "More than half of the catalog prices already ended in 9 (52% and 68% in the two catalogs)", "source": "Anderson & Simester 2003, study setup", "url": "https://link.springer.com/article/10.1023/A:1023581927405"}
+      ],
+      "visuals": [
+        "The giant 9 fills two thirds of the frame in orange, the 10 small and black beside it, one cent as a pencil dot (extreme scale contrast).",
+        "Ten columns of ten cents; the last column is cut away by a knife line and the left digit flips 3 to 2 in orange.",
+        "Twelve faceless figures; nine turn orange when the price crosses from 10 to 9.99, with a pencil note 'same dollar'."
+      ],
+      "risk": "Low. The effect is context-dependent (distance, new vs established items), so the script says 'in these experiments' and dates them. No 'shops are scamming you', no rounding-up advice, no claim that every 9 works.",
+      "score": 5,
+      "score_reason": "One mechanism, three field experiments, and a visual system that is almost built for the cent grid.",
+      "competition": {
+        "query": "9.99 left digit effect pricing",
+        "top5": [
+          {"title": "Why Prices Ending in .99 Are Fooling Your Brain", "channel": "MindfulThinks", "views": 13047},
+          {"title": "Why $9.99 Still Works on Smart People: The Left-Digit Effect", "channel": "Cent Lab", "views": 13},
+          {"title": "Why Everything Costs $9.99 (The Left-Digit Trick)", "channel": "Buy Logic", "views": 17},
+          {"title": "Why $9.99 Feels Cheaper Than $10 - Left Digit Bias", "channel": "Motion Mastery", "views": 9},
+          {"title": "Why Everything Costs $9.99? (The Left-Digit Effect Explained)", "channel": "Money Decoded", "views": 5}
+        ],
+        "verdict": "No channel owns it; the top result is 13k and the rest are under 20 views. The angle is open, so sharpen with the field-experiment numbers rather than swap."
+      }
+    },
+    {
+      "id": "the-3-percent-default",
+      "rank": 2,
+      "source_idea": "new (defaults and inertia)",
+      "title": "The 3% You Never Chose",
+      "thumbnail_text": "3% DEFAULT",
+      "thumbnail_picture": "A form with one checkbox, an orange tick already printed in it, a pencil arrow and the note 'nobody ticked this'.",
+      "promise": "how a pre-filled box changed how much a company saved",
+      "lever": "When one option needs an action and the other needs nothing, the pre-filled option wins because it is already done.",
+      "hook": "One company stopped asking new employees to join its retirement plan and started putting them in it. Participation went from thirty-seven percent to eighty-six. Nobody was persuaded. The form changed.",
+      "loops": [
+        {"id": "Q1", "question": "why sixty-one percent never moved the 3%", "planted": "0:50", "paid": "4:10"},
+        {"id": "Q2", "question": "what happened to the people already working there", "planted": "2:00", "paid": "5:40"},
+        {"id": "Q3", "question": "did the default pick the fund as well as the rate", "planted": "3:20", "paid": "6:30"}
+      ],
+      "chapters": [
+        {"title": "The switch", "rehook": "The plan didn't change. The paperwork did."},
+        {"title": "Thirty-seven and eighty-six", "rehook": "And the gap wasn't enthusiasm."},
+        {"title": "The 3% that stuck", "rehook": "The default picked the rate. Then it picked the fund."},
+        {"title": "Who was left out", "rehook": "The people already hired got a different form."},
+        {"title": "What the box cost", "rehook": "A default is a decision, made once, for everyone after."},
+        {"title": "The lever", "rehook": "The strongest choice in the building was the one nobody made."}
+      ],
+      "ending": "The strongest choice in the building was the one nobody made.",
+      "key_claims": [
+        {"claim": "One large US firm switched from opt-in to automatic 401(k) enrollment with no change to the plan's economics", "source": "Madrian & Shea, NBER WP 7682 / QJE 116(4), 2001", "url": "https://www.nber.org/system/files/working_papers/w7682/w7682.pdf"},
+        {"claim": "Participation was 37.4% for the cohort hired before the switch and 85.9% for new hires under automatic enrollment", "source": "Madrian & Shea 2001, Table 2 and Figure 3", "url": "https://www.nber.org/system/files/working_papers/w7682/w7682.pdf"},
+        {"claim": "61% of automatically enrolled employees did nothing to change their contribution rate", "source": "Madrian & Shea 2001, results", "url": "https://www.nber.org/system/files/working_papers/w7682/w7682.pdf"},
+        {"claim": "Participants also stayed in the default fund allocation", "source": "Madrian & Shea 2001, abstract and results", "url": "https://doi.org/10.1162/003355301753265543"},
+        {"claim": "The finding comes from one company, not a national sample", "source": "Madrian & Shea 2001, data section", "url": "https://www.nber.org/system/files/working_papers/w7682/w7682.pdf"}
+      ],
+      "visuals": [
+        "One checkbox on an otherwise empty grid; the orange tick prints itself, and a pencil note says 'no action taken'.",
+        "Twelve faceless figures: four orange before the switch, ten after; the same row re-flows, no faces, tone only.",
+        "A giant orange 3% with a pencil bracket and the note '61% never moved it'."
+      ],
+      "risk": "Medium-low. One-firm study from 1998-2000; the script never generalises to 'everyone' and never advises the viewer to change their own plan. It explains a mechanism and ends on defaults, not on saving more.",
+      "score": 5,
+      "score_reason": "The cleanest hidden lever in the batch, and faceless figures carry the before/after without a chart.",
+      "competition": {
+        "query": "401k automatic enrollment default",
+        "top5": [
+          {"title": "What Is 401(k) Auto Enrollment? | How Automatic Retirement Savings Works", "channel": "Expedition Money Snacks", "views": 22},
+          {"title": "How One Plan Sponsor Is Rethinking 401(k) Automatic Enrollment", "channel": "401kTV", "views": 3},
+          {"title": "How Automatic Enrollment at One Firm Raised 401(k) Participation", "channel": "Nia-The Wealth-Building Girl", "views": 0},
+          {"title": "What Is an Automatic Enrollment 401k", "channel": "Retire Shield", "views": 0},
+          {"title": "New IRS 401(k) Rules: Auto-Enrolled at 3%? Here's the Catch", "channel": "FinforAll", "views": 19}
+        ],
+        "verdict": "No channel owns it. Everything on the query is a definition video or advisor clip under 25 views; the natural-experiment story is unclaimed."
+      }
+    },
+    {
+      "id": "why-free-beats-cheap",
+      "rank": 3,
+      "source_idea": "new (zero-price effect)",
+      "title": "Why Free Beats Cheap",
+      "thumbnail_text": "1\u00a2 \u2192 0",
+      "thumbnail_picture": "Two price tags on the grid: a grey 15c and an orange 0, a pencil ring around the zero and the note 'not a small price'.",
+      "promise": "why dropping a price to zero changes the choice more than the maths allows",
+      "lever": "Zero is not a small price; it removes the loss side of the trade, so the decision stops being about value.",
+      "hook": "A truffle for fifteen cents, a chocolate kiss for one cent - most people take the truffle. Drop the kiss to zero and the truffle to fourteen, and most people take the kiss. One cent changed the winner.",
+      "loops": [
+        {"id": "Q1", "question": "why one cent flips the choice", "planted": "0:40", "paid": "3:30"},
+        {"id": "Q2", "question": "is it the word free or the number zero", "planted": "1:50", "paid": "5:10"},
+        {"id": "Q3", "question": "where a zero sits in a real price list", "planted": "2:40", "paid": "6:40"}
+      ],
+      "chapters": [
+        {"title": "One cent", "rehook": "The truffle didn't get worse. The kiss got free."},
+        {"title": "The flip", "rehook": "Seventy-three to thirty-one, from a one-cent move."},
+        {"title": "Why zero is different", "rehook": "A price is a loss. Zero removes the loss."},
+        {"title": "The free item can be worse", "rehook": "It still wins, which is the strange part."},
+        {"title": "The word versus the number", "rehook": "Free shipping, free account, free sample - same shape."},
+        {"title": "The price that isn't one", "rehook": "Zero isn't the bottom of the price scale. It's off it."}
+      ],
+      "ending": "Zero isn't the cheapest price. It's the only one that isn't a price at all.",
+      "key_claims": [
+        {"claim": "With a Lindt truffle at 15c and a Hershey's Kiss at 1c, 73% chose the truffle", "source": "Shampanier, Mazar & Ariely, Marketing Science 26(6), 2007", "url": "https://doi.org/10.1287/mksc.1060.0254"},
+        {"claim": "With the truffle at 14c and the Kiss at 0c, only 31% chose the truffle", "source": "Shampanier et al. 2007, experiment 1", "url": "https://people.duke.edu/~dandan/webfiles/PapersPI/Zero%20as%20a%20Special%20Price.pdf"},
+        {"claim": "The shift is larger than a standard cost-benefit account predicts", "source": "Shampanier et al. 2007, discussion", "url": "https://doi.org/10.1287/mksc.1060.0254"},
+        {"claim": "The effect appears in both lab and field settings in the paper", "source": "Shampanier et al. 2007, experiments 1-3", "url": "https://people.duke.edu/~dandan/webfiles/PapersPI/Zero%20as%20a%20Special%20Price.pdf"}
+      ],
+      "visuals": [
+        "Two tags, 15c vs 1c on the grid, then 14c vs 0; the zero becomes a giant orange ring the other numbers sit inside.",
+        "A ten-by-ten cent grid where the final column is deleted, leaving a hole rather than a smaller bar.",
+        "Twelve figures split 9/3, then 4/8 after the one-cent move; tone marks the count."
+      ],
+      "risk": "Low-medium. One lab experiment plus field evidence in one paper; the script says 'in these experiments' and does not claim free always wins or that free is bad. No advice about trials or subscriptions.",
+      "score": 4,
+      "score_reason": "The cleanest single-result experiment in the batch, slightly lower stakes than price and pay.",
+      "competition": {
+        "query": "why free is more powerful than cheap zero price",
+        "top5": [
+          {"title": "Why \u201cFREE\u201d Makes You Spend More | The Zero-Price Effect", "channel": "Human, Explained", "views": 70},
+          {"title": "Lead Generation at ZERO Cost to grow any business | 5 Powerful Strategies", "channel": "Rajiv Talreja", "views": 42464},
+          {"title": "How to Pay EMI for Free? | Zero Cost EMI Explained", "channel": "Pushkar Raj Thakur: Stock Market Educator", "views": 585403},
+          {"title": "3 AI Video Generators for 100% FREE & UNLIMITED Videos", "channel": "Malva AI", "views": 112875},
+          {"title": "How You Can Buy 60 Lakh Property At Zero Cost?", "channel": "Sango Life Sutras", "views": 1047023}
+        ],
+        "verdict": "No owner. The only psychology video is 70 views; the rest of the results are unrelated 'zero cost' clips, which shows YouTube has no strong video mapped to this query."
+      }
+    },
+    {
+      "id": "same-ticket-card",
+      "rank": 4,
+      "source_idea": "report idea 6, sharpened to the payment-method experiment",
+      "title": "The Same Ticket Costs More on a Card",
+      "thumbnail_text": "$28 vs $61",
+      "thumbnail_picture": "Two bid sheets side by side, $28.51 in grey and $60.64 in orange, a pencil arrow between them and the note 'same seats'.",
+      "promise": "why the payment method changes the price you are willing to pay",
+      "lever": "Paying later separates the price from the moment of payment; the pain arrives after the choice, so it stops constraining the bid.",
+      "hook": "Two groups bid on the same basketball tickets on the same afternoon. One was told to pay cash. One was told to pay by card. The card group bid more than double.",
+      "loops": [
+        {"id": "Q1", "question": "is it just because card users have more money", "planted": "0:55", "paid": "4:30"},
+        {"id": "Q2", "question": "does the logo alone do it, or the payment", "planted": "2:10", "paid": "6:00"},
+        {"id": "Q3", "question": "what that means at a checkout", "planted": "3:00", "paid": "6:50"}
+      ],
+      "chapters": [
+        {"title": "Two bid sheets", "rehook": "Same tickets. Same room. One line differed."},
+        {"title": "Twenty-eight and sixty", "rehook": "That is not a rounding difference."},
+        {"title": "The liquidity objection", "rehook": "If it were just a loan, the premium would track the loan."},
+        {"title": "The logo test", "rehook": "The logo alone didn't do it. The payment did - sometimes."},
+        {"title": "Willingness to pay is not a bill", "rehook": "Nobody in this study actually ran up a balance."},
+        {"title": "The gap between now and later", "rehook": "The card didn't change the ticket. It changed when you felt it."}
+      ],
+      "ending": "The card didn't make the ticket worth more. It moved the payment out of the moment - and the bid followed.",
+      "key_claims": [
+        {"claim": "MBA students bid a mean $28.51 in cash vs $60.64 by card for the same Celtics tickets (+113%), N=31 and N=33", "source": "Prelec & Simester, Marketing Letters 12(1), 2001, Table 1", "url": "https://link.springer.com/article/10.1023/A:1008196717017"},
+        {"claim": "The authors argue liquidity constraints alone cannot explain the size of the premium", "source": "Prelec & Simester 2001, conclusions", "url": "https://link.springer.com/article/10.1023/A:1008196717017"},
+        {"claim": "In a second study the premium appeared only when respondents also supplied card details (+36%), not otherwise", "source": "Prelec & Simester 2001, study 2, Table 2", "url": "https://link.springer.com/article/10.1023/A:1008196717017"},
+        {"claim": "The measure is willingness to pay in an auction, not actual spending or debt", "source": "Prelec & Simester 2001, method", "url": "https://link.springer.com/article/10.1023/A:1008196717017"}
+      ],
+      "visuals": [
+        "$28.51 grey and $60.64 orange on two sheets; the difference as a knife cut across the page.",
+        "A horizontal grid line with 'pay now' at one end and 'pay later' at the other; the orange price slides right and grows.",
+        "Two rows of figures; the orange premium appears in one row and stays grey in the other, pencil note 'only with the card in hand'."
+      ],
+      "risk": "Medium. Small lab sample, 2001, MBA students, and the second study is conditional; the script says 'in this experiment' and 'willingness to pay, not a bill', and gives no advice about using or avoiding cards. No brain-scan claims.",
+      "score": 4,
+      "score_reason": "A vivid, quotable number, held back by a small sample and a conditional replication.",
+      "competition": {
+        "query": "credit card vs cash spending psychology",
+        "top5": [
+          {"title": "The Psychology Behind Credit Card Spending", "channel": "CEO FINANCE TV", "views": 48},
+          {"title": "The Hidden Psychology Behind Credit Cards (Why You Spend More)", "channel": "Money illusion", "views": 8},
+          {"title": "If You Still Pay With Cash Instead of a Card, You Have These 4 Traits", "channel": "The Psyphysis", "views": 101617},
+          {"title": "Why You Spend More With a Credit Card (The Psychology Behind It)", "channel": "Capital Decode", "views": 44},
+          {"title": "The Dark Psychology Behind Credit Cards (Why You Keep Overspending)", "channel": "Economic Deepframe", "views": 9}
+        ],
+        "verdict": "The only 100k video is a personality/traits list, not the mechanism. The willingness-to-pay angle is open; sharpen with one experiment and one number rather than a general 'credit cards bad' video."
+      }
+    },
+    {
+      "id": "ninety-dollar-decoy",
+      "rank": 5,
+      "source_idea": "report idea 4",
+      "title": "Why the Menu Has a $90 Steak",
+      "thumbnail_text": "$90 DECOY",
+      "thumbnail_picture": "Three price columns, the middle one orange, the right one grey and crossed by a knife line, a pencil note 'not for sale'.",
+      "promise": "why one bad option makes another look right",
+      "lever": "A third, clearly worse option does not sell; it changes the comparison set so the target looks like the sensible middle.",
+      "hook": "The most expensive thing on a menu is usually not meant to be ordered. It is there so the second most expensive thing looks reasonable. Take it away and the choice changes.",
+      "loops": [
+        {"id": "Q1", "question": "what makes an option dominated", "planted": "0:50", "paid": "3:40"},
+        {"id": "Q2", "question": "does it still work when the decoy is obviously bad", "planted": "1:40", "paid": "5:00"},
+        {"id": "Q3", "question": "where else the same three-option shape appears", "planted": "2:50", "paid": "6:40"}
+      ],
+      "chapters": [
+        {"title": "Three prices", "rehook": "One of them is not competing."},
+        {"title": "Dominated", "rehook": "It is worse on every count that matters, and that is the point."},
+        {"title": "The choice moves", "rehook": "Nothing about the target changed. Its neighbours did."},
+        {"title": "Why it should not work", "rehook": "Adding an option should not raise another option's share. It does."},
+        {"title": "The shape elsewhere", "rehook": "Three tiers, one bad one, in a dozen places you have stood."},
+        {"title": "The decoy", "rehook": "The decoy is not a product. It is a comparison."}
+      ],
+      "ending": "The third option was never trying to win. It was there to decide which of the other two did.",
+      "key_claims": [
+        {"claim": "Adding an asymmetrically dominated alternative increased the share of the dominating alternative", "source": "Huber, Payne & Puto, Journal of Consumer Research 9(1), 1982", "url": "https://doi.org/10.1086/208899"},
+        {"claim": "The result violates regularity: adding an option can raise an existing option's share", "source": "Huber, Payne & Puto 1982", "url": "https://doi.org/10.1086/208899"},
+        {"claim": "The decoy is worse on the attributes that matter, not merely different", "source": "Huber, Payne & Puto 1982, definition of asymmetric dominance", "url": "https://doi.org/10.1086/208899"}
+      ],
+      "visuals": [
+        "Three columns on the grid: grey decoy, orange target, grey alternative; the decoy is knifed out and the two survivors re-flow.",
+        "A pencil bracket from the decoy to the target with the note 'makes this look like the middle'.",
+        "Twelve figures: four choose the middle option before the decoy, eight after."
+      ],
+      "risk": "Medium-low. The 1982 lab evidence is old and later replication is mixed; the script says 'in these experiments' and does not claim every menu is engineered. No real restaurant named, no 'restaurants trick you' framing.",
+      "score": 4,
+      "score_reason": "A strong, visual mechanism, but the effect is well known and its replication record is weaker than the top two.",
+      "competition": {
+        "query": "decoy pricing menu psychology",
+        "top5": [
+          {"title": "The Secret Mind Game Behind Every Menu", "channel": "Cash Lab", "views": 36},
+          {"title": "The Pricing Trick Designed to Fool You", "channel": "Mind the Margin", "views": 36},
+          {"title": "The \"Decoy Effect\": How Menus Trick You Into Spending More", "channel": "Bob Invests", "views": 94061},
+          {"title": "Decoy Effect: Why Menus List an $80 Steak", "channel": "Sneakanomics", "views": 7},
+          {"title": "Decoy Effect | You're Not Choosing From the Menu - The Menu Is Choosing for You", "channel": "Neo Decodes", "views": 5}
+        ],
+        "verdict": "Partly taken: a 94k video already uses 'menus trick you' and another uses the $80 steak. Still viable, but the angle must move from 'menus trick you' to 'the third option is not a product' and lead with the re-flow."
+      }
+    }
+  ],
+  "cut": [
+    {"idea": "Why You Feel Poorer Every Year", "reason": "2026 data does not carry the premise: BLS CPI rent of primary residence +50.3% from Oct 2016 to Oct 2026 vs average hourly earnings +46.7%, and since Dec 2019 they are level (34.1% vs 33.9%)."},
+    {"idea": "The 3 Purchases That Predict Your Income", "reason": "No primary study found for the specific claim."},
+    {"idea": "Why Sales Feel Good and Cost More", "reason": "Overlaps the $9.99 video and the same Anderson & Simester paper."},
+    {"idea": "Why You Buy Things to Become a Person", "reason": "Real mechanism, diffuse literature, no single clean number."},
+    {"idea": "Why Lottery Winners Go Broke", "reason": "TED-Ed (758k) owns the frame and the '70% go broke' figure has no primary source found."},
+    {"idea": "The Subscription Trap Nobody Audits", "reason": "Best number is a commercial survey and the lever duplicates the default video."},
+    {"idea": "Why 'Buy Once, Cry Once' Is Bad Advice", "reason": "Advice framing with a thin evidence base."},
+    {"idea": "How Stores Price the Last Item", "reason": "Mechanism not clear enough to state in one sentence with a source."}
+  ]
+}

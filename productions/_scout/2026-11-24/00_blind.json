@@ -1,0 +1,180 @@
+{
+  "premises": [
+    {
+      "id": "hair-loses-its-colour",
+      "answer": {
+        "subject": "A single human hair shown in extreme close-up, dark and pigmented at the root fading to a pale, empty tip.",
+        "change": "The hair's lower half is packed with dark pigment that thins and disappears toward the tip; the shaft goes from coloured at the root to pale and translucent at the end.",
+        "what_happens": "A lone hair stands in a lamp's beam, dark at the root and pale at the tip. A cut-away shows the bulb under the skin with colouring cells sitting dark and quiet. The hair is held up in a dark room as one thread against the light, then torchlight runs down the shaft and the pale length reflects it instead of absorbing it. A fresh hair is pulled and its root comes out pale too, showing nothing is being coloured at the source. It ends on a one-star card reading 'Still hair.' set down beside the strand."
+      },
+      "raw": "{\"subject\": \"A single human hair shown in extreme close-up, dark and pigmented at the root fading to a pale, empty tip.\", \"change\": \"The hair's lower half is packed with dark pigment that thins and disappears toward the tip; the shaft goes from coloured at the root to pale and translucent at the end.\", \"what_happens\": \"A lone hair stands in a lamp's beam, dark at the root and pale at the tip. A cut-away shows the bulb under the skin with colouring cells sitting dark and quiet. The hair is held up in a dark room as one thread against the light, then torchlight runs down the shaft and the pale length reflects it instead of absorbing it. A fresh hair is pulled and its root comes out pale too, showing nothing is being coloured at the source. It ends on a one-star card reading 'Still hair.' set down beside the strand.\"}",
+      "passed": true,
+      "matched_subject": [
+        "hair",
+        "single"
+      ],
+      "matched_change": [
+        "colou",
+        "shaft"
+      ]
+    },
+    {
+      "id": "owl-hears-the-exact-spot",
+      "answer": {
+        "subject": "An owl in profile in near-darkness, its round face catching the last of the light.",
+        "change": "The owl's head turns and snaps to an exact bearing, leveling both ears with the sound source, while the light narrows and clicks off.",
+        "what_happens": "The video contrasts how a sound with no direction for a human is precisely located by an owl, whose skull is shown in cut-away with two ear openings at different heights catching the same sound a moment apart. The owl's head snaps to the bearing of a mouse, locks onto the spot where the mouse stops moving, and ends on a one-star card reading 'Heard you.' as the light clicks off."
+      },
+      "raw": "{\"subject\": \"An owl in profile in near-darkness, its round face catching the last of the light.\", \"change\": \"The owl's head turns and snaps to an exact bearing, leveling both ears with the sound source, while the light narrows and clicks off.\", \"what_happens\": \"The video contrasts how a sound with no direction for a human is precisely located by an owl, whose skull is shown in cut-away with two ear openings at different heights catching the same sound a moment apart. The owl's head snaps to the bearing of a mouse, locks onto the spot where the mouse stops moving, and ends on a one-star card reading 'Heard you.' as the light clicks off.\"}",
+      "passed": true,
+      "matched_subject": [
+        "owl"
+      ],
+      "matched_change": [
+        "head",
+        "snaps",
+        "where"
+      ]
+    },
+    {
+      "id": "red-cell-folds-into-crescent",
+      "answer": {
+        "subject": "A red blood cell under a beam, deforming from a smooth disc into a hooked crescent (sickle) shape inside blood vessels",
+        "change": "The cell's shape visibly morphs: the disc dents inward, folds into a stiff crescent with hooked ends, then rounds back into a disc when oxygen returns",
+        "what_happens": "A healthy disc-shaped red blood cell spins in a beam, deforms into a sickle crescent when oxygen is removed, then reverts to a disc when oxygen returns; a later crescent cell gets stuck in a vessel too narrow for it, and the video ends on a one-star card reading 'Won't fit.' while another cell slides it aside."
+      },
+      "raw": "{\"subject\": \"A red blood cell under a beam, deforming from a smooth disc into a hooked crescent (sickle) shape inside blood vessels\", \"change\": \"The cell's shape visibly morphs: the disc dents inward, folds into a stiff crescent with hooked ends, then rounds back into a disc when oxygen returns\", \"what_happens\": \"A healthy disc-shaped red blood cell spins in a beam, deforms into a sickle crescent when oxygen is removed, then reverts to a disc when oxygen returns; a later crescent cell gets stuck in a vessel too narrow for it, and the video ends on a one-star card reading 'Won't fit.' while another cell slides it aside.\"}",
+      "passed": true,
+      "matched_subject": [
+        "blood",
+        "cell",
+        "red"
+      ],
+      "matched_change": [
+        "cresc",
+        "disc"
+      ]
+    },
+    {
+      "id": "nautilus-fills-its-chambers",
+      "answer": {
+        "subject": "A nautilus in cut-away view, its spiral shell divided into sealed chambers, gas gathered in the newest empty chamber while the animal hangs beneath it.",
+        "change": "The spiral shell turns in the light, then gas visibly fills an empty chamber so the shell and animal rise through the water; near the surface the gas leaves the chamber again and the shell sinks.",
+        "what_happens": "A hook shows a spiral shell turning in a beam, then a cut-away reveals gas gathering in one empty sealed chamber. You float small below it in open water, your beam fading to nothing, and see the surface far above as a pale smear through the nautilus's eye. You follow it as it rises past you without a stroke; near the top the gas goes back out of the chamber and the shell sinks, ending on a one-star card that reads 'Rose too fast.'"
+      },
+      "raw": "{\"subject\": \"A nautilus in cut-away view, its spiral shell divided into sealed chambers, gas gathered in the newest empty chamber while the animal hangs beneath it.\", \"change\": \"The spiral shell turns in the light, then gas visibly fills an empty chamber so the shell and animal rise through the water; near the surface the gas leaves the chamber again and the shell sinks.\", \"what_happens\": \"A hook shows a spiral shell turning in a beam, then a cut-away reveals gas gathering in one empty sealed chamber. You float small below it in open water, your beam fading to nothing, and see the surface far above as a pale smear through the nautilus's eye. You follow it as it rises past you without a stroke; near the top the gas goes back out of the chamber and the shell sinks, ending on a one-star card that reads 'Rose too fast.'\" }",
+      "passed": true,
+      "matched_subject": [
+        "nautilus"
+      ],
+      "matched_change": [
+        "chamb",
+        "empty",
+        "gas"
+      ]
+    },
+    {
+      "id": "slinky-bottom-hangs",
+      "answer": {
+        "subject": "A metal spring hanging from a hand, stretched long with upper coils bunched and bottom end dangling in open air.",
+        "change": "The top coils collapse and bunch downward while the bottom end stays hanging in mid-air, then the bottom finally drops once the collapsing kink reaches it.",
+        "what_happens": "A person holds a long stretched spring in a stairwell, releases it, and shows how the top coils fall first while the bottom end remains suspended until the collapse wave travels to the bottom, then it drops — ending on a one-star card reading 'Fell late.'"
+      },
+      "raw": "{\"subject\": \"A metal spring hanging from a hand, stretched long with upper coils bunched and bottom end dangling in open air.\", \"change\": \"The top coils collapse and bunch downward while the bottom end stays hanging in mid-air, then the bottom finally drops once the collapsing kink reaches it.\", \"what_happens\": \"A person holds a long stretched spring in a stairwell, releases it, and shows how the top coils fall first while the bottom end remains suspended until the collapse wave travels to the bottom, then it drops — ending on a one-star card reading 'Fell late.'\"}",
+      "passed": false,
+      "matched_subject": [],
+      "matched_change": [
+        "air",
+        "botto",
+        "end",
+        "hangi"
+      ]
+    },
+    {
+      "id": "kangaroo-rat-breathes-out-water",
+      "answer": {
+        "subject": "A kangaroo rat in profile on dry sand at night, its long snout near the lens with a bead of moisture forming inside one nostril.",
+        "change": "From a single night-time close-up of the rat's snout, the view pulls back to the empty sand flat, then cuts inside the nasal passage showing breath and beading moisture, then to a dish of water being set down, then through the rat's eyes, then a title card left standing in the sand.",
+        "what_happens": "The rat rests in dry sand under a wide sky with no water in sight. A dish of water is placed in front of it, but through its eyes the seed beside the dish is what it crosses to. It breathes in, pulling the beaded moisture back down its nasal passage, and the video ends on a one-star card reading 'Didn't drink.' left standing in the sand."
+      },
+      "raw": "{\"subject\": \"A kangaroo rat in profile on dry sand at night, its long snout near the lens with a bead of moisture forming inside one nostril.\", \"change\": \"From a single night-time close-up of the rat's snout, the view pulls back to the empty sand flat, then cuts inside the nasal passage showing breath and beading moisture, then to a dish of water being set down, then through the rat's eyes, then a title card left standing in the sand.\", \"what_happens\": \"The rat rests in dry sand under a wide sky with no water in sight. A dish of water is placed in front of it, but through its eyes the seed beside the dish is what it crosses to. It breathes in, pulling the beaded moisture back down its nasal passage, and the video ends on a one-star card reading 'Didn't drink.' left standing in the sand.\"}",
+      "passed": true,
+      "matched_subject": [
+        "kangaroo",
+        "rat"
+      ],
+      "matched_change": [
+        "beadi",
+        "insid",
+        "water"
+      ]
+    },
+    {
+      "id": "fly-sees-you-swing",
+      "answer": {
+        "subject": "A fly on the rim of a cup, seen through its faceted compound eye as a human hand swings down toward it to swat it.",
+        "change": "The hand's motion is shown three ways: as frozen still positions with dark gaps, then as crisp separate frames through the fly's eyes, then as one long continuous blur from the human's point of view.",
+        "what_happens": "A fly sits on a cup rim catching the light, and a hand comes down to swat it, shown first as three frozen positions, then from the fly's perspective as stepped frames. The scene pulls back to a person standing small in the room, hand raised, who swings again slower, and this time the hand registers only as a single blur — the fly escapes. A one-star rating card reads 'Too slow.' as the fly walks off its edge."
+      },
+      "raw": "{\"subject\": \"A fly on the rim of a cup, seen through its faceted compound eye as a human hand swings down toward it to swat it.\", \"change\": \"The hand's motion is shown three ways: as frozen still positions with dark gaps, then as crisp separate frames through the fly's eyes, then as one long continuous blur from the human's point of view.\", \"what_happens\": \"A fly sits on a cup rim catching the light, and a hand comes down to swat it, shown first as three frozen positions, then from the fly's perspective as stepped frames. The scene pulls back to a person standing small in the room, hand raised, who swings again slower, and this time the hand registers only as a single blur — the fly escapes. A one-star rating card reads 'Too slow.' as the fly walks off its edge.\"}",
+      "passed": true,
+      "matched_subject": [
+        "housefly"
+      ],
+      "matched_change": [
+        "hand"
+      ]
+    },
+    {
+      "id": "moon-keeps-one-face",
+      "answer": {
+        "subject": "The Moon and why we always see the same face of it from Earth (tidal locking / synchronous rotation).",
+        "change": "A moon disc starts with dark patches facing the viewer, then a small moon orbits a ring while rotating exactly once per orbit so the same hemisphere always points inward; the view switches to a person on a hill with the moon behind them, shining a torch that gets no return; the moon's turn is removed so the hidden far side swings into view, then restored so the same patches settle back where they were.",
+        "what_happens": "The video explains synchronous rotation: a moon circles its planet turning once each orbit, so one face stays locked toward the centre. From a hill, the viewer shines a torch at the far side and gets nothing back. When the moon's rotation is taken away, the far side swings into view; when rotation returns, the familiar patches settle back in place. It ends on a one-star card reading 'Same face.' before the light goes out."
+      },
+      "raw": "{\"subject\": \"The Moon and why we always see the same face of it from Earth (tidal locking / synchronous rotation).\", \"change\": \"A moon disc starts with dark patches facing the viewer, then a small moon orbits a ring while rotating exactly once per orbit so the same hemisphere always points inward; the view switches to a person on a hill with the moon behind them, shining a torch that gets no return; the moon's turn is removed so the hidden far side swings into view, then restored so the same patches settle back where they were.\", \"what_happens\": \"The video explains synchronous rotation: a moon circles its planet turning once each orbit, so one face stays locked toward the centre. From a hill, the viewer shines a torch at the far side and gets nothing back. When the moon's rotation is taken away, the far side swings into view; when rotation returns, the familiar patches settle back in place. It ends on a one-star card reading 'Same face.' before the light goes out.\"}",
+      "passed": true,
+      "matched_subject": [
+        "moon"
+      ],
+      "matched_change": [
+        "face",
+        "towar"
+      ]
+    },
+    {
+      "id": "dung-beetle-loses-the-sky",
+      "answer": {
+        "subject": "A dung beetle rolling a ball of dung across flat ground beneath a banded sky.",
+        "change": "The dotted trail left behind the rolling ball changes from straight to a closed circle, then straightens again; the pale striped sky band stays fixed overhead and brightens when seen through the beetle's eyes over the leaves.",
+        "what_happens": "The beetle rolls its ball across the flat ground, the trail behind it curls into a full circle so it ends up having gone in circles, then the trail straightens as it leaves the leaves, and finally a one-star card reading 'Went in circles.' appears and the ball rolls over it."
+      },
+      "raw": "{\"subject\": \"A dung beetle rolling a ball of dung across flat ground beneath a banded sky.\", \"change\": \"The dotted trail left behind the rolling ball changes from straight to a closed circle, then straightens again; the pale striped sky band stays fixed overhead and brightens when seen through the beetle's eyes over the leaves.\", \"what_happens\": \"The beetle rolls its ball across the flat ground, the trail behind it curls into a full circle so it ends up having gone in circles, then the trail straightens as it leaves the leaves, and finally a one-star card reading 'Went in circles.' appears and the ball rolls over it.\"}",
+      "passed": true,
+      "matched_subject": [
+        "beetle",
+        "dung"
+      ],
+      "matched_change": [
+        "circl",
+        "strai"
+      ]
+    },
+    {
+      "id": "watch-climbs-a-mountain",
+      "answer": {
+        "subject": "Two wristwatches whose second hands step in time, one of which climbs a mountain",
+        "change": "The second hand of one watch keeps stepping ahead of the other, and the gap it gains never closes, even after it is carried back down",
+        "what_happens": "A watch face lies on a rock while its second hand ticks, then a person stands small on a mountain ridge above a valley. Two watch faces sit on separate rock shelves, one needle a step ahead. The person carries the higher watch down and sets it beside the other, but the one that climbed stays ahead. It ends on a one-star card reading 'Early. Forever.' as the lid closes."
+      },
+      "raw": "{\"subject\": \"Two wristwatches whose second hands step in time, one of which climbs a mountain\", \"change\": \"The second hand of one watch keeps stepping ahead of the other, and the gap it gains never closes, even after it is carried back down\", \"what_happens\": \"A watch face lies on a rock while its second hand ticks, then a person stands small on a mountain ridge above a valley. Two watch faces sit on separate rock shelves, one needle a step ahead. The person carries the higher watch down and sets it beside the other, but the one that climbed stays ahead. It ends on a one-star card reading 'Early. Forever.' as the lid closes.\"}",
+      "passed": true,
+      "matched_subject": [
+        "wristwatch"
+      ],
+      "matched_change": [
+        "tick"
+      ]
+    }
+  ]
+}

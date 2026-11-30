@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · logo sting (3.95 s). 1) Logo A builds: the orange triangle drops in and lands (impact), a pause lets the sound
+     finish, the bar comes down flat onto its apex and tips to −11° (warm hum). 2) The mark becomes the channel name, laid out like the
+     banner: the triangle turns over and shrinks into the V of wordmark C, the bar becomes the V's crossbar, the letters build outward
+     from the V, the line rises under it. 3) Hold ~1 s. ?ground=paper (default) | scams | money | engineering | night. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+* { margin: 0; padding: 0; } html, body { width: 1920px; height: 1080px; overflow: hidden; } svg { position: absolute; left: 0; top: 0; }
+text { font-family: 'Archivo', sans-serif; }
+</style></head>
+<body>
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="logos.js"></script>
+<script>
+const GROUNDS = { paper: '#F3F0EA', scams: '#EFE6D6', money: '#EAE8E3', engineering: '#ECEAE5', night: '#0D1015' };
+const q = new URLSearchParams(location.search), gk = GROUNDS[q.get('ground')] ? q.get('ground') : 'paper', NIGHT = gk === 'night';
+const BG = GROUNDS[gk], INK = NIGHT ? '#F3F0EA' : '#121417', LINE = NIGHT ? '#A9A59C' : '#5E636B', ACC = '#FF5A1F';
+const NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('s');
+const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), seg = (t, a, b) => clamp((t - a) / (b - a)), lerp = (a, b, t) => a + (b - a) * t;
+function bez(x1, y1, x2, y2) { return t => { t = clamp(t); let u = t; for (let i = 0; i < 8; i++) { const x = 3 * (1 - u) ** 2 * u * x1 + 3 * (1 - u) * u * u * x2 + u ** 3 - t; const dx = 3 * (1 - u) ** 2 * x1 + 6 * (1 - u) * u * (x2 - x1) + 3 * u * u * (1 - x2); if (Math.abs(dx) < 1e-6) break; u -= x / dx; u = clamp(u); } return 3 * (1 - u) ** 2 * u * y1 + 3 * (1 - u) * u * u * y2 + u ** 3; }; }
+const precise = bez(.7, 0, .2, 1), gravity = t => clamp(t) ** 2;
+// timeline (s). Sounds: impact at T.tri[1]; hum from just before the bar lands through the tip; soft whoosh under the morph
+const T = { tri: [0.0, 0.30], bar: [0.90, 1.15], tip: [1.20, 1.65], morph: [1.95, 2.55], letters: [2.35, 0.04, 0.30], line: [2.85, 3.10], end: 3.95 };
+window.DUR = T.end;
+window.EV = [{ t: T.tri[1], type: 'impact' }, { t: T.bar[0] + 0.18, type: 'hum' }, { t: T.morph[0], type: 'whoosh' }];
+
+// ---- geometry: logo A (760 px wide, centred) and wordmark C (840 px wide, laid out like the banner) ----
+const A = LT_LOGOS.a, C = LT_LOGOS.c, [ax, ay, aw, ah] = A.vb, SA = 760 / aw;
+const toA = ([u, v]) => [960 - (ax + aw / 2) * SA + u * SA, 540 - (ay + ah / 2) * SA + v * SA];
+const SC = 840 / (8945 - 74), WM_H = 686 * SC, GAP = 48, LINE_PX = 39, TOP = 540 - (WM_H + GAP + LINE_PX) / 2;
+const toC = ([u, v]) => [960 - 420 + (u - 74) * SC, TOP + v * SC];
+const pts = d => d.match(/-?\d+(\.\d+)?/g).map(Number).reduce((a, n, i, arr) => (i % 2 ? a : [...a, [n, arr[i + 1]]]), []);
+// triangle: A apex-up (640,560)/(522,760)/(758,760) → C apex-down V (1476,0)/(2219,0)/(1847.5,686); turned over 180° while it shrinks
+const TA = pts(A.parts[1].d), TC = pts(C.parts[1].d);
+const cen = P => [P.reduce((s, p) => s + p[0], 0) / 3, P.reduce((s, p) => s + p[1], 0) / 3];
+const cA = toA(cen(TA)), cC = toC(cen(TC));
+const triLocal = TA.map(p => { const q = toA(p); return [q[0] - cA[0], q[1] - cA[1]]; });
+const sxEnd = (743 * SC) / (236 * SA), syEnd = (686 * SC) / (200 * SA);
+// bar: A corners [LT, RT, RB, LB] at the logo's rest pose → C crossbar corners in the same order
+const BA = pts(A.parts[0].d).map(toA), BCr = pts(C.parts[2].d).map(toC), BC = [BCr[3], BCr[2], BCr[1], BCr[0]];
+const PIVOT = toA([640, 560]), TILT = 11.0;
+const rot = ([x, y], deg, [cx, cy]) => { const r = deg * Math.PI / 180, c = Math.cos(r), s = Math.sin(r); return [cx + (x - cx) * c - (y - cy) * s, cy + (x - cx) * s + (y - cy) * c]; };
+
+let tri, bar, letters = [], lineG, lineT;
+function build() {
+  document.body.style.background = BG;
+  el('rect', { width: 1920, height: 1080, fill: BG }, svg);
+  // letters: each glyph of the wordmark (counters stay with their letter), revealed outward from the V, rising out of a baseline clip
+  const defs = el('defs', {}, svg), [y0] = [toC([0, -40])[1]], y1 = toC([0, 700])[1];
+  el('rect', { x: 0, y: y0, width: 1920, height: y1 - y0 }, el('clipPath', { id: 'band' }, defs));
+  const band = el('g', { 'clip-path': 'url(#band)' }, svg);
+  const glyphs = C.parts[0].d.split(/ (?=M)/), vx = 1847.5;
+  glyphs.forEach(d => {
+    const g = el('g', {}, band), p = el('path', { d, fill: INK, 'fill-rule': 'nonzero' }, g);
+    const xs = pts(d).map(q => q[0]); letters.push({ g, p, dist: Math.abs((Math.min(...xs) + Math.max(...xs)) / 2 - vx) });
+  });
+  const m = `translate(${960 - 420 - 74 * SC} ${TOP}) scale(${SC})`; letters.forEach(L => L.p.setAttribute('transform', m));
+  letters.sort((a, b) => a.dist - b.dist);
+  // the line under it, as on the banner
+  el('rect', { x: 0, y: TOP + WM_H + GAP - 4, width: 1920, height: LINE_PX * 1.3 }, el('clipPath', { id: 'lineclip' }, defs));
+  lineG = el('g', { 'clip-path': 'url(#lineclip)' }, svg);
+  lineT = el('text', { x: 960, y: TOP + WM_H + GAP + LINE_PX * 0.76, 'font-size': LINE_PX, 'font-weight': 500, fill: LINE, 'text-anchor': 'middle', 'letter-spacing': '0.01em' }, lineG);
+  lineT.textContent = 'Find the hidden lever.';
+  bar = el('path', { fill: INK }, svg);
+  tri = el('path', { fill: ACC, d: 'M' + triLocal.map(p => p.join(' ')).join(' L') + ' Z' }, svg);
+}
+window.render = t => {
+  const m = precise(seg(t, ...T.morph));
+  // triangle: drops in (gravity, no bounce), later turns over into the V
+  const drop = -900 * (1 - gravity(seg(t, ...T.tri)));
+  tri.setAttribute('transform', `translate(${lerp(cA[0], cC[0], m)} ${lerp(cA[1], cC[1], m) + drop}) rotate(${180 * m}) scale(${lerp(1, sxEnd, m)} ${lerp(1, syEnd, m)})`);
+  // bar: comes down flat onto the apex, tips to its rest, later morphs into the V's crossbar
+  const b = gravity(seg(t, ...T.bar)), r = precise(seg(t, ...T.tip));
+  bar.setAttribute('visibility', t >= T.bar[0] ? 'visible' : 'hidden');
+  const P = BA.map((p, i) => { const q = rot(p, TILT * (1 - r), PIVOT); q[1] -= 1200 * (1 - b); return [lerp(q[0], BC[i][0], m), lerp(q[1], BC[i][1], m)]; });
+  if ((m > 0.5) !== (bar.nextSibling === null)) svg.appendChild(m > 0.5 ? bar : tri);   // C draws the crossbar over the V (A: fulcrum over the bar)
+  bar.setAttribute('d', 'M' + P.map(p => p.map(v => v.toFixed(2)).join(' ')).join(' L') + ' Z');
+  // letters build outward from the V (nearest first), each rising out of the baseline clip with the precise ease
+  const [l0, st, du] = T.letters;
+  letters.forEach((L, i) => { const p = precise(seg(t, l0 + i * st, l0 + i * st + du)); L.g.setAttribute('transform', `translate(0 ${(1 - p) * 90})`); L.g.setAttribute('visibility', p > 0 ? 'visible' : 'hidden'); });
+  lineT.setAttribute('transform', `translate(0 ${(1 - precise(seg(t, ...T.line))) * 60})`);
+};
+document.fonts.load("500 39px 'Archivo'").then(() => document.fonts.ready).then(() => { build(); render(0); window.READY = true; });
+</script>
+</body></html>

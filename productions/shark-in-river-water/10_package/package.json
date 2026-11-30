@@ -1,0 +1,324 @@
+{
+  "slug": "shark-in-river-water",
+  "chosen_title": null,
+  "titles": [
+    {
+      "title": "The Real Reason a Bull Shark Leaves a River",
+      "features": {
+        "chars": 43,
+        "words": 9,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.9027,
+        "niche_overlap_raw": 12.2375,
+        "matched_terms": [
+          "real",
+          "reason"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 8,
+        "clarity": 8,
+        "accuracy": 8,
+        "mean": 8.0,
+        "reason": "Cold is named outright as the driver; strong hook with no invented feeling"
+      },
+      "score": 0.8857,
+      "rank": 1,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "What Happens If You Put a Shark in River Water",
+      "features": {
+        "chars": 46,
+        "words": 10,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.3666,
+        "niche_overlap_raw": 4.9698,
+        "matched_terms": [
+          "happens",
+          "water"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 7,
+        "clarity": 9,
+        "accuracy": 9,
+        "mean": 8.33,
+        "reason": "Plain statement of the film's exact premise; pays off fully but reads generic in a feed"
+      },
+      "score": 0.7667,
+      "rank": 2,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "Cold, Not Fresh Water, Ends a Young Shark's River Years",
+      "features": {
+        "chars": 55,
+        "words": 10,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 1.0,
+        "niche_overlap_raw": 13.5565,
+        "matched_terms": [
+          "water",
+          "years"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 6,
+        "clarity": 8,
+        "accuracy": 8,
+        "mean": 7.33,
+        "reason": "Accurate but gives away the answer early and misses the film's final beat"
+      },
+      "score": 0.73,
+      "rank": 3,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "What Does a River Do to a Shark's Blood?",
+      "features": {
+        "chars": 40,
+        "words": 9,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.2263,
+        "niche_overlap_raw": 3.0681,
+        "matched_terms": [
+          "blood"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 7,
+        "clarity": 8,
+        "accuracy": 8,
+        "mean": 7.67,
+        "reason": "Blood is the spine, but the film also turns on cold and sight"
+      },
+      "score": 0.7016,
+      "rank": 4,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "The River Charges a Shark in Swimming, Not Salt",
+      "features": {
+        "chars": 47,
+        "words": 9,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.0,
+        "niche_overlap_raw": 0.0,
+        "matched_terms": [],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 8,
+        "clarity": 7,
+        "accuracy": 9,
+        "mean": 8.0,
+        "reason": "Taken almost verbatim from the script's own closing argument on cost"
+      },
+      "score": 0.66,
+      "rank": 5,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "This Shark Rewrites Its Own Blood to Live in Rivers",
+      "features": {
+        "chars": 51,
+        "words": 10,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.4435,
+        "niche_overlap_raw": 6.0125,
+        "matched_terms": [
+          "blood",
+          "live"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 8,
+        "clarity": 8,
+        "accuracy": 8,
+        "mean": 8.0,
+        "reason": "Shark sets its own blood chemistry; rewrites is metaphor but earned"
+      },
+      "score": 0.6209,
+      "rank": 6,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "You Put a Shark in a River. You're the One Who Leaves",
+      "features": {
+        "chars": 53,
+        "words": 12,
+        "front_loaded": true,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.0,
+        "niche_overlap_raw": 0.0,
+        "matched_terms": [],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 9,
+        "clarity": 7,
+        "accuracy": 9,
+        "mean": 8.33,
+        "reason": "Delivers the reversal beat where you climb out and kill the lamp"
+      },
+      "score": 0.525,
+      "rank": 7,
+      "top_3": false,
+      "judged": true
+    }
+  ],
+  "top_3": [
+    "The Real Reason a Bull Shark Leaves a River",
+    "What Happens If You Put a Shark in River Water",
+    "Cold, Not Fresh Water, Ends a Young Shark's River Years"
+  ],
+  "description": "You lower a bull shark into river water, and water starts crossing into its blood.\nThe blood carries more salt than the river does, so water crosses the wall inward.\nIn the river the shark lowers the urea to about half of what it carries at sea.\nSo what finally drives a bull shark out of a river? Not the fresh water.",
+  "hashtags": [
+    "#WhatIf",
+    "#BullShark",
+    "#Sharks",
+    "#MarineBiology",
+    "#Freshwater"
+  ],
+  "tags": [
+    "bull shark",
+    "river water",
+    "what if",
+    "shark facts",
+    "bull shark in river",
+    "freshwater sharks",
+    "osmoregulation",
+    "shark gills",
+    "shark liver",
+    "salt gland",
+    "shark kidney",
+    "marine biology",
+    "estuary",
+    "shark river",
+    "animal facts"
+  ],
+  "pinned_comment": "You see about a meter in that brown water. Who leaves the river first: you or the shark?",
+  "srt_mismatches": [],
+  "srt_cue_count": 131,
+  "consistency_warnings": [],
+  "credits": [
+    "Music: \"Slowly running\" by Game_assets_66, CC0 (no credit required; given anyway)."
+  ],
+  "format": "landscape",
+  "chapters": [
+    {
+      "start": 0.0,
+      "end": 35.05,
+      "title": "The wall the river walks through",
+      "time": "0:00"
+    },
+    {
+      "start": 36.3,
+      "end": 59.26,
+      "title": "One sheet, no door",
+      "time": "0:36"
+    },
+    {
+      "start": 60.52,
+      "end": 89.67,
+      "title": "What the blood holds",
+      "time": "1:00"
+    },
+    {
+      "start": 90.79,
+      "end": 110.61,
+      "title": "The organ that makes the molecule",
+      "time": "1:30"
+    },
+    {
+      "start": 111.92,
+      "end": 143.2,
+      "title": "The drain and the handover",
+      "time": "1:51"
+    },
+    {
+      "start": 144.47,
+      "end": 174.91,
+      "title": "What the river charges in lift",
+      "time": "2:24"
+    },
+    {
+      "start": 176.2,
+      "end": 217.5,
+      "title": "The cold, not the salt",
+      "time": "2:56"
+    },
+    {
+      "start": 218.67,
+      "end": 257.7,
+      "title": "Your eye and its skin",
+      "time": "3:38"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Florida Museum of Natural History, University of Florida (page last updated 02/03/2025)",
+      "title": "Bull Shark species profile",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-leucas/"
+    },
+    {
+      "publisher": "Florida Museum of Natural History, University of Florida (page last updated 06/02/2025)",
+      "title": "Shark Biology",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+    },
+    {
+      "publisher": "Journal of Comparative Physiology B 175:37-44 (Pillans, Good, Anderson, Hazon & Franklin 2005), doi 10.1007/s00360-004-0460-2 — abstract read only",
+      "title": "Freshwater to seawater acclimation of juvenile bull sharks: plasma osmolytes and Na+/K+-ATPase activity in gill, rectal gland, kidney and intestine",
+      "url": "https://link.springer.com/article/10.1007/s00360-004-0460-2"
+    },
+    {
+      "publisher": "Journal of Experimental Biology 218(7):1099-1110 (Gleiss, Potvin, Keleher, Whitty, Morgan & Goldbogen 2015), doi 10.1242/jeb.114868 — abstract read only",
+      "title": "Mechanical challenges to freshwater residency in sharks and rays",
+      "url": "https://experts.umn.edu/en/publications/mechanical-challenges-to-freshwater-residency-in-sharks-and-rays/"
+    },
+    {
+      "publisher": "Integrative Systematics 4(1) (Gausmann 2021), doi 10.18476/2021.423083 — full text read",
+      "title": "Synopsis of global fresh and brackish water occurrences of the bull shark Carcharhinus leucas Valenciennes, 1839, with comments on distribution and habitat use",
+      "url": "https://archive.org/download/6-is-vol.-4-2021-gausmann-review-article/6_IS_Vol.4-2021_Gausmann%20(Review%20Article).pdf"
+    }
+  ],
+  "niche": {
+    "source": "/Users/tanuj/Projects/video-pipeline-v2/.cache/niche-scan/harvest-2026-11-24-month.jsonl",
+    "rows": 3334
+  },
+  "models": {
+    "packager": {
+      "model_key": "glm-flash-ocgo",
+      "model_id": "opencode-go/glm-5.3-flash"
+    },
+    "judge": {
+      "model_key": "deepseek-flash-ocgo",
+      "model_id": "opencode-go/deepseek-v4.1-flash"
+    }
+  }
+}

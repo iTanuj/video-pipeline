@@ -1,0 +1,26 @@
+// Project agents for video-pipeline-v2. Every agent names its model explicitly
+// (MODEL_USAGE_POLICY.md §3: no accidental inheritance). Model ids mirror config/models.yaml.
+// AGENTS.md in this folder is loaded automatically and points to both policy documents.
+{
+    "$schema": "https://opencode.ai/config.json",
+    "model": "hiveai/deepseek-ai/deepseek-v4.1-flash-1017",
+    "agents": {
+        "build":      { "model": "hiveai/deepseek-ai/deepseek-v4.1-flash-1017" },
+        "plan":       { "model": "hiveai/zai-org/glm-5.3-flash" },
+        "explore":    { "model": "hiveai/zai-org/glm-5.3-flash" },
+        "general":    { "model": "hiveai/deepseek-ai/deepseek-v4.1-flash-1017" },
+        "title":      { "model": "hiveai/zai-org/glm-5.3-flash" },
+        "summary":    { "model": "hiveai/zai-org/glm-5.3-flash" },
+        "compaction": { "model": "hiveai/zai-org/glm-5.3-flash" },
+        "reviewer": {
+            "description": "Tier 2: independent review when cheap models fail or disagree. Not for routine work.",
+            "mode": "subagent",
+            "model": "opencode/deepseek-v4-pro"
+        },
+        "creative-director": {
+            "description": "Tier 3 (Claude). Manual selection only; record the escalation reason in the production's usage.jsonl.",
+            "mode": "primary",
+            "model": "opencode/claude-sonnet-5-5"
+        }
+    }
+}

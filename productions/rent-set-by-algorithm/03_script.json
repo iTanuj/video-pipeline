@@ -1,0 +1,1226 @@
+{
+  "title": "Your Rent Was Set by a Number You Never Saw",
+  "target_seconds": 420,
+  "words_per_minute": 140,
+  "niche": "finance",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "af_heart",
+    "settings": {
+      "speed": 0.9
+    }
+  },
+  "subject": "rent",
+  "subject_aliases": [
+    "rents",
+    "rental"
+  ],
+  "packaging": {
+    "title": "Your Rent Was Set by a Number You Never Saw",
+    "thumbnail_text": "ONE NUMBER",
+    "promise": "how a rent recommendation built from competing landlords' leases reached your renewal letter, and what the settlement left in place"
+  },
+  "structure": {
+    "chapters": [
+      {
+        "chapter": "A",
+        "title": "The renewal letter",
+        "point": "a rent arrives as a number with no stated source, and the government's own economists put a price on it",
+        "lines": "L01, L02, L03, L04, L05, L06, L07, L08, L09, L10",
+        "rehook": "L10"
+      },
+      {
+        "chapter": "B",
+        "title": "What the filing says",
+        "point": "the data is lease-level, nightly, and comes from a pool far larger than the priced units",
+        "lines": "L11, L12, L13, L14, L15, L16, L17, L18, L19, L20, L21",
+        "rehook": "L21"
+      },
+      {
+        "chapter": "C",
+        "title": "The nightly upload",
+        "point": "the model learns from other people's signed leases and is floored by the market minimum",
+        "lines": "L22, L23, L24, L25, L26, L27, L28, L29, L30, L31, L32, L33",
+        "rehook": "L33"
+      },
+      {
+        "chapter": "D",
+        "title": "Avoid the race to the bottom",
+        "point": "the pitch, the friction of declining, the acceptance figures, and settings that only move a rent one way",
+        "lines": "L34, L35, L36, L37, L38, L39, L40, L41, L42, L43, L44, L45, L46, L47, L48",
+        "rehook": "L48"
+      },
+      {
+        "chapter": "E",
+        "title": "The other side",
+        "point": "the company's own account and a study that finds a market effect and no common plan",
+        "lines": "L49, L50, L51, L52, L53, L54, L55, L56, L57, L58, L59, L60, L61, L62",
+        "rehook": "L62"
+      },
+      {
+        "chapter": "F",
+        "title": "The settlement, and what it governs",
+        "point": "the decree changes the inputs, leaves the collection, and says nothing about rents already signed; no court has tried the merits",
+        "lines": "L63, L64, L65, L66, L67, L68, L69, L70, L71, L72, L73, L74, L75"
+      }
+    ],
+    "loops": [
+      {
+        "id": "Q1",
+        "question": "what exactly does the model see about your building, and your neighbor's",
+        "planted": "L08",
+        "paid": "L24"
+      },
+      {
+        "id": "Q2",
+        "question": "why would a recommended rent climb while a building empties",
+        "planted": "L16",
+        "paid": "L47"
+      },
+      {
+        "id": "Q3",
+        "question": "what did the settlement actually change",
+        "planted": "L09",
+        "paid": "L72"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "text": "One number.",
+      "shot": "OTHER",
+      "visual_intent": "A single rent figure set enormous on an empty Swiss grid, one orange rule beneath it, no other mark in frame.",
+      "claim_ids": [],
+      "block": "A1",
+      "state": {
+        "tags": 1,
+        "rows": 0
+      }
+    },
+    {
+      "id": "L02",
+      "text": "The government's economists put the cost of that number at about seventy dollars a month.",
+      "shot": "OTHER",
+      "visual_intent": "The giant figure split into a small calendar of thirty squares, each square carrying the same small numeral.",
+      "claim_ids": [
+        "C29"
+      ],
+      "block": "A1",
+      "pause_before": 1.0,
+      "state": {
+        "tags": 1,
+        "rows": 0
+      }
+    },
+    {
+      "id": "L03",
+      "text": "Four percent of rent, in the buildings that used it.",
+      "shot": "OTHER",
+      "visual_intent": "A rent bar of a hundred squares with four filled orange, a plain building outline standing beside it.",
+      "claim_ids": [
+        "C29"
+      ],
+      "block": "A1",
+      "state": {
+        "tags": 1,
+        "rows": 1
+      }
+    },
+    {
+      "id": "L04",
+      "text": "How one model reading rivals' leases could reach your renewal letter.",
+      "shot": "OTHER",
+      "visual_intent": "A stack of lease pages sliding into one small square, one thin orange line leaving it towards an envelope.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "A2",
+      "state": {
+        "tags": 1,
+        "rows": 1
+      }
+    },
+    {
+      "id": "L05",
+      "text": "And what the settlement left in place.",
+      "shot": "OTHER",
+      "visual_intent": "The envelope beside a six-line checklist, three lines ticked in orange, the rest left open.",
+      "claim_ids": [
+        "C18",
+        "C20"
+      ],
+      "block": "A2",
+      "state": {
+        "tags": 1,
+        "rows": 2
+      }
+    },
+    {
+      "id": "L06",
+      "text": "Your renewal letter shows a rent and does not say where the number came from.",
+      "shot": "OTHER",
+      "visual_intent": "A lease drawn as a plain white rectangle, a rent figure in the corner, an empty labelled slot where a source line would sit.",
+      "claim_ids": [],
+      "block": "A2",
+      "state": {
+        "tags": 1,
+        "rows": 2
+      }
+    },
+    {
+      "id": "L07",
+      "text": "In August of twenty twenty-four, the Justice Department sued RealPage over how apartment rents get set.",
+      "shot": "OTHER",
+      "visual_intent": "A calendar grid with one square filled orange, and a federal building drawn as three flat bars.",
+      "claim_ids": [
+        "C14"
+      ],
+      "block": "A3",
+      "state": {
+        "tags": 12,
+        "rows": 2
+      }
+    },
+    {
+      "id": "L08",
+      "text": "So ask what those economists were counting: what the model sees about your building, and your neighbor's.",
+      "shot": "OTHER",
+      "visual_intent": "Two tower outlines side by side, one labelled by a small key, both feeding a single square above them.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "A3",
+      "state": {
+        "tags": 12,
+        "rows": 3
+      }
+    },
+    {
+      "id": "L09",
+      "text": "The government settled with the company in November of twenty twenty-five, on terms narrower than the headline.",
+      "shot": "OTHER",
+      "visual_intent": "A calendar square for May handed to a company block; a headline bar above it drawn short.",
+      "claim_ids": [
+        "C18",
+        "C19"
+      ],
+      "block": "A3",
+      "state": {
+        "tags": 12,
+        "rows": 3
+      }
+    },
+    {
+      "id": "L10",
+      "text": "Before the terms, the mechanism: one model reading a whole market at once.",
+      "shot": "OTHER",
+      "visual_intent": "Twelve tower blocks drawn small, the single square at the centre lit orange, grid lines running outward to every roof.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "A4",
+      "state": {
+        "tags": 12,
+        "rows": 3
+      }
+    },
+    {
+      "id": "L11",
+      "text": "What follows is the government's account, taken from its complaint: allegations, not findings.",
+      "shot": "OTHER",
+      "visual_intent": "A court page laid flat on the grid, one line underlined in orange, a small stamp box left empty.",
+      "on_screen_text": "ALLEGED · DOJ COMPLAINT",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B1",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 12,
+        "rows": 4
+      }
+    },
+    {
+      "id": "L12",
+      "text": "The complaint lists the fields: effective rent after discounts, the discount, and the lease term.",
+      "shot": "OTHER",
+      "visual_intent": "Three ledger rows on the grid, each a tiny rent figure with a discount bar beside it, one orange tick per row.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B1",
+      "state": {
+        "tags": 12,
+        "rows": 4
+      }
+    },
+    {
+      "id": "L13",
+      "text": "According to the same document, it adds lease status, layout, amenities, and visitor counts.",
+      "shot": "OTHER",
+      "visual_intent": "Four more ledger rows: a date stamp, a room diagram, three amenity pictograms, and a column of visitor marks.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B1",
+      "state": {
+        "tags": 12,
+        "rows": 5
+      }
+    },
+    {
+      "id": "L14",
+      "text": "Each row is private, refreshed nightly, and tied to one lease, the filing says.",
+      "shot": "OTHER",
+      "visual_intent": "A clock drawn as a plain ring beside the ledger, an orange cable running from the page into the ring and back out.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B2",
+      "state": {
+        "tags": 12,
+        "rows": 5
+      }
+    },
+    {
+      "id": "L15",
+      "text": "The government's point is that the machine can see your neighbor's last signed rent.",
+      "shot": "OTHER",
+      "visual_intent": "One ledger row highlighted, the next tower drawn as a small square, a short orange arrow between the two.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B2",
+      "state": {
+        "tags": 12,
+        "rows": 5
+      }
+    },
+    {
+      "id": "L16",
+      "text": "Which raises the renter's question: why would a rent climb while a building empties?",
+      "shot": "OTHER",
+      "visual_intent": "A building drawn as a stack of hollow unit squares, a rent figure climbing a staircase of orange bars beside it.",
+      "claim_ids": [
+        "C10"
+      ],
+      "block": "B2",
+      "state": {
+        "tags": 12,
+        "rows": 6
+      }
+    },
+    {
+      "id": "L17",
+      "text": "The filing puts the pool well beyond the pricing business, and that gap matters.",
+      "shot": "OTHER",
+      "visual_intent": "Two boxes on the grid, one holding a data pictogram and one a price tag, the data box drawn many times larger.",
+      "claim_ids": [
+        "C2"
+      ],
+      "block": "B3",
+      "state": {
+        "tags": 12,
+        "rows": 6
+      }
+    },
+    {
+      "id": "L18",
+      "text": "By the filing's count, over sixteen million units feed the data side, against roughly three million priced.",
+      "shot": "OTHER",
+      "visual_intent": "Sixteen million drawn as a wall of tiny squares, three million as a small block in the corner.",
+      "claim_ids": [
+        "C2"
+      ],
+      "block": "B3",
+      "state": {
+        "tags": 40,
+        "rows": 7
+      }
+    },
+    {
+      "id": "L19",
+      "text": "By the company's own estimate in the filing, its pricing software market share was eighty percent or more.",
+      "shot": "OTHER",
+      "visual_intent": "A hundred-square grid with eighty squares filled orange, a pencil note at the edge reading as a short dash.",
+      "claim_ids": [
+        "C27"
+      ],
+      "block": "B3",
+      "state": {
+        "tags": 40,
+        "rows": 7
+      }
+    },
+    {
+      "id": "L20",
+      "text": "So, as the government tells it, the model is not guessing about your building.",
+      "shot": "OTHER",
+      "visual_intent": "One city block drawn as a single small square, dwarfed beneath the hundred-square grid above it.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B4",
+      "state": {
+        "tags": 40,
+        "rows": 7
+      }
+    },
+    {
+      "id": "L21",
+      "text": "It is reading other people's, which is the whole of the allegation.",
+      "shot": "OTHER",
+      "visual_intent": "The towers again, one orange line leaving every roof and joining at a single point above the block.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "B4",
+      "state": {
+        "tags": 40,
+        "rows": 8
+      }
+    },
+    {
+      "id": "L22",
+      "text": "This part is the complaint's description of the machine, stage by stage.",
+      "shot": "OTHER",
+      "visual_intent": "Three stacked bands on the grid, the lowest filled with tiny lease rows, the other two empty.",
+      "on_screen_text": "ALLEGED · DOJ COMPLAINT",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C1",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 8
+      }
+    },
+    {
+      "id": "L23",
+      "text": "The complaint's first stage is an archive of signed leases.",
+      "shot": "OTHER",
+      "visual_intent": "The lowest band filling solid with lease rows, a lid drawn closed over it.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C1",
+      "state": {
+        "tags": 40,
+        "rows": 9
+      }
+    },
+    {
+      "id": "L24",
+      "text": "Which answers the question: your building's leases, your neighbor's, one archive.",
+      "shot": "OTHER",
+      "visual_intent": "Two tower outlines and their lease pages converging on the same band, all drawn in one orange.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C1",
+      "state": {
+        "tags": 40,
+        "rows": 9
+      }
+    },
+    {
+      "id": "L25",
+      "text": "The complaint says the model is retrained on that archive three or four times a year.",
+      "shot": "OTHER",
+      "visual_intent": "The archive band turning like a dial, an orange tick every quarter turn, a calendar strip laid along its base.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C2",
+      "state": {
+        "tags": 40,
+        "rows": 9
+      }
+    },
+    {
+      "id": "L26",
+      "text": "From it comes a recommended rent for each floor plan, the filing says.",
+      "shot": "OTHER",
+      "visual_intent": "A floor plan drawn as a grid of rooms, one room lit, a rent tag dropping into it on a thin orange line.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C2",
+      "state": {
+        "tags": 40,
+        "rows": 10
+      }
+    },
+    {
+      "id": "L27",
+      "text": "Then, per the same account, the floor plan divides into units, and yours carries its own figure.",
+      "shot": "OTHER",
+      "visual_intent": "The lit room splitting into three identical unit squares, one of them outlined in orange.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "C2",
+      "state": {
+        "tags": 40,
+        "rows": 10
+      }
+    },
+    {
+      "id": "L28",
+      "text": "According to the complaint, this repeats for every floor plan, every night.",
+      "shot": "OTHER",
+      "visual_intent": "A night sky drawn as a flat dark grid, one clock hand sweeping, the floor plan repeating row after row.",
+      "claim_ids": [
+        "C6"
+      ],
+      "block": "C3",
+      "state": {
+        "tags": 40,
+        "rows": 10
+      }
+    },
+    {
+      "id": "L29",
+      "text": "A hard floor.",
+      "shot": "OTHER",
+      "visual_intent": "A single giant horizontal rule across an empty frame, one rent figure resting on it, nothing drawn below.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C3",
+      "state": {
+        "tags": 40,
+        "rows": 11
+      }
+    },
+    {
+      "id": "L30",
+      "text": "The filing describes a range chart built from competitors' leases.",
+      "shot": "OTHER",
+      "visual_intent": "A range chart drawn as a vertical bar of small lease marks, a heavy line at the bottom and a dotted line at the top.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C3",
+      "state": {
+        "tags": 40,
+        "rows": 11
+      }
+    },
+    {
+      "id": "L31",
+      "text": "On that chart, per the filing, the minimum is a hard floor, the maximum a soft ceiling.",
+      "shot": "OTHER",
+      "visual_intent": "The same chart: the bottom line drawn thick and orange, the top line faint and dotted.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C4",
+      "state": {
+        "tags": 40,
+        "rows": 12
+      }
+    },
+    {
+      "id": "L32",
+      "text": "So, on that account, it will not recommend a rent below the lowest rival lease.",
+      "shot": "OTHER",
+      "visual_intent": "A rent figure pressed against the orange floor line, an arrow rising from below and stopping flat at the line.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C4",
+      "state": {
+        "tags": 40,
+        "rows": 12
+      }
+    },
+    {
+      "id": "L33",
+      "text": "Now the part the company put in writing, and why declining costs more than accepting.",
+      "shot": "OTHER",
+      "visual_intent": "A plain brochure rectangle holding one quoted sentence, an acceptance dot and a long dotted route beside it.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "C4",
+      "state": {
+        "tags": 40,
+        "rows": 12
+      }
+    },
+    {
+      "id": "L34",
+      "text": "Still the government's account: the sales pitch and the settings, as the complaint describes them.",
+      "shot": "OTHER",
+      "visual_intent": "A brochure and a settings panel drawn side by side on the grid, both under one court-page bar.",
+      "on_screen_text": "ALLEGED · DOJ COMPLAINT",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "D1",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 13
+      }
+    },
+    {
+      "id": "L35",
+      "text": "The complaint quotes the pitch leaning on a phrase: avoid the race to the bottom.",
+      "shot": "OTHER",
+      "visual_intent": "A downward staircase of figures on the grid, a pencil bracket around the lowest step.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "D1",
+      "state": {
+        "tags": 40,
+        "rows": 13
+      }
+    },
+    {
+      "id": "L36",
+      "text": "The software, in the company's words, curbs clients' instincts to answer a down market.",
+      "shot": "OTHER",
+      "visual_intent": "A hand drawn as simple shapes on a lever, the lever arm carrying one orange end.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "D1",
+      "state": {
+        "tags": 40,
+        "rows": 14
+      }
+    },
+    {
+      "id": "L37",
+      "text": "It helps them avoid that race, and the pitch claims two to seven percent above the market.",
+      "shot": "OTHER",
+      "visual_intent": "Two rent lines on the grid, one sitting slightly above the other, the gap marked with a small orange brace.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "D1",
+      "state": {
+        "tags": 40,
+        "rows": 14
+      }
+    },
+    {
+      "id": "L38",
+      "text": "The design follows the pitch, per the filing: accepting takes one click.",
+      "shot": "OTHER",
+      "visual_intent": "Two paths on the grid: acceptance drawn as one dot, rejection drawn as a long dotted route leaving the frame.",
+      "claim_ids": [
+        "C9"
+      ],
+      "block": "D2",
+      "state": {
+        "tags": 40,
+        "rows": 14
+      }
+    },
+    {
+      "id": "L39",
+      "text": "Declining one asks for written business commentary, and can reach a supervisor, the filing says.",
+      "shot": "OTHER",
+      "visual_intent": "The dotted route passing three small form boxes, ending at a supervisor drawn as a plain square at the top.",
+      "claim_ids": [
+        "C9"
+      ],
+      "block": "D2",
+      "state": {
+        "tags": 40,
+        "rows": 15
+      }
+    },
+    {
+      "id": "L40",
+      "text": "The complaint adds: auto-accept shipped with defaults of three percent a day and eight percent a week.",
+      "shot": "OTHER",
+      "visual_intent": "A settings panel drawn as two sliders, one parked at three and one at eight, both handles in orange.",
+      "claim_ids": [
+        "C8"
+      ],
+      "block": "D2",
+      "state": {
+        "tags": 40,
+        "rows": 15
+      }
+    },
+    {
+      "id": "L41",
+      "text": "In the same account, revenue protection cuts the target number of leases instead of the price.",
+      "shot": "OTHER",
+      "visual_intent": "A stack of lease shapes with three removed from the top, the price tag beneath left untouched.",
+      "claim_ids": [
+        "C11"
+      ],
+      "block": "D3",
+      "state": {
+        "tags": 40,
+        "rows": 15
+      }
+    },
+    {
+      "id": "L42",
+      "text": "In the filing's numbers, forty to fifty percent of leases landed within one percent of the recommendation.",
+      "shot": "OTHER",
+      "visual_intent": "A bar of a hundred lease marks with forty-five filled orange, a pencil note reading one percent.",
+      "claim_ids": [
+        "C7"
+      ],
+      "block": "D3",
+      "state": {
+        "tags": 40,
+        "rows": 16
+      }
+    },
+    {
+      "id": "L43",
+      "text": "The same numbers widen to five percent, where more than eighty-five percent of final prices qualify.",
+      "shot": "OTHER",
+      "visual_intent": "The same bar, the orange fill extending past eighty marks, a wider bracket drawn around it.",
+      "claim_ids": [
+        "C7"
+      ],
+      "block": "D3",
+      "state": {
+        "tags": 40,
+        "rows": 16
+      }
+    },
+    {
+      "id": "L44",
+      "text": "In plain terms, most signed rents landed close to the number the model proposed.",
+      "shot": "OTHER",
+      "visual_intent": "Two rent tags side by side, the model's and the one on the lease, a small measured gap drawn between them.",
+      "claim_ids": [
+        "C7"
+      ],
+      "block": "D3",
+      "state": {
+        "tags": 40,
+        "rows": 17
+      }
+    },
+    {
+      "id": "L45",
+      "text": "Expiration management can only raise your rent, in the complaint's account.",
+      "shot": "OTHER",
+      "visual_intent": "A one-way arrow drawn over the rent staircase, a small block behind it stopping any descent.",
+      "claim_ids": [
+        "C10"
+      ],
+      "block": "D4",
+      "state": {
+        "tags": 40,
+        "rows": 17
+      }
+    },
+    {
+      "id": "L46",
+      "text": "The same account has a seasonality setting reading rivals' future vacancies, then lifting a rent.",
+      "shot": "OTHER",
+      "visual_intent": "A calendar grid with future vacancies marked as hollow squares, one orange arrow lifting a rent figure out.",
+      "claim_ids": [
+        "C10"
+      ],
+      "block": "D4",
+      "state": {
+        "tags": 40,
+        "rows": 17
+      }
+    },
+    {
+      "id": "L47",
+      "text": "So, as the complaint tells it, an empty unit across town raises the rent on yours.",
+      "shot": "OTHER",
+      "visual_intent": "One hollow unit square far off at the frame edge, a thin orange line pulling a rent figure upward on a near tower.",
+      "claim_ids": [
+        "C10"
+      ],
+      "block": "D4",
+      "state": {
+        "tags": 40,
+        "rows": 18
+      }
+    },
+    {
+      "id": "L48",
+      "text": "That is the government's version. The company's is next, and it is more than a denial.",
+      "shot": "OTHER",
+      "visual_intent": "Two document rectangles facing each other across the grid, one headed by a department bar, one by a company bar.",
+      "claim_ids": [
+        "C13"
+      ],
+      "block": "D5",
+      "state": {
+        "tags": 40,
+        "rows": 18
+      }
+    },
+    {
+      "id": "L49",
+      "text": "RealPage's own position page says recommendations go up, down, or no change.",
+      "shot": "OTHER",
+      "visual_intent": "A statement page drawn as a plain sheet with three marks on it: an up arrow, a down arrow, and a flat rule.",
+      "claim_ids": [
+        "C13"
+      ],
+      "block": "E1",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 19
+      }
+    },
+    {
+      "id": "L50",
+      "text": "It says customers keep full discretion to accept or reject, and are not punished for declining.",
+      "shot": "OTHER",
+      "visual_intent": "A hand pictogram over a two-position switch, both positions drawn equal, no orange on either side.",
+      "claim_ids": [
+        "C13"
+      ],
+      "block": "E1",
+      "state": {
+        "tags": 40,
+        "rows": 19
+      }
+    },
+    {
+      "id": "L51",
+      "text": "The company also says the product covers less than seven percent of rentals nationwide.",
+      "shot": "OTHER",
+      "visual_intent": "A hundred-square grid with fewer than seven squares filled, the rest left as outline, a pencil note at the margin.",
+      "claim_ids": [
+        "C39"
+      ],
+      "block": "E1",
+      "state": {
+        "tags": 40,
+        "rows": 19
+      }
+    },
+    {
+      "id": "L52",
+      "text": "And that managers follow the number less than half the time, near the filing's own figure.",
+      "shot": "OTHER",
+      "visual_intent": "Two acceptance bars side by side, both ending near the halfway mark, one orange and one outlined.",
+      "claim_ids": [
+        "C39",
+        "C7"
+      ],
+      "block": "E2",
+      "state": {
+        "tags": 40,
+        "rows": 20
+      }
+    },
+    {
+      "id": "L53",
+      "text": "The sharpest counterweight is a study of fifty metro markets, and it finds both effects.",
+      "shot": "OTHER",
+      "visual_intent": "Fifty metro squares laid on a grid, each carrying a small adoption bar, a plain title rule above them.",
+      "claim_ids": [
+        "C41"
+      ],
+      "block": "E2",
+      "state": {
+        "tags": 40,
+        "rows": 20
+      }
+    },
+    {
+      "id": "L54",
+      "text": "At full adoption, average rent ran three percent above markets without it, with lower occupancy.",
+      "shot": "OTHER",
+      "visual_intent": "A tall orange bar marked with a giant three, a shorter outlined bar beside it, a small occupancy line falling.",
+      "claim_ids": [
+        "C41"
+      ],
+      "block": "E2",
+      "state": {
+        "tags": 40,
+        "rows": 20
+      }
+    },
+    {
+      "id": "L55",
+      "text": "In the crash of two thousand eight, the buildings using it charged less and filled up.",
+      "shot": "OTHER",
+      "visual_intent": "A falling line across the grid, rent tags dropping along it and hollow unit squares filling in below.",
+      "claim_ids": [
+        "C41"
+      ],
+      "block": "E2",
+      "state": {
+        "tags": 40,
+        "rows": 21
+      }
+    },
+    {
+      "id": "L56",
+      "text": "That is what pricing software is supposed to do when demand collapses.",
+      "shot": "OTHER",
+      "visual_intent": "The same falling line redrawn as a calm simple curve, with price tags settling along its base.",
+      "claim_ids": [
+        "C41"
+      ],
+      "block": "E3",
+      "state": {
+        "tags": 40,
+        "rows": 21
+      }
+    },
+    {
+      "id": "L57",
+      "text": "The same paper tested the harder question in one city and did not find coordination.",
+      "shot": "OTHER",
+      "visual_intent": "One city square pulled out of the fifty and enlarged, a plain circle drawn over it like a magnifier.",
+      "claim_ids": [
+        "C42"
+      ],
+      "block": "E3",
+      "state": {
+        "tags": 40,
+        "rows": 22
+      }
+    },
+    {
+      "id": "L58",
+      "text": "A model of one firm pricing for itself beat a model of a group acting together.",
+      "shot": "OTHER",
+      "visual_intent": "Two model boxes on the grid, one marked with a single square and one with a ring of squares, the first drawn heavier.",
+      "claim_ids": [
+        "C42"
+      ],
+      "block": "E3",
+      "state": {
+        "tags": 40,
+        "rows": 22
+      }
+    },
+    {
+      "id": "L59",
+      "text": "So the record holds a market effect and no finding of a common plan.",
+      "shot": "OTHER",
+      "visual_intent": "A balance drawn as two flat bars, one side weighted with a small orange block, the other side left empty.",
+      "claim_ids": [
+        "C42",
+        "C41"
+      ],
+      "block": "E3",
+      "state": {
+        "tags": 40,
+        "rows": 22
+      }
+    },
+    {
+      "id": "L60",
+      "text": "The economists' report names under-supply as the root cause of high housing costs.",
+      "shot": "OTHER",
+      "visual_intent": "A stack of tower outlines split by a gap drawn as an empty bracket, a pencil note leaning on the gap.",
+      "claim_ids": [
+        "C30"
+      ],
+      "block": "F4",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 27
+      }
+    },
+    {
+      "id": "L61",
+      "text": "A federal judge pausing New York's ban wrote there is nothing untoward about reading a rival's prices.",
+      "shot": "OTHER",
+      "visual_intent": "A bench drawn as a plain horizontal slab, one quoted sentence above it, a single word in orange.",
+      "claim_ids": [
+        "C43"
+      ],
+      "block": "E4",
+      "state": {
+        "tags": 40,
+        "rows": 23
+      }
+    },
+    {
+      "id": "L62",
+      "text": "Which leaves the settlement, and what a settlement with no money can do.",
+      "shot": "OTHER",
+      "visual_intent": "The six-line checklist returned to frame, a pencil laid flat across the middle of it.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "tags": 40,
+        "rows": 23
+      }
+    },
+    {
+      "id": "L63",
+      "text": "The settlement was proposed in November of twenty twenty-five, and entered in May of twenty twenty-six.",
+      "shot": "OTHER",
+      "visual_intent": "A calendar grid with two squares filled, one in November and one in May, joined by a single orange line.",
+      "claim_ids": [
+        "C18",
+        "C19"
+      ],
+      "block": "F1",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 24
+      }
+    },
+    {
+      "id": "L64",
+      "text": "It carries no money and no admission, and the company says so in its own release.",
+      "shot": "OTHER",
+      "visual_intent": "A coin pictogram with one diagonal pencil stroke through it, beside an empty stamp box.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "F1",
+      "state": {
+        "tags": 40,
+        "rows": 24
+      }
+    },
+    {
+      "id": "L65",
+      "text": "What it changes is what the model may read about your building: no rival's feed at runtime.",
+      "shot": "OTHER",
+      "visual_intent": "A data pipe drawn as a channel with its gate shut at the inflow end, the city behind it redrawn as one coarse square.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "F1",
+      "state": {
+        "tags": 40,
+        "rows": 24
+      }
+    },
+    {
+      "id": "L66",
+      "text": "Training only on records aged a year, models no finer than a state, and a monitor.",
+      "shot": "OTHER",
+      "visual_intent": "A calendar strip marking twelve months with an orange arrow past it, a coarse state grid beside it, and a monitor square.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "F2",
+      "state": {
+        "tags": 40,
+        "rows": 25
+      }
+    },
+    {
+      "id": "L67",
+      "text": "What it leaves alone is the collection, which the filing says reaches sixteen million units.",
+      "shot": "OTHER",
+      "visual_intent": "The wall of sixteen million squares still lit, the six-line checklist drawn small and untouched beside it.",
+      "claim_ids": [
+        "C20",
+        "C2"
+      ],
+      "block": "F2",
+      "state": {
+        "tags": 40,
+        "rows": 25
+      }
+    },
+    {
+      "id": "L68",
+      "text": "RealPage keeps the data it already holds, and the rules sunset after seven years.",
+      "shot": "OTHER",
+      "visual_intent": "A plain vault box holding rows of data, a seven-year ruler laid along its base, the last notch marked in orange.",
+      "claim_ids": [
+        "C20"
+      ],
+      "block": "F2",
+      "state": {
+        "tags": 40,
+        "rows": 26
+      }
+    },
+    {
+      "id": "L69",
+      "text": "The renters' case is separate, and the money there is landlord money.",
+      "shot": "OTHER",
+      "visual_intent": "Two case folders on the grid, the second holding a small stack of coins, the first left thin and grey.",
+      "claim_ids": [
+        "C24",
+        "C25"
+      ],
+      "block": "F3",
+      "state": {
+        "tags": 40,
+        "rows": 26
+      }
+    },
+    {
+      "id": "L70",
+      "text": "About three hundred and sixty million dollars from forty-one landlords, with RealPage not among them.",
+      "shot": "OTHER",
+      "visual_intent": "Forty-one filled landlord squares in one block, each marked paid; RealPage shown apart as a single empty outline outside the block, with no mark. ",
+      "claim_ids": [
+        "C24",
+        "C25"
+      ],
+      "block": "F3",
+      "state": {
+        "tags": 40,
+        "rows": 26
+      }
+    },
+    {
+      "id": "L71",
+      "text": "No court has tried the merits; in September twenty twenty-six, this case's judge let the claims proceed.",
+      "shot": "OTHER",
+      "visual_intent": "A docket page with a motion crossed out in pencil and one short word surviving beneath it, set in orange.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F3",
+      "state": {
+        "tags": 40,
+        "rows": 27
+      }
+    },
+    {
+      "id": "L72",
+      "text": "The deal reached the data, and said nothing about rents already signed.",
+      "shot": "OTHER",
+      "visual_intent": "The checklist with the data lines ticked and the rent line left blank, one orange tick missing.",
+      "claim_ids": [
+        "C18",
+        "C20"
+      ],
+      "block": "F5",
+      "state": {
+        "tags": 40,
+        "rows": 28
+      }
+    },
+    {
+      "id": "L73",
+      "text": "The judgment itself moves no money.",
+      "shot": "OTHER",
+      "visual_intent": "The coin pictogram returned with its pencil stroke, no numeral anywhere in frame.",
+      "claim_ids": [
+        "C20",
+        "C21"
+      ],
+      "block": "F5",
+      "state": {
+        "tags": 40,
+        "rows": 28
+      }
+    },
+    {
+      "id": "L74",
+      "text": "The data stays.",
+      "shot": "OTHER",
+      "visual_intent": "The vault box still shut, rows of data inside it, one orange edge on the lid.",
+      "claim_ids": [
+        "C20"
+      ],
+      "block": "F5",
+      "state": {
+        "tags": 40,
+        "rows": 29
+      }
+    },
+    {
+      "id": "L75",
+      "text": "The rent on your lease was not part of the deal.",
+      "shot": "OTHER",
+      "visual_intent": "One lease page at the centre of the grid, its rent figure circled in pencil, the vault box placed at the far edge.",
+      "claim_ids": [
+        "C20"
+      ],
+      "block": "F5",
+      "pause_before": 0.6,
+      "state": {
+        "tags": 40,
+        "rows": 29
+      }
+    }
+  ],
+  "self_check": {
+    "weak_claims": [
+      "L07 (C14): the complaint was read; S1 (the DOJ release) was bot-blocked, so the date and the filing's contents come from the document itself. The eight-state and page-count detail from v1 was cut.",
+      "L02/L03 (C29): the seventy dollars and four percent are the CEA's own estimate, 'on average nationally', which the report calls informative of magnitude rather than a precise value; the line keeps 'about'.",
+      "L04/L08/L10/L21 (C1): the complaint says the data is private, nightly and lease-level; 'competing landlords' is the government's description of the defendants, not a finding.",
+      "L15 (C1): derivation — if effective rent, discounts, term and lease status are supplied per lease and updated nightly, a model reading those rows holds a neighbor's recent rent. Nothing in the source says the model reads it for that purpose.",
+      "L19 (C27): the eighty percent figure is the complaint's account of RealPage's own sales material; confidence H because the document was read, but it is still an allegation.",
+      "L28 (C6): the 'every floor plan, every night' wording is the complaint's own sentence (¶51).",
+      "L31/L32 (C5): the hard-floor/soft-ceiling mechanic is complaint ¶43; the line says 'as described', not that the product behaved this way in every case.",
+      "L40 (C8): the three percent and eight percent defaults are complaint ¶¶65-66, described as shipped defaults, not as what clients used.",
+      "L42/L43/L44 (C7): forty to fifty percent is acceptance on a one percent definition, new leases, January 2017 to June 2023; the eighty-five percent is the same metric widened to five percent. Both are the complaint's allegation; the plain reading in L44 keeps 'most'.",
+      "L45/L46 (C10): both mechanisms are complaint ¶¶54 and 148-149; the 98 percent adoption detail is dropped for space.",
+      "L52 (C39, C7): two reported acceptance rates that roughly agree; the line does not pick a winner, which is the honest version.",
+      "L53-L59 (C41, C42): a working paper, not peer-reviewed; the conduct test is one metro (Seattle); the three percent is a market-level difference.",
+      "L61 (C43): a judge's characterization of a state statute's overbreadth, not a ruling on the legacy product.",
+      "L65-L68 (C18, C20): proposed terms plus the entering court's own description; the decree's seven-year term and four-year termination option are both in Doc. 194/223.",
+      "L70 (C24, C25): the fund is $359,925,000, rounded to 'about three hundred and sixty million'; C25 is confidence M — RealPage's absence from the settling list was verified on the settlement site, not in a court order.",
+      "L60 (C30): the CEA report's own sentence naming under-supply as the root cause; kept because it is the fairest single line in the file.",
+      "L72-L74 (C18, C20, C21): no rent outcome is claimed. There is no post-decree rent data (research F), so the ending speaks only about what the judgment governs, what it moves, what it preserves and what it does not reach.",
+      "L11/L22/L34: the three chapter-opening framing lines say the material is the government's account in its complaint, allegations and not findings; they are not themselves factual claims beyond C1/C4/C12."
+    ],
+    "absolutes": [
+      {
+        "line": "L28",
+        "word": "every",
+        "licence": "C6 (complaint ¶51, read): a description of the product's schedule, not an outcome."
+      },
+      {
+        "line": "L31",
+        "word": "only",
+        "licence": "removed in revision — the line no longer carries an absolute; C5 (complaint ¶43, read) still backs the hard floor and soft ceiling."
+      },
+      {
+        "line": "L45",
+        "word": "only",
+        "licence": "C10 (complaint ¶54, read): 'Expiration management can only raise prices' — the source's own wording, kept hedged with 'can'."
+      },
+      {
+        "line": "L66",
+        "word": "only",
+        "licence": "C18 (DOJ release, read): training limited to data aged at least twelve months — a term of the decree, not a claim about outcomes."
+      },
+      {
+        "line": "L61",
+        "word": "nothing",
+        "licence": "C43 (read via S21): the judge's own phrase about reading competitors' prices."
+      },
+      {
+        "line": "L72",
+        "word": "nothing",
+        "licence": "C20/C21 (final judgment and the company release, read): the decree's scope is the software's inputs and conduct, not existing leases — a scope, not an outcome."
+      }
+    ],
+    "added_beats": [
+      "The CEA cost figure promoted into the first fifteen seconds (C29) — the reason to keep watching; its under-supply caveat is kept later (C30).",
+      "The other side as a full chapter (C13, C39, C41, C42, C43) — the shortlist had one risk note, not a beat; the task requires it as a real beat.",
+      "The renters' MDL fund and RealPage's absence from it (C24, C25) — added to separate vendor money from landlord money."
+    ],
+    "whole_script": {
+      "continuity": "Last state: tags 40, rows 29. The last line names the last thing the ledger changed — the rent on the lease, which the judgment never reaches — after the vault box has been shown shut and the checklist left blank at the price line. No line claims a rent rose or fell after the decree.",
+      "subject_spoken_at": "L03 speaks 'rent' before any pronoun appears, and L06 makes it the viewer's own ('your renewal letter shows a rent'). No he/she/they appears anywhere, so landlords are named as landlords and the company as the company.",
+      "repetition": "L29 'A hard floor.' is paid by L30-L32 rather than repeating them; L16 plants Q2 and L47 pays it once; L05 and L62 are the same checklist visual but carry different ideas (the promise, then the limit). L72 pays Q3 and L75 closes the film, each on one documented fact.",
+      "narration_vs_visual": "L01 says 'one number' over one figure; L28 says 'every night' over a night grid with a clock; L70 says 'about three hundred and sixty million' over a giant numeral, not over forty-one coins; L74 says 'the data stays' over a shut vault; L75 says the rent was not part of the deal over a circled figure at the frame centre.",
+      "outcomes": "No line narrates a rent outcome. The film states the mechanism ('floored', 'one-way', 'recommendation'), the study's measured difference, the pleading-stage ruling, and the decree's scope, and says twice that no court has tried the merits (L59, L71)."
+    }
+  },
+  "word_count": 1033,
+  "ending_note": "Ends on what the judgment does not reach — the rent on the lease — not on advice and not on a claim about where rents went. No instruction to the viewer about rent, leases or money anywhere.",
+  "revision": "r3 (script fact-check fixes applied by orchestrator)"
+}

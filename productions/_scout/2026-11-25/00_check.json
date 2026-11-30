@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-25",
+  "source_report": "research/niche-scan-2026-11-24.md",
+  "document_errors": [],
+  "premises": [
+    {
+      "id": "shadow-leaves-you",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: pov_beam, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "shadow_plate",
+        "two_lamps"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "pov_beam",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": false,
+      "flags": []
+    },
+    {
+      "id": "gecko-loses-its-grip",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "toe_pad"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "wood-frog-freezes-solid",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, pov_beam, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "ice_gap"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "pov_beam",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "shark-in-river-water",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, pov_beam, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "gill_flow"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "pov_beam",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "last-one-awake",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, flip_transition, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "closing_ring"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "flip_transition",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": false,
+      "flags": []
+    },
+    {
+      "id": "first-forest-floor",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "root_crack"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": false,
+      "flags": []
+    },
+    {
+      "id": "squid-erases-its-shadow",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, pov_beam, end_card",
+        "title does not open with 'What Happens If' / 'What If' / 'What Happens When'"
+      ],
+      "new_templates": [
+        "glow_under",
+        "light_cloud"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "pov_beam",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": false,
+      "flags": []
+    },
+    {
+      "id": "eye-fills-the-gap",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card",
+        "title does not open with 'What Happens If' / 'What If' / 'What Happens When'"
+      ],
+      "new_templates": [
+        "eye_plate"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    },
+    {
+      "id": "blood-runs-backwards",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "valve_flaps",
+        "filling_legs"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": false,
+      "flags": []
+    },
+    {
+      "id": "splinter-comes-out",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, diver_moment, end_card"
+      ],
+      "new_templates": [
+        "swarm_plate"
+      ],
+      "topic_specific_templates": [],
+      "refactor_templates": [
+        "wide_diver",
+        "diver_moment",
+        "end_card"
+      ],
+      "effective_new_templates": 1,
+      "needs_new_cast": true,
+      "flags": []
+    }
+  ],
+  "ok": true
+}

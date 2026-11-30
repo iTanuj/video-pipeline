@@ -1,0 +1,241 @@
+[
+ {
+  "title": "What Happens If You Put a Chameleon Inside a Mirror Box?",
+  "features": {
+   "chars": 56,
+   "words": 11,
+   "front_loaded": false,
+   "starts_with_what_if": false,
+   "niche_overlap": 1.0,
+   "niche_overlap_raw": 13.5704,
+   "matched_terms": [
+    "happens",
+    "put",
+    "inside",
+    "mirror",
+    "box"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": null,
+  "score": null,
+  "rank": 1,
+  "top_3": true,
+  "judged": false,
+  "chosen": true,
+  "note": "human pick after gate 4: the premise, not the punchline; not model-judged, so unscored"
+ },
+ {
+  "title": "Inside the Mirror Box, Every Wall Is Him",
+  "features": {
+   "chars": 40,
+   "words": 8,
+   "front_loaded": true,
+   "starts_with_what_if": false,
+   "niche_overlap": 0.9639,
+   "niche_overlap_raw": 12.6784,
+   "matched_terms": [
+    "inside",
+    "mirror",
+    "box",
+    "every",
+    "wall"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 8,
+   "clarity": 7,
+   "accuracy": 9,
+   "mean": 8.0,
+   "reason": "Lines up with the ending; unclear it concerns a chameleon."
+  },
+  "score": 0.901,
+  "rank": 2,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "Seal a Chameleon in a Mirror Box. He Goes Red.",
+  "features": {
+   "chars": 46,
+   "words": 10,
+   "front_loaded": true,
+   "starts_with_what_if": false,
+   "niche_overlap": 0.6862,
+   "niche_overlap_raw": 9.0259,
+   "matched_terms": [
+    "mirror",
+    "box",
+    "goes",
+    "red"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 9,
+   "clarity": 9,
+   "accuracy": 9,
+   "mean": 9.0,
+   "reason": "Setup plus the ending the script delivers; strong stop-and-watch pull."
+  },
+  "score": 0.8766,
+  "rank": 3,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "What If a Chameleon Gets a Mirror Box?",
+  "features": {
+   "chars": 38,
+   "words": 8,
+   "front_loaded": true,
+   "starts_with_what_if": true,
+   "niche_overlap": 0.5691,
+   "niche_overlap_raw": 7.4855,
+   "matched_terms": [
+    "gets",
+    "mirror",
+    "box"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 8,
+   "clarity": 7,
+   "accuracy": 9,
+   "mean": 8.0,
+   "reason": "Accurate premise but generic setup; promises no specific payoff."
+  },
+  "score": 0.8023,
+  "rank": 4,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "What Color Is a Mirror to a Chameleon?",
+  "features": {
+   "chars": 38,
+   "words": 8,
+   "front_loaded": true,
+   "starts_with_what_if": false,
+   "niche_overlap": 0.4173,
+   "niche_overlap_raw": 5.4889,
+   "matched_terms": [
+    "color",
+    "mirror"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 9,
+   "clarity": 8,
+   "accuracy": 9,
+   "mean": 8.67,
+   "reason": "Opens the exact question the box asks, and the script answers it."
+  },
+  "score": 0.7943,
+  "rank": 5,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "You Put a Chameleon in a Mirror Box. He Stays Green.",
+  "features": {
+   "chars": 52,
+   "words": 11,
+   "front_loaded": true,
+   "starts_with_what_if": false,
+   "niche_overlap": 1.0,
+   "niche_overlap_raw": 13.1531,
+   "matched_terms": [
+    "put",
+    "mirror",
+    "box",
+    "stays",
+    "green"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 7,
+   "clarity": 9,
+   "accuracy": 7,
+   "mean": 7.67,
+   "reason": "True only at the start; he ends red, so payoff is partial."
+  },
+  "score": 0.745,
+  "rank": 6,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "Why a Mirror Box Reads as a Crowd",
+  "features": {
+   "chars": 33,
+   "words": 8,
+   "front_loaded": true,
+   "starts_with_what_if": false,
+   "niche_overlap": 0.3494,
+   "niche_overlap_raw": 4.5951,
+   "matched_terms": [
+    "mirror",
+    "box"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 7,
+   "clarity": 7,
+   "accuracy": 8,
+   "mean": 7.33,
+   "reason": "Covers the crowd beat but omits chameleon and the colour payoff."
+  },
+  "score": 0.7173,
+  "rank": 7,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ },
+ {
+  "title": "A Rival That Copies Each Color He Makes",
+  "features": {
+   "chars": 39,
+   "words": 8,
+   "front_loaded": false,
+   "starts_with_what_if": false,
+   "niche_overlap": 0.4101,
+   "niche_overlap_raw": 5.3936,
+   "matched_terms": [
+    "color",
+    "makes"
+   ],
+   "banned_hits": [],
+   "duplicate_of_hook": false
+  },
+  "judge": {
+   "curiosity": 7,
+   "clarity": 6,
+   "accuracy": 9,
+   "mean": 7.33,
+   "reason": "Matches the copy beat but never names the mirror or animal."
+  },
+  "score": 0.5825,
+  "rank": 8,
+  "top_3": false,
+  "judged": true,
+  "alternate": true
+ }
+]

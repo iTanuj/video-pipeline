@@ -1,0 +1,1300 @@
+{
+ "version": 2,
+ "title": "What If You Shine a Flashlight at the Bottom of the Ocean?",
+ "audio_src": "flashlight-ocean/voice.wav",
+ "scenes": [
+  {
+   "id": "S01",
+   "line_ids": [
+    "L01"
+   ],
+   "template": "lens_closeup",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     700,
+     880,
+     900
+    ]
+   },
+   "props": {
+    "igniteAt": 0.35,
+    "mood": [
+     "calm",
+     "shocked"
+    ],
+    "titleHold": 1.57
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": 0.02,
+     "volume": 0.3
+    },
+    {
+     "src": "click",
+     "at": 0.35,
+     "volume": 0.9
+    },
+    {
+     "src": "boom",
+     "at": 0.35,
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "line_ids": [
+    "L02"
+   ],
+   "template": "pov_beam",
+   "caption": 1180,
+   "qa": {
+    "subject_rect": [
+     380,
+     520,
+     500,
+     500
+    ]
+   },
+   "props": {
+    "lens": [
+     230,
+     1500
+    ],
+    "spread": 22,
+    "range": 1500,
+    "zoom": [
+     1,
+     1.05
+    ],
+    "zoomAbout": [
+     700,
+     800
+    ],
+    "snowSpeed": 90,
+    "aimKeys": [[0, 38], [0, 32], [0, 30], [0, -14]],
+    "zoomKeys": [[0, 1.0], [0, 1.35], [0, 1.35], [0, 1.05]],
+    "macro": {
+     "dist": 900,
+     "r": 170,
+     "driftPerSecond": 22,
+     "spin": 26,
+     "sink": 40
+    },
+    "label": {
+     "text": " ",
+     "x": 540,
+     "y": 0,
+     "size": 1
+    },
+    "readout": {
+     "unit": "M",
+     "from": 0,
+     "to": 3500,
+     "over": 2.4
+    }
+   },
+   "anchors": {
+    "label.at": {
+     "line": "L02",
+     "word": "snow",
+     "offset": -0.3
+    },
+    "aimKeys.1.0": {
+     "line": "L02",
+     "word": "nothing",
+     "offset": -2.0,
+     "clamp_min": 1
+    },
+    "aimKeys.2.0": {
+     "line": "L02",
+     "word": "nothing",
+     "offset": -0.2
+    },
+    "aimKeys.3.0": {
+     "line": "L02",
+     "word": "nothing",
+     "offset": 0.5
+    },
+    "zoomKeys.1.0": {
+     "line": "L02",
+     "word": "snow"
+    },
+    "zoomKeys.2.0": {
+     "line": "L02",
+     "word": "nothing",
+     "offset": -0.2
+    },
+    "zoomKeys.3.0": {
+     "scene": "S02",
+     "edge": "end"
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.15,
+     "volume": 0.35,
+     "repeat": {
+      "count": 6,
+      "every": 0.38
+     }
+    },
+    {
+     "src": "plip",
+     "at": {
+      "line": "L02",
+      "word": "snow",
+      "offset": -0.3
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "whoosh",
+     "at": {
+      "line": "L02",
+      "word": "nothing"
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "line_ids": [
+    "L03"
+   ],
+   "template": "wide_diver",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     380,
+     850,
+     320,
+     460
+    ]
+   },
+   "props": {
+    "scale": [
+     0.62,
+     0.3
+    ],
+    "mood": "calm"
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": 0.0,
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "line_ids": [
+    "L04"
+   ],
+   "template": "pov_beam",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     0,
+     500,
+     820,
+     1000
+    ]
+   },
+   "props": {
+    "lens": [
+     800,
+     1500
+    ],
+    "aim": [
+     -20,
+     -62
+    ],
+    "spread": 17,
+    "range": 1300,
+    "zoom": [
+     1.02,
+     1.12
+    ],
+    "zoomAbout": [
+     540,
+     900
+    ],
+    "tremor": 2
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": 0.3,
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "line_ids": [
+    "L05"
+   ],
+   "template": "flip_transition",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     200,
+     500,
+     700,
+     800
+    ]
+   },
+   "props": {},
+   "sfx": [
+    {
+     "src": "glint",
+     "at": {
+      "scene": "S05",
+      "frac": 0.12
+     },
+     "volume": 0.6
+    },
+    {
+     "src": "boom",
+     "at": {
+      "scene": "S05",
+      "frac": 0.52
+     },
+     "volume": 0.8
+    },
+    {
+     "src": "iris",
+     "at": {
+      "scene": "S05",
+      "frac": 0.7
+     },
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "line_ids": [
+    "L06"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     40,
+     480,
+     1000,
+     1000
+    ]
+   },
+   "props": {
+    "subject": "sparks"
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": 0.02,
+     "volume": 0.6
+    },
+    {
+     "src": "blip_1",
+     "at": 0.9,
+     "volume": 0.45
+    },
+    {
+     "src": "blip_2",
+     "at": 1.6,
+     "volume": 0.45
+    },
+    {
+     "src": "blip_3",
+     "at": 2.3,
+     "volume": 0.45
+    },
+    {
+     "src": "blip_4",
+     "at": 3.0,
+     "volume": 0.45
+    },
+    {
+     "src": "blip_1",
+     "at": 3.7,
+     "volume": 0.45
+    },
+    {
+     "src": "plip",
+     "at": 1.72,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "line_ids": [
+    "L07"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     140,
+     500,
+     800,
+     800
+    ]
+   },
+   "props": {
+    "subject": "star_grows"
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": 0.1,
+     "volume": 0.5
+    },
+    {
+     "src": "glint",
+     "at": 2.0,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "line_ids": [
+    "L08"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     0,
+     1000,
+     700,
+     500
+    ]
+   },
+   "props": {
+    "subject": "fish_flee",
+    "reaction": {
+     "mood": "shocked",
+     "dur": 1.3,
+     "x": 200,
+     "y": 420
+    }
+   },
+   "anchors": {
+    "startleAt": {
+     "line": "L08",
+     "word": "bolts"
+    },
+    "reaction.at": {
+     "line": "L08",
+     "word": "bolts",
+     "offset": 0.4
+    }
+   },
+   "sfx": [
+    {
+     "src": "pop",
+     "at": {
+      "line": "L08",
+      "word": "bolts"
+     },
+     "volume": 0.6
+    },
+    {
+     "src": "tail_snap",
+     "at": {
+      "line": "L08",
+      "word": "bolts",
+      "offset": 0.05
+     },
+     "volume": 0.8
+    },
+    {
+     "src": "pop",
+     "at": {
+      "line": "L08",
+      "word": "bolts",
+      "offset": 0.4
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "line_ids": [
+    "L09"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     900,
+     800,
+     400
+    ]
+   },
+   "props": {
+    "subject": "grenadier",
+    "reaction": {
+     "mood": "offended",
+     "dur": 1.3,
+     "x": 200,
+     "y": 330
+    }
+   },
+   "anchors": {
+    "blinkAt": {
+     "line": "L09",
+     "word": "flinch",
+     "offset": -0.15
+    },
+    "reaction.at": {
+     "line": "L09",
+     "word": "flinch",
+     "offset": 0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": {
+      "line": "L09",
+      "word": "flinch",
+      "offset": -0.1
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "line": "L09",
+      "word": "flinch",
+      "offset": 0.1
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "tick",
+     "at": {
+      "line": "L09",
+      "word": "flinch",
+      "offset": 0.6
+     },
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "line_ids": [
+    "L10"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     550,
+     900,
+     950
+    ]
+   },
+   "props": {
+    "subject": "shrimp_swarm"
+   },
+   "sfx": [
+    {
+     "src": "crackle",
+     "at": 0.3,
+     "volume": 0.55
+    },
+    {
+     "src": "glint",
+     "at": 1.3,
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "line_ids": [
+    "L11"
+   ],
+   "template": "creature_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     0,
+     300,
+     1080,
+     1100
+    ]
+   },
+   "props": {
+    "subject": "shrimp_vision"
+   },
+   "anchors": {
+    "flashAt": {
+     "line": "L11",
+     "word": "blinded",
+     "offset": -0.05,
+     "clamp_min": 0.6
+    }
+   },
+   "sfx": [
+    {
+     "src": "glint",
+     "at": 0.95,
+     "volume": 0.7
+    },
+    {
+     "src": "thud",
+     "at": 1.3,
+     "volume": 0.7
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "line_ids": [
+    "L12"
+   ],
+   "template": "diver_moment",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     200,
+     700,
+     500,
+     700
+    ]
+   },
+   "props": {
+    "mood": [
+     "calm",
+     "smug"
+    ],
+    "scale": 1.4,
+    "at": [
+     440,
+     1180
+    ]
+   },
+   "anchors": {
+    "filterAt": {
+     "line": "L12",
+     "word": "red",
+     "offset": -0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.1,
+     "volume": 0.5
+    },
+    {
+     "src": "click",
+     "at": {
+      "line": "L12",
+      "word": "red",
+      "offset": -0.1
+     },
+     "volume": 0.9
+    },
+    {
+     "src": "plip",
+     "at": {
+      "line": "L12",
+      "word": "red",
+      "offset": 0.3
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "line_ids": [
+    "L13"
+   ],
+   "template": "creature_view",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     120,
+     480,
+     840,
+     1000
+    ]
+   },
+   "props": {
+    "subject": "ghost_beam"
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 1.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "line_ids": [
+    "L14"
+   ],
+   "template": "creature_view",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     350,
+     1100,
+     730,
+     500
+    ]
+   },
+   "props": {
+    "subject": "loosejaw_reveal",
+    "reaction": {
+     "mood": "worried",
+     "at": 0.3,
+     "dur": 1.2,
+     "x": 880,
+     "y": 560
+    }
+   },
+   "sfx": [
+    {
+     "src": "click",
+     "at": 0.1,
+     "volume": 0.7
+    },
+    {
+     "src": "hum",
+     "at": 0.15,
+     "volume": 0.4
+    },
+    {
+     "src": "pop",
+     "at": 0.3,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "line_ids": [
+    "L15"
+   ],
+   "template": "creature_view",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     0,
+     1050,
+     1080,
+     400
+    ]
+   },
+   "props": {
+    "subject": "loosejaw_dual"
+   },
+   "sfx": [
+    {
+     "src": "hum",
+     "at": 0.4,
+     "volume": 0.3
+    },
+    {
+     "src": "plip",
+     "at": 2.4,
+     "volume": 0.3
+    },
+    {
+     "src": "plip",
+     "at": 3.6,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "line_ids": [
+    "L16"
+   ],
+   "template": "creature_view",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     100,
+     950,
+     900,
+     500
+    ]
+   },
+   "props": {
+    "subject": "loosejaw_strike"
+   },
+   "anchors": {
+    "snapAt": {
+     "line": "L16",
+     "word": "coming",
+     "offset": -0.05
+    }
+   },
+   "sfx": [
+    {
+     "src": "tail_snap",
+     "at": {
+      "line": "L16",
+      "word": "coming",
+      "offset": -1.15,
+      "clamp_min": 0.2
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "jaw_snap",
+     "at": {
+      "line": "L16",
+      "word": "coming",
+      "offset": -0.05
+     },
+     "volume": 0.9
+    },
+    {
+     "src": "thud",
+     "at": {
+      "line": "L16",
+      "word": "coming",
+      "offset": -0.03
+     },
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "line_ids": [
+    "L17",
+    "L18"
+   ],
+   "template": "pov_beam",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     150,
+     300,
+     900,
+     1200
+    ]
+   },
+   "props": {
+    "lens": [
+     250,
+     1520
+    ],
+    "aimKeys": [
+     [
+      0,
+      18
+     ],
+     [
+      1.2,
+      30
+     ],
+     [
+      2.4,
+      16
+     ],
+     [
+      3.8,
+      28
+     ]
+    ],
+    "spread": 16,
+    "range": 1400,
+    "zoom": [
+     1.02,
+     1.2
+    ],
+    "zoomAbout": [
+     600,
+     800
+    ],
+    "tremor": 6,
+    "mode": "red",
+    "eyes": [
+     {
+      "x": 160,
+      "y": 420,
+      "size": 34
+     },
+     {
+      "x": 420,
+      "y": 260,
+      "size": 28
+     },
+     {
+      "x": 900,
+      "y": 820,
+      "size": 40
+     },
+     {
+      "x": 930,
+      "y": 420,
+      "size": 30,
+      "color": "#FF3D52"
+     },
+     {
+      "x": 110,
+      "y": 900,
+      "size": 48
+     },
+     {
+      "x": 820,
+      "y": 260,
+      "size": 34,
+      "color": "#C8F59A"
+     },
+     {
+      "x": 520,
+      "y": 210,
+      "size": 24
+     },
+     {
+      "x": 960,
+      "y": 1180,
+      "size": 38
+     }
+    ]
+   },
+   "anchors": {
+    "filterOffAt": {
+     "line": "L17",
+     "word": "white",
+     "offset": -0.05
+    },
+    "eyes.0.at": {
+     "line": "L18",
+     "word": "you",
+     "offset": 0.1
+    },
+    "eyes.1.at": {
+     "from": "eyes.0.at",
+     "offset": 0.22
+    },
+    "eyes.2.at": {
+     "from": "eyes.0.at",
+     "offset": 0.44
+    },
+    "eyes.3.at": {
+     "from": "eyes.0.at",
+     "offset": 0.66
+    },
+    "eyes.4.at": {
+     "from": "eyes.0.at",
+     "offset": 0.88
+    },
+    "eyes.5.at": {
+     "from": "eyes.0.at",
+     "offset": 1.1
+    },
+    "eyes.6.at": {
+     "from": "eyes.0.at",
+     "offset": 1.32
+    },
+    "eyes.7.at": {
+     "from": "eyes.0.at",
+     "offset": 1.54
+    }
+   },
+   "sfx": [
+    {
+     "src": "white_switch",
+     "at": {
+      "line": "L17",
+      "word": "white",
+      "offset": -0.05
+     },
+     "volume": 0.9
+    },
+    {
+     "src": "bell_1",
+     "at": {
+      "from": "eyes.0.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.0.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_2",
+     "at": {
+      "from": "eyes.1.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.1.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_3",
+     "at": {
+      "from": "eyes.2.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.2.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_4",
+     "at": {
+      "from": "eyes.3.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.3.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_5",
+     "at": {
+      "from": "eyes.4.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.4.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_6",
+     "at": {
+      "from": "eyes.5.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.5.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_1",
+     "at": {
+      "from": "eyes.6.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.6.at"
+     },
+     "volume": 0.25
+    },
+    {
+     "src": "bell_2",
+     "at": {
+      "from": "eyes.7.at"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "eyes.7.at"
+     },
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "line_ids": [
+    "L19"
+   ],
+   "template": "eyes_reveal",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     300,
+     800,
+     500,
+     700
+    ]
+   },
+   "props": {
+    "zoomFrom": 6.5,
+    "pullSeconds": 1.04,
+    "mood": [
+     "worried",
+     "shocked"
+    ],
+    "rings": 4
+   },
+   "sfx": [
+    {
+     "src": "riser",
+     "at": {
+      "scene": "S18",
+      "edge": "start",
+      "offset": -2.0
+     },
+     "volume": 0.7
+    },
+    {
+     "src": "swell",
+     "at": 0.0,
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "line_ids": [
+    "L20"
+   ],
+   "template": "end_card",
+   "caption": "none",
+   "qa": {
+    "subject_rect": [
+     60,
+     200,
+     960,
+     1400
+    ]
+   },
+   "props": {
+    "stars": 1,
+    "headline": "Too bright.",
+    "mood": "sheepish"
+   },
+   "anchors": {
+    "headlineAt": {
+     "line": "L20",
+     "word": "bright",
+     "offset": -0.1
+    },
+    "offAt": {
+     "from": "headlineAt",
+     "offset": 1.6
+    }
+   },
+   "sfx": [
+    {
+     "src": "thud",
+     "at": 0.47,
+     "volume": 0.9
+    },
+    {
+     "src": "sting",
+     "at": 0.5,
+     "volume": 0.6
+    },
+    {
+     "src": "ding",
+     "at": {
+      "line": "L20",
+      "word": "bright",
+      "offset": 0.2
+     },
+     "volume": 0.8
+    },
+    {
+     "src": "click_off",
+     "at": {
+      "from": "offAt"
+     },
+     "volume": 1.0
+    }
+   ],
+   "end": {
+    "anchor": {
+     "from": "offAt"
+    },
+    "hold": 0.4
+   }
+  }
+ ],
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/eyes-of-the-ocean/eyes_of_the_ocean.flac",
+   "dark": "assets/music/eyes-of-the-ocean/dark_eyes_of_the_ocean_alternate.flac"
+  },
+  "crossfade": 1.5,
+  "duck": {
+   "under_voice_db": -10,
+   "attack": 0.12,
+   "release": 0.4
+  },
+  "sections": [
+   {
+    "id": "open",
+    "track": "main",
+    "from": 0.0,
+    "to": {
+     "scene": "S05",
+     "edge": "start",
+     "offset": -0.2
+    },
+    "src_offset": 2.0,
+    "level_db": -4,
+    "fade_in": 0.8,
+    "fade_out": 0.3
+   },
+   {
+    "id": "creatures",
+    "track": "main",
+    "from": {
+     "scene": "S06",
+     "edge": "start",
+     "offset": -0.8
+    },
+    "to": {
+     "scene": "S12",
+     "edge": "start"
+    },
+    "src_offset": 15.5,
+    "level_db": 0,
+    "fade_in": 0.5,
+    "fade_out": 1.5
+   },
+   {
+    "id": "red",
+    "track": "dark",
+    "from": {
+     "scene": "S12",
+     "edge": "start",
+     "offset": -1.2
+    },
+    "to": {
+     "scene": "S17",
+     "edge": "start"
+    },
+    "src_offset": 30.5,
+    "level_db": -2,
+    "lowpass_hz": 600,
+    "fade_in": 1.5,
+    "fade_out": 0.6
+   },
+   {
+    "id": "build",
+    "track": "main",
+    "from": {
+     "scene": "S17",
+     "edge": "start",
+     "offset": -0.3
+    },
+    "to": {
+     "scene": "S18",
+     "edge": "start",
+     "offset": 0.6
+    },
+    "src_offset": 33.0,
+    "level_db": -2,
+    "fade_in": 0.6,
+    "fade_out": 0.25
+   },
+   {
+    "id": "resolve",
+    "track": "main",
+    "from": {
+     "scene": "S18",
+     "edge": "start",
+     "offset": 0.7
+    },
+    "to": {
+     "scene": "S19",
+     "edge": "end",
+     "offset": -0.1
+    },
+    "src_offset": 60.0,
+    "level_db": -9,
+    "lowpass_hz": 800,
+    "fade_in": 0.6,
+    "fade_out": 0.4
+   }
+  ],
+  "accents": [
+   {
+    "at": {
+     "line": "L05",
+     "edge": "start",
+     "offset": -0.35
+    },
+    "type": "drop",
+    "dur": 0.5
+   },
+   {
+    "at": {
+     "line": "L14",
+     "edge": "start",
+     "offset": -0.2
+    },
+    "type": "drop",
+    "dur": 0.6
+   },
+   {
+    "at": {
+     "scene": "S17",
+     "edge": "start",
+     "offset": 1.3
+    },
+    "type": "swell",
+    "dur": 2.0
+   },
+   {
+    "at": {
+     "line": "L20",
+     "edge": "start",
+     "offset": -0.2
+    },
+    "type": "drop",
+    "dur": 0.4
+   }
+  ]
+ },
+ "bed": {
+  "src": "sfx/ambience.mp3",
+  "volume": 0.08,
+  "open": 0.14
+ }
+}

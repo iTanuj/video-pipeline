@@ -1,0 +1,940 @@
+{
+  "video": "productions/shark-in-river-water/renders/final_mastered.mp4",
+  "passed": false,
+  "checks": [
+    {
+      "name": "duration",
+      "passed": true,
+      "value": 257.8,
+      "threshold": "within 1.0s of timeline (257.8s)"
+    },
+    {
+      "name": "resolution",
+      "passed": true,
+      "value": "1920x1080",
+      "threshold": "1920x1080"
+    },
+    {
+      "name": "fps",
+      "passed": true,
+      "value": 30.0,
+      "threshold": 30
+    },
+    {
+      "name": "audio_present",
+      "passed": true,
+      "value": true,
+      "threshold": "at least one audio stream"
+    },
+    {
+      "name": "blackdetect",
+      "passed": true,
+      "value": [],
+      "threshold": "no black segment > 0.5s at pix_th=0.1"
+    },
+    {
+      "name": "freezedetect",
+      "passed": true,
+      "value": {
+        "blocking": [
+          {
+            "start": 225.267,
+            "end": 226.367,
+            "reason": "scene S42 mid-scene (222.79-231.11s)"
+          },
+          {
+            "start": 227.4,
+            "end": 228.867,
+            "reason": "scene S42 mid-scene (222.79-231.11s)"
+          }
+        ],
+        "ignored": [
+          {
+            "start": 228.867,
+            "end": 230.167,
+            "reason": "scene S42 held tail (228.20-231.11s)"
+          }
+        ]
+      },
+      "threshold": "no unexplained freeze > 2.5s (holds up to 3s of scene tail excused)"
+    },
+    {
+      "name": "loudness_integrated",
+      "passed": true,
+      "value": -14.0,
+      "threshold": "-15 to -13 LUFS"
+    },
+    {
+      "name": "true_peak",
+      "passed": true,
+      "value": -1.4,
+      "threshold": "<= -1.0 dBTP"
+    },
+    {
+      "name": "caption_coverage",
+      "passed": true,
+      "value": "captions delivered as CC: 10_package/captions.srt",
+      "threshold": "captionStyle none delivers captions as CC: 10_package/captions.srt"
+    },
+    {
+      "name": "stillness",
+      "passed": false,
+      "value": {
+        "worst": "S38",
+        "worst_fraction": 0.4492,
+        "scenes": [
+          {
+            "scene_id": "S01",
+            "start": 0.0,
+            "end": 1.36,
+            "still_fraction": 0.0,
+            "frame_pairs": 40
+          },
+          {
+            "scene_id": "S02",
+            "start": 1.36,
+            "end": 5.49,
+            "still_fraction": 0.3306,
+            "frame_pairs": 124
+          },
+          {
+            "scene_id": "S03",
+            "start": 5.49,
+            "end": 10.63,
+            "still_fraction": 0.0,
+            "frame_pairs": 154
+          },
+          {
+            "scene_id": "S04",
+            "start": 10.63,
+            "end": 16.17,
+            "still_fraction": 0.0,
+            "frame_pairs": 167
+          },
+          {
+            "scene_id": "S05",
+            "start": 16.17,
+            "end": 21.01,
+            "still_fraction": 0.0,
+            "frame_pairs": 145
+          },
+          {
+            "scene_id": "S06",
+            "start": 21.01,
+            "end": 26.09,
+            "still_fraction": 0.0132,
+            "frame_pairs": 152
+          },
+          {
+            "scene_id": "S07",
+            "start": 26.09,
+            "end": 32.07,
+            "still_fraction": 0.0,
+            "frame_pairs": 180
+          },
+          {
+            "scene_id": "S08",
+            "start": 32.07,
+            "end": 40.56,
+            "still_fraction": 0.0,
+            "frame_pairs": 254
+          },
+          {
+            "scene_id": "S09",
+            "start": 40.56,
+            "end": 46.13,
+            "still_fraction": 0.0,
+            "frame_pairs": 167
+          },
+          {
+            "scene_id": "S10",
+            "start": 46.13,
+            "end": 52.34,
+            "still_fraction": 0.0,
+            "frame_pairs": 187
+          },
+          {
+            "scene_id": "S11",
+            "start": 52.34,
+            "end": 60.52,
+            "still_fraction": 0.0,
+            "frame_pairs": 245
+          },
+          {
+            "scene_id": "S12",
+            "start": 60.52,
+            "end": 66.34,
+            "still_fraction": 0.1086,
+            "frame_pairs": 175
+          },
+          {
+            "scene_id": "S13",
+            "start": 66.34,
+            "end": 71.22,
+            "still_fraction": 0.0,
+            "frame_pairs": 146
+          },
+          {
+            "scene_id": "S14",
+            "start": 71.22,
+            "end": 75.9,
+            "still_fraction": 0.0,
+            "frame_pairs": 140
+          },
+          {
+            "scene_id": "S15",
+            "start": 75.9,
+            "end": 80.35,
+            "still_fraction": 0.0,
+            "frame_pairs": 133
+          },
+          {
+            "scene_id": "S16",
+            "start": 80.35,
+            "end": 88.95,
+            "still_fraction": 0.3798,
+            "frame_pairs": 258
+          },
+          {
+            "scene_id": "S17",
+            "start": 88.95,
+            "end": 90.79,
+            "still_fraction": 0.4182,
+            "frame_pairs": 55
+          },
+          {
+            "scene_id": "S18",
+            "start": 90.79,
+            "end": 99.57,
+            "still_fraction": 0.0,
+            "frame_pairs": 264
+          },
+          {
+            "scene_id": "S19",
+            "start": 99.57,
+            "end": 107.71,
+            "still_fraction": 0.168,
+            "frame_pairs": 244
+          },
+          {
+            "scene_id": "S20",
+            "start": 107.71,
+            "end": 111.92,
+            "still_fraction": 0.0238,
+            "frame_pairs": 126
+          },
+          {
+            "scene_id": "S21",
+            "start": 111.92,
+            "end": 117.0,
+            "still_fraction": 0.1645,
+            "frame_pairs": 152
+          },
+          {
+            "scene_id": "S22",
+            "start": 117.0,
+            "end": 122.03,
+            "still_fraction": 0.0,
+            "frame_pairs": 150
+          },
+          {
+            "scene_id": "S23",
+            "start": 122.03,
+            "end": 126.89,
+            "still_fraction": 0.0,
+            "frame_pairs": 146
+          },
+          {
+            "scene_id": "S24",
+            "start": 126.89,
+            "end": 131.2,
+            "still_fraction": 0.0,
+            "frame_pairs": 129
+          },
+          {
+            "scene_id": "S25",
+            "start": 131.2,
+            "end": 134.4,
+            "still_fraction": 0.0,
+            "frame_pairs": 96
+          },
+          {
+            "scene_id": "S26",
+            "start": 134.4,
+            "end": 140.14,
+            "still_fraction": 0.0,
+            "frame_pairs": 172
+          },
+          {
+            "scene_id": "S27",
+            "start": 140.14,
+            "end": 144.47,
+            "still_fraction": 0.0,
+            "frame_pairs": 130
+          },
+          {
+            "scene_id": "S28",
+            "start": 144.47,
+            "end": 153.14,
+            "still_fraction": 0.0808,
+            "frame_pairs": 260
+          },
+          {
+            "scene_id": "S29",
+            "start": 153.14,
+            "end": 157.4,
+            "still_fraction": 0.0709,
+            "frame_pairs": 127
+          },
+          {
+            "scene_id": "S30",
+            "start": 157.4,
+            "end": 162.55,
+            "still_fraction": 0.2338,
+            "frame_pairs": 154
+          },
+          {
+            "scene_id": "S31",
+            "start": 162.55,
+            "end": 164.77,
+            "still_fraction": 0.0597,
+            "frame_pairs": 67
+          },
+          {
+            "scene_id": "S32",
+            "start": 164.77,
+            "end": 168.67,
+            "still_fraction": 0.0342,
+            "frame_pairs": 117
+          },
+          {
+            "scene_id": "S33",
+            "start": 168.67,
+            "end": 176.2,
+            "still_fraction": 0.0,
+            "frame_pairs": 225
+          },
+          {
+            "scene_id": "S34",
+            "start": 176.2,
+            "end": 184.78,
+            "still_fraction": 0.3346,
+            "frame_pairs": 257
+          },
+          {
+            "scene_id": "S35",
+            "start": 184.78,
+            "end": 190.72,
+            "still_fraction": 0.1461,
+            "frame_pairs": 178,
+            "exempt": "calm lagoon shot: user-approved hold while the cold fills the water"
+          },
+          {
+            "scene_id": "S36",
+            "start": 190.72,
+            "end": 194.72,
+            "still_fraction": 0.9583,
+            "frame_pairs": 120,
+            "exempt": "the cold stops the three sharks: approved deliberate freeze on the kill"
+          },
+          {
+            "scene_id": "S37",
+            "start": 194.72,
+            "end": 201.38,
+            "still_fraction": 0.195,
+            "frame_pairs": 200
+          },
+          {
+            "scene_id": "S38",
+            "start": 201.38,
+            "end": 209.25,
+            "still_fraction": 0.4492,
+            "frame_pairs": 236
+          },
+          {
+            "scene_id": "S39",
+            "start": 209.25,
+            "end": 214.52,
+            "still_fraction": 0.0696,
+            "frame_pairs": 158
+          },
+          {
+            "scene_id": "S40",
+            "start": 214.52,
+            "end": 218.67,
+            "still_fraction": 0.36,
+            "frame_pairs": 125
+          },
+          {
+            "scene_id": "S41",
+            "start": 218.67,
+            "end": 222.79,
+            "still_fraction": 0.3821,
+            "frame_pairs": 123
+          },
+          {
+            "scene_id": "S42",
+            "start": 222.79,
+            "end": 231.11,
+            "still_fraction": 0.976,
+            "frame_pairs": 250,
+            "exempt": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+          },
+          {
+            "scene_id": "S43",
+            "start": 231.11,
+            "end": 236.06,
+            "still_fraction": 0.3716,
+            "frame_pairs": 148
+          },
+          {
+            "scene_id": "S44",
+            "start": 236.06,
+            "end": 241.54,
+            "still_fraction": 0.2303,
+            "frame_pairs": 165
+          },
+          {
+            "scene_id": "S45",
+            "start": 241.54,
+            "end": 246.64,
+            "still_fraction": 0.4444,
+            "frame_pairs": 153
+          },
+          {
+            "scene_id": "S46",
+            "start": 246.64,
+            "end": 250.34,
+            "still_fraction": 0.991,
+            "frame_pairs": 111,
+            "exempt": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+          },
+          {
+            "scene_id": "S47",
+            "start": 250.34,
+            "end": 255.12,
+            "still_fraction": 0.1329,
+            "frame_pairs": 143
+          },
+          {
+            "scene_id": "S48",
+            "start": 255.12,
+            "end": 257.76,
+            "still_fraction": 0.6709,
+            "frame_pairs": 79,
+            "exempt": "end card: user-approved deliberate hold on the closing title"
+          }
+        ]
+      },
+      "threshold": "no scene more than 40% still (frame delta < 0.0024)"
+    },
+    {
+      "name": "subject_stillness",
+      "passed": false,
+      "value": {
+        "worst": "S44",
+        "worst_pct": 61.82,
+        "scenes": [
+          {
+            "scene_id": "S01",
+            "start": 0.0,
+            "end": 1.36,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 40,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S02",
+            "start": 1.36,
+            "end": 5.49,
+            "subject_still_pct": 39.52,
+            "frame_pairs": 124,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S03",
+            "start": 5.49,
+            "end": 10.63,
+            "subject_still_pct": 42.86,
+            "frame_pairs": 154,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S04",
+            "start": 10.63,
+            "end": 16.17,
+            "subject_still_pct": 6.59,
+            "frame_pairs": 167,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S05",
+            "start": 16.17,
+            "end": 21.01,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 145,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S06",
+            "start": 21.01,
+            "end": 26.09,
+            "subject_still_pct": 38.16,
+            "frame_pairs": 152,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S07",
+            "start": 26.09,
+            "end": 32.07,
+            "subject_still_pct": 42.22,
+            "frame_pairs": 180,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S08",
+            "start": 32.07,
+            "end": 40.56,
+            "subject_still_pct": 3.15,
+            "frame_pairs": 254,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S09",
+            "start": 40.56,
+            "end": 46.13,
+            "subject_still_pct": 4.79,
+            "frame_pairs": 167,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S10",
+            "start": 46.13,
+            "end": 52.34,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 187,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S11",
+            "start": 52.34,
+            "end": 60.52,
+            "subject_still_pct": 42.45,
+            "frame_pairs": 245,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S12",
+            "start": 60.52,
+            "end": 66.34,
+            "subject_still_pct": 20.57,
+            "frame_pairs": 175,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S13",
+            "start": 66.34,
+            "end": 71.22,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 146,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S14",
+            "start": 71.22,
+            "end": 75.9,
+            "subject_still_pct": 28.57,
+            "frame_pairs": 140,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S15",
+            "start": 75.9,
+            "end": 80.35,
+            "subject_still_pct": 19.55,
+            "frame_pairs": 133,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S16",
+            "start": 80.35,
+            "end": 88.95,
+            "subject_still_pct": 4.65,
+            "frame_pairs": 258,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S17",
+            "start": 88.95,
+            "end": 90.79,
+            "subject_still_pct": 38.18,
+            "frame_pairs": 55,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S18",
+            "start": 90.79,
+            "end": 99.57,
+            "subject_still_pct": 1.52,
+            "frame_pairs": 264,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S19",
+            "start": 99.57,
+            "end": 107.71,
+            "subject_still_pct": 26.23,
+            "frame_pairs": 244,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S20",
+            "start": 107.71,
+            "end": 111.92,
+            "subject_still_pct": 35.71,
+            "frame_pairs": 126,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S21",
+            "start": 111.92,
+            "end": 117.0,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 152,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S22",
+            "start": 117.0,
+            "end": 122.03,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 150,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S23",
+            "start": 122.03,
+            "end": 126.89,
+            "subject_still_pct": 20.55,
+            "frame_pairs": 146,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S24",
+            "start": 126.89,
+            "end": 131.2,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 129,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S25",
+            "start": 131.2,
+            "end": 134.4,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 96,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S26",
+            "start": 134.4,
+            "end": 140.14,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 172,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S27",
+            "start": 140.14,
+            "end": 144.47,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 130,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S28",
+            "start": 144.47,
+            "end": 153.14,
+            "subject_still_pct": 38.08,
+            "frame_pairs": 260,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S29",
+            "start": 153.14,
+            "end": 157.4,
+            "subject_still_pct": 21.26,
+            "frame_pairs": 127,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S30",
+            "start": 157.4,
+            "end": 162.55,
+            "subject_still_pct": 32.47,
+            "frame_pairs": 154,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S31",
+            "start": 162.55,
+            "end": 164.77,
+            "subject_still_pct": 14.93,
+            "frame_pairs": 67,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S32",
+            "start": 164.77,
+            "end": 168.67,
+            "subject_still_pct": 28.21,
+            "frame_pairs": 117,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S33",
+            "start": 168.67,
+            "end": 176.2,
+            "subject_still_pct": 13.33,
+            "frame_pairs": 225,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S34",
+            "start": 176.2,
+            "end": 184.78,
+            "subject_still_pct": 31.91,
+            "frame_pairs": 257,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S35",
+            "start": 184.78,
+            "end": 190.72,
+            "subject_still_pct": 57.87,
+            "frame_pairs": 178,
+            "region": "subject_rect",
+            "exempt": "calm lagoon shot: user-approved hold while the cold fills the water"
+          },
+          {
+            "scene_id": "S36",
+            "start": 190.72,
+            "end": 194.72,
+            "subject_still_pct": 99.17,
+            "frame_pairs": 120,
+            "region": "subject_rect",
+            "exempt": "the cold stops the three sharks: approved deliberate freeze on the kill"
+          },
+          {
+            "scene_id": "S37",
+            "start": 194.72,
+            "end": 201.38,
+            "subject_still_pct": 51.0,
+            "frame_pairs": 200,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S38",
+            "start": 201.38,
+            "end": 209.25,
+            "subject_still_pct": 47.88,
+            "frame_pairs": 236,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S39",
+            "start": 209.25,
+            "end": 214.52,
+            "subject_still_pct": 43.04,
+            "frame_pairs": 158,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S40",
+            "start": 214.52,
+            "end": 218.67,
+            "subject_still_pct": 16.8,
+            "frame_pairs": 125,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S41",
+            "start": 218.67,
+            "end": 222.79,
+            "subject_still_pct": 0.0,
+            "frame_pairs": 123,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S42",
+            "start": 222.79,
+            "end": 231.11,
+            "subject_still_pct": 72.8,
+            "frame_pairs": 250,
+            "region": "subject_rect",
+            "exempt": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+          },
+          {
+            "scene_id": "S43",
+            "start": 231.11,
+            "end": 236.06,
+            "subject_still_pct": 29.73,
+            "frame_pairs": 148,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S44",
+            "start": 236.06,
+            "end": 241.54,
+            "subject_still_pct": 61.82,
+            "frame_pairs": 165,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S45",
+            "start": 241.54,
+            "end": 246.64,
+            "subject_still_pct": 35.29,
+            "frame_pairs": 153,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S46",
+            "start": 246.64,
+            "end": 250.34,
+            "subject_still_pct": 99.1,
+            "frame_pairs": 111,
+            "region": "subject_rect",
+            "exempt": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+          },
+          {
+            "scene_id": "S47",
+            "start": 250.34,
+            "end": 255.12,
+            "subject_still_pct": 33.57,
+            "frame_pairs": 143,
+            "region": "subject_rect"
+          },
+          {
+            "scene_id": "S48",
+            "start": 255.12,
+            "end": 257.76,
+            "subject_still_pct": 40.51,
+            "frame_pairs": 79,
+            "region": "subject_rect",
+            "exempt": "end card: user-approved deliberate hold on the closing title"
+          }
+        ]
+      },
+      "threshold": "no scene with the subject still for more than 50% of it (camera motion compensated, diff < 0.006)"
+    },
+    {
+      "name": "cue_gaps",
+      "passed": false,
+      "value": [
+        {
+          "start": 5.49,
+          "end": 10.63,
+          "duration": 5.14
+        },
+        {
+          "start": 26.43,
+          "end": 32.07,
+          "duration": 5.64
+        },
+        {
+          "start": 32.07,
+          "end": 37.66,
+          "duration": 5.59
+        },
+        {
+          "start": 40.56,
+          "end": 46.13,
+          "duration": 5.57
+        },
+        {
+          "start": 46.13,
+          "end": 51.23,
+          "duration": 5.1
+        },
+        {
+          "start": 52.34,
+          "end": 59.04,
+          "duration": 6.7
+        },
+        {
+          "start": 80.35,
+          "end": 86.37,
+          "duration": 6.02
+        },
+        {
+          "start": 90.79,
+          "end": 97.95,
+          "duration": 7.16
+        },
+        {
+          "start": 99.57,
+          "end": 107.71,
+          "duration": 8.14
+        },
+        {
+          "start": 117.0,
+          "end": 122.03,
+          "duration": 5.03
+        },
+        {
+          "start": 144.47,
+          "end": 150.17,
+          "duration": 5.7
+        },
+        {
+          "start": 178.68,
+          "end": 184.78,
+          "duration": 6.1
+        },
+        {
+          "start": 184.78,
+          "end": 190.72,
+          "duration": 5.94
+        },
+        {
+          "start": 194.72,
+          "end": 201.38,
+          "duration": 6.66
+        },
+        {
+          "start": 209.25,
+          "end": 214.52,
+          "duration": 5.27
+        },
+        {
+          "start": 222.79,
+          "end": 229.33,
+          "duration": 6.54
+        },
+        {
+          "start": 241.54,
+          "end": 246.64,
+          "duration": 5.1
+        }
+      ],
+      "threshold": "no window >= 5.0s without an SFX cue or scene cut",
+      "severity": "warning"
+    },
+    {
+      "name": "caption_text_matches_script",
+      "passed": true,
+      "value": "captions match the script word for word",
+      "threshold": "caption text equals the script after normalisation"
+    }
+  ],
+  "failed": [
+    "stillness",
+    "subject_stillness"
+  ],
+  "warnings": [
+    "cue_gaps"
+  ],
+  "generated_at": "2026-11-26T09:17:21+00:00",
+  "slug": "shark-in-river-water"
+}

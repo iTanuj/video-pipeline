@@ -1,0 +1,67 @@
+{
+  "video": "productions/chameleon-mirror-box/renders/full_check.mp4",
+  "loops": 1,
+  "measured": [
+    "stillness_worst: S06 37% (threshold 40%, passes)",
+    "subject_stillness_worst: S16 41% (threshold 50%, passes)",
+    "true_peak: +0.1 dBTP, fixed by mastering later"
+  ],
+  "critique": [
+    {
+      "scene": "S05",
+      "mistake_id": "B12",
+      "problem": "In the end frame (S05_2) the return line runs from the flank (~x 375, y 430 at 540x960) down-left, bends at the mirror-plane edge (~x 150, y 505) and ends in a ~40 px green ellipse sitting on the floor line (~x 215, y 590). It never lands on the flank and the flank shows no one-shade-dimmer copy, so 'They hand back his own color, one step weaker' has no visual payoff; the bent line with an elliptical foot also reads as a lamp arm, not an arrow.",
+      "fix": "Bend the arrow off the plane at (~x 150, y 500) and point its head at the flank mid-body (~x 360, y 450); draw the landed patch one shade dimmer than flank green (mirror_split template, arrow target prop).",
+      "severity": "major",
+      "auto_fixable": false
+    },
+    {
+      "scene": "S12",
+      "mistake_id": "B12",
+      "problem": "End frame (S12_2, caption 'Him.') is still the wide shot of three profile chameleons on two floor bands; L14's beat 'tight on the copy's eye, a flat red disc, behind it another eye smaller and dimmer at the same angle' never appears, so the punchline word plays over a picture that does not change.",
+      "fix": "At the 'Him.' beat cut to a ~300 px flat red eye disc centred (~x 540, y 900 full-scale) with a smaller, dimmer eye disc behind it at the same angle (reverse_view template eye-insert prop).",
+      "severity": "major",
+      "auto_fixable": false
+    },
+    {
+      "scene": "S11",
+      "mistake_id": "C2",
+      "problem": "The still taken just after the beat is an almost empty frame: flat dark-navy field with two cream glass-edge lines crossing near centre (~x 270 of 540, y ~300 and ~725 of 960); no animal, no keeper, bottom ~45% of the frame bare. 'Now look back from inside the glass' ends looking at nothing.",
+      "fix": "End the glass push with the red flank visible centre-frame (~x 540, y 960 full-scale), or cut to the reverse-view subject on the last beat (glass_push template, end-frame prop).",
+      "severity": "major",
+      "auto_fixable": false
+    },
+    {
+      "scene": "S22",
+      "mistake_id": "A5",
+      "problem": "The final contact-sheet tile is 100% black: no box, no copies, no 'All red.' caption. The punchline shot is not held before the black tail, so the last thing the viewer registers is dead black, not the box of dimming red copies.",
+      "fix": "Hold the red-copies frame with its caption for >=1.0 s and place the 3-frame black inside the last 0.4 s of S22 (49.48-51.08 s) in 07_timeline.json, then retake the beat still pre-black.",
+      "severity": "minor",
+      "auto_fixable": true
+    },
+    {
+      "scene": "S07",
+      "mistake_id": "B6",
+      "problem": "The still shows four green chameleons (three wall copies plus him) but no keeper anywhere; the intent places his face pressed to the lid outside the glass with a calm reaction bubble, and the mascot is absent from the frame.",
+      "fix": "Draw the keeper bubble (~220 px, calm face) at the lid's top edge during the S07 beat (copy_fan template, keeper=bubble prop).",
+      "severity": "minor",
+      "auto_fixable": false
+    },
+    {
+      "scene": "S13",
+      "mistake_id": "B12",
+      "problem": "At contact-sheet scale the two cream gauges read blank: no visible red pin on the hue gauge (only a small yellow tick on the right gauge), so 'Brightness runs on its own channel' with the hue gauge pinned at red is not readable in the picture.",
+      "fix": "Draw the pinned hue marker as a 12 px cap in the flank's red at the top of the left gauge (gauge_pair template, pinned-marker colour prop).",
+      "severity": "minor",
+      "auto_fixable": false
+    },
+    {
+      "scene": "S21",
+      "mistake_id": "F3",
+      "problem": "The visible caption chunk reads 'copies, each': two words ending on the function word 'each', a dangling fragment of L23 'Copies behind copies, each step dimmer.'",
+      "fix": "Rechunk L23 in 07_timeline.json as 'Copies behind copies,' / 'each step dimmer.' so no chunk has fewer than 3 words or ends on 'each'.",
+      "severity": "minor",
+      "auto_fixable": true
+    }
+  ]
+}

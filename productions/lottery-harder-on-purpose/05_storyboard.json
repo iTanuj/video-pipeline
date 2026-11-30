@@ -1,0 +1,35 @@
+{
+ "note": "Long-form film stage (05L): this file carries only the music plan for studio film-brief; the film builder directs picture and mix.",
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/tuesday-vibraphone/tuesday_vibraphone.mp3",
+   "lift": "assets/music/cozy-puzzle-1/cozy_puzzle_1_bpm118.mp3",
+   "calm": "assets/music/cozy-puzzle-2/cozy_puzzle_2_bpm90.mp3"
+  },
+  "duck": -10,
+  "sections": [
+   {
+    "name": "hook+B",
+    "track": "main",
+    "from": "0:00",
+    "to": "end of chapter B",
+    "note": "Tuesday Vibraphone (user pick): real vibraphone pulse ~120, solo, 2:08 so it loops; vary level/filter between loops; enter under L02, not under the L01 hook"
+   },
+   {
+    "name": "C sweetener + D nineteen drawings",
+    "track": "lift",
+    "note": "118 BPM, a little more drive for the trade and the record run"
+   },
+   {
+    "name": "E lottery side",
+    "track": "calm",
+    "note": "90 BPM, flattest; the fair-side beat"
+   },
+   {
+    "name": "F ticket in your pocket",
+    "track": "main",
+    "note": "return of the main theme; hard stop on a downbeat before the lever is named (STYLE.md \u00a77)"
+   }
+  ]
+ }
+}

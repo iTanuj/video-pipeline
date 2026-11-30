@@ -1,0 +1,107 @@
+# Stage registry for the conductor (studio/conductor). Order = run order.
+# kind: tier0 (run `run` commands) | llm (cheap-model worker via scripts/oc_worker.sh) | opus (Tier-3 film builder, budgeted)
+# gate: human | auto | off   (gate names from studio/gates.py GATE_NAMES are hash-bound; others are conductor gates in events.jsonl)
+# {slug}, {root}, {prod}, {style}, {topic} are substituted. `accept` commands must all exit 0.
+formats:
+  long:
+    stages: [research, research_factcheck, script, script_factcheck, voice, music_pick, film_brief, film, qa, master, package]
+  # A Short is built from the style's kit: a cheap model writes scenes.json from the
+  # measured voice timing, then the kit's renderer draws it. No Opus, no music yet.
+  short:
+    stages: [research, research_factcheck, script_short, script_factcheck, voice, scenes, render_short, qa_short, package]
+stages:
+  research:
+    kind: llm
+    role: researcher
+    prompt: harness/stages/01_research.md
+    writes: ["01_research.md", "sources.json"]
+    accept: []
+  research_factcheck:
+    kind: llm
+    role: fact_checker
+    prompt: harness/stages/01_research.md
+    task: "Fact-check pass only (section 'A DIFFERENT model re-opens 3 random sources')."
+    reads: ["01_research.md", "sources.json"]
+    writes: ["01_factcheck.json"]
+    accept: []
+  script:
+    kind: llm
+    role: scriptwriter
+    prompt: harness/stages/03_script.md
+    reads: ["01_research.md", "01_factcheck.json", "knowledge/VOICE_GUIDE.md"]
+    writes: ["03_script.json", "03_script.md"]
+    accept: [".venv/bin/python scripts/check_script.py {prod}", ".venv/bin/python scripts/check_voice.py {prod}"]
+    gate: {name: 3_script, mode: human}
+  script_short:
+    kind: llm
+    role: scriptwriter
+    prompt: harness/stages/03_script.md
+    task: "Short script only (section 'Short (45-60 s portrait)'): a 45-60 second Short of about 110-150 words, second person ('you'); the first line restates the cover's question; one surprising fact every two or three lines; the last line is a question back to the viewer. Portrait is the default frame; do not declare landscape."
+    reads: ["01_research.md", "01_factcheck.json", "knowledge/VOICE_GUIDE.md"]
+    writes: ["03_script.json", "03_script.md"]
+    accept: [".venv/bin/python scripts/check_script.py {prod} --format short", ".venv/bin/python scripts/check_voice.py {prod} --format short"]
+    gate: {name: 3_script, mode: human}
+  script_factcheck:
+    kind: llm
+    role: fact_checker
+    prompt: harness/stages/03_script.md
+    task: "Fact-check pass only (section 'Fact-check (different model)')."
+    reads: ["03_script.json", "01_research.md"]
+    writes: ["03_factcheck.json"]
+    accept: []
+  voice:
+    kind: tier0
+    run: [".venv/bin/studio voice {slug}"]
+    writes: ["06_audio"]
+  scenes:
+    kind: llm
+    role: storyboarder
+    prompt: harness/stages/05S_scenes.md
+    reads: ["03_script.json", "06_audio/timing.json", "harness/style/{style}/kit/KIT.md", "harness/style/{style}/kit/SCENE_SCHEMA.json"]
+    writes: ["scenes/scenes.json"]
+    accept: [".venv/bin/python harness/style/{style}/kit/validate.py {prod}/scenes/scenes.json", ".venv/bin/python scripts/check_scenes_sync.py {slug}"]
+  render_short:
+    kind: tier0
+    run: ["sh harness/style/{style}/kit/render.sh {prod}/scenes/scenes.json {prod}/renders/short.mp4 --audio {prod}/06_audio/voice_final.wav"]
+    writes: ["renders/short.mp4", "renders/cover.jpg", "renders/callouts.json"]
+    gate: {name: 8_preview, mode: human, file: "renders/short.mp4"}
+  qa_short:
+    kind: tier0
+    run: [".venv/bin/studio qa {slug} --video {prod}/renders/short.mp4", ".venv/bin/python scripts/check_callouts.py {prod} --callouts {prod}/renders/callouts.json"]
+    writes: []
+  music_pick:
+    kind: tier0
+    run: []
+    writes: []
+    gate: {name: music, mode: human}
+  film_brief:
+    kind: tier0
+    run: [".venv/bin/studio film-brief {slug} --style {style}"]
+    writes: ["film/brief/BRIEF.md"]
+  film:
+    kind: opus
+    budget_kind: film
+    prompt: harness/stages/05L_film.md
+    reads: ["film/brief/BRIEF.md"]
+    writes: ["film/out/film.mp4"]
+    gate: {name: 8_preview, mode: human, file: "film/out/film.mp4"}
+  qa:
+    kind: tier0
+    run: [".venv/bin/studio qa {slug} --video {prod}/film/out/film.mp4"]
+    writes: []
+  master:
+    kind: tier0
+    run: [".venv/bin/studio master {slug} --video {prod}/film/out/film.mp4"]
+    writes: ["renders/final_mastered.mp4"]
+  package:
+    kind: tier0
+    run: [".venv/bin/studio package {slug}"]
+    writes: ["10_package/POST_ME.md"]
+    accept: [".venv/bin/python scripts/check_packaging.py {slug}"]
+    gate: {name: package, mode: human}
+opus:
+  # Headless Claude Code; model named explicitly (no inheritance). Budget per MODEL_USAGE_POLICY §2.
+  command: ["claude", "-p", "--model", "claude-opus-5-5", "--output-format", "json", "--permission-mode", "acceptEdits", "--allowedTools", "Bash,Read,Write,Edit,Glob,Grep"]
+  budget: {film: 1, film_correction: 1}
+  reason: "standing escalation 2026-11-26: film builder, one run per video (MODEL_USAGE_POLICY §2)"
+reviewer_role: reviewer

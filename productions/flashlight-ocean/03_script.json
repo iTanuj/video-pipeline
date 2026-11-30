@@ -1,0 +1,254 @@
+{
+  "title": "What If You Shine a Flashlight at the Bottom of the Ocean?",
+  "target_seconds": 58,
+  "word_count": 148,
+  "voice": {
+    "provider": "kokoro",
+    "voice": "af_heart"
+  },
+  "structure": "Diver POV backbone with Borrowed Eyes reverse shots",
+  "lines": [
+    {
+      "text": "Switch it on.",
+      "shot": "POV",
+      "visual_intent": "Close-up of the flashlight lens in a gloved hand, tilted; the click ignites it by 0.35 s and hard rings flare; the premise title is on screen.",
+      "claim_ids": [],
+      "block": "A1",
+      "sfx_hint": "click",
+      "on_screen_text": "WHAT IF\u2026 YOU SHINE A FLASHLIGHT AT THE BOTTOM OF THE OCEAN?",
+      "id": "L01"
+    },
+    {
+      "text": "Three and a half kilometers down, your beam finds drifting white flakes. Marine snow. Then nothing.",
+      "shot": "POV",
+      "visual_intent": "Beam raking diagonally; a giant ragged flake of marine snow tumbles in the cone; the depth readout ticks up to 3,500 M; at 'Then nothing' the beam swings off to empty black.",
+      "claim_ids": [
+        "C4",
+        "C18"
+      ],
+      "block": "A2",
+      "on_screen_text": "3,500 M",
+      "id": "L02",
+      "pause_before": 1.0
+    },
+    {
+      "text": "No sunlight reaches this far.",
+      "shot": "POV",
+      "visual_intent": "Wide shot: a tiny diver ringed in yellow and a tiny cone in a huge black frame, pulling away.",
+      "claim_ids": [
+        "C1"
+      ],
+      "block": "A2",
+      "id": "L03"
+    },
+    {
+      "text": "Nothing you can see is looking back.",
+      "shot": "POV",
+      "visual_intent": "Beam swings to the far left edge and lights nothing.",
+      "claim_ids": [],
+      "block": "A2",
+      "id": "L04"
+    },
+    {
+      "text": "Now look back through their eyes.",
+      "shot": "OTHER",
+      "visual_intent": "The beam strikes a fish's huge eye seen from outside, a tiny star in the pupil; we push into the pupil, hard cut to black, and the round window blinks open.",
+      "claim_ids": [],
+      "block": "B1",
+      "sfx_hint": "whoosh, boom",
+      "id": "L05"
+    },
+    {
+      "text": "Down here, light is something animals make. It's usually blue.",
+      "shot": "REVERSE:blue-tuned fish",
+      "visual_intent": "Round blue-only window blinks open; blue bioluminescence bursts; a lanternfish crosses with glowing belly lights.",
+      "claim_ids": [
+        "C10"
+      ],
+      "block": "B2",
+      "id": "L06"
+    },
+    {
+      "text": "Their eyes are built for blue. Your beam is full of it.",
+      "shot": "REVERSE:blue-tuned fish",
+      "visual_intent": "The window blows open to full-bleed as your flashlight, seen head-on with the diver's silhouette behind it, swells to a blinding blue sun.",
+      "claim_ids": [
+        "C9",
+        "C2"
+      ],
+      "block": "B2",
+      "id": "L07"
+    },
+    {
+      "text": "One fish bolts the moment your light comes on.",
+      "shot": "REVERSE:fleeing fish",
+      "visual_intent": "A fanged fish in the glare startles, turns and bolts; the diver's face pops in shocked.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "B2",
+      "id": "L08"
+    },
+    {
+      "text": "The one beside it doesn't even flinch.",
+      "shot": "REVERSE:grenadier-type fish",
+      "visual_intent": "A big-eyed fish hangs in the glare, one slow blink, a fin flick; the diver pops in offended.",
+      "claim_ids": [
+        "C12"
+      ],
+      "block": "B2",
+      "id": "L09"
+    },
+    {
+      "text": "A vent shrimp's eyes sit on its back, built for the faintest light.",
+      "shot": "REVERSE:vent shrimp",
+      "visual_intent": "Pale shrimp on a vent chimney; the beam arrives and the patch on each back flares.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "B3",
+      "id": "L10"
+    },
+    {
+      "text": "Lights like yours may have blinded them.",
+      "shot": "REVERSE:vent shrimp",
+      "visual_intent": "Brightness contours bloom, blow out, then collapse to dark: the eye is gone.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "B4",
+      "id": "L11",
+      "pause_before": 0.4
+    },
+    {
+      "text": "So you try red.",
+      "shot": "POV",
+      "visual_intent": "The diver squints at the white beam and slides a red filter on, then looks smug.",
+      "claim_ids": [
+        "C9"
+      ],
+      "block": "C0",
+      "sfx_hint": "filter click, low-pass",
+      "id": "L12"
+    },
+    {
+      "text": "Most of them can't see it.",
+      "shot": "REVERSE:blue-tuned fish",
+      "visual_intent": "Blue window: the red beam is only a dashed outline; a fish swims straight through it.",
+      "claim_ids": [
+        "C9"
+      ],
+      "block": "C1",
+      "id": "L13",
+      "pause_before": 0.55
+    },
+    {
+      "text": "Most.",
+      "shot": "REVERSE:loosejaw",
+      "visual_intent": "A loosejaw head slides in, red organ igniting; the diver pops in worried.",
+      "claim_ids": [
+        "C9",
+        "C11"
+      ],
+      "block": "C2",
+      "id": "L14",
+      "pause_before": 0.6
+    },
+    {
+      "text": "The loosejaw carries a red searchlight of its own, and eyes that can see it.",
+      "shot": "REVERSE:loosejaw",
+      "visual_intent": "Split view: blue-only above, red-only below; the red cone sweeps the crustacean while the lanternfish swims past oblivious.",
+      "claim_ids": [
+        "C11"
+      ],
+      "block": "C3",
+      "id": "L15",
+      "pause_before": 0.7
+    },
+    {
+      "text": "Its dinner never sees it coming.",
+      "shot": "REVERSE:loosejaw",
+      "visual_intent": "Jaw opens on 'never sees', holds, snaps shut on 'coming' with a camera punch.",
+      "claim_ids": [
+        "C11"
+      ],
+      "block": "C3",
+      "id": "L16"
+    },
+    {
+      "text": "So you click back to white.",
+      "shot": "POV",
+      "visual_intent": "Your hand flips the red filter off: a click and the beam wipes red to white as eyes open around you.",
+      "claim_ids": [
+        "C9"
+      ],
+      "block": "D1",
+      "sfx_hint": "click, white switch",
+      "id": "L17"
+    },
+    {
+      "text": "You came to see the deep.",
+      "shot": "POV",
+      "visual_intent": "Eyes open one by one around the cone.",
+      "claim_ids": [],
+      "block": "D1",
+      "id": "L18"
+    },
+    {
+      "text": "The deep just saw you.",
+      "shot": "OTHER",
+      "visual_intent": "Pull back from one huge eye to rings of eyes around the diver.",
+      "claim_ids": [],
+      "block": "D2",
+      "id": "L19",
+      "pause_before": 0.5
+    },
+    {
+      "text": "One star. Too bright.",
+      "shot": "OTHER",
+      "visual_intent": "Review card, star slam, then the diver clicks the flashlight off to black.",
+      "claim_ids": [],
+      "block": "D3",
+      "sfx_hint": "thud, ding, click-off",
+      "id": "L20",
+      "pause_before": 0.4
+    }
+  ],
+  "self_check": {
+    "all_factual_lines_mapped": true,
+    "weak_claims": [
+      {
+        "line": "L11",
+        "issue": "C21: Herring, Gaten and Shelton (Nature 1999) is a short correspondence; it suggests floodlights irretrievably damaged vent shrimp eyes, inferred from collection method and eye morphology, not a direct experiment. The line says 'may have blinded', which matches."
+      },
+      {
+        "line": "L06",
+        "issue": "'Light is something animals make' is supported for the aphotic zone (C1: no sunlight below 1,000 m; C10: bioluminescence). 'Usually blue' is C10."
+      },
+      {
+        "line": "L07",
+        "issue": "'Your beam is full of blue' is inference from a white beam's spectrum plus C9."
+      },
+      {
+        "line": "L08-L09",
+        "issue": "Species unnamed; C12 identities and depths unconfirmed."
+      },
+      {
+        "line": "L10",
+        "issue": "Vent shrimp at about 3,500 m fits the depth (C16, medium)."
+      },
+      {
+        "line": "L14-L16",
+        "issue": "Loosejaw depth unsourced; 'Most' must stay since A. fimbria sometimes fled from red."
+      },
+      {
+        "line": "L02",
+        "issue": "'Three and a half kilometers' equals the on-screen 3,500 M; NOAA's average is 3,682 m."
+      }
+    ]
+  },
+  "ending_note": "The punchline lands on the review card, then the diver clicks the flashlight off to black; the click-off flows into the click-on of the first frame so the Short loops.",
+  "flip_note": "Between L04 and L05 there is no narration: a silent visual flip (the beam's lens-circle swells and iris-closes into the animal's round viewport, with the diver now a tiny distant star). Revision 2 after user edits: transition line cut, barreleye replaced by the hydrothermal vent shrimp (C16, about 3,500 m, matches the setting), squid/LED line cut.",
+  "revision": "Revision 3 (Opus path-to-9): premise title and ignite hook; explicit flip line; accurate bioluminescence line; Herring et al. 1999 blinding beat; red-to-white return line; one depth figure (3,500 M); voice blocks A-D with pause_before/after for paragraph mode.",
+  "voice_blocks_note": "Paragraph mode: lines sharing a block are voiced in one Kokoro call; gaps between blocks follow the punctuation unless pause_before overrides (Most. 0.6 s, The deep just saw you. 0.5 s, One star. 0.4 s)."
+}

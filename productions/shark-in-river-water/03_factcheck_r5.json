@@ -1,0 +1,113 @@
+{
+  "checker_model": "opencode-go/glm-5.3-flash (glm-5.3-flash, fact_checker tier-1)",
+  "lines": [
+    {
+      "line": "L43",
+      "verdict": "OK",
+      "quote": "Water temperature can be estimated as the main factor limiting the range of Carcharhinus leucas, not only in coastal marine habitats but even in freshwater habitats.",
+      "note": "The framing question adds no new fact and is answered by the chapter's three cold records; the join from L41-L42 ('The bill is paid out of sight.') into this question is clean as heard, with only a cosmetic double 'So' opening at L41 and L43."
+    },
+    {
+      "line": "L44",
+      "verdict": "OK",
+      "quote": "The time of residence of juvenile C. leucas in river and estuary systems was estimated to be as great as five years in the Brisbane River, Australia (Pillans 2006), between three and five years in the Shark River Estuary, Florida (Matich & Heithaus 2012), and as short as one year in the Caloosahatchee River, Florida (Heupel & Simpfendorfer 2008).",
+      "note": "Juveniles staying in rivers for years is quoted directly from S4 and the line speaks no figure."
+    },
+    {
+      "line": "L45",
+      "verdict": "REWORD",
+      "quote": "Snelson & Bradley (1978), Gilmore Jr. et al. (1978), and Snelson (1979) reported several fatalities in C. leucas in the Indian River Lagoon system, caused by the extremely cold winter of 1976-1977 and hypothermal water conditions down to 4 °C.",
+      "note": "The source names the winter as 1976-1977, so 'the winter of nineteen seventy-six' truncates the event by a year; the four-degree minimum is correct."
+    },
+    {
+      "line": "L46",
+      "verdict": "REWORD",
+      "quote": "Snelson & Bradley (1978), Gilmore Jr. et al. (1978), and Snelson (1979) reported several fatalities in C. leucas in the Indian River Lagoon system, caused by the extremely cold winter of 1976-1977 and hypothermal water conditions down to 4 °C.",
+      "note": "The source reports 'several fatalities', not the death of every bull shark living in the lagoon, so 'The bull sharks living in that lagoon died' overgeneralizes the record to all of them."
+    },
+    {
+      "line": "L47",
+      "verdict": "OK",
+      "quote": "Matich & Heithaus (2012) also reported the effects on juvenile C. leucas of an extreme winter weather phenomenon in the Shark River Estuary in Florida, a \"cold snap\" of nearly two weeks in January 2010 with a water temperature minimum of 9.1 °C at the peak of the event. This extreme climatic event resulted either in the death of sharks or in sharks permanently leaving the estuary system.",
+      "note": "Both outcomes (killed or displaced), the January 2010 timing, the Florida Shark River estuary and the juveniles match the source, and no temperature figure is spoken."
+    },
+    {
+      "line": "L48",
+      "verdict": "OK",
+      "quote": "The authors suggested that the most effective limiting factor for the movement of sharks in this river was water temperature, with temperatures below 24 °C (i.e., the temperature at the river mouth) limiting the movement of sharks in the Mississippi River.",
+      "note": "The line keeps the source's hedge ('suggested limit') and the place (the Mississippi's mouth) correctly."
+    },
+    {
+      "line": "L49",
+      "verdict": "OK",
+      "quote": "Water temperature can be estimated as the main factor limiting the range of Carcharhinus leucas, not only in coastal marine habitats but even in freshwater habitats.",
+      "note": "The cold-not-fresh-water conclusion is scoped to the three records above it and matches S4's temperature-as-main-limiting-factor reading, where cold ends a stay by death or permanent departure."
+    },
+    {
+      "line": "L50",
+      "verdict": "OK",
+      "quote": "This extreme climatic event resulted either in the death of sharks or in sharks permanently leaving the estuary system.",
+      "note": "'Cold is.' is the correct two-word delivery of the chapter's thesis and the records behind it show cold literally ending residence."
+    },
+    {
+      "line": "L51",
+      "verdict": "CUT",
+      "quote": "",
+      "note": "Pure filler that adds no fact beyond the thesis already delivered at L49-L50, and its bank staging ('You stand on the bank...') duplicates the opening of L53 ('Now stand on the bank with the lamp'), so the chapter pre-spends the next chapter's entrance."
+    },
+    {
+      "line": "L52",
+      "verdict": "CUT",
+      "quote": "",
+      "note": "Carries no claim and says nothing ('the water is what the lamp shows' is trivially true), and it repeats the same bank-and-lamp staging again before L53 re-establishes the bank a third time."
+    }
+  ],
+  "chapter_rewrite": [
+    {
+      "id": "L43",
+      "text": "So what finally drives a bull shark out of a river?",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L44",
+      "text": "Not the fresh water. A young bull shark can live in a river for years at a time.",
+      "claim_ids": ["C25", "C28"]
+    },
+    {
+      "id": "L45",
+      "text": "In a Florida lagoon, the winter of nineteen seventy-six and seventy-seven brought the water down to four degrees.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L46",
+      "text": "That cold killed some of the bull sharks living in the lagoon.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L47",
+      "text": "A cold snap in twenty ten killed or displaced the young in Florida's Shark River estuary.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L48",
+      "text": "At the Mississippi's mouth, twenty-four degrees is the suggested limit on how far upstream a bull shark goes.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L49",
+      "text": "So the river is not what ends a bull shark's time in fresh water.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L50",
+      "text": "Cold is.",
+      "claim_ids": ["C25"]
+    },
+    {
+      "id": "L51",
+      "text": "And cold is not the only thing the brown water hides.",
+      "claim_ids": []
+    }
+  ],
+  "summary": "Chapter G checks against S4 (Gausmann 2021) with two rewords and two cuts. L45 must name the winter as 1976-77, not just 1976, because S4 dates the Indian River Lagoon hypothermal event to the winter of 1976-1977 at 4 °C. L46 must drop from all the lagoon's bull sharks to some of them, because S4 reports 'several fatalities', not total mortality. L43, L44, L47, L48, L49 and L50 are OK: the years-in-a-river claim matches the quoted juvenile residence record (up to five years in the Brisbane River), the 2010 Shark River record keeps both outcomes (killed or displaced) with no temperature figure spoken, the Mississippi line keeps the source's 'suggested' hedge at 24 °C at the river mouth, and the cold-not-fresh-water conclusion stays scoped to those records. L51 and L52 are cut: they carry no new fact (the thesis is already delivered at L49-L50) and their bank-and-lamp staging pre-spends and twice duplicates the opening of L53 ('Now stand on the bank with the lamp, in the same brown water'). Joins as heard: L41-L42 into L43 is a clean turn (only a cosmetic double 'So' at L41 and L43, not a fact issue), and L53-L55 after the rewrite still open chapter H cleanly because the new closing turn ('And cold is not the only thing the brown water hides.') leads into the bank and the lamp without naming either. The rewritten chapter keeps the same facts, no filler, 120 words in 9 lines, ending on that one turn into the bank."
+}

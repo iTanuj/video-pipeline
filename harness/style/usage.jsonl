@@ -1,0 +1,15 @@
+{"at":"2026-11-26T13:25:43Z","job":"brand_s1","model":"claude-opus (subagent)","tier":3,"reason":"standing escalation 2026-11-26: initial visual identity (logo concepts + 3 niche styleframes) for Lever Theory","status":"started"}
+{"at":"2026-11-26T13:44:18Z","job":"brand_s1","model":"claude-opus (subagent)","tier":3,"status":"finished","wall_min_approx":18,"tokens":"not exposed to the subagent","outputs":"harness/style/lever-theory, lt-scams, lt-money, lt-engineering"}
+{"at":"2026-11-26T13:44:46Z","job":"brand_s1","model":"claude-opus (subagent)","tier":3,"status":"done","tokens":270321,"tool_uses":80,"wall_s":1125,"outputs":"harness/style/lever-theory + lt-scams/lt-money/lt-engineering styleframes"}
+{"at":"2026-11-26T14:37:13Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"reason":"standing escalation 2026-11-26: identity motion (3 style demos, logo sting, end card, channel art, reusable parts)","status":"started"}
+{"at":"2026-11-26T14:57:55Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"status":"stopped: disk full after lt-scams demo","tokens":207790,"tool_uses":40,"wall_s":523}
+{"at":"2026-11-26T14:59:08Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"status":"resumed after disk freed (same run, not a new escalation)"}
+{"at":"2026-11-26T15:10:50Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"status":"done (resumed part)","tokens":297789,"tool_uses":49,"wall_s":691}
+{"at":"2026-11-26T15:31:29Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"status":"correction run (user review: money ring, eng labels, sting redesign+sound)"}
+{"at":"2026-11-26T15:36:16Z","job":"brand_s2","model":"claude-opus (subagent)","tier":3,"status":"correction run done","tokens":333330,"tool_uses":17,"wall_s":270}
+{"at":"2026-11-28T19:29:53Z","job":"style_wi-midcentury","model":"claude-opus (subagent)","tier":3,"status":"frames done","reason":"user asked for more art styles for the what-if Shorts lane, 2026-11-29"}
+{"at":"2026-11-28T19:32:46Z","job":"style_wi-softtoy","model":"claude-opus (subagent)","tier":3,"status":"frames done","reason":"user asked for more art styles for the what-if Shorts lane, 2026-11-29"}
+{"at":"2026-11-28T19:36:37Z","job":"style_wi-crayon","model":"claude-opus (subagent)","tier":3,"status":"frames done","reason":"user asked for more art styles for the what-if Shorts lane, 2026-11-29"}
+{"at":"2026-11-29T05:34:58Z","job":"style_wi-crayon_fix","model":"deepseek-ai/deepseek-v4.1-flash-1017","tier":1,"status":"correction round (Opus limit reached; mechanical edits)"}
+{"at":"2026-11-29T06:41:26Z","job":"kit_wi-crayon","model":"claude-opus (subagent)","tier":3,"status":"kit done","reason":"user chose kit model + funny character identity, 2026-11-29"}
+{"at":"2026-11-29T09:22:29Z","job":"kit_fix_labels_stub","model":"deepseek-ai/deepseek-v4.1-flash-1017","tier":1,"status":"kit correction"}

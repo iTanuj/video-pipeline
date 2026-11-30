@@ -1,0 +1,119 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-money motion demo (12 s, 24 fps, 120 BPM: a beat = 0.5 s). The left-digit effect continues:
+     the price climbs in, the 9 snaps orange on the beat, the pencil rings it and writes, the figures tick in one per eighth,
+     then 8 of 12 turn ink in a ripple ordered by distance from the 9. Numbers are illustrative. Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #EAE8E3; }
+#stage, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script type="module">
+import { C, M, G, COL, cx, el, txt, seg, snap, lerp, defs, uid, riseText, rule, captionRow, pencilRing, pencilLine, pencilNote } from './parts/swiss.js';
+import { figureRow } from './parts/figure.js';
+import { price } from './parts/price.js';
+
+const B = 0.5, E = B / 2;          // beat, eighth
+const T = {                        // every onset on a beat or a subdivision
+  paper: 0, rows: 0.25, price: 0.5, lead: 1.5, words: 2.0, snap9: 4 * B, skip: 4 * B + E,
+  ring: 5 * B, leader: 5 * B + 0.6, note1: 6 * B + E, bracket: 9 * B, note2: 9 * B + 0.5,
+  rowLead: 12 * B, figs: 13 * B, ripple: 20 * B, count: 21 * B + E, gapNote: 22 * B,
+};
+const svg = document.getElementById('stage');
+let S = {};
+
+function build() {
+  defs(svg);
+  const W = el('g', {}, svg);
+  el('rect', { width: 1920, height: 1080, fill: C.page }, W);
+  // right page (the artifact) on white paper from column 4, appearing by a wipe
+  const pid = uid('pw'), cp = el('clipPath', { id: pid }, W); S.wipe = el('rect', { x: cx(4) - G, y: 0, width: 0, height: 1080 }, cp);
+  const right = el('g', { 'clip-path': `url(#${pid})` }, W);
+  el('rect', { x: cx(4) - G, y: 0, width: 1920 - cx(4) + G, height: 1080, fill: C.paper }, right);
+  const gr = el('g', { stroke: C.grid, 'stroke-width': 1 }, right);
+  for (let i = 4; i < 12; i++) { el('line', { x1: cx(i), x2: cx(i), y1: 0, y2: 1080 }, gr); el('line', { x1: cx(i) + COL, x2: cx(i) + COL, y1: 0, y2: 1080 }, gr); }
+
+  // caption rows (24 px, readable at 1080p): section label left page, figure label right page; top-right 160 px kept for the badge
+  S.rowL = captionRow(W, cx(0), 96, COL * 4 + G * 3, '02 · Money psychology');
+  S.rowR = captionRow(W, cx(4), 96, COL * 7 + G * 6, 'Fig. 4   Same price, read left to right');
+
+  // left page: grey lead-in + bold statement, each word clip-revealed on its timestamp
+  S.lead = riseText(W, 'The left-digit effect', { x: cx(0), y: 676, 'font-size': 28, 'font-weight': 500, fill: C.g2 });
+  S.words = [];
+  ['Your brain reads', 'the first digit,', 'then mostly stops', 'reading.'].forEach((line, li) => {
+    let x = cx(0) - 3;
+    for (const w of line.split(' ')) {
+      const r = riseText(W, w, { x, y: 748 + li * 62, 'font-size': 56, 'font-weight': 800, fill: C.ink, 'letter-spacing': '-0.02em' });
+      x += r.t.getComputedTextLength() + 15; S.words.push(r);
+    }
+  });
+
+  // the giant price: all ink at first; the 9 becomes the exception on the beat
+  S.price = price(W, [['$', 'ink'], ['9', 'ink'], ['.', 'ink'], ['9', 'ink'], ['9', 'ink']], { x: cx(4) - 18, y: 560, size: 420 });
+  const b9 = S.price.segs[1].box, bd = S.price.segs[2].box, b99 = S.price.segs[4].box;
+
+  // pencil notes, pinned to the marks (at most two per frame)
+  const pn = el('g', {}, W);
+  const r9x = b9.x + b9.width / 2, r9y = b9.y + b9.height * 0.56;
+  // the ring is centred on the 9's measured INK bounds and pinned to the 9 (it follows the exception's drift)
+  const i9 = S.price.segs[1].ink; S.ringG = el('g', {}, pn);
+  S.ring = pencilRing(S.ringG, i9.x + i9.width / 2, i9.y + i9.height / 2, i9.width / 2 + 40, i9.height / 2 + 34, 11);
+  S.leader = pencilLine(pn, [[r9x + 18, b9.y + b9.height * 0.14 - 30], [r9x + 70, 170], [r9x + 120, 150]], 12);
+  S.n1a = pencilNote(pn, 'read first: the price', r9x + 134, 156, { size: 30 });
+  S.n1b = pencilNote(pn, 'now "feels like nine"', r9x + 134, 194, { size: 30 });
+  const bx0 = bd.x + 6, bx1 = b99.x + b99.width - 6, by = 604;
+  S.bracket = pencilLine(pn, [[bx0, by - 10], [bx0 + 4, by], [(bx0 + bx1) / 2, by + 3], [bx1 - 4, by], [bx1, by - 10]], 13, 2.8);
+  S.n2 = pencilNote(pn, 'weighed last, and least', bx0 + 8, by + 46, { size: 30, rot: -1.5 });
+  S.x9 = r9x;
+
+  // people as units: 12 shoppers, one per eighth; then 8 of 12 turn ink, ordered by distance from the 9
+  const base = 930, H = 116, gap = 92, x0 = cx(4) + 44;
+  S.rowLead = riseText(W, 'Which feels cheaper: $10.00 or $9.99?', { x: cx(4), y: 770, 'font-size': 28, 'font-weight': 500, fill: C.g2 });
+  S.figs = figureRow(W, x0, base, 12, gap, H);
+  S.base = rule(W, cx(4), base + 8, cx(11) + COL - cx(4), { sw: 2 });
+  S.count = riseText(W, '8 of 12 pick $9.99 as cheaper', { x: cx(4), y: base + 56, 'font-size': 26, 'font-weight': 500, fill: C.ink });
+  S.gapNote = riseText(W, 'A one-cent gap, read as a one-dollar gap.', { x: cx(11) + COL, y: base + 56, 'font-size': 26, 'font-weight': 500, fill: C.g2, 'text-anchor': 'end' });
+  LT.placeVideoBadge(document.getElementById('hudlayer'), { k: 'a', tile: 'ink' });
+}
+
+function render(t) {
+  S.wipe.setAttribute('width', (1920 - cx(4) + G) * snap(seg(t, T.paper, T.paper + B)));
+  S.rowL.set(t, T.rows); S.rowR.set(t, T.rows + E);
+  S.price.set(t, T.price, T.price + 3 * E, 3);                       // climbs in, three eased steps of an eighth
+  S.lead.set(snap(seg(t, T.lead, T.lead + E)));
+  S.words.forEach((w, i) => { const a = T.words + i * (E / 2); w.set(snap(seg(t, a, a + E))); });   // one word per sixteenth
+  // the exception: the 9 snaps orange on the beat, then drifts off-grid linearly (it moves differently)
+  S.price.tone(1, t >= T.snap9 ? 'acc' : 'ink');
+  S.price.move(1, 0, -16 * seg(t, T.snap9, T.snap9 + 2 * B));
+  S.ringG.setAttribute('transform', `translate(0 ${-16 * seg(t, T.snap9, T.snap9 + 2 * B)})`);
+  // ".99" drops to skip-grey in a ripple ordered by distance from the 9
+  [2, 3, 4].forEach((i, k) => S.price.tone(i, t >= T.skip + k * (E / 2) ? 'skip' : 'ink'));
+  // the pencil writes: ring linearly in 0.6 s, the leader follows, the note is written left to right
+  S.ring.set(seg(t, T.ring, T.ring + 0.6));
+  S.leader.set(seg(t, T.leader, T.leader + 0.3));
+  S.n1a.set(seg(t, T.note1, T.note1 + 0.8)); S.n1b.set(seg(t, T.note1 + 0.85, T.note1 + 1.6));
+  S.bracket.set(seg(t, T.bracket, T.bracket + 0.45));
+  S.n2.set(seg(t, T.note2, T.note2 + 0.9));
+  // figures
+  S.rowLead.set(snap(seg(t, T.rowLead, T.rowLead + E)));
+  S.base.set(seg(t, T.rowLead, T.rowLead + B));
+  S.figs.set(t, T.figs, E);
+  S.figs.ripple(t, T.ripple, S.x9, 8, E / 2);
+  S.count.set(snap(seg(t, T.count, T.count + E)));
+  S.gapNote.set(snap(seg(t, T.gapNote, T.gapNote + E)));
+}
+window.DUR = 12;
+window.render = render;
+window.EV = [{ t: T.price, type: 'clack' }, { t: T.snap9, type: 'exception' }, { t: T.ring, type: 'pencil' }, ...[...Array(12)].map((_, i) => ({ t: T.figs + i * E, type: 'tap' })), { t: T.ripple, type: 'ripple' }];
+for (const w of ['800 420px', '800 56px', '500 28px']) await document.fonts.load(`${w} 'Archivo'`);
+await document.fonts.ready;
+build(); render(0); window.READY = true;
+</script>
+</body></html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · end card (BRAND.md §6), 1920×1080, 5 s seamless loop. Wordmark C (the V is the one orange element), the line,
+     and three EMPTY slots for YouTube's own end-screen elements: two 16:9 video slots (720×405 at x 1104, y 120 / 555) and a
+     220 px subscribe circle (x 96, y 560). The slots carry only a quiet fog panel; no fake buttons, no text, no motion behind them.
+     Inside the 1920×1080 frame every element keeps ≥ 96 px from the sides and ≥ 120 px from top and bottom.
+     ?ground=paper (default) | scams | money | engineering. Idle life: a faint dot lattice drifting one cell per loop (masked off the slots). -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+svg { position: absolute; left: 0; top: 0; }
+text { font-family: 'Archivo', sans-serif; }
+</style></head>
+<body>
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="logos.js"></script>
+<script>
+const GROUNDS = { paper: '#F3F0EA', scams: '#EFE6D6', money: '#EAE8E3', engineering: '#ECEAE5' };
+const q = new URLSearchParams(location.search), gk = GROUNDS[q.get('ground')] ? q.get('ground') : 'paper';
+const BG = GROUNDS[gk], INK = '#121417', GRAPHITE = '#5E636B', FOG = '#DAD6CE', ACC = '#FF5A1F';
+const NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('s');
+const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+// layout (BRAND.md §6)
+const SLOTS = [[1104, 120, 720, 405], [1104, 555, 720, 405]], SUB = [96 + 110, 560 + 110, 110], CELL = 32, LOOP = 5;
+let lattice;
+function build() {
+  document.body.style.background = BG;
+  const defs = el('defs', {}, svg);
+  const pat = el('pattern', { id: 'dots', width: CELL, height: CELL, patternUnits: 'userSpaceOnUse' }, defs);
+  el('circle', { cx: CELL / 2, cy: CELL / 2, r: 1.7, fill: 'rgba(18,20,23,.09)' }, pat);
+  const m = el('mask', { id: 'free' }, defs);
+  el('rect', { width: 1920, height: 1080, fill: '#fff' }, m);
+  for (const [x, y, w, h] of SLOTS) el('rect', { x: x - 24, y: y - 24, width: w + 48, height: h + 48, fill: '#000' }, m);
+  el('circle', { cx: SUB[0], cy: SUB[1], r: SUB[2] + 24, fill: '#000' }, m);
+  el('rect', { width: 1920, height: 1080, fill: BG }, svg);
+  const lg = el('g', { mask: 'url(#free)' }, svg);
+  lattice = el('rect', { x: -CELL, y: -CELL, width: 1920 + 2 * CELL, height: 1080 + 2 * CELL, fill: 'url(#dots)' }, lg);
+  // empty slots: a quiet fog panel only (YouTube draws the real elements on top)
+  for (const [x, y, w, h] of SLOTS) el('rect', { x, y, width: w, height: h, fill: FOG, opacity: .55 }, svg);
+  el('circle', { cx: SUB[0], cy: SUB[1], r: SUB[2], fill: FOG, opacity: .55 }, svg);
+  // wordmark C, 600 px wide, top at y 160; the line under it
+  const L = window.LT_LOGOS.c, [vx, vy, vw, vh] = L.vb, S = 600 / vw;
+  const wm = el('g', { transform: `translate(${96 - 74 * S} ${160 - vy * S}) scale(${S})` }, svg);
+  for (const p of L.parts) el('path', { d: p.d, fill: p.role === 'ink' ? INK : ACC }, wm);
+  const t = el('text', { x: 96, y: 300 + 30, 'font-size': 40, 'font-weight': 500, fill: GRAPHITE }, svg); t.textContent = 'Find the hidden lever.';
+}
+window.DUR = LOOP;
+window.render = t => { const p = (t % LOOP) / LOOP; lattice.setAttribute('transform', `translate(${CELL * p} ${CELL * p})`); };   // one cell per loop: seamless
+document.fonts.load("500 40px 'Archivo'").then(() => document.fonts.ready).then(() => { build(); render(0); window.READY = true; });
+</script>
+</body></html>

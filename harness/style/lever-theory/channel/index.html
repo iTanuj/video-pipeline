@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · channel art. ?kind=profile (800×800: logo A on Night, sized to read in a 98 px circle crop)
+     | banner (2560×1440: wordmark C + "Find the hidden lever." inside the centre 1546×423 safe area) | preview (banner + safe areas outlined). -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+* { margin: 0; padding: 0; } html, body { overflow: hidden; background: #0D1015; } svg { position: absolute; left: 0; top: 0; }
+text { font-family: 'Archivo', sans-serif; }
+</style></head>
+<body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="logos.js"></script>
+<script>
+const NIGHT = '#0D1015', PAPER = '#F3F0EA', STONE = '#A9A59C', ACC = '#FF5A1F';
+const kind = new URLSearchParams(location.search).get('kind') || 'profile';
+const NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('s');
+const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const logo = (k, parent, x, y, w, ink = PAPER) => {   // logo k with its PATH bounds (not the padded viewBox) at (x, y), w px wide
+  const L = window.LT_LOGOS[k], tmp = el('g', {}, svg); for (const p of L.parts) el('path', { d: p.d }, tmp);
+  const b = tmp.getBBox(); tmp.remove(); const S = w / b.width;
+  const g = el('g', { transform: `translate(${x - b.x * S} ${y - b.y * S}) scale(${S})` }, parent);
+  for (const p of L.parts) el('path', { d: p.d, fill: p.role === 'ink' ? ink : ACC }, g);
+  return { h: b.height * S };
+};
+function build() {
+  if (kind === 'profile') {
+    const W = 800; svg.setAttribute('width', W); svg.setAttribute('height', W);
+    el('rect', { width: W, height: W, fill: NIGHT }, svg);
+    // mark 620 px wide (78 % of the canvas) centred on its bounds: the circle crop keeps both bar ends; at 98 px the bar is ~4 px, the fulcrum ~19 px
+    const w = 620, L = window.LT_LOGOS.a; const tmp = el('g', {}, svg); for (const p of L.parts) el('path', { d: p.d }, tmp); const b = tmp.getBBox(); tmp.remove();
+    logo('a', svg, (W - w) / 2, (W - b.height * w / b.width) / 2, w);
+    return;
+  }
+  const W = 2560, H = 1440; svg.setAttribute('width', W); svg.setAttribute('height', H);
+  el('rect', { width: W, height: H, fill: NIGHT }, svg);
+  const defs = el('defs', {}, svg), pat = el('pattern', { id: 'd', width: 40, height: 40, patternUnits: 'userSpaceOnUse' }, defs);
+  el('circle', { cx: 20, cy: 20, r: 2, fill: 'rgba(169,165,156,.10)' }, pat);
+  el('rect', { width: W, height: H, fill: 'url(#d)' }, svg);
+  // safe area: centre 1546 × 423 (x 507–2053, y 508.5–931.5). Wordmark 1120 wide + the line, centred as one block.
+  const ww = 1120, wmH = ww * 686 / (8945 - 74), gap = 64, ts = 52, blockH = wmH + gap + ts, top = (H - blockH) / 2;
+  logo('c', svg, (W - ww) / 2, top, ww);
+  const t = el('text', { x: W / 2, y: top + wmH + gap + ts * 0.74, 'font-size': ts, 'font-weight': 500, fill: STONE, 'text-anchor': 'middle', 'letter-spacing': '0.01em' }, svg);
+  t.textContent = 'Find the hidden lever.';
+  if (kind === 'preview') {
+    const box = (x, y, w, h, label, col) => { el('rect', { x, y, width: w, height: h, fill: 'none', stroke: col, 'stroke-width': 4, 'stroke-dasharray': '18 10' }, svg);
+      const l = el('text', { x: x + 16, y: y - 16, 'font-size': 30, 'font-weight': 700, fill: col, 'letter-spacing': '0.06em' }, svg); l.textContent = label; };
+    box(0, (H - 423) / 2, W, 423, 'DESKTOP (MAX) 2560 × 423', '#7FA7FF');
+    box((W - 1546) / 2, (H - 423) / 2, 1546, 423, 'SAFE AREA · ALL DEVICES 1546 × 423', '#FFD15C');
+    box((W - 1855) / 2, (H - 423) / 2 - 2, 1855, 427, '', '#7FE0B0');
+    const n = el('text', { x: 40, y: H - 40, 'font-size': 30, 'font-weight': 500, fill: STONE }, svg); n.textContent = 'Preview only (guides are not part of the banner). Full 2560 × 1440 shows on TV; tablet 1855 × 423 (green).';
+  }
+}
+window.DUR = 1; window.render = () => {};
+document.fonts.load("500 52px 'Archivo'").then(() => document.fonts.ready).then(() => { build(); window.READY = true; });
+</script>
+</body></html>

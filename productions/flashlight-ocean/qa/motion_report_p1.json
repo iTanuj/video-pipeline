@@ -1,0 +1,119 @@
+{
+ "metric": "percent frames with mean abs diff < 0.15 (270x480 luma, captions included)",
+ "scenes": [
+  {
+   "scene": "S01",
+   "seconds": 2.3,
+   "still_pct": 0,
+   "mean_diff": 4.68
+  },
+  {
+   "scene": "S02",
+   "seconds": 6.83,
+   "still_pct": 0,
+   "mean_diff": 1.87
+  },
+  {
+   "scene": "S03",
+   "seconds": 2.77,
+   "still_pct": 0,
+   "mean_diff": 0.8
+  },
+  {
+   "scene": "S04",
+   "seconds": 2.93,
+   "still_pct": 0,
+   "mean_diff": 1.77
+  },
+  {
+   "scene": "S05",
+   "seconds": 1.0,
+   "still_pct": 14,
+   "mean_diff": 11.28
+  },
+  {
+   "scene": "S06",
+   "seconds": 4.63,
+   "still_pct": 8,
+   "mean_diff": 0.67
+  },
+  {
+   "scene": "S07",
+   "seconds": 3.73,
+   "still_pct": 4,
+   "mean_diff": 1.82
+  },
+  {
+   "scene": "S08",
+   "seconds": 3.33,
+   "still_pct": 0,
+   "mean_diff": 0.8
+  },
+  {
+   "scene": "S09",
+   "seconds": 3.0,
+   "still_pct": 0,
+   "mean_diff": 0.87
+  },
+  {
+   "scene": "S10",
+   "seconds": 4.53,
+   "still_pct": 0,
+   "mean_diff": 0.98
+  },
+  {
+   "scene": "S11",
+   "seconds": 2.13,
+   "still_pct": 32,
+   "mean_diff": 3.96
+  },
+  {
+   "scene": "S12",
+   "seconds": 2.07,
+   "still_pct": 0,
+   "mean_diff": 0.84
+  },
+  {
+   "scene": "S13",
+   "seconds": 2.37,
+   "still_pct": 9,
+   "mean_diff": 0.81
+  },
+  {
+   "scene": "S14",
+   "seconds": 1.7,
+   "still_pct": 0,
+   "mean_diff": 0.95
+  },
+  {
+   "scene": "S15",
+   "seconds": 5.1,
+   "still_pct": 1,
+   "mean_diff": 0.44
+  },
+  {
+   "scene": "S16",
+   "seconds": 2.83,
+   "still_pct": 32,
+   "mean_diff": 0.51
+  },
+  {
+   "scene": "S17",
+   "seconds": 2.2,
+   "still_pct": 0,
+   "mean_diff": 1.74
+  },
+  {
+   "scene": "S18",
+   "seconds": 2.1,
+   "still_pct": 27,
+   "mean_diff": 6.76
+  },
+  {
+   "scene": "S19",
+   "seconds": 2.77,
+   "still_pct": 20,
+   "mean_diff": 2.46
+  }
+ ]
+}

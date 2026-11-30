@@ -1,0 +1,12 @@
+{
+ "slug": "wi-crayon",
+ "en": "What-if Crayon World",
+ "based_on": "crayon-world",
+ "borrows": [],
+ "library_version": "439b98a",
+ "created": "2026-11-29",
+ "line": "A real 3D world redrawn in wax crayon twelve times a second, where a crayon kid called you lives the what-if, one red crayon circles the exact body part, and the captions sit on a band of blank paper.",
+ "lane": "whatif-science",
+ "accent": "#E52D28",
+ "size": "1080x1920"
+}

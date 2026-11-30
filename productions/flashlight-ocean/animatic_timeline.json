@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSeconds": 62.0,
+  "scenes": [
+    {
+      "id": "S01",
+      "template": "lens_closeup",
+      "start": 0.0,
+      "end": 1.8,
+      "props": {
+        "igniteAt": 0.6,
+        "mood": [
+          "calm",
+          "shocked"
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "template": "pov_beam",
+      "start": 1.8,
+      "end": 8.2,
+      "props": {
+        "lens": [
+          230,
+          1480
+        ],
+        "aim": [
+          38,
+          32
+        ],
+        "spread": 22,
+        "range": 1500,
+        "zoom": [
+          1,
+          1.07
+        ],
+        "zoomAbout": [
+          700,
+          800
+        ],
+        "macro": {
+          "dist": 900,
+          "r": 150,
+          "driftPerSecond": 14
+        },
+        "label": {
+          "text": "MARINE SNOW",
+          "at": 3.9,
+          "x": 300,
+          "y": 380,
+          "size": 96
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "template": "wide_diver",
+      "start": 8.2,
+      "end": 10.8,
+      "props": {
+        "readout": "3,682 M",
+        "scale": [
+          0.36,
+          0.24
+        ],
+        "mood": "calm"
+      }
+    },
+    {
+      "id": "S04",
+      "template": "pov_beam",
+      "start": 10.8,
+      "end": 13.8,
+      "props": {
+        "lens": [
+          800,
+          1500
+        ],
+        "aim": [
+          -20,
+          -62
+        ],
+        "spread": 17,
+        "range": 1300,
+        "zoom": [
+          1.02,
+          1.12
+        ],
+        "zoomAbout": [
+          540,
+          900
+        ],
+        "tremor": 2
+      }
+    },
+    {
+      "id": "S05",
+      "template": "flip_transition",
+      "start": 13.8,
+      "end": 15.2,
+      "props": {
+        "lens": [
+          800,
+          1500
+        ],
+        "aim": -62,
+        "to": {
+          "cx": 540,
+          "cy": 980,
+          "r": 500
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "template": "creature_view",
+      "start": 15.2,
+      "end": 20.0,
+      "props": {
+        "subject": "sparks"
+      }
+    },
+    {
+      "id": "S07",
+      "template": "creature_view",
+      "start": 20.0,
+      "end": 24.8,
+      "props": {
+        "subject": "star_grows",
+        "text": "BUILT FOR BLUE"
+      }
+    },
+    {
+      "id": "S08",
+      "template": "creature_view",
+      "start": 24.8,
+      "end": 27.8,
+      "props": {
+        "subject": "fish_flee"
+      }
+    },
+    {
+      "id": "S09",
+      "template": "creature_view",
+      "start": 27.8,
+      "end": 30.4,
+      "props": {
+        "subject": "grenadier"
+      }
+    },
+    {
+      "id": "S10",
+      "template": "creature_view",
+      "start": 30.4,
+      "end": 35.2,
+      "props": {
+        "subject": "shrimp_swarm",
+        "text": "VENT SHRIMP"
+      }
+    },
+    {
+      "id": "S11",
+      "template": "creature_view",
+      "start": 35.2,
+      "end": 37.8,
+      "props": {
+        "subject": "shrimp_vision",
+        "text": "JUST LIGHT"
+      }
+    },
+    {
+      "id": "S12",
+      "template": "diver_moment",
+      "start": 37.8,
+      "end": 40.0,
+      "props": {
+        "mood": [
+          "calm",
+          "smug"
+        ],
+        "filterAt": 0.6,
+        "scale": 1.4,
+        "at": [
+          440,
+          1180
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "template": "creature_view",
+      "start": 40.0,
+      "end": 42.6,
+      "props": {
+        "subject": "ghost_beam"
+      }
+    },
+    {
+      "id": "S14",
+      "template": "creature_view",
+      "start": 42.6,
+      "end": 44.2,
+      "props": {
+        "subject": "loosejaw_reveal"
+      }
+    },
+    {
+      "id": "S15",
+      "template": "creature_view",
+      "start": 44.2,
+      "end": 49.6,
+      "props": {
+        "subject": "loosejaw_dual",
+        "text": "SEES RED"
+      }
+    },
+    {
+      "id": "S16",
+      "template": "creature_view",
+      "start": 49.6,
+      "end": 52.2,
+      "props": {
+        "subject": "loosejaw_strike"
+      }
+    },
+    {
+      "id": "S17",
+      "template": "pov_beam",
+      "start": 52.2,
+      "end": 54.8,
+      "props": {
+        "lens": [
+          250,
+          1520
+        ],
+        "aim": [
+          22,
+          26
+        ],
+        "spread": 16,
+        "range": 1400,
+        "zoom": [
+          1.02,
+          1.1
+        ],
+        "zoomAbout": [
+          600,
+          800
+        ],
+        "eyes": [
+          {
+            "x": 160,
+            "y": 420,
+            "size": 34,
+            "at": 0.3
+          },
+          {
+            "x": 420,
+            "y": 260,
+            "size": 28,
+            "at": 0.6
+          },
+          {
+            "x": 900,
+            "y": 820,
+            "size": 40,
+            "at": 0.9
+          },
+          {
+            "x": 930,
+            "y": 420,
+            "size": 30,
+            "at": 1.2,
+            "color": "#FF3D52"
+          },
+          {
+            "x": 110,
+            "y": 900,
+            "size": 48,
+            "at": 1.4
+          },
+          {
+            "x": 820,
+            "y": 260,
+            "size": 34,
+            "at": 1.6,
+            "color": "#C8F59A"
+          },
+          {
+            "x": 520,
+            "y": 210,
+            "size": 24,
+            "at": 1.8
+          },
+          {
+            "x": 960,
+            "y": 1180,
+            "size": 38,
+            "at": 2.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "S18",
+      "template": "eyes_reveal",
+      "start": 54.8,
+      "end": 57.4,
+      "props": {
+        "zoomFrom": 6.5,
+        "pullSeconds": 1.9,
+        "mood": [
+          "worried",
+          "shocked"
+        ],
+        "rings": 4
+      }
+    },
+    {
+      "id": "S19",
+      "template": "end_card",
+      "start": 57.4,
+      "end": 62.0,
+      "props": {
+        "stars": 1,
+        "headline": "Too bright.",
+        "mood": "sheepish"
+      }
+    }
+  ]
+}

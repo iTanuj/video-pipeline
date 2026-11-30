@@ -1,0 +1,152 @@
+{
+  "direction": "THE AUDIENCE (user-selected): the story is how deep-sea animals experience the flashlight. All three concepts are variations inside it. Creature dramatisation is allowed; every creature behaviour must map to a claim id in 01_research.md and anything marked L there stays out of the narration or is reworded.",
+  "concepts": [
+    {
+      "id": "reviews-from-the-abyss",
+      "title": "I Shined a Flashlight at the Bottom of the Ocean. Here Are the Reviews.",
+      "hook_line": "One star. Would not look at again.",
+      "premise": "The flashlight is a nervous little character who has just been switched on at the seafloor and reads its reviews, one deep-sea creature at a time. Each review is a dramatised version of a real documented reaction: ignored, fled from, lured by, or seen differently. The punchline is that the one reviewer who can see its secret red setting is a predator.",
+      "story_arc": [
+        "Cold open: a one-star review card floats in black water, then the flashlight (mascot) clicks on, sweating.",
+        "Setup in one line: the bottom averages 3,682 m deep and no sunlight gets there, so every animal reviews it as the strangest light of their lives (C1, C4).",
+        "Review 1, the Pacific-grenadier type that never flinches: 'Didn't notice' (C12: no flight response within its visual range).",
+        "Review 2, the fish that bolts when the white beam starts: 'Rude. Left.' (C12 A. fimbria; C13).",
+        "Review 3, a squid-type predator drawn to a light show: 'Came for the show' (C14 e-jelly lure; framed as 'light can also attract').",
+        "Twist: the flashlight flips to a red filter and the room goes quiet because most animals cannot see red (C9), but one reviewer (the loosejaw) sees it and sees dinner (C11). One star becomes a wary five.",
+        "Ending beat: the review card for the human, 'Cannot see anything, but gives off a lot of light' (C20, C7 framed as inference only if verified)."
+      ],
+      "ending_payoff": "The flashlight learns the abyss is already full of light and that its only real power is to be seen or ignored. The last card is a human review of the animals: five stars.",
+      "character": "The flashlight itself: a round-bodied torch with big expressive lens-eyes and a switch for a mouth. It reacts to each review (hope, shame, smug, shock). It never speaks; the narrator does.",
+      "signature_visual": "A hanging star-rating card in black water with a creature's glowing eye taking the place of one of the stars.",
+      "visual_world": "Deep navy ground, one shade step lighter for the beam cone, hard-edged ring glows. Borrows the flat-space-explainer grammar (two-value flat fills, two hard rings for glow, sun-yellow as the 'look here' accent, a lens-eyed guide) and the mid-century-toon limited-animation idea (only eyes, mouth and arms move). Review cards use the stick-explainer rule of one accent colour and one idea per screen. No gradients, no generic glow.",
+      "feasibility_notes": "Easy to build: one character rig (torch), 5-6 simple creature silhouettes drawn from circles and curves, card template, red-filter state. Hard part: the grenadier and A. fimbria identities are not confirmed (use generic 'a fish'). Comedy depends on narration quality, not on visuals. The review-gag format is common online, so originality is capped.",
+      "scores": {
+        "curiosity": {
+          "score": 8,
+          "why": "A reviews format promises fast, varied reactions and a final twist."
+        },
+        "originality": {
+          "score": 6,
+          "why": "Creature-reviews gags exist elsewhere; the red-filter twist and sourced behaviour carry it."
+        },
+        "story_potential": {
+          "score": 7,
+          "why": "Episodic with one real turn (red filter) but little escalation."
+        },
+        "visual_potential": {
+          "score": 7,
+          "why": "Clear cards and a lovable mascot, yet repeated card layouts risk monotony."
+        },
+        "emotional_engagement": {
+          "score": 8,
+          "why": "A needy mascot being judged is very relatable and funny."
+        },
+        "feasibility": {
+          "score": 9,
+          "why": "Flat shapes and one rig; all templates reusable."
+        }
+      },
+      "total": 45
+    },
+    {
+      "id": "borrowed-eyes",
+      "title": "What Deep-Sea Animals Actually See When You Turn On a Flashlight",
+      "hook_line": "To a deep-sea fish, your flashlight is not a light. It's an event.",
+      "premise": "A small observer character borrows the eyes of different deep-sea animals, one after another, so the same flashlight beam looks completely different through each: a pinprick through a barreleye's narrow tube-eyes, a blue-only world with no red, a dim non-imaging smudge from a vent shrimp, and a red-sighted loosejaw that sees a secret channel nobody else can. Perception is the story; the viewport changes with each animal.",
+      "story_arc": [
+        "Hook: black screen, a small round viewport opens onto a pinprick that grows into a beam.",
+        "Setup: the beam is dropped past 200 m and 1,000 m, and red leaves the beam within metres so what reaches animals is blue-green (C1, C2).",
+        "Eyes 1, barreleye-style tube viewport: narrow field, looks up for silhouettes, and the beam is a very bright star in a dark circle (C15, kept to twilight depth).",
+        "Eyes 2, a generic blue-tuned fish: the world is a blue-green channel and the beam is the biggest light it has ever seen. Some flee, some do not (C9, C12).",
+        "Eyes 3, vent-shrimp dorsal eye: no picture, only brighter-or-dimmer, so the flashlight is pure glare (C16, framed as 'built for very dim light').",
+        "Turn: the loosejaw sees the red filter and hunts with its own red light (C11); the viewer's own sight is the red channel.",
+        "Last stop, the real bottom: the deepest fish gave up near 8,000 m, so at 10,935 m the audience may be nearly blind and mostly invertebrates (C17, C4). The flashlight shines on almost nobody."
+      ],
+      "ending_payoff": "Pull back from the final eye to the observer alone in the dark: the loneliest answer to the title is that at the very bottom, the flashlight may light a room with almost no one looking.",
+      "character": "A tiny round observer whose eyes are replaceable cut-outs: the viewport swaps for each animal and its mouth and brows give the human reaction (awe, panic, relief). It is the viewer's stand-in, not the flashlight.",
+      "signature_visual": "A circular viewport, in the observer's face, that swaps shape and colour for each animal (tube-eye ring, blue-only fish, glare blob, red-lit loosejaw view) with the same beam in each.",
+      "visual_world": "Night-blue ground that shifts per eye: blue-only palette for most fish, red channel only for the loosejaw. Borrows flat-space-explainer grammar strongly: lens-eyed guide, circle-clipped worlds drawn inside a ring ('inside the lens'), two-ring hard-edged glows, sun yellow as the look-here accent. Light-ground rule applied to subtitles. Takes the stick-explainer rule 'the logic is the movement' so the viewport itself changes.",
+      "feasibility_notes": "Medium-hard. Needs circle-clip viewport transitions, per-eye palette remaps (done with colour tokens, not filters, to stay flat), a mask for the narrow tube-eye view, and a convincing red-only mode. Creature drawings are limited to silhouettes. The riskiest content is C7 (seeing the source from far away): keep it as 'unproven' or leave it out. Depths differ across animals, so the script must say 'different depths' without implying all gather at the bottom.",
+      "scores": {
+        "curiosity": {
+          "score": 9,
+          "why": "'What do they actually see' is a fresh angle on a familiar what-if."
+        },
+        "originality": {
+          "score": 8,
+          "why": "Perception-swapping as structure is uncommon in explainers."
+        },
+        "story_potential": {
+          "score": 7,
+          "why": "Clean escalation to the empty bottom, but the middle is a list of eyes."
+        },
+        "visual_potential": {
+          "score": 9,
+          "why": "Each viewport is a distinct image and the red-only reveal is striking."
+        },
+        "emotional_engagement": {
+          "score": 8,
+          "why": "The observer and the lonely ending give a real feeling, though less comic warmth."
+        },
+        "feasibility": {
+          "score": 6,
+          "why": "Viewport swaps, masks and palette modes are real build effort; the physics claims need care."
+        }
+      },
+      "total": 47
+    },
+    {
+      "id": "lights-on-floor-by-floor",
+      "title": "I Dropped a Flashlight Down Through the Whole Ocean. Who Was Watching?",
+      "hook_line": "Switch on a flashlight at 200 metres and something is already looking back.",
+      "premise": "A vertical elevator ride: the flashlight sinks floor by floor through the sunlight, twilight, midnight, abyss and hadal zones, and a different audience of silhouettes with glowing eyes reacts on each floor. The depth ruler and a shrinking, bluer beam cone give the 9:16 frame a natural spine, and the audience grows stranger and sparser until nobody is left.",
+      "story_arc": [
+        "Hook: the flashlight falls out of the top of frame, clicks on, and eyes open in the dark all around it.",
+        "Floor 1, 0-200 m: sunlight; no audience needed, the torch is invisible next to the sun (C1).",
+        "Floor 2, 200-1,000 m: twilight crowd; many animals make their own light and the barreleye watches from below (C10, C15). Some flee, some come (C12, C14).",
+        "Floor 3, 1,000-4,000 m: full dark; three quarters of animals in Monterey Bay waters make light, so your steady glow is an odd one out (C10; steady-ness L).",
+        "Floor 4, marine snow flurry: drifting flakes turn the beam into a snowstorm and some of the snow glows by itself (C18).",
+        "Floor 5, the vent: the shrimp's dim-light eye is dazzled (C16). Then the pressure meter reaches about a thousand times surface pressure and the oil-filled lamp is the only thing that still works (C5, C8).",
+        "Bottom, about 10,935 m: below the deepest fish (C17); the beam lands on silent mud."
+      ],
+      "ending_payoff": "The depth ruler reads the answer: the flashlight reaches the bottom after passing everyone, and the final floor has no audience, only the beam, just as the title asked.",
+      "character": "A lens-eyed guide (a tiny flat-style lamp-headed figure) rides alongside the flashlight, reading the depth ruler and pointing at each floor's audience with a dotted sight line.",
+      "signature_visual": "A tall depth ruler with the beam cone shrinking and turning blue as it falls, while pairs of glowing eyes open in the dark beside it floor by floor.",
+      "visual_world": "Deep gradients are avoided: stacked flat colour bands step from sky blue to near-black, one band per zone. Borrows flat-space-explainer (scale ribbon, lens-eyed guide, sight line, next-stop ring) and a little of mid-century-toon's flat colour planes and limited animation. Sun yellow only for the beam and the guide's sight line.",
+      "feasibility_notes": "Easiest layout to build: a vertical scroll camera, a depth ruler, one beam component, and 5-6 reusable silhouette audiences. Hard part: the content is a tour and not a performance; keeping each floor's reaction accurate (several 'floors' are analogies rather than documented bottom behaviour). The least original of the three: depth elevators are a known format.",
+      "scores": {
+        "curiosity": {
+          "score": 8,
+          "why": "'Who was watching' is a good question and the vertical drop sells it."
+        },
+        "originality": {
+          "score": 6,
+          "why": "Depth descents are a standard ocean-video structure."
+        },
+        "story_potential": {
+          "score": 8,
+          "why": "Built-in escalation and a strong ending with the empty bottom."
+        },
+        "visual_potential": {
+          "score": 8,
+          "why": "Vertical format and the depth ruler suit a 9:16 Short."
+        },
+        "emotional_engagement": {
+          "score": 6,
+          "why": "A guide and an observer, but little character comedy or feeling."
+        },
+        "feasibility": {
+          "score": 8,
+          "why": "Mostly scrolling bands and silhouettes; few new effects."
+        }
+      },
+      "total": 44
+    }
+  ],
+  "recommended": "borrowed-eyes",
+  "why": "Borrowed Eyes is the only concept that is about the audience's experience rather than a list of reactions, so it fits the user's direction most directly and has the highest curiosity and visual ceiling (a different image for every animal, plus a red-only reveal). It also corrects the main misconception, that a white flashlight is invisible to deep animals, because its blue light is exactly what they see best. It is the hardest to build (viewport masks and palette modes), so the risk is worth taking only if the observer character and viewport swap are proven on style frames first. If that fails, fall back on the review-card gag from Reviews from the Abyss as the closing beat, which is the cheapest high-emotion option, rather than switching to the elevator.",
+  "selected": {
+    "id": "borrowed-eyes",
+    "description": "Diver POV backbone plus Borrowed Eyes reverse shots (shot/reverse-shot); ends on the viewer realising they were the one watched, with the one-star review as punchline. Tone: 'What If' channel, premise taken as given, no disclaimers."
+  }
+}

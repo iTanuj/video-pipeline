@@ -1,0 +1,554 @@
+[
+ {
+  "id": "L01",
+  "text": "Two dollars. Longer odds.",
+  "start": 0.0,
+  "end": 1.66,
+  "chapter": "A",
+  "emph": [
+   "Longer"
+  ]
+ },
+ {
+  "id": "L02",
+  "text": "In October twenty fifteen, Powerball added ten white balls and took nine red balls away.",
+  "start": 2.9,
+  "end": 8.3,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L03",
+  "text": "Your ticket still cost two dollars. The jackpot just got about two thirds harder to win.",
+  "start": 9.1,
+  "end": 14.32,
+  "chapter": "A",
+  "emph": [
+   "harder"
+  ]
+ },
+ {
+  "id": "L04",
+  "text": "That wasn't an accident, and it wasn't a secret.",
+  "start": 14.89,
+  "end": 17.43,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L05",
+  "text": "The people who run the game explained it that summer, in their own press releases.",
+  "start": 18.23,
+  "end": 22.37,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L06",
+  "text": "So why would a lottery make its own jackpot harder to win?",
+  "start": 23.12,
+  "end": 26.34,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L07",
+  "text": "They also handed something back, and whether that was a fair swap is worth checking.",
+  "start": 27.06,
+  "end": 31.32,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L08",
+  "text": "And keep one more question in your pocket, right next to that ticket.",
+  "start": 31.82,
+  "end": 35.46,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L09",
+  "text": "How big would the jackpot have to get before the ticket is worth what you paid?",
+  "start": 36.32,
+  "end": 40.0,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L10",
+  "text": "The reason starts with an odd problem for a lottery: more players than the game was built for.",
+  "start": 40.58,
+  "end": 45.54,
+  "chapter": "A",
+  "emph": []
+ },
+ {
+  "id": "L11",
+  "text": "That July, the Louisiana Lottery's president, Rose Hudson, put it plainly.",
+  "start": 46.25,
+  "end": 51.17,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L12",
+  "text": "The game's playing population has grown to include forty-seven lottery jurisdictions, and jackpots are consequently hit faster.",
+  "start": 52.05,
+  "end": 59.59,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L13",
+  "text": "Each drawing had more tickets in it, so somebody matched the winning numbers sooner.",
+  "start": 60.14,
+  "end": 64.54,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L14",
+  "text": "A win reset the jackpot to forty million dollars before the number on the store sign could grow.",
+  "start": 65.38,
+  "end": 70.82,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L15",
+  "text": "Pennsylvania's lottery director, Drew Svitko, said why that was a problem, in a single sentence.",
+  "start": 71.37,
+  "end": 77.65,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L16",
+  "text": "Powerball players are motivated by larger jackpots and that's what these game changes are designed to create.",
+  "start": 78.37,
+  "end": 84.55,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L17",
+  "text": "Two days before the new game's sales began, Montana's lottery director named the trouble: jackpot fatigue.",
+  "start": 85.17,
+  "end": 91.99,
+  "chapter": "B",
+  "emph": [
+   "fatigue"
+  ]
+ },
+ {
+  "id": "L18",
+  "text": "A jackpot that sells well once has to be significantly bigger to sell that well again.",
+  "start": 92.75,
+  "end": 97.39,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L19",
+  "text": "In Montana, the money Powerball brought in had just fallen by nearly a fifth in a year.",
+  "start": 98.29,
+  "end": 103.49,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L20",
+  "text": "So the game's own fix was a harder jackpot, one that rolls over for longer and climbs higher.",
+  "start": 104.01,
+  "end": 109.55,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L21",
+  "text": "Economists noticed decades ago that players tend to judge their chances by how often somebody wins.",
+  "start": 110.59,
+  "end": 116.61,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L22",
+  "text": "Which means a game with far more players can stretch the odds and still feel just as winnable.",
+  "start": 117.39,
+  "end": 122.65,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L23",
+  "text": "But the new game didn't arrive empty-handed, and what it brought is the clever part.",
+  "start": 123.21,
+  "end": 127.67,
+  "chapter": "B",
+  "emph": []
+ },
+ {
+  "id": "L24",
+  "text": "The prize for four white balls plus the red one jumped from ten thousand dollars to fifty thousand.",
+  "start": 128.45,
+  "end": 135.41,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L25",
+  "text": "And your odds of winning any prize went from about one in thirty-two to one in twenty-five.",
+  "start": 135.41,
+  "end": 140.45,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L26",
+  "text": "But look closer at that fifty thousand dollar prize, because it also got harder to win.",
+  "start": 141.27,
+  "end": 146.17,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L27",
+  "text": "Five times the money, at about forty percent longer odds.",
+  "start": 146.95,
+  "end": 150.57,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L28",
+  "text": "And the million dollar second prize became more than twice as rare: roughly one in twelve million.",
+  "start": 151.21,
+  "end": 156.93,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L29",
+  "text": "That's a strange prize to make rarer, until you see what actually moves ticket sales.",
+  "start": 157.64,
+  "end": 162.3,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L30",
+  "text": "A twenty twenty-four study of nearly ten years of drawings found ticket sales rise with the jackpot.",
+  "start": 163.04,
+  "end": 168.58,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L31",
+  "text": "Changes to the second prize, the economists found, made no measurable difference to sales.",
+  "start": 169.42,
+  "end": 174.64,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L32",
+  "text": "A prize that didn't sell tickets was safe to make rarer, and the sign got room to grow.",
+  "start": 175.44,
+  "end": 180.32,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L33",
+  "text": "After the switch, a reader called it a con; North Carolina's lottery said payouts stayed at half.",
+  "start": 180.89,
+  "end": 186.85,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L34",
+  "text": "It just means the jackpot is more likely to roll more times before it is won.",
+  "start": 187.59,
+  "end": 191.77,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L35",
+  "text": "So you didn't get more back, just the same fifty cents on the dollar, reshaped around the sign.",
+  "start": 192.31,
+  "end": 197.55,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L36",
+  "text": "Three months later, the number on that sign passed one and a half billion dollars.",
+  "start": 198.39,
+  "end": 202.69,
+  "chapter": "C",
+  "emph": []
+ },
+ {
+  "id": "L37",
+  "text": "After a win on November fourth, nineteen drawings in a row went by with no jackpot winner.",
+  "start": 203.56,
+  "end": 209.32,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L38",
+  "text": "Luck decides any one run like that, but it's the kind the lottery said to expect more often.",
+  "start": 210.4,
+  "end": 215.42,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L39",
+  "text": "Gary Grief, the Texas official who chaired Powerball's game group, faced reporters on the final day.",
+  "start": 216.0,
+  "end": 222.1,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L40",
+  "text": "Since the last win, he said, two point six five billion dollars of tickets had been sold.",
+  "start": 222.96,
+  "end": 228.54,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L41",
+  "text": "And he expected buying to reach about one point three million dollars a minute in the evening rush.",
+  "start": 229.2,
+  "end": 234.38,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L42",
+  "text": "You might have been in one of those lines, two dollars in hand, the sign above you.",
+  "start": 234.99,
+  "end": 239.31,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L43",
+  "text": "That night, three tickets in California, Florida and Tennessee split nearly one point six billion dollars.",
+  "start": 240.03,
+  "end": 246.39,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L44",
+  "text": "A Tennessee couple, Lisa and John Robinson, took their share as cash: about three hundred twenty-eight million dollars.",
+  "start": 247.03,
+  "end": 255.29,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L45",
+  "text": "That's about a fifth of the number on the sign, and that's before tax.",
+  "start": 255.29,
+  "end": 258.81,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L46",
+  "text": "So who came out ahead that night? The lottery has an answer, and it's not a bad one.",
+  "start": 259.49,
+  "end": 264.09,
+  "chapter": "D",
+  "emph": []
+ },
+ {
+  "id": "L47",
+  "text": "At that same press conference, Grief split your two dollars roughly like this.",
+  "start": 264.81,
+  "end": 269.05,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L48",
+  "text": "A dollar for prizes, eighty cents for causes such as education, twenty cents for stores and running costs.",
+  "start": 269.75,
+  "end": 276.21,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L49",
+  "text": "And that eighty cents stays with the lotteries that own the game, through a nonprofit group.",
+  "start": 276.78,
+  "end": 281.72,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L50",
+  "text": "If bigger jackpots sell more tickets, the programs those lotteries pay for get more money too.",
+  "start": 282.46,
+  "end": 287.76,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L51",
+  "text": "That January drawing also paid a million dollars to seventy-three tickets, and fifty thousand to eight hundred twenty-seven.",
+  "start": 288.32,
+  "end": 296.24,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L52",
+  "text": "The operators' pitch of better overall odds and more people winning something was true.",
+  "start": 296.24,
+  "end": 301.6,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L53",
+  "text": "But even the people running these games say the effect wears off.",
+  "start": 302.22,
+  "end": 305.36,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L54",
+  "text": "The other big game, Mega Millions, reported sales down another ten percent in twenty twenty, blaming jackpot fatigue.",
+  "start": 306.1,
+  "end": 313.12,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L55",
+  "text": "Five years later, that game went the other way: slightly better odds, and a five-dollar ticket.",
+  "start": 314.02,
+  "end": 319.2,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L56",
+  "text": "Its stated reason, word for word: players told us they want bigger non-jackpot prizes.",
+  "start": 319.2,
+  "end": 325.4,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L57",
+  "text": "Which brings us back to the question in your pocket, and the ticket next to it.",
+  "start": 326.08,
+  "end": 329.9,
+  "chapter": "E",
+  "emph": []
+ },
+ {
+  "id": "L58",
+  "text": "On paper, the ticket breaks even once the cash jackpot passes about four hundred ninety million dollars.",
+  "start": 330.6,
+  "end": 337.18,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L59",
+  "text": "On the sign, which shows the annuity, that break-even sits at roughly seven hundred ninety million.",
+  "start": 337.18,
+  "end": 343.22,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L60",
+  "text": "And that bar ignores taxes, and the chance you have to share it.",
+  "start": 344.02,
+  "end": 347.88,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L61",
+  "text": "January twenty sixteen cleared that bar easily, so the ticket looked like a bargain.",
+  "start": 348.36,
+  "end": 353.38,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L62",
+  "text": "On paper, if you kept the jackpot to yourself, two dollars bought about three dollars seventy of prizes.",
+  "start": 354.26,
+  "end": 360.16,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L63",
+  "text": "But with that many tickets sold, the math expected four or five winners to split it.",
+  "start": 360.96,
+  "end": 365.88,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L64",
+  "text": "Your chance of having it to yourself was about one in a hundred.",
+  "start": 366.4,
+  "end": 369.56,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L65",
+  "text": "Count the sharing, and your two dollars bought about a dollar of prizes.",
+  "start": 370.36,
+  "end": 373.96,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L66",
+  "text": "The jackpot big enough to be worth the ticket is the one that fills the line behind you.",
+  "start": 374.87,
+  "end": 379.89,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L67",
+  "text": "A lottery sells one number, the jackpot, and your odds are what it spends to grow it.",
+  "start": 380.46,
+  "end": 385.18,
+  "chapter": "F",
+  "emph": []
+ },
+ {
+  "id": "L68",
+  "text": "Same two dollars. Longer odds. A sign built to grow.",
+  "start": 385.89,
+  "end": 389.35,
+  "chapter": "F",
+  "emph": [
+   "grow"
+  ]
+ }
+]

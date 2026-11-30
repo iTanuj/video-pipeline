@@ -1,0 +1,6 @@
+{
+ "voice_rms_db_speech": -15.4,
+ "music_rms_db_under_speech": -30.5,
+ "voice_over_music_db": 15.1,
+ "music_rms_db_in_gaps": -26.6
+}

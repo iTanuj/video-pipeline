@@ -1,0 +1,189 @@
+[
+  {
+    "title": "Why Did Powerball Make Its Jackpot Harder to Win?",
+    "features": {
+      "chars": 49,
+      "words": 9,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.4238,
+      "niche_overlap_raw": 4.3694,
+      "matched_terms": [
+        "make"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 9,
+      "clarity": 9,
+      "accuracy": 9,
+      "mean": 9.0,
+      "reason": "Direct question the script answers with operators' own quotes"
+    },
+    "score": 0.811,
+    "rank": 1,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "Powerball's Jackpot Got About Two-Thirds Harder to Win",
+    "features": {
+      "chars": 54,
+      "words": 8,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 1.0,
+      "niche_overlap_raw": 10.3094,
+      "matched_terms": [
+        "got"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 5,
+      "clarity": 9,
+      "accuracy": 9,
+      "mean": 7.67,
+      "reason": "Accurate statement but no open loop to pull a viewer in"
+    },
+    "score": 0.745,
+    "rank": 2,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "What If a Lottery Made Winning Harder on Purpose?",
+    "features": {
+      "chars": 49,
+      "words": 9,
+      "front_loaded": true,
+      "starts_with_what_if": true,
+      "niche_overlap": 0.2976,
+      "niche_overlap_raw": 3.0681,
+      "matched_terms": [
+        "made"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 8,
+      "clarity": 6,
+      "accuracy": 7,
+      "mean": 7.0,
+      "reason": "Vague and frames a past fact as hypothetical, against channel voice"
+    },
+    "score": 0.6894,
+    "rank": 3,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "The Hidden Math Behind Powerball's $1.5 Billion Sign",
+    "features": {
+      "chars": 52,
+      "words": 8,
+      "front_loaded": false,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.9349,
+      "niche_overlap_raw": 9.6385,
+      "matched_terms": [
+        "hidden",
+        "behind",
+        "billion"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 9,
+      "clarity": 7,
+      "accuracy": 8,
+      "mean": 8.0,
+      "reason": "Strong hook; 'hidden' oversells math the script states openly"
+    },
+    "score": 0.5937,
+    "rank": 4,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "What Your $2 Powerball Ticket Actually Buys",
+    "features": {
+      "chars": 43,
+      "words": 7,
+      "front_loaded": false,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.2017,
+      "niche_overlap_raw": 2.0794,
+      "matched_terms": [
+        "actually"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 9,
+      "clarity": 8,
+      "accuracy": 9,
+      "mean": 8.67,
+      "reason": "Exactly the payoff in lines about the two-dollar split"
+    },
+    "score": 0.5904,
+    "rank": 5,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "Jackpot Fatigue: The Problem Powerball Solved With Odds",
+    "features": {
+      "chars": 55,
+      "words": 8,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.0,
+      "niche_overlap_raw": 0.0,
+      "matched_terms": [],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 7,
+      "clarity": 6,
+      "accuracy": 8,
+      "mean": 7.0,
+      "reason": "Jargon title; 'solved' is strong given the script's wear-off caveat"
+    },
+    "score": 0.465,
+    "rank": 6,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "Why the Odds Changed in 2015: Powerball's Own Words",
+    "features": {
+      "chars": 51,
+      "words": 9,
+      "front_loaded": false,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.0,
+      "niche_overlap_raw": 0.0,
+      "matched_terms": [],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 7,
+      "clarity": 9,
+      "accuracy": 9,
+      "mean": 8.33,
+      "reason": "Precise and honest, but reads drier than the alternatives"
+    },
+    "score": 0.375,
+    "rank": 7,
+    "top_3": false,
+    "judged": true
+  }
+]

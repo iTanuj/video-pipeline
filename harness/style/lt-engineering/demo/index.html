@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-engineering motion demo (12 s, 24 fps). Container ship loading continues: box 1,312 is lowered into its slot
+     while the camera pushes in until the orange box is large, a leader grows into the blueprint inset (the twistlock turns a
+     quarter-turn and locks), then a hold cutaway shows the cell guides below deck. Parts from ../parts (copied by build.sh).
+     Numbers are illustrative; the twistlock is a simplified schematic. Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #ECEAE5; }
+#cv, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+</style></head>
+<body>
+<canvas id="cv" width="1920" height="1080"></canvas>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script type="module">
+import { Iso, seg, eo, eio, lerp, hash, pin, inset } from './parts/engine.js';
+import { P, ACC } from './parts/palette.js';
+import { ground, boardShadow, portBoard } from './parts/ground.js';
+import { BOX, slot } from './parts/container.js';
+import { hull, deckStacks, defaultTiers, holdCutaway } from './parts/ship.js';
+import { stsCrane } from './parts/crane.js';
+import { blueprintSheet, twistlock } from './parts/blueprint.js';
+import { subtitle } from './parts/labels.js';
+
+const cv = document.getElementById('cv'), g = cv.getContext('2d'), iso = new Iso(g);
+const XC = -4.55, TY = 9.02;                         // hero crane over bay 4, trolley over row 6
+const [SX, SY, SZ] = slot(4, 6, 1);                  // the target slot: bay 4, row 6, tier 1 (on top of one box)
+const Z_LAND = SZ + BOX.H, Z_START = 16.4;           // spreader underside: start high, land when the box sits in its slot
+const T = { route: 0.3, sub1: 0.3, pin: 0.6, drop: [0.8, 3.8], push: [1.0, 3.6], release: [4.2, 5.0], inset: [4.6, 5.8], draft: [5.5, 7.0],
+  turn: [7.3, 7.7], sub2: 7.4, move: [8.0, 8.9], cut: [8.9, 10.0], sub3: 9.7, pin2: 10.2 };
+const R_IN = 220; let SHEET;
+
+// camera: world centre + log-interpolated zoom; the projection never changes
+const CAM0 = { x: 1, y: -7, z: 9.5, k: 8.1 }, CAM1 = { x: XC, y: TY, z: 9.4, k: 40 }, CAM2 = { x: -1.5, y: 13, z: 5.5, k: 30 };
+const mixCam = (a, b, p) => ({ x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), z: lerp(a.z, b.z, p), k: Math.exp(lerp(Math.log(a.k), Math.log(b.k), p)) });
+const camAt = t => t < T.move[0] ? mixCam(CAM0, CAM1, eio(seg(t, ...T.push))) : mixCam(CAM1, CAM2, eio(seg(t, ...T.move)));
+
+function render(t) {
+  iso.cam = camAt(t);
+  ground(iso); boardShadow(iso);
+  portBoard(iso);
+  for (let b = 0; b < 14; b++) {                      // yard row behind the cranes (landside)
+    const h = 1 + Math.floor(hash(b * 7 + 3) * 3);
+    for (let k = 0; k < h; k++) iso.box(-49 + b * 7, -33.2, 2 + k * 2.6, 6.1, 2.44, 2.59, P.box[Math.floor(hash(b * 13 + k * 5) * 4)]);
+  }
+  hull(iso);
+  deckStacks(iso, defaultTiers);
+  stsCrane(iso, { xc: -26, ty: 0, zs: 12, cargo: P.box[1] });
+  // the tracked subject: lowered along its real axis (straight down), never faded in
+  const landed = t >= T.drop[1];
+  const zs = landed ? Z_LAND + 1.8 * eio(seg(t, ...T.release)) : lerp(Z_START, Z_LAND, eio(seg(t, ...T.drop)));
+  stsCrane(iso, { xc: XC, ty: TY, zs, cargo: landed ? null : P.acc });
+  if (landed) iso.box(SX, SY, SZ, BOX.L, BOX.W, BOX.H, P.acc, { bias: 1 });
+  iso.box(XC - 4, -23.4, 2, 2.6, 2.4, 2.4, P.craneDk); iso.box(XC - 1.4, -23.4, 2, 6.6, 2.4, 0.7, P.spreader);   // terminal truck
+  iso.flush();
+
+  // a line leads the move: the route down to the slot, and the slot's outline, drawn just ahead of the box
+  if (!landed) {
+    const rp = eo(seg(t, T.route, T.route + 0.5)), zb = lerp(Z_START, Z_LAND, eio(seg(t, ...T.drop))) - BOX.H;
+    iso.line3([[XC, TY, zb], [XC, TY, lerp(zb, SZ, rp)]], P.ink, 2, { now: true, dash: [8, 6] });
+    if (rp > 0) iso.line3([[SX, SY, SZ], [SX + BOX.L, SY, SZ], [SX + BOX.L, SY + BOX.W, SZ], [SX, SY + BOX.W, SZ], [SX, SY, SZ]].slice(0, 1 + Math.ceil(4 * rp)), P.ink, 2, { now: true, dash: [8, 6] });
+  }
+  const zBox = landed ? SZ : lerp(Z_START, Z_LAND, eio(seg(t, ...T.drop))) - BOX.H;
+  pin(iso, SX, SY + BOX.W / 2, zBox + BOX.H, { a: seg(t, T.pin, T.pin + 0.9), title: 'BOX 1,312 OF 2,880', up: 150, len: 110, dir: -1, ts: 24, dot: ACC });
+  // cutaway of the hold (after the camera re-frames), then a pin on a cell guide
+  holdCutaway(iso, seg(t, ...T.cut));
+  if (t >= T.pin2) pin(iso, -1.35 + 0.11, 14.2, 2.4, { a: seg(t, T.pin2, T.pin2 + 0.9), title: 'CELL GUIDE', up: 120, len: 90, dir: -1, ts: 24 });
+  // the leader grows from the box's corner casting into the blueprint inset; the drawing drafts itself; the head turns 90°
+  const [ax, ay] = iso.P(SX + BOX.L, SY + BOX.W, SZ);
+  const d = seg(t, ...T.draft), turn = eio(seg(t, ...T.turn));
+  inset(iso, ax, ay, 1490, 400, R_IN, seg(t, ...T.inset), (g2, cx, cy, R) => twistlock(g2, cx, cy, R_IN, { d, turn, sheet: SHEET }), { bg: P.blue0 });
+  // the subtitle as a map label
+  const sub = t >= T.sub3 ? ['Below deck, steel cell guides hold the stacks instead.', T.sub3]
+    : t >= T.sub2 ? ['A quarter-turn of each twistlock locks it to the box below.', T.sub2]
+    : ['Box 1,312 is lowered into row 6 of bay 4.', T.sub1];
+  subtitle(g, sub[0], seg(t, sub[1], sub[1] + 0.8));
+}
+window.DUR = 12;
+window.render = render;
+window.EV = [{ t: T.drop[1], type: 'clack' }, { t: T.inset[0], type: 'leader' }, { t: T.draft[0], type: 'pencil' }, { t: T.turn[0], type: 'twistlock' }, { t: T.cut[0], type: 'cut' }];
+await document.fonts.load("500 40px 'Archivo'"); await document.fonts.load("700 22px 'Archivo'"); await document.fonts.load("600 24px 'Archivo'"); await document.fonts.ready;
+SHEET = blueprintSheet(R_IN);
+LT.placeVideoBadge(document.getElementById('hudlayer'), { k: 'a', tile: 'ink' });
+render(0); window.READY = true;
+</script>
+</body></html>

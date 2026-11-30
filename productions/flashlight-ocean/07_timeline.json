@@ -1,0 +1,2211 @@
+{
+ "version": 1,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationSeconds": 51.21,
+ "audio": {
+  "src": "flashlight-ocean/voice.wav"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "template": "lens_closeup",
+   "start": 0.0,
+   "end": 1.77,
+   "props": {
+    "igniteAt": 0.35,
+    "mood": [
+     "calm",
+     "shocked"
+    ],
+    "titleHold": 1.57
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     700,
+     880,
+     900
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "template": "pov_beam",
+   "start": 1.77,
+   "end": 8.01,
+   "props": {
+    "lens": [
+     230,
+     1500
+    ],
+    "spread": 22,
+    "range": 1500,
+    "zoom": [
+     1,
+     1.05
+    ],
+    "zoomAbout": [
+     700,
+     800
+    ],
+    "aimKeys": [
+     [
+      0,
+      38
+     ],
+     [
+      3.34,
+      32
+     ],
+     [
+      5.14,
+      30
+     ],
+     [
+      5.84,
+      -14
+     ]
+    ],
+    "zoomKeys": [
+     [
+      0,
+      1.0
+     ],
+     [
+      4.34,
+      1.35
+     ],
+     [
+      5.14,
+      1.35
+     ],
+     [
+      6.24,
+      1.05
+     ]
+    ],
+    "snowSpeed": 90,
+    "macro": {
+     "dist": 900,
+     "r": 170,
+     "driftPerSecond": 22,
+     "spin": 26,
+     "sink": 40
+    },
+    "label": {
+     "text": " ",
+     "at": 4.04,
+     "x": 540,
+     "y": 0,
+     "size": 1
+    },
+    "readout": {
+     "unit": "M",
+     "from": 0,
+     "to": 3500,
+     "over": 2.4
+    }
+   },
+   "caption": 1180,
+   "qa": {
+    "subject_rect": [
+     380,
+     520,
+     500,
+     500
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "template": "wide_diver",
+   "start": 8.01,
+   "end": 10.07,
+   "props": {
+    "scale": [
+     0.62,
+     0.3
+    ],
+    "mood": "calm"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     380,
+     850,
+     320,
+     460
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "template": "pov_beam",
+   "start": 10.07,
+   "end": 12.11,
+   "props": {
+    "lens": [
+     800,
+     1500
+    ],
+    "aim": [
+     -20,
+     -62
+    ],
+    "spread": 17,
+    "range": 1300,
+    "zoom": [
+     1.02,
+     1.12
+    ],
+    "zoomAbout": [
+     540,
+     900
+    ],
+    "tremor": 2
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     0,
+     500,
+     820,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "template": "flip_transition",
+   "start": 12.11,
+   "end": 14.03,
+   "props": {},
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     200,
+     500,
+     700,
+     800
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "template": "creature_view",
+   "start": 14.03,
+   "end": 18.13,
+   "props": {
+    "subject": "sparks"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     40,
+     480,
+     1000,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "template": "creature_view",
+   "start": 18.13,
+   "end": 21.43,
+   "props": {
+    "subject": "star_grows"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     140,
+     500,
+     800,
+     800
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "template": "creature_view",
+   "start": 21.43,
+   "end": 24.25,
+   "props": {
+    "subject": "fish_flee",
+    "startleAt": 0.5,
+    "reaction": {
+     "mood": "shocked",
+     "at": 0.9,
+     "dur": 1.3,
+     "x": 200,
+     "y": 420
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     0,
+     1000,
+     700,
+     500
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "template": "creature_view",
+   "start": 24.25,
+   "end": 26.38,
+   "props": {
+    "subject": "grenadier",
+    "blinkAt": 1.03,
+    "reaction": {
+     "mood": "offended",
+     "at": 1.28,
+     "dur": 1.3,
+     "x": 200,
+     "y": 330
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     900,
+     800,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "template": "creature_view",
+   "start": 26.38,
+   "end": 30.24,
+   "props": {
+    "subject": "shrimp_swarm"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     100,
+     550,
+     900,
+     950
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "template": "creature_view",
+   "start": 30.24,
+   "end": 32.53,
+   "props": {
+    "subject": "shrimp_vision",
+    "flashAt": 1.21
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     0,
+     300,
+     1080,
+     1100
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "template": "diver_moment",
+   "start": 32.53,
+   "end": 34.07,
+   "props": {
+    "mood": [
+     "calm",
+     "smug"
+    ],
+    "filterAt": 0.48,
+    "scale": 1.4,
+    "at": [
+     440,
+     1180
+    ]
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     200,
+     700,
+     500,
+     700
+    ]
+   }
+  },
+  {
+   "id": "S13",
+   "template": "creature_view",
+   "start": 34.07,
+   "end": 35.95,
+   "props": {
+    "subject": "ghost_beam"
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     120,
+     480,
+     840,
+     1000
+    ]
+   }
+  },
+  {
+   "id": "S14",
+   "template": "creature_view",
+   "start": 35.95,
+   "end": 37.21,
+   "props": {
+    "subject": "loosejaw_reveal",
+    "reaction": {
+     "mood": "worried",
+     "at": 0.3,
+     "dur": 1.2,
+     "x": 880,
+     "y": 560
+    }
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     350,
+     1100,
+     730,
+     500
+    ]
+   }
+  },
+  {
+   "id": "S15",
+   "template": "creature_view",
+   "start": 37.21,
+   "end": 41.85,
+   "props": {
+    "subject": "loosejaw_dual"
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     0,
+     1050,
+     1080,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S16",
+   "template": "creature_view",
+   "start": 41.85,
+   "end": 43.84,
+   "props": {
+    "subject": "loosejaw_strike",
+    "snapAt": 1.15
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     100,
+     950,
+     900,
+     500
+    ]
+   }
+  },
+  {
+   "id": "S17",
+   "template": "pov_beam",
+   "start": 43.84,
+   "end": 46.93,
+   "props": {
+    "lens": [
+     250,
+     1520
+    ],
+    "aimKeys": [
+     [
+      0,
+      18
+     ],
+     [
+      1.2,
+      30
+     ],
+     [
+      2.4,
+      16
+     ],
+     [
+      3.8,
+      28
+     ]
+    ],
+    "spread": 16,
+    "range": 1400,
+    "zoom": [
+     1.02,
+     1.2
+    ],
+    "zoomAbout": [
+     600,
+     800
+    ],
+    "tremor": 6,
+    "mode": "red",
+    "filterOffAt": 0.89,
+    "eyes": [
+     {
+      "x": 160,
+      "y": 420,
+      "size": 34,
+      "at": 1.58
+     },
+     {
+      "x": 420,
+      "y": 260,
+      "size": 28,
+      "at": 1.8
+     },
+     {
+      "x": 900,
+      "y": 820,
+      "size": 40,
+      "at": 2.02
+     },
+     {
+      "x": 930,
+      "y": 420,
+      "size": 30,
+      "at": 2.24,
+      "color": "#FF3D52"
+     },
+     {
+      "x": 110,
+      "y": 900,
+      "size": 48,
+      "at": 2.46
+     },
+     {
+      "x": 820,
+      "y": 260,
+      "size": 34,
+      "at": 2.68,
+      "color": "#C8F59A"
+     },
+     {
+      "x": 520,
+      "y": 210,
+      "size": 24,
+      "at": 2.9
+     },
+     {
+      "x": 960,
+      "y": 1180,
+      "size": 38,
+      "at": 3.12
+     }
+    ]
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     150,
+     300,
+     900,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "S18",
+   "template": "eyes_reveal",
+   "start": 46.93,
+   "end": 48.37,
+   "props": {
+    "zoomFrom": 6.5,
+    "pullSeconds": 1.04,
+    "mood": [
+     "worried",
+     "shocked"
+    ],
+    "rings": 4
+   },
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     300,
+     800,
+     500,
+     700
+    ]
+   }
+  },
+  {
+   "id": "S19",
+   "template": "end_card",
+   "start": 48.37,
+   "end": 51.21,
+   "props": {
+    "stars": 1,
+    "headline": "Too bright.",
+    "headlineAt": 0.84,
+    "offAt": 2.44,
+    "mood": "sheepish"
+   },
+   "caption": "none",
+   "qa": {
+    "subject_rect": [
+     60,
+     200,
+     960,
+     1400
+    ]
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Switch it on.",
+   "start": 0.0,
+   "end": 0.62,
+   "words": [
+    {
+     "w": "Switch",
+     "s": 0.0,
+     "e": 0.26
+    },
+    {
+     "w": "it",
+     "s": 0.26,
+     "e": 0.42
+    },
+    {
+     "w": "on.",
+     "s": 0.42,
+     "e": 0.62
+    }
+   ]
+  },
+  {
+   "text": "Three and a half",
+   "start": 1.77,
+   "end": 2.35,
+   "words": [
+    {
+     "w": "Three",
+     "s": 1.77,
+     "e": 1.95
+    },
+    {
+     "w": "and",
+     "s": 1.95,
+     "e": 2.05
+    },
+    {
+     "w": "a",
+     "s": 2.05,
+     "e": 2.13
+    },
+    {
+     "w": "half",
+     "s": 2.13,
+     "e": 2.35
+    }
+   ]
+  },
+  {
+   "text": "kilometers down,",
+   "start": 2.35,
+   "end": 3.21,
+   "words": [
+    {
+     "w": "kilometers",
+     "s": 2.35,
+     "e": 2.79
+    },
+    {
+     "w": "down,",
+     "s": 2.79,
+     "e": 3.21
+    }
+   ]
+  },
+  {
+   "text": "your beam",
+   "start": 3.39,
+   "end": 3.71,
+   "words": [
+    {
+     "w": "your",
+     "s": 3.39,
+     "e": 3.51
+    },
+    {
+     "w": "beam",
+     "s": 3.51,
+     "e": 3.71
+    }
+   ]
+  },
+  {
+   "text": "finds drifting",
+   "start": 3.71,
+   "end": 4.49,
+   "words": [
+    {
+     "w": "finds",
+     "s": 3.71,
+     "e": 4.11
+    },
+    {
+     "w": "drifting",
+     "s": 4.11,
+     "e": 4.49
+    }
+   ]
+  },
+  {
+   "text": "white flakes.",
+   "start": 4.49,
+   "end": 5.21,
+   "words": [
+    {
+     "w": "white",
+     "s": 4.49,
+     "e": 4.77
+    },
+    {
+     "w": "flakes.",
+     "s": 4.77,
+     "e": 5.21
+    }
+   ]
+  },
+  {
+   "text": "Marine snow.",
+   "start": 6.11,
+   "end": 6.51,
+   "words": [
+    {
+     "w": "Marine",
+     "s": 6.11,
+     "e": 6.19
+    },
+    {
+     "w": "snow.",
+     "s": 6.11,
+     "e": 6.51,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Then nothing.",
+   "start": 6.99,
+   "end": 7.43,
+   "words": [
+    {
+     "w": "Then",
+     "s": 6.99,
+     "e": 7.11
+    },
+    {
+     "w": "nothing.",
+     "s": 7.11,
+     "e": 7.43
+    }
+   ]
+  },
+  {
+   "text": "No sunlight reaches",
+   "start": 8.01,
+   "end": 9.11,
+   "words": [
+    {
+     "w": "No",
+     "s": 8.01,
+     "e": 8.27
+    },
+    {
+     "w": "sunlight",
+     "s": 8.27,
+     "e": 8.71,
+     "emph": true
+    },
+    {
+     "w": "reaches",
+     "s": 8.71,
+     "e": 9.11
+    }
+   ]
+  },
+  {
+   "text": "this far.",
+   "start": 9.11,
+   "end": 9.67,
+   "words": [
+    {
+     "w": "this",
+     "s": 9.11,
+     "e": 9.35
+    },
+    {
+     "w": "far.",
+     "s": 9.35,
+     "e": 9.67
+    }
+   ]
+  },
+  {
+   "text": "Nothing you can see",
+   "start": 10.07,
+   "end": 10.85,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 10.07,
+     "e": 10.25
+    },
+    {
+     "w": "you",
+     "s": 10.25,
+     "e": 10.47
+    },
+    {
+     "w": "can",
+     "s": 10.47,
+     "e": 10.61
+    },
+    {
+     "w": "see",
+     "s": 10.61,
+     "e": 10.85
+    }
+   ]
+  },
+  {
+   "text": "is looking back.",
+   "start": 10.85,
+   "end": 11.57,
+   "words": [
+    {
+     "w": "is",
+     "s": 10.85,
+     "e": 11.03
+    },
+    {
+     "w": "looking",
+     "s": 11.03,
+     "e": 11.27
+    },
+    {
+     "w": "back.",
+     "s": 11.27,
+     "e": 11.57
+    }
+   ]
+  },
+  {
+   "text": "Now look back",
+   "start": 12.11,
+   "end": 12.75,
+   "words": [
+    {
+     "w": "Now",
+     "s": 12.11,
+     "e": 12.31
+    },
+    {
+     "w": "look",
+     "s": 12.31,
+     "e": 12.51
+    },
+    {
+     "w": "back",
+     "s": 12.51,
+     "e": 12.75
+    }
+   ]
+  },
+  {
+   "text": "through their eyes.",
+   "start": 12.75,
+   "end": 13.43,
+   "words": [
+    {
+     "w": "through",
+     "s": 12.75,
+     "e": 12.99
+    },
+    {
+     "w": "their",
+     "s": 12.99,
+     "e": 13.17
+    },
+    {
+     "w": "eyes.",
+     "s": 13.17,
+     "e": 13.43,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Down here, light",
+   "start": 14.03,
+   "end": 14.93,
+   "words": [
+    {
+     "w": "Down",
+     "s": 14.03,
+     "e": 14.27
+    },
+    {
+     "w": "here,",
+     "s": 14.27,
+     "e": 14.59
+    },
+    {
+     "w": "light",
+     "s": 14.79,
+     "e": 14.93,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "is something",
+   "start": 14.93,
+   "end": 15.37,
+   "words": [
+    {
+     "w": "is",
+     "s": 14.93,
+     "e": 15.15
+    },
+    {
+     "w": "something",
+     "s": 15.15,
+     "e": 15.37
+    }
+   ]
+  },
+  {
+   "text": "animals make.",
+   "start": 15.37,
+   "end": 16.17,
+   "words": [
+    {
+     "w": "animals",
+     "s": 15.37,
+     "e": 15.77
+    },
+    {
+     "w": "make.",
+     "s": 15.77,
+     "e": 16.17
+    }
+   ]
+  },
+  {
+   "text": "It's usually blue.",
+   "start": 16.73,
+   "end": 17.51,
+   "words": [
+    {
+     "w": "It's",
+     "s": 16.73,
+     "e": 16.87
+    },
+    {
+     "w": "usually",
+     "s": 16.87,
+     "e": 17.19
+    },
+    {
+     "w": "blue.",
+     "s": 17.19,
+     "e": 17.51
+    }
+   ]
+  },
+  {
+   "text": "Their eyes",
+   "start": 18.13,
+   "end": 18.53,
+   "words": [
+    {
+     "w": "Their",
+     "s": 18.13,
+     "e": 18.23
+    },
+    {
+     "w": "eyes",
+     "s": 18.23,
+     "e": 18.53
+    }
+   ]
+  },
+  {
+   "text": "are built for blue.",
+   "start": 18.53,
+   "end": 19.43,
+   "words": [
+    {
+     "w": "are",
+     "s": 18.53,
+     "e": 18.75
+    },
+    {
+     "w": "built",
+     "s": 18.75,
+     "e": 18.91
+    },
+    {
+     "w": "for",
+     "s": 18.91,
+     "e": 19.17
+    },
+    {
+     "w": "blue.",
+     "s": 19.17,
+     "e": 19.43,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Your beam",
+   "start": 19.77,
+   "end": 20.15,
+   "words": [
+    {
+     "w": "Your",
+     "s": 19.77,
+     "e": 19.87
+    },
+    {
+     "w": "beam",
+     "s": 19.87,
+     "e": 20.15
+    }
+   ]
+  },
+  {
+   "text": "is full of it.",
+   "start": 20.15,
+   "end": 20.93,
+   "words": [
+    {
+     "w": "is",
+     "s": 20.15,
+     "e": 20.37
+    },
+    {
+     "w": "full",
+     "s": 20.37,
+     "e": 20.57
+    },
+    {
+     "w": "of",
+     "s": 20.57,
+     "e": 20.71
+    },
+    {
+     "w": "it.",
+     "s": 20.71,
+     "e": 20.93
+    }
+   ]
+  },
+  {
+   "text": "One fish",
+   "start": 21.43,
+   "end": 21.93,
+   "words": [
+    {
+     "w": "One",
+     "s": 21.43,
+     "e": 21.67
+    },
+    {
+     "w": "fish",
+     "s": 21.67,
+     "e": 21.93
+    }
+   ]
+  },
+  {
+   "text": "bolts the moment",
+   "start": 21.93,
+   "end": 22.73,
+   "words": [
+    {
+     "w": "bolts",
+     "s": 21.93,
+     "e": 22.27,
+     "emph": true
+    },
+    {
+     "w": "the",
+     "s": 22.27,
+     "e": 22.51
+    },
+    {
+     "w": "moment",
+     "s": 22.51,
+     "e": 22.73
+    }
+   ]
+  },
+  {
+   "text": "your light comes on.",
+   "start": 22.73,
+   "end": 23.81,
+   "words": [
+    {
+     "w": "your",
+     "s": 22.73,
+     "e": 22.97
+    },
+    {
+     "w": "light",
+     "s": 22.97,
+     "e": 23.17
+    },
+    {
+     "w": "comes",
+     "s": 23.17,
+     "e": 23.45
+    },
+    {
+     "w": "on.",
+     "s": 23.45,
+     "e": 23.81
+    }
+   ]
+  },
+  {
+   "text": "The one beside it",
+   "start": 24.25,
+   "end": 25.01,
+   "words": [
+    {
+     "w": "The",
+     "s": 24.25,
+     "e": 24.33
+    },
+    {
+     "w": "one",
+     "s": 24.33,
+     "e": 24.49
+    },
+    {
+     "w": "beside",
+     "s": 24.49,
+     "e": 24.83
+    },
+    {
+     "w": "it",
+     "s": 24.83,
+     "e": 25.01
+    }
+   ]
+  },
+  {
+   "text": "doesn't even flinch.",
+   "start": 25.01,
+   "end": 25.79,
+   "words": [
+    {
+     "w": "doesn't",
+     "s": 25.01,
+     "e": 25.23
+    },
+    {
+     "w": "even",
+     "s": 25.23,
+     "e": 25.43
+    },
+    {
+     "w": "flinch.",
+     "s": 25.43,
+     "e": 25.79,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "A vent shrimp's eyes",
+   "start": 26.38,
+   "end": 27.36,
+   "words": [
+    {
+     "w": "A",
+     "s": 26.38,
+     "e": 26.52
+    },
+    {
+     "w": "vent",
+     "s": 26.52,
+     "e": 26.74
+    },
+    {
+     "w": "shrimp's",
+     "s": 26.74,
+     "e": 27.2
+    },
+    {
+     "w": "eyes",
+     "s": 27.2,
+     "e": 27.36
+    }
+   ]
+  },
+  {
+   "text": "sit on its back,",
+   "start": 27.36,
+   "end": 28.2,
+   "words": [
+    {
+     "w": "sit",
+     "s": 27.36,
+     "e": 27.56
+    },
+    {
+     "w": "on",
+     "s": 27.56,
+     "e": 27.68
+    },
+    {
+     "w": "its",
+     "s": 27.68,
+     "e": 27.82
+    },
+    {
+     "w": "back,",
+     "s": 27.82,
+     "e": 28.2
+    }
+   ]
+  },
+  {
+   "text": "built for the",
+   "start": 28.5,
+   "end": 29.0,
+   "words": [
+    {
+     "w": "built",
+     "s": 28.5,
+     "e": 28.66
+    },
+    {
+     "w": "for",
+     "s": 28.66,
+     "e": 28.88
+    },
+    {
+     "w": "the",
+     "s": 28.88,
+     "e": 29.0
+    }
+   ]
+  },
+  {
+   "text": "faintest light.",
+   "start": 29.0,
+   "end": 29.72,
+   "words": [
+    {
+     "w": "faintest",
+     "s": 29.0,
+     "e": 29.44,
+     "emph": true
+    },
+    {
+     "w": "light.",
+     "s": 29.44,
+     "e": 29.72
+    }
+   ]
+  },
+  {
+   "text": "Lights like yours",
+   "start": 30.24,
+   "end": 31.08,
+   "words": [
+    {
+     "w": "Lights",
+     "s": 30.24,
+     "e": 30.52
+    },
+    {
+     "w": "like",
+     "s": 30.52,
+     "e": 30.76
+    },
+    {
+     "w": "yours",
+     "s": 30.76,
+     "e": 31.08
+    }
+   ]
+  },
+  {
+   "text": "may have blinded",
+   "start": 31.08,
+   "end": 31.82,
+   "words": [
+    {
+     "w": "may",
+     "s": 31.08,
+     "e": 31.36
+    },
+    {
+     "w": "have",
+     "s": 31.36,
+     "e": 31.5
+    },
+    {
+     "w": "blinded",
+     "s": 31.5,
+     "e": 31.82,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "them.",
+   "start": 31.82,
+   "end": 32.1,
+   "words": [
+    {
+     "w": "them.",
+     "s": 31.82,
+     "e": 32.1
+    }
+   ]
+  },
+  {
+   "text": "So you try red.",
+   "start": 32.53,
+   "end": 33.37,
+   "words": [
+    {
+     "w": "So",
+     "s": 32.53,
+     "e": 32.69
+    },
+    {
+     "w": "you",
+     "s": 32.69,
+     "e": 32.83
+    },
+    {
+     "w": "try",
+     "s": 32.83,
+     "e": 33.11
+    },
+    {
+     "w": "red.",
+     "s": 33.11,
+     "e": 33.37,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "Most of them",
+   "start": 34.07,
+   "end": 34.61,
+   "words": [
+    {
+     "w": "Most",
+     "s": 34.07,
+     "e": 34.31
+    },
+    {
+     "w": "of",
+     "s": 34.31,
+     "e": 34.47
+    },
+    {
+     "w": "them",
+     "s": 34.47,
+     "e": 34.61
+    }
+   ]
+  },
+  {
+   "text": "can't see it.",
+   "start": 34.61,
+   "end": 35.27,
+   "words": [
+    {
+     "w": "can't",
+     "s": 34.61,
+     "e": 34.99
+    },
+    {
+     "w": "see",
+     "s": 34.99,
+     "e": 35.11
+    },
+    {
+     "w": "it.",
+     "s": 35.11,
+     "e": 35.27
+    }
+   ]
+  },
+  {
+   "text": "Most.",
+   "start": 35.95,
+   "end": 36.25,
+   "words": [
+    {
+     "w": "Most.",
+     "s": 35.95,
+     "e": 36.25,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "The loosejaw carries",
+   "start": 37.21,
+   "end": 38.17,
+   "words": [
+    {
+     "w": "The",
+     "s": 37.21,
+     "e": 37.35
+    },
+    {
+     "w": "loosejaw",
+     "s": 37.35,
+     "e": 37.81
+    },
+    {
+     "w": "carries",
+     "s": 37.81,
+     "e": 38.17
+    }
+   ]
+  },
+  {
+   "text": "a red searchlight",
+   "start": 38.17,
+   "end": 39.13,
+   "words": [
+    {
+     "w": "a",
+     "s": 38.17,
+     "e": 38.39
+    },
+    {
+     "w": "red",
+     "s": 38.39,
+     "e": 38.61
+    },
+    {
+     "w": "searchlight",
+     "s": 38.61,
+     "e": 39.13,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "of its own, and eyes",
+   "start": 39.13,
+   "end": 40.45,
+   "words": [
+    {
+     "w": "of",
+     "s": 39.13,
+     "e": 39.23
+    },
+    {
+     "w": "its",
+     "s": 39.23,
+     "e": 39.35
+    },
+    {
+     "w": "own,",
+     "s": 39.35,
+     "e": 39.67
+    },
+    {
+     "w": "and",
+     "s": 39.67,
+     "e": 40.11
+    },
+    {
+     "w": "eyes",
+     "s": 40.11,
+     "e": 40.45
+    }
+   ]
+  },
+  {
+   "text": "that can see it.",
+   "start": 40.45,
+   "end": 41.47,
+   "words": [
+    {
+     "w": "that",
+     "s": 40.45,
+     "e": 40.71
+    },
+    {
+     "w": "can",
+     "s": 40.71,
+     "e": 40.87
+    },
+    {
+     "w": "see",
+     "s": 40.87,
+     "e": 41.11
+    },
+    {
+     "w": "it.",
+     "s": 41.11,
+     "e": 41.47
+    }
+   ]
+  },
+  {
+   "text": "Its dinner never",
+   "start": 41.85,
+   "end": 42.51,
+   "words": [
+    {
+     "w": "Its",
+     "s": 41.85,
+     "e": 41.99
+    },
+    {
+     "w": "dinner",
+     "s": 41.99,
+     "e": 42.21
+    },
+    {
+     "w": "never",
+     "s": 42.21,
+     "e": 42.51,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "sees it coming.",
+   "start": 42.51,
+   "end": 43.25,
+   "words": [
+    {
+     "w": "sees",
+     "s": 42.51,
+     "e": 42.83
+    },
+    {
+     "w": "it",
+     "s": 42.83,
+     "e": 43.05
+    },
+    {
+     "w": "coming.",
+     "s": 43.05,
+     "e": 43.25
+    }
+   ]
+  },
+  {
+   "text": "So you click",
+   "start": 43.84,
+   "end": 44.3,
+   "words": [
+    {
+     "w": "So",
+     "s": 43.84,
+     "e": 43.98
+    },
+    {
+     "w": "you",
+     "s": 43.98,
+     "e": 44.12
+    },
+    {
+     "w": "click",
+     "s": 44.12,
+     "e": 44.3
+    }
+   ]
+  },
+  {
+   "text": "back to white.",
+   "start": 44.3,
+   "end": 45.0,
+   "words": [
+    {
+     "w": "back",
+     "s": 44.3,
+     "e": 44.54
+    },
+    {
+     "w": "to",
+     "s": 44.54,
+     "e": 44.78
+    },
+    {
+     "w": "white.",
+     "s": 44.78,
+     "e": 45.0,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "You came to see",
+   "start": 45.32,
+   "end": 45.94,
+   "words": [
+    {
+     "w": "You",
+     "s": 45.32,
+     "e": 45.48
+    },
+    {
+     "w": "came",
+     "s": 45.48,
+     "e": 45.66
+    },
+    {
+     "w": "to",
+     "s": 45.66,
+     "e": 45.82
+    },
+    {
+     "w": "see",
+     "s": 45.82,
+     "e": 45.94
+    }
+   ]
+  },
+  {
+   "text": "the deep.",
+   "start": 45.94,
+   "end": 46.26,
+   "words": [
+    {
+     "w": "the",
+     "s": 45.94,
+     "e": 46.08
+    },
+    {
+     "w": "deep.",
+     "s": 46.08,
+     "e": 46.26
+    }
+   ]
+  },
+  {
+   "text": "The deep just",
+   "start": 46.93,
+   "end": 47.43,
+   "words": [
+    {
+     "w": "The",
+     "s": 46.93,
+     "e": 47.05
+    },
+    {
+     "w": "deep",
+     "s": 47.05,
+     "e": 47.21
+    },
+    {
+     "w": "just",
+     "s": 47.21,
+     "e": 47.43
+    }
+   ]
+  },
+  {
+   "text": "saw you.",
+   "start": 47.43,
+   "end": 47.87,
+   "words": [
+    {
+     "w": "saw",
+     "s": 47.43,
+     "e": 47.65,
+     "emph": true
+    },
+    {
+     "w": "you.",
+     "s": 47.65,
+     "e": 47.87
+    }
+   ]
+  },
+  {
+   "text": "One star.",
+   "start": 48.37,
+   "end": 48.89,
+   "words": [
+    {
+     "w": "One",
+     "s": 48.37,
+     "e": 48.59
+    },
+    {
+     "w": "star.",
+     "s": 48.59,
+     "e": 48.89
+    }
+   ]
+  },
+  {
+   "text": "Too bright.",
+   "start": 49.11,
+   "end": 49.57,
+   "words": [
+    {
+     "w": "Too",
+     "s": 49.11,
+     "e": 49.31
+    },
+    {
+     "w": "bright.",
+     "s": 49.31,
+     "e": 49.57,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/click.wav",
+   "at": 0.35,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/boom.wav",
+   "at": 0.35,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 1.92,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 2.3,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 2.68,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 3.06,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 3.44,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 3.82,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 5.81,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 7.11,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 8.01,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 10.37,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 12.34,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/boom.wav",
+   "at": 13.108,
+   "volume": 0.8
+  },
+  {
+   "src": "sfx/iris.wav",
+   "at": 13.454,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 14.05,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/blip_1.wav",
+   "at": 14.93,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/blip_2.wav",
+   "at": 15.63,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 15.75,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/blip_3.wav",
+   "at": 16.33,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/blip_4.wav",
+   "at": 17.03,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/blip_1.wav",
+   "at": 17.73,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 18.23,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 20.13,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 21.93,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/tail_snap.wav",
+   "at": 21.98,
+   "volume": 0.8
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 22.33,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 25.33,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 25.53,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 26.03,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/crackle.wav",
+   "at": 26.68,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 27.68,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/glint.wav",
+   "at": 31.19,
+   "volume": 0.7
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 31.54,
+   "volume": 0.7
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 32.63,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/click.wav",
+   "at": 33.01,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 33.41,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 35.17,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/click.wav",
+   "at": 36.05,
+   "volume": 0.7
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 36.1,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 36.25,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 37.61,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 39.61,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 40.81,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/tail_snap.wav",
+   "at": 42.05,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/jaw_snap.wav",
+   "at": 43.0,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 43.02,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/white_switch.wav",
+   "at": 44.73,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/riser.wav",
+   "at": 44.93,
+   "volume": 0.7
+  },
+  {
+   "src": "sfx/bell_1.wav",
+   "at": 45.42,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 45.42,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_2.wav",
+   "at": 45.64,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 45.64,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_3.wav",
+   "at": 45.86,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 45.86,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_4.wav",
+   "at": 46.08,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 46.08,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_5.wav",
+   "at": 46.3,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 46.3,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_6.wav",
+   "at": 46.52,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 46.52,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/bell_1.wav",
+   "at": 46.74,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 46.74,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 46.93,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/bell_2.wav",
+   "at": 46.96,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/pop.wav",
+   "at": 46.96,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/thud.wav",
+   "at": 48.84,
+   "volume": 0.9
+  },
+  {
+   "src": "sfx/sting.wav",
+   "at": 48.87,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/ding.wav",
+   "at": 49.51,
+   "volume": 0.8
+  },
+  {
+   "src": "sfx/click_off.wav",
+   "at": 50.81,
+   "volume": 1.0
+  }
+ ],
+ "bed": {
+  "src": "sfx/ambience.mp3",
+  "volume": 0.08,
+  "open": 0.14,
+  "duck": [
+   [
+    0.0,
+    0.67
+   ],
+   [
+    1.77,
+    11.61
+   ],
+   [
+    12.11,
+    13.53
+   ],
+   [
+    14.03,
+    25.88
+   ],
+   [
+    26.38,
+    29.74
+   ],
+   [
+    30.24,
+    32.03
+   ],
+   [
+    32.53,
+    33.42
+   ],
+   [
+    34.07,
+    35.25
+   ],
+   [
+    35.95,
+    36.41
+   ],
+   [
+    37.21,
+    43.34
+   ],
+   [
+    43.84,
+    46.33
+   ],
+   [
+    46.93,
+    47.87
+   ],
+   [
+    48.37,
+    49.65
+   ]
+  ]
+ },
+ "music": {
+  "src": "music/stem.wav",
+  "volume": 1.0,
+  "open": 1.0,
+  "duck": []
+ },
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/eyes-of-the-ocean/eyes_of_the_ocean.flac",
+   "dark": "assets/music/eyes-of-the-ocean/dark_eyes_of_the_ocean_alternate.flac"
+  },
+  "crossfade": 1.5,
+  "duck": {
+   "under_voice_db": -10,
+   "attack": 0.12,
+   "release": 0.4
+  },
+  "sections": [
+   {
+    "id": "open",
+    "track": "main",
+    "from": 0.0,
+    "to": 11.91,
+    "src_offset": 2.0,
+    "level_db": -4,
+    "fade_in": 0.8,
+    "fade_out": 0.3
+   },
+   {
+    "id": "creatures",
+    "track": "main",
+    "from": 13.23,
+    "to": 32.53,
+    "src_offset": 15.5,
+    "level_db": 0,
+    "fade_in": 0.5,
+    "fade_out": 1.5
+   },
+   {
+    "id": "red",
+    "track": "dark",
+    "from": 31.33,
+    "to": 43.84,
+    "src_offset": 30.5,
+    "level_db": -2,
+    "lowpass_hz": 600,
+    "fade_in": 1.5,
+    "fade_out": 0.6
+   },
+   {
+    "id": "build",
+    "track": "main",
+    "from": 43.54,
+    "to": 47.53,
+    "src_offset": 33.0,
+    "level_db": -2,
+    "fade_in": 0.6,
+    "fade_out": 0.25
+   },
+   {
+    "id": "resolve",
+    "track": "main",
+    "from": 47.63,
+    "to": 51.11,
+    "src_offset": 60.0,
+    "level_db": -9,
+    "lowpass_hz": 800,
+    "fade_in": 0.6,
+    "fade_out": 0.4
+   }
+  ],
+  "accents": [
+   {
+    "at": 11.76,
+    "type": "drop",
+    "dur": 0.5
+   },
+   {
+    "at": 35.75,
+    "type": "drop",
+    "dur": 0.6
+   },
+   {
+    "at": 45.14,
+    "type": "swell",
+    "dur": 2.0
+   },
+   {
+    "at": 48.17,
+    "type": "drop",
+    "dur": 0.4
+   }
+  ]
+ }
+}

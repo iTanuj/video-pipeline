@@ -1,0 +1,96 @@
+[
+ {
+  "chapter": "A",
+  "title": "Same ticket, longer odds",
+  "point": "the 2015 change in plain words, said out loud by the people who made it; three questions to carry",
+  "turn": null,
+  "start": 0.0,
+  "end": 45.54,
+  "rehook": "L10",
+  "loops_planted": [
+   {
+    "id": "Q1",
+    "question": "why would a lottery make its own jackpot harder to win"
+   },
+   {
+    "id": "Q2",
+    "question": "what did players get back for the longer odds, and was it a fair swap"
+   },
+   {
+    "id": "Q3",
+    "question": "how big would the jackpot have to get before the ticket is worth what you paid"
+   }
+  ],
+  "loops_paid": []
+ },
+ {
+  "chapter": "B",
+  "title": "More players than the game was built for",
+  "point": "the operators' own reason: more players hit jackpots faster, small jackpots stopped selling, so the odds were stretched",
+  "turn": null,
+  "start": 46.25,
+  "end": 127.67,
+  "rehook": "L23",
+  "loops_planted": [],
+  "loops_paid": [
+   {
+    "id": "Q1",
+    "question": "why would a lottery make its own jackpot harder to win"
+   }
+  ]
+ },
+ {
+  "chapter": "C",
+  "title": "The sweetener",
+  "point": "what came back: a bigger third prize and better overall odds, paid for by a rarer million and the same fifty percent payout",
+  "turn": null,
+  "start": 128.45,
+  "end": 202.69,
+  "rehook": "L36",
+  "loops_planted": [],
+  "loops_paid": [
+   {
+    "id": "Q2",
+    "question": "what did players get back for the longer odds, and was it a fair swap"
+   }
+  ]
+ },
+ {
+  "chapter": "D",
+  "title": "Nineteen drawings",
+  "point": "the January 2016 run told as a night at the counter, without claiming the change made it",
+  "turn": null,
+  "start": 203.56,
+  "end": 264.09,
+  "rehook": "L46",
+  "loops_planted": [],
+  "loops_paid": []
+ },
+ {
+  "chapter": "E",
+  "title": "The lottery's side",
+  "point": "where the two dollars goes, the real case for the change, and the operators' own admission that the effect wears off",
+  "turn": null,
+  "start": 264.81,
+  "end": 329.9,
+  "rehook": "L57",
+  "loops_planted": [],
+  "loops_paid": []
+ },
+ {
+  "chapter": "F",
+  "title": "The ticket in your pocket",
+  "point": "break-even arithmetic and why the jackpot big enough is the one that brings the crowd",
+  "turn": null,
+  "start": 330.6,
+  "end": 389.35,
+  "rehook": null,
+  "loops_planted": [],
+  "loops_paid": [
+   {
+    "id": "Q3",
+    "question": "how big would the jackpot have to get before the ticket is worth what you paid"
+   }
+  ]
+ }
+]

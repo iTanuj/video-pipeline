@@ -1,0 +1,362 @@
+[
+  {
+    "id": "S1",
+    "url": "https://oceanservice.noaa.gov/facts/light_travel.html",
+    "title": "How far does light travel in the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C1"
+    ]
+  },
+  {
+    "id": "S2",
+    "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "title": "What is the deepest part of the ocean? / average depth",
+    "publisher": "NOAA National Ocean Service",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C4"
+    ]
+  },
+  {
+    "id": "S3",
+    "url": "https://oceanservice.noaa.gov/facts/oceanblue.html",
+    "title": "Why is the ocean blue?",
+    "publisher": "NOAA National Ocean Service",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C2",
+      "C20"
+    ]
+  },
+  {
+    "id": "S4",
+    "url": "https://www.oceanexplorer.noaa.gov/explorations/04deepscope/background/deeplight/deeplight.html",
+    "title": "Deep Scope: light and color in the deep sea (background)",
+    "publisher": "NOAA Ocean Exploration",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C2",
+      "C9",
+      "C10",
+      "C11",
+      "C20"
+    ]
+  },
+  {
+    "id": "S5",
+    "url": "https://www.noaa.gov/media-release/seven-miles-deep-ocean-is-still-noisy-place",
+    "title": "Seven miles deep, the ocean is still a noisy place (Challenger Deep hydrophone)",
+    "publisher": "NOAA",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C5"
+    ]
+  },
+  {
+    "id": "S6",
+    "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "title": "Mariana Trench (secondary source; 1,086 bar figure)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C5"
+    ]
+  },
+  {
+    "id": "S7",
+    "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+    "title": "How deep is the Mariana Trench? (reports UNH 2010 survey 10,994 m +/- 40 m)",
+    "publisher": "Live Science (secondary)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C4"
+    ]
+  },
+  {
+    "id": "S8",
+    "url": "https://link.springer.com/article/10.1038/30871",
+    "title": "Douglas et al. 1998, Nature: Enhanced retinal longwave sensitivity using a chlorophyll-derived photosensitiser in Malacosteus niger",
+    "publisher": "Nature (peer reviewed)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C11"
+    ]
+  },
+  {
+    "id": "S9",
+    "url": "https://www.nature.com/articles/srep39395.pdf",
+    "title": "Localisation and origin of the bacteriochlorophyll-derived photosensitizer in the retina of Malacosteus niger (2016)",
+    "publisher": "Scientific Reports (peer reviewed)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C11"
+    ]
+  },
+  {
+    "id": "S10",
+    "url": "https://www.whoi.edu/oceanus/feature/edie-widder-a-light-in-the-darkness",
+    "title": "Edie Widder: A light in the darkness",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C9",
+      "C14"
+    ]
+  },
+  {
+    "id": "S11",
+    "url": "https://int-res.com/abstracts/meps/v350/p291-298",
+    "title": "Raymond & Widder 2007: Behavioral responses of two deep-sea fish species to red, far-red, and white light",
+    "publisher": "Marine Ecology Progress Series (peer reviewed)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C12"
+    ]
+  },
+  {
+    "id": "S12",
+    "url": "https://www.mbari.org/?p=86796",
+    "title": "Three quarters of deep-sea animals can make their own light (Martini & Haddock 2017, Sci Rep 7:45750)",
+    "publisher": "MBARI",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C10"
+    ]
+  },
+  {
+    "id": "S13",
+    "url": "https://int-res.com/abstracts/meps/v391/p97-106",
+    "title": "Ryer et al. 2009: Behavioral responses of rockfishes to simulated submersible lighting",
+    "publisher": "Marine Ecology Progress Series (peer reviewed)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C13"
+    ]
+  },
+  {
+    "id": "S14",
+    "url": "https://archimer.ifremer.fr/doc/00000/10886/6867.pdf",
+    "title": "Deep-sea fish reactions to vehicles bias density estimates (Bay of Biscay study)",
+    "publisher": "Ifremer (research report)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C13"
+    ]
+  },
+  {
+    "id": "S15",
+    "url": "https://oceanexplorer.noaa.gov/okeanos/explorations/ex1705/logs/may11/welcome.html",
+    "title": "Okeanos Explorer log (fish avoid bright, noisy ROV; anecdotal)",
+    "publisher": "NOAA Ocean Exploration",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C13"
+    ]
+  },
+  {
+    "id": "S16",
+    "url": "https://bio.uib.no/te/papers/Kaartvedt_2019_Herding_mesopelagic_fish_by_light.pdf",
+    "title": "Kaartvedt et al. 2019: Herding mesopelagic fish by light",
+    "publisher": "University of Bergen / peer reviewed",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C14"
+    ]
+  },
+  {
+    "id": "S17",
+    "url": "https://oceanexplorer.noaa.gov/?p=5708",
+    "title": "Journey into Midnight: Light and Life Below the Twilight Zone (Medusa camera, e-jelly)",
+    "publisher": "NOAA Ocean Exploration",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C14"
+    ]
+  },
+  {
+    "id": "S18",
+    "url": "https://now.tufts.edu/2013/08/22/luring-giant-squid",
+    "title": "Luring the Giant Squid",
+    "publisher": "Tufts University",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C14"
+    ]
+  },
+  {
+    "id": "S19",
+    "url": "https://www.mbari.org/news/news_releases/2009/barreleye/barreleye.html",
+    "title": "Barreleye fish: rotating tubular eyes",
+    "publisher": "MBARI",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C15"
+    ]
+  },
+  {
+    "id": "S20",
+    "url": "https://www.cambridge.org/core/product/C8035A5521D3CFE10F927D391C28565F",
+    "title": "The morphology of the dorsal eye of the hydrothermal vent shrimp Rimicaris exoculata",
+    "publisher": "Visual Neuroscience, Cambridge (peer reviewed)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C16"
+    ]
+  },
+  {
+    "id": "S21",
+    "url": "https://www.scientificamerican.com/blog/artful-amoeba/worlds-new-deepest-fish-is-not-much-to-look-at-video/",
+    "title": "World's new deepest fish (cites Yancey et al. 2014 PNAS, ~8,200 m limit)",
+    "publisher": "Scientific American (secondary)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C17"
+    ]
+  },
+  {
+    "id": "S22",
+    "url": "https://elifesciences.org/reviewed-preprints/87198",
+    "title": "Hadal snailfish genomics (vision-gene loss)",
+    "publisher": "eLife (reviewed preprint)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C17"
+    ]
+  },
+  {
+    "id": "S23",
+    "url": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+    "title": "What is marine snow?",
+    "publisher": "NOAA National Ocean Service",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C18"
+    ]
+  },
+  {
+    "id": "S24",
+    "url": "https://origin.oceanexplorer.noaa.gov/fsts/media/Phillips_et_al_2016_DSRI_biolum.pdf",
+    "title": "Phillips et al. 2016: Deep-Sea Research I, bioluminescence (marine snow often luminous via microbes)",
+    "publisher": "NOAA Ocean Exploration hosted / peer reviewed",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C18"
+    ]
+  },
+  {
+    "id": "S25",
+    "url": "https://www.mbari.org/animal/deep-sea-anglerfish",
+    "title": "Deep-sea anglerfish",
+    "publisher": "MBARI",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C19"
+    ]
+  },
+  {
+    "id": "S26",
+    "url": "https://ocean.si.edu/ocean-life/fish/meet-tiny-bacteria-give-anglerfishes-their-spooky-glow",
+    "title": "Meet the tiny bacteria that give anglerfishes their spooky glow",
+    "publisher": "Smithsonian Ocean",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C19"
+    ]
+  },
+  {
+    "id": "S27",
+    "url": "https://www.deepsea.com/lights",
+    "title": "DeepSea Power & Light: LED SeaLite lights",
+    "publisher": "DeepSea Power & Light (manufacturer)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C6",
+      "C8"
+    ]
+  },
+  {
+    "id": "S28",
+    "url": "https://www.marinelink.com/news/teledyne-bowtech-supplies-deepwater-lamps-to-triton-submarines-444297",
+    "title": "Teledyne Bowtech supplies deepwater lamps to Triton submarines (oil-filled, compensated)",
+    "publisher": "MarineLink (trade press)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C8"
+    ]
+  },
+  {
+    "id": "S29",
+    "url": "https://pelican.com/us/en/support/flashlight-ansi-standards/",
+    "title": "Flashlight ANSI (FL1) standards: lumens, beam distance, IPX8, drop test",
+    "publisher": "Pelican (manufacturer summary of ANSI/NEMA FL 1)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C6",
+      "C8"
+    ]
+  },
+  {
+    "id": "S30",
+    "url": "https://oceanexplorer.noaa.gov/okeanos/explorations/ex1705/logs/may1/welcome.html",
+    "title": "Okeanos Explorer log: shrinking cups, ~1 atm per 10 m",
+    "publisher": "NOAA Ocean Exploration",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C5",
+      "C8"
+    ]
+  },
+  {
+    "id": "S31",
+    "url": "https://omlc.org/spectra/water/abs/pope97.html",
+    "title": "Pope & Fry 1997 pure-water absorption (minimum 0.0044 m^-1 at 418 nm)",
+    "publisher": "Oregon Medical Laser Center / Applied Optics 36:8710",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C3"
+    ]
+  },
+  {
+    "id": "S32",
+    "url": "https://misclab.umeoce.maine.edu/education/VisibilityLab/reports/SIO_71-1.pdf",
+    "title": "Underwater visibility / attenuation lengths (SIO ref. 71-1)",
+    "publisher": "Scripps Institution of Oceanography via Univ. of Maine",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C7"
+    ]
+  },
+  {
+    "id": "S33",
+    "url": "https://whoi.edu/ocean-learning-hub/ocean-facts/why-is-the-ocean-blue/",
+    "title": "Why is the ocean blue?",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C2",
+      "C20"
+    ]
+  },
+  {
+    "id": "S34",
+    "url": "https://www.nature.com/articles/18142",
+    "title": "Herring, Gaten & Shelton (1999). Are vent shrimps blinded by science? Nature 398:116",
+    "publisher": "Nature (peer reviewed correspondence)",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C21"
+    ]
+  },
+  {
+    "id": "S35",
+    "url": "https://nora.nerc.ac.uk/id/eprint/150813/",
+    "title": "Herring, Gaten & Shelton: Are vent shrimps blinded by science? (record; companion study notes irreversible rhabdom breakdown)",
+    "publisher": "NERC Open Research Archive",
+    "accessed": "2026-11-23",
+    "supports": [
+      "C21"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+ "track": "assets/music/tuesday-vibraphone/tuesday_vibraphone.mp3",
+ "tracks": {
+  "main": "assets/music/tuesday-vibraphone/tuesday_vibraphone.mp3",
+  "lift": "assets/music/cozy-puzzle-1/cozy_puzzle_1_bpm118.mp3",
+  "calm": "assets/music/cozy-puzzle-2/cozy_puzzle_2_bpm90.mp3"
+ },
+ "title": "Tuesday Vibraphone",
+ "artist": "Pro Sensory (OpenGameArt user)",
+ "licence": "CC0 1.0 (public domain dedication)",
+ "credit_line": "Music: \"Tuesday Vibraphone\" by Pro Sensory, CC0 (no credit required; given anyway).",
+ "source_url": "https://opengameart.org/content/tuesday-vibraphone",
+ "planned_sections": [
+  {
+   "name": "hook+B",
+   "track": "main",
+   "from": "0:00",
+   "to": "end of chapter B",
+   "note": "Tuesday Vibraphone (user pick): real vibraphone pulse ~120, solo, 2:08 so it loops; vary level/filter between loops; enter under L02, not under the L01 hook"
+  },
+  {
+   "name": "C sweetener + D nineteen drawings",
+   "track": "lift",
+   "note": "118 BPM, a little more drive for the trade and the record run"
+  },
+  {
+   "name": "E lottery side",
+   "track": "calm",
+   "note": "90 BPM, flattest; the fair-side beat"
+  },
+  {
+   "name": "F ticket in your pocket",
+   "track": "main",
+   "note": "return of the main theme; hard stop on a downbeat before the lever is named (STYLE.md \u00a77)"
+  }
+ ],
+ "duck": -10,
+ "catalogued": true,
+ "note": null
+}

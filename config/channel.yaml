@@ -1,0 +1,24 @@
+# The channel's public identity in one place (packaging reads it; nothing else
+# restates the name). Shorts packaging stays on the legacy "What If" prompt.
+name: Lever Theory
+handle: "@LeverTheory"
+tagline: Find the hidden lever.
+format: multi-niche long-form explainers
+youtube_url: https://www.youtube.com/@TheWhatIfClubTV
+
+# The lane (user decision 2026-11-28, evidence: research/channel-audit/FINDINGS.md).
+# check_lane.py and check_packaging.py read this; edit here, nowhere else.
+lane:
+  id: whatif-science
+  promise: "What if ... : science what-ifs about your body, your senses and the world around you"
+  primary_format: short
+  premise_voice: second-person        # WARN when a Short title does not address the viewer
+  long_form:
+    rule: expand-a-winner             # a long video must name the Short it expands
+    beat: median                      # that Short's views must beat the median of the channel's Shorts
+    stats_file: research/channel-audit/public/videos.json
+    stats_max_age_days: 7
+  reach_risk_terms:                   # WARN: YouTube may quietly show these to fewer people
+    [swallow, swallowed, poison, poisoning, bleach, dettol, detergent, overdose, gun, guns, weapon,
+     shoot, suicide, self-harm, drug, drugs, gta, gameplay, clip, clips]
+  film_styles: []                     # empty = any approved style; fill once a dark-red long-form style exists

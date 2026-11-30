@@ -1,0 +1,1680 @@
+{
+ "title": "What If You Put a Chameleon Inside a Mirror Box?",
+ "version": 2,
+ "palette": "mirror-box",
+ "audio_src": "chameleon-mirror-box/voice.wav",
+ "music_src": "assets/music/eyes-of-the-ocean/eyes_of_the_ocean.flac",
+ "merge_note": "Two merges. (1) S09 carries L09+L10 as one scene (the two-step ramp). Reason: L09 'Then orange.' measures 1.04 s and L10 'Then red.' 0.96 s, and 0.96 s is under the builder's 1.0 s floor, so a scene per line cannot ship. The two lines are also one picture: one band widening through two ramp indices, no cut. Each step sits on its own spoken word (hueSteps[0] on 'orange' in L09, hueSteps[1] on 'red' in L10), so re-voicing moves both beats. The L10 circle_small window is dropped with the merge. (2) S12 carries L13+L14 as one scene (the reveal pair). Reason: L14 is the single word 'Him.', about 0.5 s spoken, and the gap after it is 0.4 s (block C3 ends on a full stop and D1 heads on L15 with no pause_before), so a L14-only scene would run about 0.9 s and trip the builder's 1.0 s floor. The two lines are also one picture: the copy standing head-on, then the push into its eye. The brief's camera column already pairs them (L13 hold 1.00, L14 push 1.00->1.35), so the merge is one plate with the eye push on the 'Him' beat. Every other line keeps its own scene: 22 scenes for 24 lines.",
+ "scenes": [
+  {
+   "id": "S01",
+   "line_ids": [
+    "L01"
+   ],
+   "template": "hook_closeup",
+   "caption": "none",
+   "qa": {
+    "subject_rect": [
+     120,
+     540,
+     840,
+     840
+    ]
+   },
+   "props": {
+    "hero": "mirror_tile",
+    "center": [
+     540,
+     900
+    ],
+    "radius": 300,
+    "tilt": -8,
+    "igniteAt": 0.35,
+    "mood": [
+     "calm",
+     "calm"
+    ],
+    "title": [
+     "WHAT IF…",
+     "YOU PUT A CHAMELEON",
+     "INSIDE A MIRROR BOX?"
+    ],
+    "titleHold": 1.6
+   },
+   "sfx": [
+    {
+     "src": "thud",
+     "at": 0.0,
+     "volume": 0.8
+    },
+    {
+     "src": "sting",
+     "at": 0.04,
+     "volume": 0.5
+    },
+    {
+     "src": "click",
+     "at": 0.35,
+     "volume": 0.9
+    },
+    {
+     "src": "glint",
+     "at": 0.38,
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "line_ids": [
+    "L02"
+   ],
+   "template": "box_topdown",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     180,
+     560,
+     760,
+     700
+    ]
+   },
+   "props": {
+    "hue": 0,
+    "bright": 0,
+    "copies": 0,
+    "boxHeight": 0.55,
+    "overlay": "swatch",
+    "overlayAt": 0,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1.06
+    ]
+   },
+   "anchors": {
+    "overlayAt": {
+     "line": "L02",
+     "word": "silver",
+     "offset": -0.15
+    }
+   },
+   "sfx": [
+    {
+     "src": "hum",
+     "at": 0.0,
+     "volume": 0.3
+    },
+    {
+     "src": "tick",
+     "at": {
+      "from": "overlayAt"
+     },
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "line_ids": [
+    "L03"
+   ],
+   "template": "chameleon_flank",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     180,
+     700,
+     700,
+     460
+    ]
+   },
+   "props": {
+    "hueFrom": 0,
+    "hue": 0,
+    "hueAt": 0,
+    "window": "rrect_wide",
+    "ruler": false,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 0,
+    "keeper": "edge",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1
+    ],
+    "slide": 0
+   },
+   "anchors": {
+    "swatchFlip": {
+     "line": "L03",
+     "word": "green",
+     "offset": -0.2
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "swatchFlip"
+     },
+     "volume": 0.55
+    },
+    {
+     "src": "glint",
+     "at": {
+      "from": "swatchFlip",
+      "offset": 0.04
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "line_ids": [
+    "L04"
+   ],
+   "template": "mirror_split",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     540,
+     540,
+     520,
+     760
+    ]
+   },
+   "props": {
+    "split": "vertical",
+    "left": "wall",
+    "hue": 0,
+    "bright": 0,
+    "copyStep": 1,
+    "arrowAt": null,
+    "flare": null,
+    "gaugePinned": false,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "punch": 0
+   },
+   "anchors": {
+    "arrowAt": {
+     "line": "L04",
+     "word": "lend",
+     "offset": -0.35
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.05,
+     "volume": 0.3
+    },
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "arrowAt"
+     },
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "line_ids": [
+    "L05"
+   ],
+   "template": "mirror_split",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     420,
+     500,
+     620,
+     840
+    ]
+   },
+   "props": {
+    "split": "diagonal",
+    "left": "wall",
+    "hue": 0,
+    "bright": 0,
+    "copyStep": 1,
+    "arrowAt": 0,
+    "flare": null,
+    "gaugePinned": false,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "punch": 3,
+    "arrowTarget": "flank"
+   },
+   "anchors": {
+    "arrowAt": {
+     "line": "L05",
+     "word": "weaker",
+     "offset": -0.45
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "arrowAt"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "arrowAt",
+      "offset": 0.04
+     },
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "line_ids": [
+    "L06"
+   ],
+   "template": "chameleon_flank",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     500,
+     620,
+     600
+    ]
+   },
+   "props": {
+    "hueFrom": 0,
+    "hue": 0,
+    "hueAt": 0,
+    "window": "circle_macro",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "slide": 0
+   },
+   "anchors": {
+    "hueAt": {
+     "line": "L06",
+     "word": "message",
+     "offset": -0.45
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.04,
+     "volume": 0.25
+    },
+    {
+     "src": "glint",
+     "at": {
+      "from": "hueAt"
+     },
+     "volume": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "line_ids": [
+    "L07"
+   ],
+   "template": "copy_fan",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     520,
+     840,
+     760
+    ]
+   },
+   "props": {
+    "hue": 0,
+    "bright": 0,
+    "copies": 3,
+    "bloomAt": 0,
+    "recede": false,
+    "pull": [
+     1,
+     1
+    ],
+    "keeper": "bubble",
+    "keeperMood": "calm",
+    "keeperAt": "lid"
+   },
+   "anchors": {
+    "bloomAt": {
+     "line": "L07",
+     "word": "crowd",
+     "offset": -0.5
+    }
+   },
+   "sfx": [
+    {
+     "src": "bell_1",
+     "at": {
+      "from": "bloomAt"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "bell_2",
+     "at": {
+      "from": "bloomAt"
+     },
+     "volume": 0.45
+    },
+    {
+     "src": "bell_3",
+     "at": {
+      "from": "bloomAt"
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "bloomAt",
+      "offset": 0.22
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "line_ids": [
+    "L08"
+   ],
+   "template": "chameleon_flank",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     540,
+     300,
+     500,
+     1200
+    ]
+   },
+   "props": {
+    "hueFrom": 0,
+    "hue": 1,
+    "hueAt": 0,
+    "window": "ellipse_tall",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "bubble",
+    "keeperMood": "worried",
+    "zoom": [
+     1.06,
+     1.1
+    ],
+    "slide": 0
+   },
+   "anchors": {
+    "hueAt": {
+     "line": "L08",
+     "word": "yellow",
+     "offset": -0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "hueAt"
+     },
+     "volume": 0.45
+    },
+    {
+     "src": "blip_2",
+     "at": {
+      "from": "hueAt",
+      "offset": 0.03
+     },
+     "volume": 0.55
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "hueAt",
+      "offset": 0.35
+     },
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "line_ids": [
+    "L09",
+    "L10"
+   ],
+   "template": "chameleon_flank",
+   "caption": "low",
+   "merge_note": "L09 'Then orange.' (1.04 s) + L10 'Then red.' (0.96 s) are one picture: the band climbs two ramp steps inside one window. A scene per line would run 1.04 s and 0.96 s, and 0.96 s is under the builder's 1.0 s floor. Both steps sit on their spoken word: hueSteps[0] on 'orange' in L09, hueSteps[1] on 'red' in L10, so re-voicing moves them. The L10 circle_small window is dropped; the rrect_left band shows both steps without a cut.",
+   "qa": {
+    "subject_rect": [
+     60,
+     620,
+     580,
+     780
+    ]
+   },
+   "props": {
+    "hueFrom": 1,
+    "hue": 3,
+    "hueSteps": [
+     {
+      "at": 0,
+      "from": 1,
+      "to": 2
+     },
+     {
+      "at": 0,
+      "from": 2,
+      "to": 3
+     }
+    ],
+    "window": "rrect_left",
+    "ruler": true,
+    "arc": false,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1.06
+    ],
+    "slide": 40
+   },
+   "anchors": {
+    "hueSteps.0.at": {
+     "line": "L09",
+     "word": "orange",
+     "offset": -0.05
+    },
+    "hueSteps.1.at": {
+     "line": "L10",
+     "word": "red",
+     "offset": -0.05
+    }
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "hueSteps.0.at"
+     },
+     "volume": 0.42
+    },
+    {
+     "src": "blip_3",
+     "at": {
+      "from": "hueSteps.0.at",
+      "offset": 0.03
+     },
+     "volume": 0.55
+    },
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "hueSteps.1.at"
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "blip_4",
+     "at": {
+      "from": "hueSteps.1.at",
+      "offset": 0.03
+     },
+     "volume": 0.6
+    },
+    {
+     "src": "thud",
+     "at": {
+      "from": "hueSteps.1.at",
+      "offset": 0.18
+     },
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "line_ids": [
+    "L11"
+   ],
+   "template": "chameleon_flank",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     1110,
+     340,
+     220
+    ]
+   },
+   "props": {
+    "hueFrom": 3,
+    "hue": 3,
+    "hueAt": 0,
+    "window": "band_arc",
+    "ruler": true,
+    "arc": true,
+    "arcAt": 0,
+    "swatchFlip": 1,
+    "keeper": "none",
+    "keeperMood": "calm",
+    "zoom": [
+     1,
+     1
+    ],
+    "slide": 0
+   },
+   "anchors": {
+    "arcAt": {
+     "line": "L11",
+     "word": "change",
+     "offset": -0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "hum",
+     "at": 0.0,
+     "volume": 0.2
+    },
+    {
+     "src": "tick",
+     "at": {
+      "from": "arcAt"
+     },
+     "volume": 0.4,
+     "repeat": {
+      "count": 3,
+      "every": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "line_ids": [
+    "L12"
+   ],
+   "template": "glass_push",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     300,
+     840,
+     1040
+    ]
+   },
+   "props": {
+    "from": 1.0,
+    "to": 2.4,
+    "hue": 3,
+    "rimAt": 0,
+    "keeper": "recede",
+    "endOpen": 0.36
+   },
+   "anchors": {
+    "rimAt": {
+     "scene": "S12",
+     "edge": "start",
+     "offset": -0.35
+    }
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": 0.0,
+     "volume": 0.6
+    },
+    {
+     "src": "thud",
+     "at": {
+      "from": "rimAt"
+     },
+     "volume": 0.7
+    },
+    {
+     "src": "iris",
+     "at": {
+      "from": "rimAt",
+      "offset": 0.14
+     },
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "line_ids": [
+    "L13",
+    "L14"
+   ],
+   "template": "reverse_view",
+   "caption": "high",
+   "qa": {
+    "subject_rect": [
+     140,
+     440,
+     800,
+     1060
+    ]
+   },
+   "props": {
+    "motif": "copy_pair",
+    "window": "rrect_portrait",
+    "hue": 3,
+    "bright": 0,
+    "copyStep": 1,
+    "gaugeFrom": 0,
+    "gaugeTo": 0,
+    "riseAt": 0,
+    "zoom": [
+     1,
+     1.35
+    ],
+    "keeper": "silhouette",
+    "eyeAt": 0
+   },
+   "anchors": {
+    "riseAt": {
+     "line": "L14",
+     "word": "him",
+     "offset": -0.05
+    },
+    "eyeAt": {
+     "line": "L14",
+     "word": "him",
+     "offset": -0.05
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.04,
+     "volume": 0.3
+    },
+    {
+     "src": "glint",
+     "at": {
+      "line": "L13",
+      "word": "instant",
+      "offset": -0.1
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "riseAt"
+     },
+     "volume": 0.6
+    },
+    {
+     "src": "ding",
+     "at": {
+      "from": "riseAt",
+      "offset": 0.06
+     },
+     "volume": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "line_ids": [
+    "L15"
+   ],
+   "template": "gauge_pair",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     620,
+     440,
+     700
+    ]
+   },
+   "props": {
+    "hue": 3,
+    "bright": 0,
+    "huePinned": 1,
+    "brightFrom": 0.35,
+    "brightTo": 0.72,
+    "raiseAt": 0,
+    "keeper": "silhouette"
+   },
+   "anchors": {
+    "raiseAt": {
+     "line": "L15",
+     "word": "own",
+     "offset": -0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "hum",
+     "at": 0.0,
+     "volume": 0.25
+    },
+    {
+     "src": "tick",
+     "at": {
+      "from": "raiseAt"
+     },
+     "volume": 0.45,
+     "repeat": {
+      "count": 4,
+      "every": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "line_ids": [
+    "L16"
+   ],
+   "template": "diagram_plate",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     560,
+     840,
+     760
+    ]
+   },
+   "props": {
+    "kind": "contest",
+    "hue": 3,
+    "band": "none",
+    "stepAt": 0,
+    "crossAt": null
+   },
+   "anchors": {
+    "stepAt": {
+     "line": "L16",
+     "word": "close",
+     "offset": -0.2
+    }
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": {
+      "line": "L16",
+      "word": "contests",
+      "offset": -0.1
+     },
+     "volume": 0.35
+    },
+    {
+     "src": "thud",
+     "at": {
+      "from": "stepAt"
+     },
+     "volume": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "line_ids": [
+    "L17"
+   ],
+   "template": "box_topdown",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     160,
+     420,
+     760,
+     940
+    ]
+   },
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 3,
+    "boxHeight": 0.8,
+    "overlay": "copies",
+    "overlayAt": 0,
+    "keeper": "over",
+    "keeperMood": "worried",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1.08
+    ]
+   },
+   "anchors": {
+    "overlayAt": {
+     "line": "L17",
+     "word": "brighter",
+     "offset": -0.25
+    }
+   },
+   "sfx": [
+    {
+     "src": "blip_4",
+     "at": {
+      "from": "overlayAt"
+     },
+     "volume": 0.55
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "overlayAt",
+      "offset": 0.05
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "line_ids": [
+    "L18"
+   ],
+   "template": "reverse_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     440,
+     940,
+     520,
+     400
+    ]
+   },
+   "props": {
+    "motif": "gauge",
+    "window": "ellipse_low",
+    "hue": 3,
+    "bright": 0,
+    "copyStep": 1,
+    "gaugeFrom": 0,
+    "gaugeTo": 0.86,
+    "riseAt": 0,
+    "zoom": [
+     1,
+     1.3
+    ],
+    "keeper": "none"
+   },
+   "anchors": {
+    "riseAt": {
+     "line": "L18",
+     "word": "brightens",
+     "offset": -0.05
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "riseAt"
+     },
+     "volume": 0.5
+    },
+    {
+     "src": "ding",
+     "at": {
+      "from": "riseAt",
+      "offset": 0.28
+     },
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "line_ids": [
+    "L19"
+   ],
+   "template": "mirror_split",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     560,
+     960,
+     700
+    ]
+   },
+   "props": {
+    "split": "diagonal_glass",
+    "left": "near",
+    "hue": 3,
+    "bright": 0.55,
+    "copyStep": 1,
+    "arrowAt": null,
+    "flare": 0,
+    "gaugePinned": true,
+    "keeper": "bubble",
+    "keeperMood": "shocked",
+    "punch": 0
+   },
+   "anchors": {
+    "flare": {
+     "line": "L19",
+     "word": "cannot",
+     "offset": -0.05
+    }
+   },
+   "sfx": [
+    {
+     "src": "tail_snap",
+     "at": {
+      "from": "flare"
+     },
+     "volume": 0.75
+    },
+    {
+     "src": "hum",
+     "at": {
+      "from": "flare",
+      "offset": 0.05
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "line_ids": [
+    "L20"
+   ],
+   "template": "diagram_plate",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     560,
+     960,
+     760
+    ]
+   },
+   "props": {
+    "kind": "ladder",
+    "hue": 3,
+    "band": "horizontal",
+    "stepAt": null,
+    "crossAt": 0
+   },
+   "anchors": {
+    "crossAt": {
+     "line": "L20",
+     "word": "nothing",
+     "offset": -0.15
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "line": "L20",
+      "word": "mirror",
+      "offset": -0.2
+     },
+     "volume": 0.3
+    },
+    {
+     "src": "crackle",
+     "at": {
+      "from": "crossAt"
+     },
+     "volume": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "line_ids": [
+    "L21"
+   ],
+   "template": "box_topdown",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     340,
+     640,
+     420,
+     640
+    ]
+   },
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 3,
+    "boxHeight": 1.0,
+    "overlay": "ring",
+    "overlayAt": 0,
+    "keeper": "bubble",
+    "keeperMood": "worried",
+    "scale": [
+     0.62,
+     0.34
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   "anchors": {
+    "pullAt": {
+     "line": "L21",
+     "word": "There",
+     "offset": 0
+    },
+    "overlayAt": {
+     "line": "L21",
+     "word": "no",
+     "offset": -0.1
+    }
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": 0.0,
+     "volume": 0.4
+    },
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "pullAt"
+     },
+     "volume": 0.4
+    },
+    {
+     "src": "tick",
+     "at": {
+      "from": "overlayAt"
+     },
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "line_ids": [
+    "L22"
+   ],
+   "template": "reverse_view",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     300,
+     300,
+     480,
+     900
+    ]
+   },
+   "props": {
+    "motif": "wall_push",
+    "window": "rrect_narrow",
+    "hue": 3,
+    "bright": 0.55,
+    "copyStep": 2,
+    "gaugeFrom": 0,
+    "gaugeTo": 0,
+    "riseAt": 0,
+    "zoom": [
+     1,
+     1.4
+    ],
+    "keeper": "none"
+   },
+   "anchors": {
+    "riseAt": {
+     "line": "L22",
+     "word": "him",
+     "offset": -0.15
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.06,
+     "volume": 0.3
+    },
+    {
+     "src": "pop",
+     "at": {
+      "from": "riseAt"
+     },
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "line_ids": [
+    "L23"
+   ],
+   "template": "copy_fan",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     460,
+     960,
+     900
+    ]
+   },
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 5,
+    "bloomAt": 0,
+    "recede": true,
+    "pull": [
+     1,
+     0.9
+    ],
+    "keeper": "none",
+    "keeperMood": "calm"
+   },
+   "anchors": {
+    "bloomAt": {
+     "line": "L23",
+     "word": "behind",
+     "offset": -0.2
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "bloomAt"
+     },
+     "volume": 0.4,
+     "repeat": {
+      "count": 5,
+      "every": 0.22
+     }
+    },
+    {
+     "src": "bell_5",
+     "at": {
+      "from": "bloomAt",
+      "offset": 0.9
+     },
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "line_ids": [
+    "L24"
+   ],
+   "template": "box_topdown",
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     400,
+     960,
+     960
+    ]
+   },
+   "props": {
+    "hue": 3,
+    "bright": 0.55,
+    "copies": 5,
+    "boxHeight": 1.15,
+    "overlay": "copies",
+    "overlayAt": 0,
+    "keeper": "off",
+    "keeperMood": "squint",
+    "scale": [
+     1,
+     1
+    ],
+    "pullAt": 0,
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   "anchors": {
+    "overlayAt": {
+     "line": "L24",
+     "word": "red",
+     "offset": -0.1
+    },
+    "offAt": {
+     "line": "L24",
+     "word": "red",
+     "offset": 1.0
+    }
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": 0.0,
+     "volume": 0.35,
+     "repeat": {
+      "count": 5,
+      "every": 0.12
+     }
+    },
+    {
+     "src": "click_off",
+     "at": {
+      "from": "offAt"
+     },
+     "volume": 1.0
+    }
+   ],
+   "end": {
+    "anchor": {
+     "from": "offAt"
+    },
+    "hold": 0.4,
+    "captionHold": true
+   }
+  }
+ ],
+ "needs_new_props": [
+  {
+   "template": "hook_closeup",
+   "prop": "hero",
+   "add": "\"mirror_tile\"",
+   "purpose": "S01 reuses the EXISTING hook_closeup template. Only its hero union needs one more member: a tilted full-bleed mirror tile with a lid slab dropping on frame 0, the tile igniting at igniteAt and a green flank sliding across it. Stage 6 extends HookCloseup; it does not build a template for the hook.",
+   "brief_ref": "04_brief.md / windows row L01 + Typography"
+  }
+ ],
+ "needs_new": [
+  {
+   "template": "box_topdown",
+   "purpose": "the top-down POV into the box: graphite floor between four mirror walls, the animal a small silhouette in the middle, plus one optional overlay (expected-silver swatch, the wall copies, the ring highlight) and the keeper seen through the lid. Frame-driven push or a pull-away.",
+   "props": {
+    "hue": "number 0-3 = 0 (ramp index: green/yellow/orange/red)",
+    "bright": "number 0-1 = 0 (flare channel, independent of hue)",
+    "copies": "number 0-5 = 0 (wall copies, one <use> of the rig)",
+    "boxHeight": "number = 0.55 (box height as a fraction of frame height)",
+    "overlay": "\"swatch\" | \"copies\" | \"ring\" | \"none\" = none",
+    "overlayAt": "number = 0 (scene-local seconds the overlay lands)",
+    "keeper": "\"none\" | \"lid\" | \"over\" | \"off\" = none",
+    "keeperMood": "\"calm\" | \"worried\" | \"shocked\" | \"squint\" = calm",
+    "scale": "[a, b] = [1, 1] (subject scale, for the pull-away)",
+    "pullAt": "number = 0 (scene-local seconds the pull-away starts)",
+    "zoom": "[a, b] = [1, 1] (camera push about the subject)"
+   },
+   "scenes": [
+    "S02",
+    "S15",
+    "S19",
+    "S22"
+   ],
+   "brief_ref": "04_brief.md / windows rows L02, L17, L21, L24 + POV vs REVERSE + new cast art BoxTop"
+  },
+  {
+   "template": "chameleon_flank",
+   "purpose": "the chameleon close-up family: one flank in a chosen window shape with an optional colour ruler (his band plus the wall band one step behind) and an optional undigitised minute arc. Hue steps on hueAt and never leaves the ramp, so the wall copy can never disagree with the narration.",
+   "props": {
+    "hueFrom": "number 0-3 = 0 (ramp index before the step)",
+    "hue": "number 0-3 = 0 (ramp index after the step)",
+    "hueAt": "number = 0 (scene-local seconds the step lands)",
+    "hueSteps": "[{at, from, to}] = [] (multi-step ramp: each entry lands one step at a scene-local second on a word anchor; hue/hueAt stays the single-step shorthand)",
+    "window": "\"rrect_wide\" | \"circle_macro\" | \"ellipse_tall\" | \"rrect_left\" | \"circle_small\" | \"band_arc\" = rrect_wide",
+    "ruler": "boolean = false (his flank band plus the wall band one shade behind)",
+    "arc": "boolean = false (the minute arc, no digits)",
+    "arcAt": "number = 0 (scene-local seconds the arc starts sweeping)",
+    "swatchFlip": "number 0-1 = 0 (corner swatch: 0 flat gray, 1 his green)",
+    "keeper": "\"none\" | \"edge\" | \"bubble\" = none",
+    "keeperMood": "\"calm\" | \"worried\" | \"shocked\" | \"squint\" = calm",
+    "zoom": "[a, b] = [1, 1]",
+    "slide": "number = 0 (px, lateral window slide)"
+   },
+   "scenes": [
+    "S03",
+    "S06",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "brief_ref": "04_brief.md / windows rows L03, L06, L08-L11 + How each subject is drawn (Chameleon)"
+  },
+  {
+   "template": "mirror_split",
+   "purpose": "a hard split plate: one side is the mirror plane drawn as an empty quad with no fill of its own, the other is the animal. Carries the arrow that leaves the skin and returns one step weaker, and the same-frame flare of both panels on the stall beat.",
+   "props": {
+    "split": "\"vertical\" | \"diagonal\" | \"diagonal_glass\" = vertical",
+    "left": "\"wall\" | \"near\" = wall",
+    "hue": "number 0-3 = 0",
+    "bright": "number 0-1 = 0",
+    "copyStep": "number 0-3 = 1 (which c-n shade the returned copy uses)",
+    "arrowAt": "number | null = null (seconds the arrow lands; null draws no arrow)",
+    "flare": "number | null = null (brightness both panels reach on the same frame)",
+    "gaugePinned": "boolean = false (corner gauge held at the top of its travel)",
+    "keeper": "\"none\" | \"bubble\" = none",
+    "keeperMood": "\"calm\" | \"worried\" | \"shocked\" | \"squint\" = calm",
+    "punch": "number = 0 (px, one-frame camera punch on landing)",
+    "arrowTarget": "\"floor\" | \"flank\" = floor (where the returning arm lands: the ground, or his own flank mid-body one shade dimmer)"
+   },
+   "scenes": [
+    "S04",
+    "S05",
+    "S17"
+   ],
+   "brief_ref": "04_brief.md / windows rows L04, L05, L19 + POV vs REVERSE values"
+  },
+  {
+   "template": "copy_fan",
+   "purpose": "the copies: n instances of the one rig, each at scale 0.86^n, offset 2d*n along the wall normal, filled c-n. The crowd that reads as a crowd, and the receding fan at the end.",
+   "props": {
+    "hue": "number 0-3 = 0",
+    "bright": "number 0-1 = 0",
+    "copies": "number 0-5 = 3",
+    "bloomAt": "number = 0 (scene-local seconds all copies land, same frame)",
+    "recede": "boolean = false (fan out toward the corners, each step further off)",
+    "pull": "[a, b] = [1, 1]",
+    "keeper": "\"none\" | \"bubble\" = none",
+    "keeperMood": "\"calm\" | \"worried\" | \"shocked\" | \"squint\" = calm",
+    "keeperAt": "\"corner\" | \"lid\" = corner (lid = his face pressed at the top edge of the box, bubble beside him)"
+   },
+   "scenes": [
+    "S07",
+    "S21"
+   ],
+   "brief_ref": "04_brief.md / windows rows L07, L23 + new cast art CopyFan"
+  },
+  {
+   "template": "glass_push",
+   "purpose": "the one authored move: the camera pushes through the mirror plane. The glass edge grows into a cream rim that swallows the frame at rimAt, the keeper recedes behind the plane, and the cut lands on the reverse side.",
+   "props": {
+    "from": "number = 1.0",
+    "to": "number = 2.4",
+    "hue": "number 0-3 = 3",
+    "rimAt": "number = 0 (scene-local seconds the rim closes over the frame)",
+    "keeper": "\"recede\" | \"none\" = recede",
+    "endOpen": "number 0-1 = 0 (fraction of the frame the shut iris leaves open: the scene never ends on an empty frame)"
+   },
+   "scenes": [
+    "S11"
+   ],
+   "brief_ref": "04_brief.md / Transition grammar + windows row L12"
+  },
+  {
+   "template": "reverse_view",
+   "purpose": "the REVERSE side of the plane: you stand on the mirror and look out at him. Tail and casque x-flipped, the keeper a backlit silhouette at the far rim, the copy always exactly one bounce dimmer. Four motifs share the one plate.",
+   "props": {
+    "motif": "\"copy_pair\" | \"copy_eye\" | \"gauge\" | \"wall_push\" = copy_pair",
+    "window": "\"rrect_portrait\" | \"circle\" | \"ellipse_low\" | \"rrect_narrow\" = rrect_portrait",
+    "hue": "number 0-3 = 3",
+    "bright": "number 0-1 = 0",
+    "copyStep": "number 0-3 = 1",
+    "gaugeFrom": "number 0-1 = 0",
+    "gaugeTo": "number 0-1 = 0 (0.86 = one bounce returns seven eighths)",
+    "riseAt": "number = 0 (scene-local seconds the beat starts: needle climbs, or the push into the eye)",
+    "zoom": "[a, b] = [1, 1]",
+    "keeper": "\"none\" | \"silhouette\" = none",
+    "eyeAt": "number = 0 (>0 = scene-local seconds the picture cuts to the eye insert: a flat red disc, a smaller dimmer disc behind it; 0 = never)"
+   },
+   "scenes": [
+    "S12",
+    "S16",
+    "S20"
+   ],
+   "brief_ref": "04_brief.md / POV vs REVERSE + windows rows L13-L14, L18, L22"
+  },
+  {
+   "template": "gauge_pair",
+   "purpose": "two gauges beside the flank on a paper face with an ink rail and no numerals: the hue gauge pinned and still, the brightness gauge climbing on its own channel.",
+   "props": {
+    "hue": "number 0-3 = 3",
+    "bright": "number 0-1 = 0",
+    "huePinned": "number 0-1 = 1 (hue needle position, still)",
+    "brightFrom": "number 0-1 = 0",
+    "brightTo": "number 0-1 = 1",
+    "raiseAt": "number = 0 (scene-local seconds the brightness needle starts climbing)",
+    "keeper": "\"none\" | \"silhouette\" = none",
+    "pinned marker": "the pinned hue marker is drawn in the flank's own ramped red and capped fat (template sets color/pin itself; Gauge accepts color and pin)"
+   },
+   "scenes": [
+    "S13"
+   ],
+   "brief_ref": "04_brief.md / windows row L15 + new cast art Gauge"
+  },
+  {
+   "template": "diagram_plate",
+   "purpose": "the flat OUT plate outside the box: two silhouettes at c0 and c1 with the brighter one stepping forward, or one lizard facing its copy with a crossed-out rank ladder. Reuses the rig with no crest and no flank band.",
+   "props": {
+    "kind": "\"contest\" | \"ladder\" = contest",
+    "hue": "number 0-3 = 3",
+    "band": "\"none\" | \"horizontal\" = none",
+    "stepAt": "number | null = null (scene-local seconds the brighter silhouette steps forward)",
+    "crossAt": "number | null = null (scene-local seconds the ladder crosses out)"
+   },
+   "scenes": [
+    "S14",
+    "S18"
+   ],
+   "brief_ref": "04_brief.md / windows rows L16, L20 + How each subject is drawn (OUT diagrams)"
+  }
+ ],
+ "needs_new_sfx": [
+  {
+   "name": "gliss",
+   "description": "a short rising pitch slide (about a semitone and a half, 0.25 s) for the colour-band steps at L08 and L09. The nearest existing file is whoosh, which has no pitch, so the ramp reads as a hiss instead of a climb."
+  },
+  {
+   "name": "clack",
+   "description": "a dry two-surface clack with no low tail for the split landing on both panels at L19. The nearest existing file is tail_snap, which is a noise burst plus a low thump and muddies the held tone under it."
+  }
+ ],
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/smoking-gun/smoking_gun.mp3"
+  },
+  "crossfade": 1.0,
+  "duck": {
+   "under_voice_db": -9,
+   "attack": 0.2,
+   "release": 0.5
+  },
+  "sections": [
+   {
+    "id": "setup",
+    "track": "main",
+    "from": {
+     "scene": "S01",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S08",
+     "edge": "start"
+    },
+    "src_offset": 68.07,
+    "level_db": -6,
+    "lowpass_hz": 700,
+    "fade_in": 2.0,
+    "fade_out": 0.3
+   },
+   {
+    "id": "ramp1",
+    "track": "main",
+    "from": {
+     "scene": "S08",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S10",
+     "edge": "start"
+    },
+    "src_offset": 35.35,
+    "level_db": -6,
+    "lowpass_hz": 2500,
+    "fade_in": 0.3,
+    "fade_out": 0.3
+   },
+   {
+    "id": "ramp2",
+    "track": "main",
+    "from": {
+     "scene": "S10",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S11",
+     "edge": "start"
+    },
+    "src_offset": 130.8,
+    "level_db": 0,
+    "lowpass_hz": 4000,
+    "fade_in": 0.3,
+    "fade_out": 0.3
+   },
+   {
+    "id": "reverse",
+    "track": "main",
+    "from": {
+     "scene": "S11",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S13",
+     "edge": "start"
+    },
+    "src_offset": 5.35,
+    "level_db": -4,
+    "lowpass_hz": 500,
+    "fade_in": 0.35,
+    "fade_out": 0.4
+   },
+   {
+    "id": "contest",
+    "track": "main",
+    "from": {
+     "scene": "S13",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S15",
+     "edge": "start"
+    },
+    "src_offset": 144.44,
+    "level_db": -4,
+    "fade_in": 0.35,
+    "fade_out": 0.3
+   },
+   {
+    "id": "stalemate",
+    "track": "main",
+    "from": {
+     "scene": "S15",
+     "edge": "start"
+    },
+    "to": {
+     "scene": "S20",
+     "edge": "start"
+    },
+    "src_offset": 89.89,
+    "level_db": -4,
+    "lowpass_hz": 650,
+    "fade_in": 0.4,
+    "fade_out": 0.35
+   },
+   {
+    "id": "swell",
+    "track": "main",
+    "from": {
+     "scene": "S20",
+     "edge": "start"
+    },
+    "to": {
+     "line": "L24",
+     "word": "red",
+     "offset": 1.0
+    },
+    "src_offset": 133.53,
+    "level_db": -3,
+    "fade_in": 0.4,
+    "fade_out": 0.15
+   }
+  ],
+  "accents": [
+   {
+    "at": {
+     "scene": "S11",
+     "edge": "start"
+    },
+    "type": "drop",
+    "dur": 0.5
+   },
+   {
+    "at": {
+     "scene": "S13",
+     "edge": "start"
+    },
+    "type": "swell",
+    "dur": 1.0
+   },
+   {
+    "at": {
+     "line": "L19",
+     "word": "cannot",
+     "offset": -0.1
+    },
+    "type": "drop",
+    "dur": 0.3
+   },
+   {
+    "at": {
+     "scene": "S20",
+     "edge": "start",
+     "offset": -0.1
+    },
+    "type": "swell",
+    "dur": 1.5
+   }
+  ]
+ },
+ "bed": {
+  "src": "sfx/wind_desert.ogg",
+  "volume": 0.08,
+  "open": 0.16
+ }
+}

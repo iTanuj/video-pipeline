@@ -1,0 +1,7380 @@
+[
+ {
+  "w": "Two",
+  "start": 0.0,
+  "end": 0.2,
+  "line": "L01",
+  "chapter": "A"
+ },
+ {
+  "w": "dollars.",
+  "start": 0.2,
+  "end": 0.62,
+  "line": "L01",
+  "chapter": "A"
+ },
+ {
+  "w": "Longer",
+  "start": 1.06,
+  "end": 1.18,
+  "line": "L01",
+  "chapter": "A"
+ },
+ {
+  "w": "odds.",
+  "start": 1.18,
+  "end": 1.66,
+  "line": "L01",
+  "chapter": "A"
+ },
+ {
+  "w": "In",
+  "start": 2.9,
+  "end": 3.06,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "October",
+  "start": 3.06,
+  "end": 3.4,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "twenty",
+  "start": 3.4,
+  "end": 4.12,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "fifteen,",
+  "start": 4.12,
+  "end": 4.84,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "Powerball",
+  "start": 4.84,
+  "end": 5.16,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "added",
+  "start": 5.16,
+  "end": 5.52,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "ten",
+  "start": 5.52,
+  "end": 5.84,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "white",
+  "start": 5.84,
+  "end": 6.1,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "balls",
+  "start": 6.1,
+  "end": 6.44,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "and",
+  "start": 6.44,
+  "end": 6.82,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "took",
+  "start": 6.82,
+  "end": 7.0,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "nine",
+  "start": 7.0,
+  "end": 7.36,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "red",
+  "start": 7.36,
+  "end": 7.66,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "balls",
+  "start": 7.66,
+  "end": 7.96,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "away.",
+  "start": 7.96,
+  "end": 8.3,
+  "line": "L02",
+  "chapter": "A"
+ },
+ {
+  "w": "Your",
+  "start": 9.1,
+  "end": 9.22,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "ticket",
+  "start": 9.22,
+  "end": 9.56,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "still",
+  "start": 9.56,
+  "end": 9.94,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "cost",
+  "start": 9.94,
+  "end": 10.28,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "two",
+  "start": 10.28,
+  "end": 10.94,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "dollars.",
+  "start": 10.94,
+  "end": 11.6,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "The",
+  "start": 11.6,
+  "end": 11.88,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "jackpot",
+  "start": 11.88,
+  "end": 12.34,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "just",
+  "start": 12.34,
+  "end": 12.54,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "got",
+  "start": 12.54,
+  "end": 12.76,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "about",
+  "start": 12.76,
+  "end": 13.0,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "two",
+  "start": 13.0,
+  "end": 13.3,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "thirds",
+  "start": 13.3,
+  "end": 13.58,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "harder",
+  "start": 13.58,
+  "end": 13.9,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "to",
+  "start": 13.9,
+  "end": 14.16,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "win.",
+  "start": 14.16,
+  "end": 14.32,
+  "line": "L03",
+  "chapter": "A"
+ },
+ {
+  "w": "That",
+  "start": 14.89,
+  "end": 15.13,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "wasn't",
+  "start": 15.13,
+  "end": 15.43,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "an",
+  "start": 15.43,
+  "end": 15.55,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "accident,",
+  "start": 15.55,
+  "end": 15.99,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "and",
+  "start": 16.37,
+  "end": 16.57,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "it",
+  "start": 16.57,
+  "end": 16.67,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "wasn't",
+  "start": 16.67,
+  "end": 16.93,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "a",
+  "start": 16.93,
+  "end": 17.07,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "secret.",
+  "start": 17.07,
+  "end": 17.43,
+  "line": "L04",
+  "chapter": "A"
+ },
+ {
+  "w": "The",
+  "start": 18.23,
+  "end": 18.33,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "people",
+  "start": 18.33,
+  "end": 18.61,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "who",
+  "start": 18.61,
+  "end": 18.79,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "run",
+  "start": 18.79,
+  "end": 18.97,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "the",
+  "start": 18.97,
+  "end": 19.11,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "game",
+  "start": 19.11,
+  "end": 19.35,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "explained",
+  "start": 19.35,
+  "end": 19.87,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "it",
+  "start": 19.87,
+  "end": 20.13,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "that",
+  "start": 20.13,
+  "end": 20.31,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "summer,",
+  "start": 20.31,
+  "end": 20.73,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "in",
+  "start": 20.73,
+  "end": 21.25,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "their",
+  "start": 21.25,
+  "end": 21.39,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "own",
+  "start": 21.39,
+  "end": 21.69,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "press",
+  "start": 21.69,
+  "end": 21.95,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "releases.",
+  "start": 21.95,
+  "end": 22.37,
+  "line": "L05",
+  "chapter": "A"
+ },
+ {
+  "w": "So",
+  "start": 23.12,
+  "end": 23.32,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "why",
+  "start": 23.32,
+  "end": 23.64,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "would",
+  "start": 23.64,
+  "end": 23.8,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "a",
+  "start": 23.8,
+  "end": 23.92,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "lottery",
+  "start": 23.92,
+  "end": 24.24,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "make",
+  "start": 24.24,
+  "end": 24.56,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "its",
+  "start": 24.56,
+  "end": 24.78,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "own",
+  "start": 24.78,
+  "end": 25.08,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "jackpot",
+  "start": 25.08,
+  "end": 25.62,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "harder",
+  "start": 25.62,
+  "end": 25.92,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "to",
+  "start": 25.92,
+  "end": 26.14,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "win?",
+  "start": 26.14,
+  "end": 26.34,
+  "line": "L06",
+  "chapter": "A"
+ },
+ {
+  "w": "They",
+  "start": 27.06,
+  "end": 27.22,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "also",
+  "start": 27.22,
+  "end": 27.56,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "handed",
+  "start": 27.56,
+  "end": 27.9,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "something",
+  "start": 27.9,
+  "end": 28.22,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "back,",
+  "start": 28.22,
+  "end": 28.66,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "and",
+  "start": 29.02,
+  "end": 29.18,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "whether",
+  "start": 29.18,
+  "end": 29.38,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "that",
+  "start": 29.38,
+  "end": 29.6,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "was",
+  "start": 29.6,
+  "end": 29.74,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "a",
+  "start": 29.74,
+  "end": 29.9,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "fair",
+  "start": 29.9,
+  "end": 30.12,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "swap",
+  "start": 30.12,
+  "end": 30.54,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "is",
+  "start": 30.54,
+  "end": 30.76,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "worth",
+  "start": 30.76,
+  "end": 30.98,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "checking.",
+  "start": 30.98,
+  "end": 31.32,
+  "line": "L07",
+  "chapter": "A"
+ },
+ {
+  "w": "And",
+  "start": 31.82,
+  "end": 31.98,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "keep",
+  "start": 31.98,
+  "end": 32.18,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "one",
+  "start": 32.18,
+  "end": 32.44,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "more",
+  "start": 32.44,
+  "end": 32.7,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "question",
+  "start": 32.7,
+  "end": 33.04,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "in",
+  "start": 33.04,
+  "end": 33.24,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "your",
+  "start": 33.24,
+  "end": 33.34,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "pocket,",
+  "start": 33.34,
+  "end": 33.74,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "right",
+  "start": 33.74,
+  "end": 34.42,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "next",
+  "start": 34.42,
+  "end": 34.7,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "to",
+  "start": 34.7,
+  "end": 34.92,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "that",
+  "start": 34.92,
+  "end": 35.1,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "ticket.",
+  "start": 35.1,
+  "end": 35.46,
+  "line": "L08",
+  "chapter": "A"
+ },
+ {
+  "w": "How",
+  "start": 36.32,
+  "end": 36.44,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "big",
+  "start": 36.44,
+  "end": 36.68,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "would",
+  "start": 36.68,
+  "end": 36.86,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "the",
+  "start": 36.86,
+  "end": 36.98,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "jackpot",
+  "start": 36.98,
+  "end": 37.44,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "have",
+  "start": 37.44,
+  "end": 37.68,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "to",
+  "start": 37.68,
+  "end": 37.84,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "get",
+  "start": 37.84,
+  "end": 38.06,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "before",
+  "start": 38.06,
+  "end": 38.48,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "the",
+  "start": 38.48,
+  "end": 38.66,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "ticket",
+  "start": 38.66,
+  "end": 38.94,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "is",
+  "start": 38.94,
+  "end": 39.14,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "worth",
+  "start": 39.14,
+  "end": 39.38,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "what",
+  "start": 39.38,
+  "end": 39.62,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "you",
+  "start": 39.62,
+  "end": 39.76,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "paid?",
+  "start": 39.76,
+  "end": 40.0,
+  "line": "L09",
+  "chapter": "A"
+ },
+ {
+  "w": "The",
+  "start": 40.58,
+  "end": 40.68,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "reason",
+  "start": 40.68,
+  "end": 40.98,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "starts",
+  "start": 40.98,
+  "end": 41.36,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "with",
+  "start": 41.36,
+  "end": 41.58,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "an",
+  "start": 41.58,
+  "end": 41.72,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "odd",
+  "start": 41.72,
+  "end": 42.0,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "problem",
+  "start": 42.0,
+  "end": 42.36,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "for",
+  "start": 42.36,
+  "end": 42.58,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "a",
+  "start": 42.58,
+  "end": 42.68,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "lottery:",
+  "start": 42.68,
+  "end": 43.04,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "more",
+  "start": 43.64,
+  "end": 43.84,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "players",
+  "start": 43.84,
+  "end": 44.26,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "than",
+  "start": 44.26,
+  "end": 44.52,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "the",
+  "start": 44.52,
+  "end": 44.64,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "game",
+  "start": 44.64,
+  "end": 44.82,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "was",
+  "start": 44.82,
+  "end": 45.06,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "built",
+  "start": 45.06,
+  "end": 45.26,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "for.",
+  "start": 45.26,
+  "end": 45.54,
+  "line": "L10",
+  "chapter": "A"
+ },
+ {
+  "w": "That",
+  "start": 46.25,
+  "end": 46.45,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "July,",
+  "start": 46.45,
+  "end": 46.85,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 47.21,
+  "end": 47.25,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "Louisiana",
+  "start": 47.25,
+  "end": 47.77,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "Lottery's",
+  "start": 47.77,
+  "end": 48.49,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "president,",
+  "start": 48.49,
+  "end": 48.89,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "Rose",
+  "start": 49.53,
+  "end": 49.63,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "Hudson,",
+  "start": 49.63,
+  "end": 50.03,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "put",
+  "start": 50.59,
+  "end": 50.69,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "it",
+  "start": 50.69,
+  "end": 50.85,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "plainly.",
+  "start": 50.85,
+  "end": 51.17,
+  "line": "L11",
+  "chapter": "B"
+ },
+ {
+  "w": "The",
+  "start": 52.05,
+  "end": 52.19,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "game's",
+  "start": 52.19,
+  "end": 52.67,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "playing",
+  "start": 52.67,
+  "end": 52.95,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "population",
+  "start": 52.95,
+  "end": 53.59,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "has",
+  "start": 53.59,
+  "end": 53.97,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "grown",
+  "start": 53.97,
+  "end": 54.29,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 54.29,
+  "end": 54.53,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "include",
+  "start": 54.53,
+  "end": 54.95,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "forty-seven",
+  "start": 54.95,
+  "end": 55.59,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "lottery",
+  "start": 55.59,
+  "end": 56.09,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "jurisdictions,",
+  "start": 56.09,
+  "end": 56.75,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "and",
+  "start": 57.37,
+  "end": 57.65,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpots",
+  "start": 57.65,
+  "end": 58.13,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "are",
+  "start": 58.13,
+  "end": 58.35,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "consequently",
+  "start": 58.35,
+  "end": 58.89,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "hit",
+  "start": 58.89,
+  "end": 59.27,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "faster.",
+  "start": 59.27,
+  "end": 59.59,
+  "line": "L12",
+  "chapter": "B"
+ },
+ {
+  "w": "Each",
+  "start": 60.14,
+  "end": 60.38,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "drawing",
+  "start": 60.38,
+  "end": 60.82,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "had",
+  "start": 60.82,
+  "end": 61.04,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "more",
+  "start": 61.04,
+  "end": 61.28,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "tickets",
+  "start": 61.28,
+  "end": 61.56,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "in",
+  "start": 61.56,
+  "end": 61.74,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "it,",
+  "start": 61.74,
+  "end": 62.02,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "so",
+  "start": 62.16,
+  "end": 62.4,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "somebody",
+  "start": 62.4,
+  "end": 62.8,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "matched",
+  "start": 62.8,
+  "end": 63.3,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 63.3,
+  "end": 63.52,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "winning",
+  "start": 63.52,
+  "end": 63.8,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "numbers",
+  "start": 63.8,
+  "end": 64.14,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "sooner.",
+  "start": 64.14,
+  "end": 64.54,
+  "line": "L13",
+  "chapter": "B"
+ },
+ {
+  "w": "A",
+  "start": 65.38,
+  "end": 65.52,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "win",
+  "start": 65.52,
+  "end": 65.74,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "reset",
+  "start": 65.74,
+  "end": 66.16,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 66.16,
+  "end": 66.32,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpot",
+  "start": 66.32,
+  "end": 66.82,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 66.82,
+  "end": 67.08,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "forty",
+  "start": 67.08,
+  "end": 67.48,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "million",
+  "start": 67.48,
+  "end": 67.92,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "dollars",
+  "start": 67.92,
+  "end": 68.22,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "before",
+  "start": 68.22,
+  "end": 68.84,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 68.84,
+  "end": 69.16,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "number",
+  "start": 69.16,
+  "end": 69.42,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "on",
+  "start": 69.42,
+  "end": 69.66,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 69.66,
+  "end": 69.78,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "store",
+  "start": 69.78,
+  "end": 69.98,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "sign",
+  "start": 69.98,
+  "end": 70.32,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "could",
+  "start": 70.32,
+  "end": 70.56,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "grow.",
+  "start": 70.56,
+  "end": 70.82,
+  "line": "L14",
+  "chapter": "B"
+ },
+ {
+  "w": "Pennsylvania's",
+  "start": 71.37,
+  "end": 72.23,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "lottery",
+  "start": 72.23,
+  "end": 72.49,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "director,",
+  "start": 72.49,
+  "end": 73.11,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "Drew",
+  "start": 73.65,
+  "end": 73.69,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "Svitko,",
+  "start": 73.69,
+  "end": 74.77,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "said",
+  "start": 74.77,
+  "end": 75.05,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "why",
+  "start": 75.05,
+  "end": 75.29,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "that",
+  "start": 75.29,
+  "end": 75.49,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "was",
+  "start": 75.49,
+  "end": 75.63,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 75.63,
+  "end": 75.77,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "problem,",
+  "start": 75.77,
+  "end": 76.11,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "in",
+  "start": 76.11,
+  "end": 76.61,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 76.61,
+  "end": 76.77,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "single",
+  "start": 76.77,
+  "end": 77.07,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "sentence.",
+  "start": 77.07,
+  "end": 77.65,
+  "line": "L15",
+  "chapter": "B"
+ },
+ {
+  "w": "Powerball",
+  "start": 78.37,
+  "end": 78.93,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "players",
+  "start": 78.93,
+  "end": 79.37,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "are",
+  "start": 79.37,
+  "end": 79.63,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "motivated",
+  "start": 79.63,
+  "end": 80.11,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "by",
+  "start": 80.11,
+  "end": 80.45,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "larger",
+  "start": 80.45,
+  "end": 80.83,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpots",
+  "start": 80.83,
+  "end": 81.43,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "and",
+  "start": 81.83,
+  "end": 82.05,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "that's",
+  "start": 82.05,
+  "end": 82.35,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "what",
+  "start": 82.35,
+  "end": 82.49,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "these",
+  "start": 82.49,
+  "end": 82.69,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "game",
+  "start": 82.69,
+  "end": 82.97,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "changes",
+  "start": 82.97,
+  "end": 83.45,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "are",
+  "start": 83.45,
+  "end": 83.73,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "designed",
+  "start": 83.73,
+  "end": 84.09,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 84.09,
+  "end": 84.31,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "create.",
+  "start": 84.31,
+  "end": 84.55,
+  "line": "L16",
+  "chapter": "B"
+ },
+ {
+  "w": "Two",
+  "start": 85.17,
+  "end": 85.35,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "days",
+  "start": 85.35,
+  "end": 85.63,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "before",
+  "start": 85.63,
+  "end": 85.99,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 85.99,
+  "end": 86.13,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "new",
+  "start": 86.13,
+  "end": 86.35,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "game's",
+  "start": 86.35,
+  "end": 86.55,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "sales",
+  "start": 86.55,
+  "end": 86.95,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "began,",
+  "start": 86.95,
+  "end": 87.49,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "Montana's",
+  "start": 88.11,
+  "end": 88.61,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "lottery",
+  "start": 88.61,
+  "end": 88.85,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "director",
+  "start": 88.85,
+  "end": 89.51,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "named",
+  "start": 89.51,
+  "end": 89.91,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 89.91,
+  "end": 90.15,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "trouble:",
+  "start": 90.15,
+  "end": 90.53,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpot",
+  "start": 91.17,
+  "end": 91.53,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "fatigue.",
+  "start": 91.53,
+  "end": 91.99,
+  "line": "L17",
+  "chapter": "B"
+ },
+ {
+  "w": "A",
+  "start": 92.75,
+  "end": 92.95,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpot",
+  "start": 92.95,
+  "end": 93.39,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "that",
+  "start": 93.39,
+  "end": 93.65,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "sells",
+  "start": 93.65,
+  "end": 93.99,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "well",
+  "start": 93.99,
+  "end": 94.27,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "once",
+  "start": 94.27,
+  "end": 94.61,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "has",
+  "start": 94.61,
+  "end": 94.81,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 94.81,
+  "end": 94.99,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "be",
+  "start": 94.99,
+  "end": 95.11,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "significantly",
+  "start": 95.11,
+  "end": 95.69,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "bigger",
+  "start": 95.69,
+  "end": 96.13,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 96.13,
+  "end": 96.39,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "sell",
+  "start": 96.39,
+  "end": 96.59,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "that",
+  "start": 96.59,
+  "end": 96.83,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "well",
+  "start": 96.83,
+  "end": 97.05,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "again.",
+  "start": 97.05,
+  "end": 97.39,
+  "line": "L18",
+  "chapter": "B"
+ },
+ {
+  "w": "In",
+  "start": 98.29,
+  "end": 98.41,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "Montana,",
+  "start": 98.41,
+  "end": 98.93,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 99.43,
+  "end": 99.59,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "money",
+  "start": 99.59,
+  "end": 99.85,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "Powerball",
+  "start": 99.85,
+  "end": 100.37,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "brought",
+  "start": 100.37,
+  "end": 100.69,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "in",
+  "start": 100.69,
+  "end": 101.01,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "had",
+  "start": 101.01,
+  "end": 101.19,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "just",
+  "start": 101.19,
+  "end": 101.39,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "fallen",
+  "start": 101.39,
+  "end": 101.73,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "by",
+  "start": 101.73,
+  "end": 102.01,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "nearly",
+  "start": 102.01,
+  "end": 102.33,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 102.33,
+  "end": 102.53,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "fifth",
+  "start": 102.53,
+  "end": 102.81,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "in",
+  "start": 102.81,
+  "end": 103.15,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 103.15,
+  "end": 103.27,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "year.",
+  "start": 103.27,
+  "end": 103.49,
+  "line": "L19",
+  "chapter": "B"
+ },
+ {
+  "w": "So",
+  "start": 104.01,
+  "end": 104.15,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 104.15,
+  "end": 104.29,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "game's",
+  "start": 104.29,
+  "end": 104.63,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "own",
+  "start": 104.63,
+  "end": 104.75,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "fix",
+  "start": 104.75,
+  "end": 105.05,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "was",
+  "start": 105.05,
+  "end": 105.43,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 105.43,
+  "end": 105.59,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "harder",
+  "start": 105.59,
+  "end": 105.91,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "jackpot,",
+  "start": 105.91,
+  "end": 106.47,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "one",
+  "start": 106.91,
+  "end": 107.15,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "that",
+  "start": 107.15,
+  "end": 107.33,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "rolls",
+  "start": 107.33,
+  "end": 107.57,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "over",
+  "start": 107.57,
+  "end": 107.95,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "for",
+  "start": 107.95,
+  "end": 108.17,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "longer",
+  "start": 108.17,
+  "end": 108.47,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "and",
+  "start": 108.47,
+  "end": 108.81,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "climbs",
+  "start": 108.81,
+  "end": 109.13,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "higher.",
+  "start": 109.13,
+  "end": 109.55,
+  "line": "L20",
+  "chapter": "B"
+ },
+ {
+  "w": "Economists",
+  "start": 110.59,
+  "end": 111.09,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "noticed",
+  "start": 111.09,
+  "end": 111.45,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "decades",
+  "start": 111.45,
+  "end": 111.91,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "ago",
+  "start": 111.91,
+  "end": 112.37,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "that",
+  "start": 112.37,
+  "end": 112.75,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "players",
+  "start": 112.75,
+  "end": 113.17,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "tend",
+  "start": 113.17,
+  "end": 113.45,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "to",
+  "start": 113.45,
+  "end": 113.65,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "judge",
+  "start": 113.65,
+  "end": 113.87,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "their",
+  "start": 113.87,
+  "end": 114.13,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "chances",
+  "start": 114.13,
+  "end": 114.61,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "by",
+  "start": 114.61,
+  "end": 115.23,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "how",
+  "start": 115.23,
+  "end": 115.43,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "often",
+  "start": 115.43,
+  "end": 115.87,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "somebody",
+  "start": 115.87,
+  "end": 116.27,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "wins.",
+  "start": 116.27,
+  "end": 116.61,
+  "line": "L21",
+  "chapter": "B"
+ },
+ {
+  "w": "Which",
+  "start": 117.39,
+  "end": 117.61,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "means",
+  "start": 117.61,
+  "end": 117.87,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "a",
+  "start": 117.87,
+  "end": 118.05,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "game",
+  "start": 118.05,
+  "end": 118.29,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "with",
+  "start": 118.29,
+  "end": 118.57,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "far",
+  "start": 118.57,
+  "end": 118.83,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "more",
+  "start": 118.83,
+  "end": 119.07,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "players",
+  "start": 119.07,
+  "end": 119.45,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "can",
+  "start": 119.45,
+  "end": 119.73,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "stretch",
+  "start": 119.73,
+  "end": 120.01,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 120.01,
+  "end": 120.23,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "odds",
+  "start": 120.23,
+  "end": 120.57,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "and",
+  "start": 120.57,
+  "end": 121.13,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "still",
+  "start": 121.13,
+  "end": 121.41,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "feel",
+  "start": 121.41,
+  "end": 121.73,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "just",
+  "start": 121.73,
+  "end": 122.15,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "as",
+  "start": 122.15,
+  "end": 122.37,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "winnable.",
+  "start": 122.37,
+  "end": 122.65,
+  "line": "L22",
+  "chapter": "B"
+ },
+ {
+  "w": "But",
+  "start": 123.21,
+  "end": 123.33,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 123.33,
+  "end": 123.45,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "new",
+  "start": 123.45,
+  "end": 123.67,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "game",
+  "start": 123.67,
+  "end": 123.91,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "didn't",
+  "start": 123.91,
+  "end": 124.25,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "arrive",
+  "start": 124.25,
+  "end": 124.59,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "empty-handed,",
+  "start": 124.59,
+  "end": 125.89,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "and",
+  "start": 125.89,
+  "end": 126.07,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "what",
+  "start": 126.07,
+  "end": 126.21,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "it",
+  "start": 126.21,
+  "end": 126.33,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "brought",
+  "start": 126.33,
+  "end": 126.59,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "is",
+  "start": 126.59,
+  "end": 126.91,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "the",
+  "start": 126.91,
+  "end": 127.09,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "clever",
+  "start": 127.09,
+  "end": 127.33,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "part.",
+  "start": 127.33,
+  "end": 127.67,
+  "line": "L23",
+  "chapter": "B"
+ },
+ {
+  "w": "The",
+  "start": 128.45,
+  "end": 128.57,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "prize",
+  "start": 128.57,
+  "end": 128.89,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "for",
+  "start": 128.89,
+  "end": 129.15,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "four",
+  "start": 129.15,
+  "end": 129.49,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "white",
+  "start": 129.49,
+  "end": 129.73,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "balls",
+  "start": 129.73,
+  "end": 130.11,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "plus",
+  "start": 130.11,
+  "end": 130.51,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 130.51,
+  "end": 130.75,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "red",
+  "start": 130.75,
+  "end": 130.95,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "one",
+  "start": 130.95,
+  "end": 131.33,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "jumped",
+  "start": 131.33,
+  "end": 131.73,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "from",
+  "start": 131.73,
+  "end": 132.01,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "ten",
+  "start": 132.01,
+  "end": 132.33,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "thousand",
+  "start": 132.33,
+  "end": 132.65,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "dollars",
+  "start": 132.65,
+  "end": 132.97,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 132.97,
+  "end": 133.75,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "fifty",
+  "start": 133.75,
+  "end": 134.58,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "thousand.",
+  "start": 134.58,
+  "end": 135.41,
+  "line": "L24",
+  "chapter": "C"
+ },
+ {
+  "w": "And",
+  "start": 135.41,
+  "end": 135.51,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "your",
+  "start": 135.51,
+  "end": 135.65,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "odds",
+  "start": 135.65,
+  "end": 135.95,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "of",
+  "start": 135.95,
+  "end": 136.13,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "winning",
+  "start": 136.13,
+  "end": 136.33,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "any",
+  "start": 136.33,
+  "end": 136.57,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "prize",
+  "start": 136.57,
+  "end": 137.07,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "went",
+  "start": 137.07,
+  "end": 137.47,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "from",
+  "start": 137.47,
+  "end": 137.67,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "about",
+  "start": 137.67,
+  "end": 137.89,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "one",
+  "start": 137.89,
+  "end": 138.25,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "in",
+  "start": 138.25,
+  "end": 138.37,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "thirty-two",
+  "start": 138.37,
+  "end": 138.91,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 138.91,
+  "end": 139.53,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "one",
+  "start": 139.53,
+  "end": 139.89,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "in",
+  "start": 139.89,
+  "end": 140.15,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "twenty-five.",
+  "start": 140.15,
+  "end": 140.45,
+  "line": "L25",
+  "chapter": "C"
+ },
+ {
+  "w": "But",
+  "start": 141.27,
+  "end": 141.39,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "look",
+  "start": 141.39,
+  "end": 141.55,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "closer",
+  "start": 141.55,
+  "end": 141.99,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "at",
+  "start": 141.99,
+  "end": 142.23,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "that",
+  "start": 142.23,
+  "end": 142.43,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "fifty",
+  "start": 142.43,
+  "end": 142.77,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "thousand",
+  "start": 142.77,
+  "end": 143.11,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "dollar",
+  "start": 143.11,
+  "end": 143.45,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "prize,",
+  "start": 143.45,
+  "end": 144.03,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "because",
+  "start": 144.47,
+  "end": 144.79,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "it",
+  "start": 144.79,
+  "end": 144.91,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "also",
+  "start": 144.91,
+  "end": 145.15,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "got",
+  "start": 145.15,
+  "end": 145.41,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "harder",
+  "start": 145.41,
+  "end": 145.73,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 145.73,
+  "end": 145.93,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "win.",
+  "start": 145.93,
+  "end": 146.17,
+  "line": "L26",
+  "chapter": "C"
+ },
+ {
+  "w": "Five",
+  "start": 146.95,
+  "end": 147.31,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "times",
+  "start": 147.31,
+  "end": 147.65,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 147.65,
+  "end": 147.89,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "money,",
+  "start": 147.89,
+  "end": 148.19,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "at",
+  "start": 148.19,
+  "end": 148.67,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "about",
+  "start": 148.67,
+  "end": 148.89,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "forty",
+  "start": 148.89,
+  "end": 149.29,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "percent",
+  "start": 149.29,
+  "end": 149.69,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "longer",
+  "start": 149.69,
+  "end": 150.11,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "odds.",
+  "start": 150.11,
+  "end": 150.57,
+  "line": "L27",
+  "chapter": "C"
+ },
+ {
+  "w": "And",
+  "start": 151.21,
+  "end": 151.31,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 151.31,
+  "end": 151.43,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "million",
+  "start": 151.43,
+  "end": 151.75,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "dollar",
+  "start": 151.75,
+  "end": 152.07,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "second",
+  "start": 152.07,
+  "end": 152.43,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "prize",
+  "start": 152.43,
+  "end": 152.99,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "became",
+  "start": 152.99,
+  "end": 153.35,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "more",
+  "start": 153.35,
+  "end": 153.63,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "than",
+  "start": 153.63,
+  "end": 153.85,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "twice",
+  "start": 153.85,
+  "end": 154.17,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "as",
+  "start": 154.17,
+  "end": 154.43,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "rare:",
+  "start": 154.43,
+  "end": 154.73,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "roughly",
+  "start": 155.35,
+  "end": 155.61,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "one",
+  "start": 155.61,
+  "end": 156.03,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "in",
+  "start": 156.03,
+  "end": 156.39,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "twelve",
+  "start": 156.39,
+  "end": 156.67,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "million.",
+  "start": 156.67,
+  "end": 156.93,
+  "line": "L28",
+  "chapter": "C"
+ },
+ {
+  "w": "That's",
+  "start": 157.64,
+  "end": 157.88,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "a",
+  "start": 157.88,
+  "end": 158.0,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "strange",
+  "start": 158.0,
+  "end": 158.32,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "prize",
+  "start": 158.32,
+  "end": 158.66,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 158.66,
+  "end": 158.9,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "make",
+  "start": 158.9,
+  "end": 159.06,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "rarer,",
+  "start": 159.06,
+  "end": 159.78,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "until",
+  "start": 159.82,
+  "end": 160.12,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "you",
+  "start": 160.12,
+  "end": 160.28,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "see",
+  "start": 160.28,
+  "end": 160.48,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "what",
+  "start": 160.48,
+  "end": 160.64,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "actually",
+  "start": 160.64,
+  "end": 161.1,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "moves",
+  "start": 161.1,
+  "end": 161.52,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "ticket",
+  "start": 161.52,
+  "end": 161.82,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "sales.",
+  "start": 161.82,
+  "end": 162.3,
+  "line": "L29",
+  "chapter": "C"
+ },
+ {
+  "w": "A",
+  "start": 163.04,
+  "end": 163.16,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "twenty",
+  "start": 163.16,
+  "end": 163.4,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "twenty-four",
+  "start": 163.4,
+  "end": 163.64,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "study",
+  "start": 163.64,
+  "end": 164.22,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "of",
+  "start": 164.22,
+  "end": 164.48,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "nearly",
+  "start": 164.48,
+  "end": 164.8,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "ten",
+  "start": 164.8,
+  "end": 165.14,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "years",
+  "start": 165.14,
+  "end": 165.42,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "of",
+  "start": 165.42,
+  "end": 165.56,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "drawings",
+  "start": 165.56,
+  "end": 165.96,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "found",
+  "start": 165.96,
+  "end": 166.62,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "ticket",
+  "start": 166.62,
+  "end": 166.96,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "sales",
+  "start": 166.96,
+  "end": 167.38,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "rise",
+  "start": 167.38,
+  "end": 167.72,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "with",
+  "start": 167.72,
+  "end": 168.0,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 168.0,
+  "end": 168.12,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "jackpot.",
+  "start": 168.12,
+  "end": 168.58,
+  "line": "L30",
+  "chapter": "C"
+ },
+ {
+  "w": "Changes",
+  "start": 169.42,
+  "end": 169.64,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 169.64,
+  "end": 169.96,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 169.96,
+  "end": 170.08,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "second",
+  "start": 170.08,
+  "end": 170.34,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "prize,",
+  "start": 170.34,
+  "end": 170.74,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 171.1,
+  "end": 171.22,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "economists",
+  "start": 171.22,
+  "end": 171.74,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "found,",
+  "start": 171.74,
+  "end": 172.3,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "made",
+  "start": 172.62,
+  "end": 172.86,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "no",
+  "start": 172.86,
+  "end": 173.12,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "measurable",
+  "start": 173.12,
+  "end": 173.52,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "difference",
+  "start": 173.52,
+  "end": 174.0,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 174.0,
+  "end": 174.26,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "sales.",
+  "start": 174.26,
+  "end": 174.64,
+  "line": "L31",
+  "chapter": "C"
+ },
+ {
+  "w": "A",
+  "start": 175.44,
+  "end": 175.58,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "prize",
+  "start": 175.58,
+  "end": 175.94,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "that",
+  "start": 175.94,
+  "end": 176.2,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "didn't",
+  "start": 176.2,
+  "end": 176.46,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "sell",
+  "start": 176.46,
+  "end": 176.68,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "tickets",
+  "start": 176.68,
+  "end": 177.1,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "was",
+  "start": 177.1,
+  "end": 177.32,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "safe",
+  "start": 177.32,
+  "end": 177.62,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 177.62,
+  "end": 177.82,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "make",
+  "start": 177.82,
+  "end": 177.98,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "rarer,",
+  "start": 177.98,
+  "end": 178.62,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "and",
+  "start": 178.72,
+  "end": 178.92,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 178.92,
+  "end": 179.06,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "sign",
+  "start": 179.06,
+  "end": 179.34,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "got",
+  "start": 179.34,
+  "end": 179.6,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "room",
+  "start": 179.6,
+  "end": 179.84,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 179.84,
+  "end": 180.08,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "grow.",
+  "start": 180.08,
+  "end": 180.32,
+  "line": "L32",
+  "chapter": "C"
+ },
+ {
+  "w": "After",
+  "start": 180.89,
+  "end": 181.15,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 181.15,
+  "end": 181.33,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "switch,",
+  "start": 181.33,
+  "end": 181.63,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "a",
+  "start": 182.07,
+  "end": 182.11,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "reader",
+  "start": 182.11,
+  "end": 182.33,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "called",
+  "start": 182.33,
+  "end": 182.67,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "it",
+  "start": 182.67,
+  "end": 182.83,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "a",
+  "start": 182.83,
+  "end": 182.93,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "con;",
+  "start": 182.93,
+  "end": 183.19,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "North",
+  "start": 183.91,
+  "end": 184.11,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "Carolina's",
+  "start": 184.11,
+  "end": 184.81,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "lottery",
+  "start": 184.81,
+  "end": 185.13,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "said",
+  "start": 185.13,
+  "end": 185.47,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "payouts",
+  "start": 185.47,
+  "end": 185.97,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "stayed",
+  "start": 185.97,
+  "end": 186.37,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "at",
+  "start": 186.37,
+  "end": 186.55,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "half.",
+  "start": 186.55,
+  "end": 186.85,
+  "line": "L33",
+  "chapter": "C"
+ },
+ {
+  "w": "It",
+  "start": 187.59,
+  "end": 187.69,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "just",
+  "start": 187.69,
+  "end": 187.85,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "means",
+  "start": 187.85,
+  "end": 188.13,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 188.13,
+  "end": 188.39,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "jackpot",
+  "start": 188.39,
+  "end": 188.87,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "is",
+  "start": 188.87,
+  "end": 189.05,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "more",
+  "start": 189.05,
+  "end": 189.27,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "likely",
+  "start": 189.27,
+  "end": 189.57,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "to",
+  "start": 189.57,
+  "end": 189.89,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "roll",
+  "start": 189.89,
+  "end": 190.11,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "more",
+  "start": 190.11,
+  "end": 190.39,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "times",
+  "start": 190.39,
+  "end": 190.83,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "before",
+  "start": 190.83,
+  "end": 191.25,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "it",
+  "start": 191.25,
+  "end": 191.41,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "is",
+  "start": 191.41,
+  "end": 191.53,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "won.",
+  "start": 191.53,
+  "end": 191.77,
+  "line": "L34",
+  "chapter": "C"
+ },
+ {
+  "w": "So",
+  "start": 192.31,
+  "end": 192.47,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "you",
+  "start": 192.47,
+  "end": 192.63,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "didn't",
+  "start": 192.63,
+  "end": 192.85,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "get",
+  "start": 192.85,
+  "end": 192.97,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "more",
+  "start": 192.97,
+  "end": 193.19,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "back,",
+  "start": 193.19,
+  "end": 193.55,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "just",
+  "start": 193.93,
+  "end": 194.17,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 194.17,
+  "end": 194.37,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "same",
+  "start": 194.37,
+  "end": 194.63,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "fifty",
+  "start": 194.63,
+  "end": 195.03,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "cents",
+  "start": 195.03,
+  "end": 195.31,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "on",
+  "start": 195.31,
+  "end": 195.53,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 195.53,
+  "end": 195.65,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "dollar,",
+  "start": 195.65,
+  "end": 195.97,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "reshaped",
+  "start": 196.41,
+  "end": 196.79,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "around",
+  "start": 196.79,
+  "end": 197.07,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 197.07,
+  "end": 197.27,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "sign.",
+  "start": 197.27,
+  "end": 197.55,
+  "line": "L35",
+  "chapter": "C"
+ },
+ {
+  "w": "Three",
+  "start": 198.39,
+  "end": 198.67,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "months",
+  "start": 198.67,
+  "end": 198.89,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "later,",
+  "start": 198.89,
+  "end": 199.31,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "the",
+  "start": 199.73,
+  "end": 199.79,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "number",
+  "start": 199.79,
+  "end": 199.99,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "on",
+  "start": 199.99,
+  "end": 200.19,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "that",
+  "start": 200.19,
+  "end": 200.39,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "sign",
+  "start": 200.39,
+  "end": 200.73,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "passed",
+  "start": 200.73,
+  "end": 201.07,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "one",
+  "start": 201.07,
+  "end": 201.37,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "and",
+  "start": 201.37,
+  "end": 201.49,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "a",
+  "start": 201.49,
+  "end": 201.61,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "half",
+  "start": 201.61,
+  "end": 201.85,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "billion",
+  "start": 201.85,
+  "end": 202.21,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "dollars.",
+  "start": 202.21,
+  "end": 202.69,
+  "line": "L36",
+  "chapter": "C"
+ },
+ {
+  "w": "After",
+  "start": 203.56,
+  "end": 203.84,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "a",
+  "start": 203.84,
+  "end": 204.02,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "win",
+  "start": 204.02,
+  "end": 204.2,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "on",
+  "start": 204.2,
+  "end": 204.4,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "November",
+  "start": 204.4,
+  "end": 204.72,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "fourth,",
+  "start": 204.72,
+  "end": 205.42,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "nineteen",
+  "start": 205.42,
+  "end": 206.12,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "drawings",
+  "start": 206.12,
+  "end": 206.72,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "in",
+  "start": 206.72,
+  "end": 206.98,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "a",
+  "start": 206.98,
+  "end": 207.08,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "row",
+  "start": 207.08,
+  "end": 207.32,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "went",
+  "start": 207.32,
+  "end": 207.6,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "by",
+  "start": 207.6,
+  "end": 207.98,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "with",
+  "start": 207.98,
+  "end": 208.2,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "no",
+  "start": 208.2,
+  "end": 208.5,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "jackpot",
+  "start": 208.5,
+  "end": 209.0,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "winner.",
+  "start": 209.0,
+  "end": 209.32,
+  "line": "L37",
+  "chapter": "D"
+ },
+ {
+  "w": "Luck",
+  "start": 210.4,
+  "end": 210.4,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "decides",
+  "start": 210.4,
+  "end": 210.94,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "any",
+  "start": 210.94,
+  "end": 211.14,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "one",
+  "start": 211.14,
+  "end": 211.34,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "run",
+  "start": 211.34,
+  "end": 211.64,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "like",
+  "start": 211.64,
+  "end": 211.84,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "that,",
+  "start": 211.84,
+  "end": 212.24,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "but",
+  "start": 212.48,
+  "end": 212.74,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "it's",
+  "start": 212.74,
+  "end": 212.9,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 212.9,
+  "end": 213.06,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "kind",
+  "start": 213.06,
+  "end": 213.32,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 213.32,
+  "end": 213.52,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "lottery",
+  "start": 213.52,
+  "end": 213.84,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "said",
+  "start": 213.84,
+  "end": 214.22,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "to",
+  "start": 214.22,
+  "end": 214.38,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "expect",
+  "start": 214.38,
+  "end": 214.78,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "more",
+  "start": 214.78,
+  "end": 215.08,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "often.",
+  "start": 215.08,
+  "end": 215.42,
+  "line": "L38",
+  "chapter": "D"
+ },
+ {
+  "w": "Gary",
+  "start": 216.0,
+  "end": 216.28,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "Grief,",
+  "start": 216.28,
+  "end": 216.64,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 216.96,
+  "end": 217.02,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "Texas",
+  "start": 217.02,
+  "end": 217.4,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "official",
+  "start": 217.4,
+  "end": 217.92,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "who",
+  "start": 217.92,
+  "end": 218.2,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "chaired",
+  "start": 218.2,
+  "end": 218.52,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "Powerball's",
+  "start": 218.52,
+  "end": 219.3,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "game",
+  "start": 219.3,
+  "end": 219.44,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "group,",
+  "start": 219.44,
+  "end": 219.9,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "faced",
+  "start": 220.3,
+  "end": 220.52,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "reporters",
+  "start": 220.52,
+  "end": 221.1,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "on",
+  "start": 221.1,
+  "end": 221.34,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 221.34,
+  "end": 221.48,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "final",
+  "start": 221.48,
+  "end": 221.74,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "day.",
+  "start": 221.74,
+  "end": 222.1,
+  "line": "L39",
+  "chapter": "D"
+ },
+ {
+  "w": "Since",
+  "start": 222.96,
+  "end": 223.08,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 223.08,
+  "end": 223.28,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "last",
+  "start": 223.28,
+  "end": 223.6,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "win,",
+  "start": 223.6,
+  "end": 223.88,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "he",
+  "start": 224.08,
+  "end": 224.16,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "said,",
+  "start": 224.16,
+  "end": 224.48,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "two",
+  "start": 224.48,
+  "end": 224.915,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "point",
+  "start": 224.915,
+  "end": 225.35,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "six",
+  "start": 225.35,
+  "end": 225.785,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "five",
+  "start": 225.785,
+  "end": 226.22,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "billion",
+  "start": 226.22,
+  "end": 226.66,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "dollars",
+  "start": 226.66,
+  "end": 226.96,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "of",
+  "start": 226.96,
+  "end": 227.32,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "tickets",
+  "start": 227.32,
+  "end": 227.66,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "had",
+  "start": 227.66,
+  "end": 227.98,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "been",
+  "start": 227.98,
+  "end": 228.16,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "sold.",
+  "start": 228.16,
+  "end": 228.54,
+  "line": "L40",
+  "chapter": "D"
+ },
+ {
+  "w": "And",
+  "start": 229.2,
+  "end": 229.42,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "he",
+  "start": 229.42,
+  "end": 229.52,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "expected",
+  "start": 229.52,
+  "end": 229.92,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "buying",
+  "start": 229.92,
+  "end": 230.34,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "to",
+  "start": 230.34,
+  "end": 230.58,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "reach",
+  "start": 230.58,
+  "end": 230.8,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "about",
+  "start": 230.8,
+  "end": 231.12,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "one",
+  "start": 231.12,
+  "end": 231.473,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "point",
+  "start": 231.473,
+  "end": 231.827,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "three",
+  "start": 231.827,
+  "end": 232.18,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "million",
+  "start": 232.18,
+  "end": 232.48,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "dollars",
+  "start": 232.48,
+  "end": 232.78,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "a",
+  "start": 232.78,
+  "end": 233.16,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "minute",
+  "start": 233.16,
+  "end": 233.32,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "in",
+  "start": 233.32,
+  "end": 233.62,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 233.62,
+  "end": 233.76,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "evening",
+  "start": 233.76,
+  "end": 234.08,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "rush.",
+  "start": 234.08,
+  "end": 234.38,
+  "line": "L41",
+  "chapter": "D"
+ },
+ {
+  "w": "You",
+  "start": 234.99,
+  "end": 235.11,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "might",
+  "start": 235.11,
+  "end": 235.27,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "have",
+  "start": 235.27,
+  "end": 235.41,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "been",
+  "start": 235.41,
+  "end": 235.55,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "in",
+  "start": 235.55,
+  "end": 235.67,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "one",
+  "start": 235.67,
+  "end": 235.79,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "of",
+  "start": 235.79,
+  "end": 235.91,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "those",
+  "start": 235.91,
+  "end": 236.03,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "lines,",
+  "start": 236.03,
+  "end": 236.47,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "two",
+  "start": 236.47,
+  "end": 236.9,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "dollars",
+  "start": 236.9,
+  "end": 237.33,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "in",
+  "start": 237.33,
+  "end": 237.69,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "hand,",
+  "start": 237.69,
+  "end": 238.09,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 238.37,
+  "end": 238.47,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "sign",
+  "start": 238.47,
+  "end": 238.73,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "above",
+  "start": 238.73,
+  "end": 239.01,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "you.",
+  "start": 239.01,
+  "end": 239.31,
+  "line": "L42",
+  "chapter": "D"
+ },
+ {
+  "w": "That",
+  "start": 240.03,
+  "end": 240.25,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "night,",
+  "start": 240.25,
+  "end": 240.49,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "three",
+  "start": 240.77,
+  "end": 240.93,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "tickets",
+  "start": 240.93,
+  "end": 241.29,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "in",
+  "start": 241.29,
+  "end": 241.55,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "California,",
+  "start": 241.55,
+  "end": 242.15,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "Florida",
+  "start": 242.81,
+  "end": 243.05,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "and",
+  "start": 243.05,
+  "end": 243.31,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "Tennessee",
+  "start": 243.31,
+  "end": 243.79,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "split",
+  "start": 243.79,
+  "end": 244.35,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "nearly",
+  "start": 244.35,
+  "end": 244.75,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "one",
+  "start": 244.75,
+  "end": 245.083,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "point",
+  "start": 245.083,
+  "end": 245.417,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "six",
+  "start": 245.417,
+  "end": 245.75,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "billion",
+  "start": 245.75,
+  "end": 246.09,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "dollars.",
+  "start": 246.09,
+  "end": 246.39,
+  "line": "L43",
+  "chapter": "D"
+ },
+ {
+  "w": "A",
+  "start": 247.03,
+  "end": 247.17,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "Tennessee",
+  "start": 247.17,
+  "end": 247.53,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "couple,",
+  "start": 247.53,
+  "end": 248.01,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "Lisa",
+  "start": 248.49,
+  "end": 248.63,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "and",
+  "start": 248.63,
+  "end": 249.01,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "John",
+  "start": 249.01,
+  "end": 249.27,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "Robinson,",
+  "start": 249.27,
+  "end": 249.77,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "took",
+  "start": 250.19,
+  "end": 250.39,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "their",
+  "start": 250.39,
+  "end": 250.63,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "share",
+  "start": 250.63,
+  "end": 250.95,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "as",
+  "start": 250.95,
+  "end": 251.19,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "cash:",
+  "start": 251.19,
+  "end": 251.63,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "about",
+  "start": 252.23,
+  "end": 252.51,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "three",
+  "start": 252.51,
+  "end": 252.79,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "hundred",
+  "start": 252.79,
+  "end": 253.07,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "twenty-eight",
+  "start": 253.07,
+  "end": 253.35,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "million",
+  "start": 253.35,
+  "end": 254.05,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "dollars.",
+  "start": 254.05,
+  "end": 255.29,
+  "line": "L44",
+  "chapter": "D"
+ },
+ {
+  "w": "That's",
+  "start": 255.29,
+  "end": 255.59,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "about",
+  "start": 255.59,
+  "end": 255.79,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "a",
+  "start": 255.79,
+  "end": 255.97,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "fifth",
+  "start": 255.97,
+  "end": 256.17,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "of",
+  "start": 256.17,
+  "end": 256.35,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 256.35,
+  "end": 256.43,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "number",
+  "start": 256.43,
+  "end": 256.61,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "on",
+  "start": 256.61,
+  "end": 256.87,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "the",
+  "start": 256.87,
+  "end": 257.03,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "sign,",
+  "start": 257.03,
+  "end": 257.33,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "and",
+  "start": 257.65,
+  "end": 257.83,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "that's",
+  "start": 257.83,
+  "end": 258.15,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "before",
+  "start": 258.15,
+  "end": 258.47,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "tax.",
+  "start": 258.47,
+  "end": 258.81,
+  "line": "L45",
+  "chapter": "D"
+ },
+ {
+  "w": "So",
+  "start": 259.49,
+  "end": 259.71,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "who",
+  "start": 259.71,
+  "end": 259.87,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "came",
+  "start": 259.87,
+  "end": 260.09,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "out",
+  "start": 260.09,
+  "end": 260.27,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "ahead",
+  "start": 260.27,
+  "end": 260.49,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "that",
+  "start": 260.49,
+  "end": 260.67,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "night?",
+  "start": 260.67,
+  "end": 260.95,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "The",
+  "start": 261.49,
+  "end": 261.67,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "lottery",
+  "start": 261.67,
+  "end": 261.97,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "has",
+  "start": 261.97,
+  "end": 262.27,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "an",
+  "start": 262.27,
+  "end": 262.39,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "answer,",
+  "start": 262.39,
+  "end": 262.77,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "and",
+  "start": 263.07,
+  "end": 263.21,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "it's",
+  "start": 263.21,
+  "end": 263.39,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "not",
+  "start": 263.39,
+  "end": 263.57,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "a",
+  "start": 263.57,
+  "end": 263.69,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "bad",
+  "start": 263.69,
+  "end": 263.87,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "one.",
+  "start": 263.87,
+  "end": 264.09,
+  "line": "L46",
+  "chapter": "D"
+ },
+ {
+  "w": "At",
+  "start": 264.81,
+  "end": 264.97,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "that",
+  "start": 264.97,
+  "end": 265.17,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "same",
+  "start": 265.17,
+  "end": 265.47,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "press",
+  "start": 265.47,
+  "end": 265.73,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "conference,",
+  "start": 265.73,
+  "end": 266.39,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "Grief",
+  "start": 266.89,
+  "end": 266.93,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "split",
+  "start": 266.93,
+  "end": 267.29,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "your",
+  "start": 267.29,
+  "end": 267.47,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "two",
+  "start": 267.47,
+  "end": 267.71,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "dollars",
+  "start": 267.71,
+  "end": 268.03,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "roughly",
+  "start": 268.03,
+  "end": 268.43,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "like",
+  "start": 268.43,
+  "end": 268.69,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "this.",
+  "start": 268.69,
+  "end": 269.05,
+  "line": "L47",
+  "chapter": "E"
+ },
+ {
+  "w": "A",
+  "start": 269.75,
+  "end": 269.83,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "dollar",
+  "start": 269.83,
+  "end": 270.05,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "for",
+  "start": 270.05,
+  "end": 270.33,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "prizes,",
+  "start": 270.33,
+  "end": 270.75,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "eighty",
+  "start": 270.75,
+  "end": 271.55,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "cents",
+  "start": 271.55,
+  "end": 271.81,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "for",
+  "start": 271.81,
+  "end": 272.07,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "causes",
+  "start": 272.07,
+  "end": 272.51,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "such",
+  "start": 272.51,
+  "end": 272.81,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "as",
+  "start": 272.81,
+  "end": 272.99,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "education,",
+  "start": 272.99,
+  "end": 273.61,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "twenty",
+  "start": 273.61,
+  "end": 274.37,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "cents",
+  "start": 274.37,
+  "end": 274.65,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "for",
+  "start": 274.65,
+  "end": 274.89,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "stores",
+  "start": 274.89,
+  "end": 275.31,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "and",
+  "start": 275.31,
+  "end": 275.57,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "running",
+  "start": 275.57,
+  "end": 275.83,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "costs.",
+  "start": 275.83,
+  "end": 276.21,
+  "line": "L48",
+  "chapter": "E"
+ },
+ {
+  "w": "And",
+  "start": 276.78,
+  "end": 276.92,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "that",
+  "start": 276.92,
+  "end": 277.12,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "eighty",
+  "start": 277.12,
+  "end": 277.46,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "cents",
+  "start": 277.46,
+  "end": 277.76,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "stays",
+  "start": 277.76,
+  "end": 278.16,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "with",
+  "start": 278.16,
+  "end": 278.4,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 278.4,
+  "end": 278.56,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "lotteries",
+  "start": 278.56,
+  "end": 279.04,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "that",
+  "start": 279.04,
+  "end": 279.22,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "own",
+  "start": 279.22,
+  "end": 279.44,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 279.44,
+  "end": 279.6,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "game,",
+  "start": 279.6,
+  "end": 279.94,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "through",
+  "start": 279.94,
+  "end": 280.58,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "a",
+  "start": 280.58,
+  "end": 280.8,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "nonprofit",
+  "start": 280.8,
+  "end": 281.34,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "group.",
+  "start": 281.34,
+  "end": 281.72,
+  "line": "L49",
+  "chapter": "E"
+ },
+ {
+  "w": "If",
+  "start": 282.46,
+  "end": 282.6,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "bigger",
+  "start": 282.6,
+  "end": 282.94,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "jackpots",
+  "start": 282.94,
+  "end": 283.44,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "sell",
+  "start": 283.44,
+  "end": 283.74,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "more",
+  "start": 283.74,
+  "end": 284.0,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "tickets,",
+  "start": 284.0,
+  "end": 284.36,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 284.92,
+  "end": 285.0,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "programs",
+  "start": 285.0,
+  "end": 285.42,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "those",
+  "start": 285.42,
+  "end": 285.78,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "lotteries",
+  "start": 285.78,
+  "end": 286.34,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "pay",
+  "start": 286.34,
+  "end": 286.58,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "for",
+  "start": 286.58,
+  "end": 286.8,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "get",
+  "start": 286.8,
+  "end": 286.96,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "more",
+  "start": 286.96,
+  "end": 287.18,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "money",
+  "start": 287.18,
+  "end": 287.44,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "too.",
+  "start": 287.44,
+  "end": 287.76,
+  "line": "L50",
+  "chapter": "E"
+ },
+ {
+  "w": "That",
+  "start": 288.32,
+  "end": 288.52,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "January",
+  "start": 288.52,
+  "end": 289.0,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "drawing",
+  "start": 289.0,
+  "end": 289.52,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "also",
+  "start": 289.52,
+  "end": 290.02,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "paid",
+  "start": 290.02,
+  "end": 290.34,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "a",
+  "start": 290.34,
+  "end": 290.58,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "million",
+  "start": 290.58,
+  "end": 290.98,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "dollars",
+  "start": 290.98,
+  "end": 291.28,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "to",
+  "start": 291.28,
+  "end": 291.56,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "seventy-three",
+  "start": 291.56,
+  "end": 292.14,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "tickets,",
+  "start": 292.14,
+  "end": 292.7,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "and",
+  "start": 292.7,
+  "end": 293.36,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "fifty",
+  "start": 293.36,
+  "end": 293.87,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "thousand",
+  "start": 293.87,
+  "end": 294.38,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "to",
+  "start": 294.38,
+  "end": 294.64,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "eight",
+  "start": 294.64,
+  "end": 295.173,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "hundred",
+  "start": 295.173,
+  "end": 295.707,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "twenty-seven.",
+  "start": 295.707,
+  "end": 296.24,
+  "line": "L51",
+  "chapter": "E"
+ },
+ {
+  "w": "The",
+  "start": 296.24,
+  "end": 296.68,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "operators'",
+  "start": 296.68,
+  "end": 297.22,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "pitch",
+  "start": 297.44,
+  "end": 297.6,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "of",
+  "start": 297.6,
+  "end": 297.78,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "better",
+  "start": 297.78,
+  "end": 298.16,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "overall",
+  "start": 298.16,
+  "end": 298.72,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "odds",
+  "start": 298.72,
+  "end": 299.2,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "and",
+  "start": 299.2,
+  "end": 299.7,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "more",
+  "start": 299.7,
+  "end": 299.9,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "people",
+  "start": 299.9,
+  "end": 300.24,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "winning",
+  "start": 300.24,
+  "end": 300.5,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "something",
+  "start": 300.5,
+  "end": 301.0,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "was",
+  "start": 301.0,
+  "end": 301.28,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "true.",
+  "start": 301.28,
+  "end": 301.6,
+  "line": "L52",
+  "chapter": "E"
+ },
+ {
+  "w": "But",
+  "start": 302.22,
+  "end": 302.32,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "even",
+  "start": 302.32,
+  "end": 302.54,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 302.54,
+  "end": 302.72,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "people",
+  "start": 302.72,
+  "end": 302.98,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "running",
+  "start": 302.98,
+  "end": 303.26,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "these",
+  "start": 303.26,
+  "end": 303.56,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "games",
+  "start": 303.56,
+  "end": 303.92,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "say",
+  "start": 303.92,
+  "end": 304.24,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 304.24,
+  "end": 304.38,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "effect",
+  "start": 304.38,
+  "end": 304.72,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "wears",
+  "start": 304.72,
+  "end": 305.0,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "off.",
+  "start": 305.0,
+  "end": 305.36,
+  "line": "L53",
+  "chapter": "E"
+ },
+ {
+  "w": "The",
+  "start": 306.1,
+  "end": 306.18,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "other",
+  "start": 306.18,
+  "end": 306.42,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "big",
+  "start": 306.42,
+  "end": 306.64,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "game,",
+  "start": 306.64,
+  "end": 307.06,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "Mega",
+  "start": 307.42,
+  "end": 307.6,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "Millions,",
+  "start": 307.6,
+  "end": 308.0,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "reported",
+  "start": 308.52,
+  "end": 308.9,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "sales",
+  "start": 308.9,
+  "end": 309.34,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "down",
+  "start": 309.34,
+  "end": 309.64,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "another",
+  "start": 309.64,
+  "end": 309.98,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "ten",
+  "start": 309.98,
+  "end": 310.26,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "percent",
+  "start": 310.26,
+  "end": 310.54,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "in",
+  "start": 310.54,
+  "end": 310.82,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "twenty",
+  "start": 310.82,
+  "end": 311.38,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "twenty,",
+  "start": 311.38,
+  "end": 311.94,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "blaming",
+  "start": 311.94,
+  "end": 312.22,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "jackpot",
+  "start": 312.22,
+  "end": 312.72,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "fatigue.",
+  "start": 312.72,
+  "end": 313.12,
+  "line": "L54",
+  "chapter": "E"
+ },
+ {
+  "w": "Five",
+  "start": 314.02,
+  "end": 314.24,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "years",
+  "start": 314.24,
+  "end": 314.42,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "later,",
+  "start": 314.42,
+  "end": 314.8,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "that",
+  "start": 314.96,
+  "end": 315.12,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "game",
+  "start": 315.12,
+  "end": 315.36,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "went",
+  "start": 315.36,
+  "end": 315.56,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 315.56,
+  "end": 315.7,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "other",
+  "start": 315.7,
+  "end": 315.92,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "way:",
+  "start": 315.92,
+  "end": 316.26,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "slightly",
+  "start": 316.8,
+  "end": 316.92,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "better",
+  "start": 316.92,
+  "end": 317.36,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "odds,",
+  "start": 317.36,
+  "end": 317.74,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "and",
+  "start": 317.74,
+  "end": 318.1,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "a",
+  "start": 318.1,
+  "end": 318.22,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "five-dollar",
+  "start": 318.22,
+  "end": 318.66,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "ticket.",
+  "start": 318.66,
+  "end": 319.2,
+  "line": "L55",
+  "chapter": "E"
+ },
+ {
+  "w": "Its",
+  "start": 319.2,
+  "end": 320.1,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "stated",
+  "start": 320.1,
+  "end": 320.42,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "reason,",
+  "start": 320.42,
+  "end": 320.96,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "word",
+  "start": 321.46,
+  "end": 321.5,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "for",
+  "start": 321.5,
+  "end": 321.7,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "word:",
+  "start": 321.7,
+  "end": 322.08,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "players",
+  "start": 322.66,
+  "end": 322.94,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "told",
+  "start": 322.94,
+  "end": 323.26,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "us",
+  "start": 323.26,
+  "end": 323.5,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "they",
+  "start": 323.5,
+  "end": 323.68,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "want",
+  "start": 323.68,
+  "end": 323.88,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "bigger",
+  "start": 323.88,
+  "end": 324.24,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "non-jackpot",
+  "start": 324.24,
+  "end": 324.94,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "prizes.",
+  "start": 324.94,
+  "end": 325.4,
+  "line": "L56",
+  "chapter": "E"
+ },
+ {
+  "w": "Which",
+  "start": 326.08,
+  "end": 326.28,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "brings",
+  "start": 326.28,
+  "end": 326.6,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "us",
+  "start": 326.6,
+  "end": 326.84,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "back",
+  "start": 326.84,
+  "end": 327.04,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "to",
+  "start": 327.04,
+  "end": 327.22,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 327.22,
+  "end": 327.32,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "question",
+  "start": 327.32,
+  "end": 327.62,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "in",
+  "start": 327.62,
+  "end": 327.8,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "your",
+  "start": 327.8,
+  "end": 327.9,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "pocket,",
+  "start": 327.9,
+  "end": 328.26,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "and",
+  "start": 328.26,
+  "end": 328.86,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "the",
+  "start": 328.86,
+  "end": 329.0,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "ticket",
+  "start": 329.0,
+  "end": 329.24,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "next",
+  "start": 329.24,
+  "end": 329.52,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "to",
+  "start": 329.52,
+  "end": 329.74,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "it.",
+  "start": 329.74,
+  "end": 329.9,
+  "line": "L57",
+  "chapter": "E"
+ },
+ {
+  "w": "On",
+  "start": 330.6,
+  "end": 330.78,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "paper,",
+  "start": 330.78,
+  "end": 331.12,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 331.54,
+  "end": 331.64,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "ticket",
+  "start": 331.64,
+  "end": 331.92,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "breaks",
+  "start": 331.92,
+  "end": 332.28,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "even",
+  "start": 332.28,
+  "end": 332.64,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "once",
+  "start": 332.64,
+  "end": 332.94,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 332.94,
+  "end": 333.1,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "cash",
+  "start": 333.1,
+  "end": 333.38,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "jackpot",
+  "start": 333.38,
+  "end": 333.9,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "passes",
+  "start": 333.9,
+  "end": 334.34,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "about",
+  "start": 334.34,
+  "end": 334.72,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "four",
+  "start": 334.72,
+  "end": 335.04,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "hundred",
+  "start": 335.04,
+  "end": 335.36,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "ninety",
+  "start": 335.36,
+  "end": 335.68,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "million",
+  "start": 335.68,
+  "end": 336.18,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "dollars.",
+  "start": 336.18,
+  "end": 337.18,
+  "line": "L58",
+  "chapter": "F"
+ },
+ {
+  "w": "On",
+  "start": 337.18,
+  "end": 337.66,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 337.66,
+  "end": 337.8,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "sign,",
+  "start": 337.8,
+  "end": 338.14,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "which",
+  "start": 338.38,
+  "end": 338.66,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "shows",
+  "start": 338.66,
+  "end": 338.98,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 338.98,
+  "end": 339.24,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "annuity,",
+  "start": 339.24,
+  "end": 339.66,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "that",
+  "start": 340.16,
+  "end": 340.32,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "break-even",
+  "start": 340.32,
+  "end": 340.86,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "sits",
+  "start": 340.86,
+  "end": 341.22,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "at",
+  "start": 341.22,
+  "end": 341.44,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "roughly",
+  "start": 341.44,
+  "end": 341.84,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "seven",
+  "start": 341.84,
+  "end": 342.1,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "hundred",
+  "start": 342.1,
+  "end": 342.36,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "ninety",
+  "start": 342.36,
+  "end": 342.62,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "million.",
+  "start": 342.62,
+  "end": 343.22,
+  "line": "L59",
+  "chapter": "F"
+ },
+ {
+  "w": "And",
+  "start": 344.02,
+  "end": 344.26,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "that",
+  "start": 344.26,
+  "end": 344.48,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "bar",
+  "start": 344.48,
+  "end": 344.76,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "ignores",
+  "start": 344.76,
+  "end": 345.28,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "taxes,",
+  "start": 345.28,
+  "end": 345.92,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "and",
+  "start": 345.92,
+  "end": 346.56,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 346.56,
+  "end": 346.68,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "chance",
+  "start": 346.68,
+  "end": 346.88,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "you",
+  "start": 346.88,
+  "end": 347.14,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "have",
+  "start": 347.14,
+  "end": 347.28,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 347.28,
+  "end": 347.48,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "share",
+  "start": 347.48,
+  "end": 347.66,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "it.",
+  "start": 347.66,
+  "end": 347.88,
+  "line": "L60",
+  "chapter": "F"
+ },
+ {
+  "w": "January",
+  "start": 348.36,
+  "end": 348.84,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "twenty",
+  "start": 348.84,
+  "end": 349.21,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "sixteen",
+  "start": 349.21,
+  "end": 349.58,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "cleared",
+  "start": 349.58,
+  "end": 350.32,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "that",
+  "start": 350.32,
+  "end": 350.58,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "bar",
+  "start": 350.58,
+  "end": 350.82,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "easily,",
+  "start": 350.82,
+  "end": 351.28,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "so",
+  "start": 351.64,
+  "end": 351.92,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 351.92,
+  "end": 352.1,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "ticket",
+  "start": 352.1,
+  "end": 352.4,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "looked",
+  "start": 352.4,
+  "end": 352.7,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "like",
+  "start": 352.7,
+  "end": 352.92,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "a",
+  "start": 352.92,
+  "end": 353.06,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "bargain.",
+  "start": 353.06,
+  "end": 353.38,
+  "line": "L61",
+  "chapter": "F"
+ },
+ {
+  "w": "On",
+  "start": 354.26,
+  "end": 354.4,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "paper,",
+  "start": 354.4,
+  "end": 354.76,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "if",
+  "start": 355.28,
+  "end": 355.42,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "you",
+  "start": 355.42,
+  "end": 355.56,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "kept",
+  "start": 355.56,
+  "end": 355.76,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 355.76,
+  "end": 355.9,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "jackpot",
+  "start": 355.9,
+  "end": 356.32,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 356.32,
+  "end": 356.5,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "yourself,",
+  "start": 356.5,
+  "end": 356.9,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "two",
+  "start": 356.9,
+  "end": 357.33,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "dollars",
+  "start": 357.33,
+  "end": 357.76,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "bought",
+  "start": 357.76,
+  "end": 358.24,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "about",
+  "start": 358.24,
+  "end": 358.52,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "three",
+  "start": 358.52,
+  "end": 358.9,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "dollars",
+  "start": 358.9,
+  "end": 359.28,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "seventy",
+  "start": 359.28,
+  "end": 359.66,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "of",
+  "start": 359.66,
+  "end": 359.88,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "prizes.",
+  "start": 359.88,
+  "end": 360.16,
+  "line": "L62",
+  "chapter": "F"
+ },
+ {
+  "w": "But",
+  "start": 360.96,
+  "end": 361.08,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "with",
+  "start": 361.08,
+  "end": 361.22,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "that",
+  "start": 361.22,
+  "end": 361.44,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "many",
+  "start": 361.44,
+  "end": 361.72,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "tickets",
+  "start": 361.72,
+  "end": 362.06,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "sold,",
+  "start": 362.06,
+  "end": 362.52,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 362.98,
+  "end": 363.1,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "math",
+  "start": 363.1,
+  "end": 363.34,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "expected",
+  "start": 363.34,
+  "end": 363.92,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "four",
+  "start": 363.92,
+  "end": 364.32,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "or",
+  "start": 364.32,
+  "end": 364.46,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "five",
+  "start": 364.46,
+  "end": 364.74,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "winners",
+  "start": 364.74,
+  "end": 365.06,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 365.06,
+  "end": 365.36,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "split",
+  "start": 365.36,
+  "end": 365.6,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "it.",
+  "start": 365.6,
+  "end": 365.88,
+  "line": "L63",
+  "chapter": "F"
+ },
+ {
+  "w": "Your",
+  "start": 366.4,
+  "end": 366.54,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "chance",
+  "start": 366.54,
+  "end": 366.8,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "of",
+  "start": 366.8,
+  "end": 367.02,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "having",
+  "start": 367.02,
+  "end": 367.28,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "it",
+  "start": 367.28,
+  "end": 367.42,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 367.42,
+  "end": 367.52,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "yourself",
+  "start": 367.52,
+  "end": 367.9,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "was",
+  "start": 367.9,
+  "end": 368.22,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "about",
+  "start": 368.22,
+  "end": 368.52,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "one",
+  "start": 368.52,
+  "end": 368.92,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "in",
+  "start": 368.92,
+  "end": 369.14,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "a",
+  "start": 369.14,
+  "end": 369.24,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "hundred.",
+  "start": 369.24,
+  "end": 369.56,
+  "line": "L64",
+  "chapter": "F"
+ },
+ {
+  "w": "Count",
+  "start": 370.36,
+  "end": 370.54,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 370.54,
+  "end": 370.74,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "sharing,",
+  "start": 370.74,
+  "end": 371.1,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "and",
+  "start": 371.52,
+  "end": 371.7,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "your",
+  "start": 371.7,
+  "end": 371.84,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "two",
+  "start": 371.84,
+  "end": 372.08,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "dollars",
+  "start": 372.08,
+  "end": 372.5,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "bought",
+  "start": 372.5,
+  "end": 372.76,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "about",
+  "start": 372.76,
+  "end": 373.0,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "a",
+  "start": 373.0,
+  "end": 373.14,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "dollar",
+  "start": 373.14,
+  "end": 373.42,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "of",
+  "start": 373.42,
+  "end": 373.68,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "prizes.",
+  "start": 373.68,
+  "end": 373.96,
+  "line": "L65",
+  "chapter": "F"
+ },
+ {
+  "w": "The",
+  "start": 374.87,
+  "end": 374.99,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "jackpot",
+  "start": 374.99,
+  "end": 375.51,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "big",
+  "start": 375.51,
+  "end": 375.73,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "enough",
+  "start": 375.73,
+  "end": 375.99,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 375.99,
+  "end": 376.19,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "be",
+  "start": 376.19,
+  "end": 376.35,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "worth",
+  "start": 376.35,
+  "end": 376.57,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 376.57,
+  "end": 376.81,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "ticket",
+  "start": 376.81,
+  "end": 377.17,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "is",
+  "start": 377.17,
+  "end": 377.75,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 377.75,
+  "end": 377.93,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "one",
+  "start": 377.93,
+  "end": 378.13,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "that",
+  "start": 378.13,
+  "end": 378.35,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "fills",
+  "start": 378.35,
+  "end": 378.65,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 378.65,
+  "end": 378.91,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "line",
+  "start": 378.91,
+  "end": 379.19,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "behind",
+  "start": 379.19,
+  "end": 379.61,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "you.",
+  "start": 379.61,
+  "end": 379.89,
+  "line": "L66",
+  "chapter": "F"
+ },
+ {
+  "w": "A",
+  "start": 380.46,
+  "end": 380.6,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "lottery",
+  "start": 380.6,
+  "end": 380.9,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "sells",
+  "start": 380.9,
+  "end": 381.28,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "one",
+  "start": 381.28,
+  "end": 381.58,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "number,",
+  "start": 381.58,
+  "end": 381.9,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "the",
+  "start": 382.18,
+  "end": 382.26,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "jackpot,",
+  "start": 382.26,
+  "end": 382.74,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "and",
+  "start": 383.18,
+  "end": 383.34,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "your",
+  "start": 383.34,
+  "end": 383.48,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "odds",
+  "start": 383.48,
+  "end": 383.86,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "are",
+  "start": 383.86,
+  "end": 384.1,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "what",
+  "start": 384.1,
+  "end": 384.22,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "it",
+  "start": 384.22,
+  "end": 384.32,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "spends",
+  "start": 384.32,
+  "end": 384.54,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 384.54,
+  "end": 384.8,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "grow",
+  "start": 384.8,
+  "end": 384.98,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "it.",
+  "start": 384.98,
+  "end": 385.18,
+  "line": "L67",
+  "chapter": "F"
+ },
+ {
+  "w": "Same",
+  "start": 385.89,
+  "end": 386.17,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "two",
+  "start": 386.17,
+  "end": 386.41,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "dollars.",
+  "start": 386.41,
+  "end": 386.85,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "Longer",
+  "start": 387.23,
+  "end": 387.37,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "odds.",
+  "start": 387.37,
+  "end": 387.85,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "A",
+  "start": 388.29,
+  "end": 388.37,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "sign",
+  "start": 388.37,
+  "end": 388.67,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "built",
+  "start": 388.67,
+  "end": 388.89,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "to",
+  "start": 388.89,
+  "end": 389.11,
+  "line": "L68",
+  "chapter": "F"
+ },
+ {
+  "w": "grow.",
+  "start": 389.11,
+  "end": 389.35,
+  "line": "L68",
+  "chapter": "F"
+ }
+]

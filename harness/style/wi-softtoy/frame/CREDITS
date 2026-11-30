@@ -1,0 +1,17 @@
+Soft Toy 3D (wi-softtoy) frame: credits
+
+Code
+- three.js r170 (MIT, Copyright 2010-2024 three.js authors), loaded read-only from $LIB/node_modules/three:
+  core, RoundedBoxGeometry, RoomEnvironment, EffectComposer, UnrealBloomPass, GTAOPass, OutputPass, ShaderPass.
+- playwright-core (Apache-2.0), loaded read-only from $LIB/node_modules/playwright-core, with its chromium headless shell.
+- post.js: copied from Lemo-Opuscar core/three/post.js (library commit 439b98a); bloom parameters exposed.
+
+Font
+- Fredoka (variable, weights 500/600/700), SIL Open Font License 1.1, Copyright 2016 The Fredoka Project Authors
+  (https://github.com/hafontia/Fredoka-One). Subset files copied from Lemo-Opuscar core/fonts (f2, f3). Licence text: fonts/OFL.txt.
+
+Images, models, textures
+- None. Every shape, the caustics, the gradients and the text are drawn by the code in this folder. No AI-generated images or video.
+
+Colour
+- Channel red #E0342A sampled from the channel's own thumbnail (research/channel-audit/public/thumbs/20261120_cNu-s2TQkiw.jpg).

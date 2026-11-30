@@ -1,0 +1,192 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-engineering style frame. Iso engine from Lemo-Opuscar iso-infographic (MIT, engine.js);
+     the blueprint cutaway inset (white line-work on Prussian blue) after blueprint (MIT). Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #ECEAE5; }
+#cv, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+</style></head>
+<body>
+<canvas id="cv" width="1920" height="1080"></canvas>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script type="module">
+import { Iso, tri, PAL, clamp, lerp, seg, eo, back, ss, hash, TAU, C30, S30, haloText, pin, inset, ring } from './engine.js';
+
+// ---------- palette: pale ground, neutral materials in three tones, ONE accent (the tracked box) ----------
+const ACC = LT.BRAND.accent;
+const P = {
+  bg: '#ECEAE5', ink: '#121417',
+  quay: tri('#C9C4BA', .25, .18), concrete: tri('#B4AFA5', .2, .2),
+  water: tri('#A7B2BA', .22, .16), bed: tri('#8C877E', .15, .2),
+  hull: tri('#3E434B', .18, .25), deck: tri('#5A5F67', .2, .2), house: tri('#E4E1DA', .25, .14),
+  crane: tri('#D9D5CD', .3, .2), craneDk: tri('#9B978F', .2, .22), spreader: tri('#2A2E35', .2, .2),
+  box: [tri('#B9B4AA', .25, .2), tri('#93908A', .22, .2), tri('#D6D2CA', .25, .16), tri('#7B7A78', .2, .2)],
+  acc: tri(ACC, .22, .2),
+  blue0: '#173466', blue1: '#244C92', line: '#E8F0F8',
+};
+const cv = document.getElementById('cv'), g = cv.getContext('2d');
+const iso = new Iso(g);
+const XC = -4.55;         // hero crane x (centred on bay 4)
+const TY = 9.02;          // trolley y = row 6 of the bay
+const ZS = 12.6;          // spreader height: the box hangs just above its slot
+
+function ground() {
+  g.fillStyle = P.bg; g.fillRect(0, 0, 1920, 1080);
+  g.fillStyle = 'rgba(18,20,23,.07)';           // faint isometric dot lattice
+  for (let i = -60; i < 60; i++) for (let j = -60; j < 60; j++) {
+    const [sx, sy] = iso.P(i * 8, j * 8, -16); if (sx < -10 || sx > 1930 || sy < -10 || sy > 1090) continue;
+    g.beginPath(); g.arc(sx, sy, 1.6, 0, TAU); g.fill();
+  }
+}
+function boardShadow() {
+  const pts = [[-50, -34], [50, -34], [50, 24], [-50, 24]].map(([x, y]) => iso.P(x + 3, y + 3, -18));
+  g.save(); g.filter = 'blur(18px)'; g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1] + 12) : g.moveTo(p[0], p[1] + 12)); g.closePath();
+  g.fillStyle = 'rgba(30,28,26,.16)'; g.fill(); g.restore();
+}
+
+function world(t) {
+  // the board: seabed strata + water column + quay
+  iso.box(-50, -34, -16, 100, 58, 4, P.bed, { cull: false, bias: -400 });
+  iso.box(-50, -12, -12, 100, 36, 10.5, P.water, { cull: false, bias: -300 });
+  iso.box(-50, -34, -12, 100, 22, 14, P.quay, { cull: false, bias: -300 });
+  for (const y of [-28.5, -15.5]) iso.line3([[-49, y, 2.02], [49, y, 2.02]], '#8E8980', 2, { layer: 0, bias: -200 });
+  // yard row behind the cranes (landside)
+  for (let b = 0; b < 14; b++) {
+    const h = 1 + Math.floor(hash(b * 7 + 3) * 3);
+    for (let k = 0; k < h; k++) iso.box(-49 + b * 7, -33.2, 2 + k * 2.6, 6.1, 2.44, 2.59, P.box[Math.floor(hash(b * 13 + k * 5) * 4)]);
+  }
+  // the ship: hull (pointed bow at +x), deck house at the stern
+  iso.prism([[-46, -9], [26, -9], [38, 4], [26, 17], [-46, 17]], -4.5, 10, P.hull);
+  iso.box(-44, -7, 5.5, 7, 22, 13.5, P.house);
+  iso.box(-43.6, -7.2, 15.5, 6.2, 22.4, 1.1, P.craneDk);
+  // containers: bays along x, rows across y, tiers up; bay 4 is mid-load under the hero crane
+  for (let b = 0; b < 10; b++) for (let r = 0; r < 9; r++) {
+    const x = -34 + b * 6.6, y = -7.5 + r * 2.55;
+    if (x > 24 && (r < 2 || r > 6)) continue;
+    let tiers = 2 + Math.floor(hash(b * 31 + r * 7) * 3);
+    if (b === 4) tiers = r < 6 ? 3 : (r === 6 ? 1 : 0);
+    if (b === 5 && r > 5) tiers = 1;
+    if (x > 24) tiers = Math.min(tiers, 2);
+    for (let k = 0; k < tiers; k++) iso.box(x, y, 5.5 + k * 2.6, 6.1, 2.44, 2.59, P.box[Math.floor(hash(b * 17 + r * 11 + k * 5) * 4)]);
+  }
+  crane(-26, 0, 12, false);
+  crane(XC, TY, ZS, true, t);
+  // a terminal truck waiting for the next box
+  iso.box(XC - 4, -23.4, 2, 2.6, 2.4, 2.4, P.craneDk);
+  iso.box(XC - 1.4, -23.4, 2, 6.6, 2.4, 0.7, P.spreader);
+}
+// ship-to-shore crane: legs on the quay rails, portal, boom over the ship, trolley, spreader, box
+function crane(xc, ty, zs, hero, t = 0) {
+  const leg = (x, y) => iso.box(x - .7, y - .7, 2, 1.4, 1.4, 34, P.crane);
+  for (const x of [xc - 7, xc + 7]) for (const y of [-28.5, -15.5]) leg(x, y);
+  for (const y of [-28.5, -15.5]) iso.box(xc - 7.7, y - .8, 30, 15.4, 1.6, 2, P.crane);
+  for (const x of [xc - 7, xc + 7]) iso.box(x - .8, -29.3, 20, 1.6, 14.6, 1.4, P.crane);
+  iso.box(xc - 1.6, -36, 36, 3.2, 58, 2.8, P.crane, { bias: 2 });          // boom + back reach
+  iso.box(xc - 4, -35.5, 38.8, 8, 7.5, 4.4, P.craneDk, { bias: 3 });      // machinery house
+  iso.box(xc - 2.4, ty - 1.8, 33.8, 4.8, 3.6, 2.2, P.craneDk, { bias: 4 }); // trolley
+  for (const [dx, dy] of [[-2, -1], [2, -1], [-2, 1], [2, 1]]) iso.line3([[xc + dx, ty + dy, 33.8], [xc + dx * 1.3, ty + dy * .9, zs + .6]], '#3A3D42', 1.6, { bias: 1 });
+  iso.box(xc - 3.3, ty - 1.4, zs, 6.6, 2.8, .6, P.spreader, { bias: 1 });
+  iso.box(xc - 3.05, ty - 1.22, zs - 2.6, 6.1, 2.44, 2.59, hero ? P.acc : P.box[1], { bias: 1 });
+}
+
+// blueprint inset: white line-work on Prussian blue, a twistlock in section (locked, turned 90°)
+let BP = null;
+function blueprintSheet(R) {
+  const c = document.createElement('canvas'); c.width = c.height = 2 * R; const x = c.getContext('2d');
+  // two-blue mottling (upscaled noise tile), streaks, specks
+  const s = document.createElement('canvas'); s.width = s.height = 24; const sx = s.getContext('2d'); const im = sx.createImageData(24, 24);
+  for (let i = 0; i < im.data.length; i += 4) { const v = hash(i * .37 + 3); im.data[i] = 23 + v * 14; im.data[i + 1] = 52 + v * 24; im.data[i + 2] = 102 + v * 44; im.data[i + 3] = 255; }
+  sx.putImageData(im, 0, 0); x.imageSmoothingEnabled = true; x.drawImage(s, 0, 0, 2 * R, 2 * R);
+  x.globalAlpha = .06; x.strokeStyle = '#fff'; for (let i = 0; i < 40; i++) { const yy = hash(i + 9) * 2 * R; x.beginPath(); x.moveTo(0, yy); x.lineTo(2 * R, yy + 6); x.stroke(); }
+  return c;
+}
+function twistlock(g2, cx, cy, R) {
+  g2.drawImage(BP, cx - R, cy - R);
+  const L = P.line; g2.strokeStyle = L; g2.fillStyle = L; g2.lineCap = 'round'; g2.lineJoin = 'round';
+  const u = R / 150;    // drawing unit
+  const X = v => cx + v * u, Y = v => cy + v * u;
+  // hatched section helper (45°, fine lines)
+  const hatchRect = (x0, y0, x1, y1) => { g2.save(); g2.beginPath(); g2.rect(X(x0), Y(y0), (x1 - x0) * u, (y1 - y0) * u); g2.clip(); g2.lineWidth = 1; g2.globalAlpha = .7; g2.beginPath(); for (let s = -400; s < 400; s += 9) { g2.moveTo(X(x0) + s, Y(y1)); g2.lineTo(X(x0) + s + (y1 - y0) * u, Y(y0)); } g2.stroke(); g2.restore(); g2.lineWidth = 2.2; g2.strokeRect(X(x0), Y(y0), (x1 - x0) * u, (y1 - y0) * u); };
+  // container corner casting (top), cut in section: two walls with the oval aperture between
+  hatchRect(-110, 10, -26, 34); hatchRect(26, 10, 110, 34);
+  // spreader plate above
+  hatchRect(-110, -70, -30, -48); hatchRect(30, -70, 110, -48);
+  // twistlock: shaft through the plate, cone head below the aperture, turned 90° (shown as its long side across)
+  g2.lineWidth = 2.6;
+  g2.strokeRect(X(-14), Y(-92), 28 * u, 112 * u);                       // shaft
+  g2.beginPath(); g2.moveTo(X(-58), Y(36)); g2.lineTo(X(58), Y(36)); g2.lineTo(X(30), Y(66)); g2.lineTo(X(-30), Y(66)); g2.closePath(); g2.stroke();  // head (locked, across the slot)
+  // centre line (long-short)
+  g2.lineWidth = 1.2; g2.setLineDash([16, 5, 3, 5]); g2.beginPath(); g2.moveTo(X(0), Y(-92)); g2.lineTo(X(0), Y(78)); g2.stroke(); g2.setLineDash([]);
+  // 90° turn arrow around the shaft
+  g2.lineWidth = 2; g2.beginPath(); g2.ellipse(X(0), Y(-18), 46 * u, 12 * u, 0, Math.PI * .1, Math.PI * .95); g2.stroke();
+  const ax = X(0) + Math.cos(Math.PI * .1) * 46 * u, ay = Y(-18) + Math.sin(Math.PI * .1) * 12 * u;
+  g2.beginPath(); g2.moveTo(ax, ay); g2.lineTo(ax - 4 * u, ay + 10 * u); g2.lineTo(ax + 9 * u, ay + 3 * u); g2.closePath(); g2.fill();
+  g2.font = `600 ${Math.round(17 * u)}px Archivo`; g2.textAlign = 'left'; g2.fillText('90°', X(52), Y(-12));
+  // dimension line under the head
+  g2.lineWidth = 1.1; g2.beginPath(); g2.moveTo(X(-58), Y(82)); g2.lineTo(X(58), Y(82)); g2.moveTo(X(-58), Y(74)); g2.lineTo(X(-58), Y(90)); g2.moveTo(X(58), Y(74)); g2.lineTo(X(58), Y(90)); g2.stroke();
+  g2.font = `500 ${Math.round(13 * u)}px Archivo`; g2.textAlign = 'center'; g2.fillText('HEAD ACROSS SLOT = LOCKED', X(0), Y(100));
+  g2.font = `700 ${Math.round(14 * u)}px Archivo`; g2.letterSpacing = '2px'; g2.fillText('FIG. 1 · TWISTLOCK', X(0), Y(-104)); g2.letterSpacing = '0px';
+}
+
+// Isotype panel: moves per hour, one crane (30 icons), then the day's total
+function isotype(a) {
+  const x0 = 96, y0 = 560;
+  g.save(); g.globalAlpha = clamp(a * 3);
+  g.font = '700 20px Archivo'; g.letterSpacing = '2px'; g.fillStyle = P.ink; g.fillText('ONE CRANE · ONE HOUR', x0, y0); g.letterSpacing = '0px';
+  g.fillRect(x0, y0 + 14, 280, 2);
+  const n = Math.floor(30 * clamp(a));
+  for (let i = 0; i < 30; i++) {
+    const cx = x0 + 16 + (i % 5) * 52, cy = y0 + 50 + Math.floor(i / 5) * 34;
+    const s = i < n ? 1 : 0; if (!s) continue;
+    // mini iso container icon in ink tones
+    const k = 9, Pm = (x, y, z) => [cx + (x - y) * C30 * k, cy + ((x + y) * S30 - z) * k];
+    const f = (pts, c) => { g.beginPath(); pts.forEach((p, j) => { const q = Pm(...p); j ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); }); g.closePath(); g.fillStyle = c; g.fill(); };
+    const T = tri('#3E434B', .25, .22);
+    f([[0, 1, 0], [2.4, 1, 0], [2.4, 1, 1], [0, 1, 1]], T[1]); f([[2.4, 0, 0], [2.4, 1, 0], [2.4, 1, 1], [2.4, 0, 1]], T[2]); f([[0, 0, 1], [2.4, 0, 1], [2.4, 1, 1], [0, 1, 1]], T[0]);
+  }
+  g.font = '400 56px Archivo'; g.fillStyle = P.ink; g.fillText('≈ 30', x0, y0 + 290);
+  const w = g.measureText('≈ 30').width; g.font = '500 24px Archivo'; g.letterSpacing = '2px'; g.fillText('BOXES', x0 + w + 12, y0 + 290); g.letterSpacing = '0px';
+  g.font = '500 22px Archivo'; g.fillStyle = '#5E636B'; g.fillText('× 4 cranes × 24 h ≈ 2,900 moves', x0, y0 + 326);
+  g.restore();
+}
+
+// the subtitle as a map label: pale card, ink border, tiny iso cube chip in the accent
+function subtitle(s, a) {
+  if (a <= 0) return;
+  g.save(); g.font = '500 40px Archivo';
+  const tw = g.measureText(s).width, W = tw + 110, H = 78, x = 960 - W / 2, y = 1080 - 64 - H;
+  g.globalAlpha = 1; g.beginPath(); g.roundRect(x, y, W, H, 10); g.fillStyle = '#F7F6F2'; g.fill(); g.lineWidth = 2.5; g.strokeStyle = P.ink;
+  // border draws first, then the text wipes in
+  g.setLineDash([2 * (W + H) * eo(seg(a, 0, .4)), 9999]); g.stroke(); g.setLineDash([]);
+  const k = 7, cx = x + 34, cy = y + H / 2 + 2, Pm = (X, Y, Z) => [cx + (X - Y) * C30 * k, cy + ((X + Y) * S30 - Z) * k];
+  const f = (pts, c) => { g.beginPath(); pts.forEach((p, j) => { const q = Pm(...p); j ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); }); g.closePath(); g.fillStyle = c; g.fill(); };
+  const T = P.acc; f([[-1, 1, -1], [1, 1, -1], [1, 1, 1], [-1, 1, 1]], T[1]); f([[1, -1, -1], [1, 1, -1], [1, 1, 1], [1, -1, 1]], T[2]); f([[-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]], T[0]);
+  g.save(); g.beginPath(); g.rect(x + 66, y, (tw + 20) * ss(seg(a, .3, 1)), H); g.clip();
+  g.fillStyle = P.ink; g.textBaseline = 'middle'; g.fillText(s, x + 72, y + H / 2 + 2); g.restore();
+  g.restore();
+}
+
+function render(t) {
+  iso.cam = { x: 1, y: -7, z: 9.5, k: 8.1 };
+  ground(); boardShadow();
+  world(t); iso.flush();
+  // label pins
+  pin(iso, XC - 3.05, TY + 1.22, ZS - 1.3, { a: seg(t, .5, 1.4), title: 'BOX 1,312 OF 2,880', up: 150, len: 110, dir: -1, ts: 24, dot: ACC });
+  // frame within the frame: the twistlock that holds the box, as a blueprint cutaway
+  const [ax, ay] = iso.P(XC + 3.3, TY - 1.4, ZS + .3);
+  inset(iso, ax, ay, 1500, 330, 200, seg(t, .9, 1.8), (g2, cx, cy, R) => twistlock(g2, cx, cy, 200), { bg: P.blue0 });
+  isotype(seg(t, .2, 1.4));
+  subtitle('Each crane lifts a box about every two minutes, day and night.', seg(t, 1.2, 2.0));
+}
+window.DUR = 3;
+window.render = render;
+await document.fonts.load("500 40px 'Archivo'"); await document.fonts.load("700 22px 'Archivo'"); await document.fonts.load("400 56px 'Archivo'"); await document.fonts.ready;
+BP = blueprintSheet(200);
+LT.placeVideoBadge(document.getElementById('hudlayer'), { k: 'a', tile: 'ink' });
+render(0); window.READY = true;
+</script>
+</body></html>

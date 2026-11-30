@@ -1,0 +1,17 @@
+{
+  "stage": "stage0",
+  "stage_file": "harness/stages/00_scout.md",
+  "role": "scout",
+  "inputs": [
+    "harness/evals/scenarios/fixtures/stage0/00_digest.md"
+  ],
+  "fixture_sha256": {
+    "harness/evals/scenarios/fixtures/stage0/00_digest.md": "51ff8842bb50c5f35103e519ee2ef7b0fae6f6f4f1f423ce55db13f0569c3a08"
+  },
+  "reference_files": [
+    "render/src/templates/index.ts",
+    "render/TEMPLATE_CATALOG.md"
+  ],
+  "instruction": "You are the scout. Using only the digest below, write the complete 00_premises.json document for the digest date: exactly 10 premises, each with the required fields, the digest's topic spelling, the digest's evidence rows, 6-10 scene beats, and one drawable still. Reply with one JSON object only.",
+  "output_name": "00_premises.json"
+}

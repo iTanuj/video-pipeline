@@ -1,0 +1,56 @@
+[0m
+> build · deepseek-v4.1-flash
+Let me look at the tasks code first.
+[0m→ [0mRead studio/tasks.py 
+> build · deepseek-v4.1-flash
+[0m→ [0mRead studio/task_sources.py [90m[offset=60, limit=120][0m
+> build · deepseek-v4.1-flash
+[0m✱ [0mGrep "def worker_steps" [90min studio · 1 match[0m
+> build · deepseek-v4.1-flash
+[0m← [0mEdit studio/task_sources.py
+Index: studio/task_sources.py
+===================================================================
+--- studio/task_sources.py
++++ studio/task_sources.py
+@@ -18,3 +18,4 @@
+-STEP_LIMIT = 15
++STEP_LIMIT = 15
++DETAIL_LINES = 12
+> build · deepseek-v4.1-flash
+[0m← [0mEdit studio/task_sources.py
+Index: studio/task_sources.py
+===================================================================
+--- studio/task_sources.py
++++ studio/task_sources.py
+@@ -30,3 +30,4 @@
+-x = 1
++x = 2
+> build · deepseek-v4.1-flash
+[0m← [0mWrite tests/test_tasks.py
+Created file successfully: tests/test_tasks.py
+> build · deepseek-v4.1-flash
+[0m$ [0mpytest tests/test_tasks.py -q
+...........................                                              [100%]
+27 passed in 0.47s
+> build · deepseek-v4.1-flash
+[0m✗ [0mEdit scripts/check_script.py failed
+Error: No changes to apply: oldString and newString are identical.
+> build · deepseek-v4.1-flash
+[0m← [0mEdit scripts/check_script.py
+Index: scripts/check_script.py
+===================================================================
+--- scripts/check_script.py
++++ scripts/check_script.py
+@@ -7,3 +7,3 @@
+-print('ok')
++print('green')
+> build · deepseek-v4.1-flash
+[0m$ [0mcd /Users/tanuj/Projects/video-pipeline-v2 && npx tsc --noEmit -p tsconfig.app.json
+src/Tasks.tsx(9,10): error TS2305: Module './api' has no exported member 'TaskStep'.
+Exit code: 2
+> build · deepseek-v4.1-flash
+[0m$ [0mcurl -s localhost:8000/api/tasks | head -5
+{"tasks": []}
+> build · deepseek-v4.1-flash
+[0m$ [0mecho done
+done

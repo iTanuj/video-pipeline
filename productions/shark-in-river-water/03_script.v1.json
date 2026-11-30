@@ -1,0 +1,1595 @@
+{
+  "title": "What Happens If You Put a Shark in River Water",
+  "target_seconds": 270,
+  "word_count": 617,
+  "voice": {
+    "provider": "kokoro",
+    "voice": "af_heart"
+  },
+  "subject": "shark",
+  "subject_aliases": [
+    "bull shark"
+  ],
+  "structure": "Landscape 16:9, seven chapters. The camera starts on the gill wall where the river crosses into the blood, goes through the wall into the blood, follows the molecule to the liver, then the drain and the handover, then the lift the river costs the animal, and finally climbs back out to the bank where the lamp turns out to be the weak instrument.",
+  "state_ledger": "Keys fixed before writing, same four on every line. setting = what the blood is tuned to: 'marine' until the cut-away at L16, 'dilute' from L16 to the end. flow = where the gained water is going: 'inward' while it only crosses the gill (L01-L54), 'handled' from L55 when the kidney output becomes a stream. gland = the salt gland's state: 'running' to L58, 'stood_down' from L59. lamp = the mascot's lamp: 'on' to L87, 'off' for the last two lines. No spoken line names a value the story has not reached; the value words are deliberately never spoken except 'on'/'off' around the click.",
+  "lines": [
+    {
+      "id": "L01",
+      "text": "Water gets in.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Frame zero: a cut gill wall spans the landscape frame, flat brown river on the left, dark blood on the right, and one long arrow already pushing through the wall into the blood; the premise title sits on the wall.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A1",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      },
+      "sfx_hint": "water push",
+      "on_screen_text": "WHAT HAPPENS IF YOU PUT A SHARK IN RIVER WATER",
+      "emph": [
+        "in"
+      ]
+    },
+    {
+      "id": "L02",
+      "text": "You lower a bull shark into river water and step back.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] You stand waist-deep at the bank of a flat brown river, arms out, a shark shape sliding from your hands into the water; the lamp hangs at your hip, lit.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A1",
+      "pause_before": 1.0,
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L03",
+      "text": "River on the outside of the gill. Blood on the inside.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Hard split at the gill: a flat brown plane on the left, a red plane on the right, one thin pale sheet between them, no labels anywhere.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A2",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L04",
+      "text": "The blood is salty. The river is not.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Same split; small pale squares fill the red side and the brown side is drawn empty of them.",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "block": "A2",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L05",
+      "text": "So the river pushes in through the gill wall.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] An arrow grows out of the brown side and crosses the sheet into the red side; three more arrows follow it at the same angle.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A2",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L06",
+      "text": "It crosses the wall and joins the blood.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The arrows land and dissolve into the red plane; the red plane thickens by one shade step as they arrive.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A3",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L07",
+      "text": "The wall doesn't stop it. It's built to let water pass.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Push in on the sheet: it is drawn as an open weave, the arrows passing straight through the gaps without bending.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A3",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L08",
+      "text": "The fear says the blood will fill up with river.",
+      "shot": "POV",
+      "visual_intent": "[gill_wall] The red side slowly takes on brown along its outer edge; your face is small in the corner of the frame, lamp up, watching it happen.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A3",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L09",
+      "text": "It does. That part is real.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The brown edge spreads one more step across the red plane and the arrows keep coming.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A3",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L10",
+      "text": "You wait for the wall to show you something.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] Wide: you standing in the shallows with the lamp, the water flat and empty in front of you, no fin and no splash.",
+      "claim_ids": [],
+      "block": "A3",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L11",
+      "text": "At sea, the same blood sits a little under the sea's own strength.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The plate flips: deep slate-blue sea on the left, the same red on the right, and the arrow drawn the other way, thin and slow.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "A4",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L12",
+      "text": "The river turns that difference around.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The blue drains out of the left side and brown floods in; the arrow swings through the sheet and points inward again.",
+      "claim_ids": [
+        "C4"
+      ],
+      "block": "A4",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L13",
+      "text": "Now it runs the other way, and it keeps running.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The crossing is drawn as a continuous band through the sheet rather than a single stroke, and it does not stop at the frame edge.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "A4",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L14",
+      "text": "The size of it is where the fear goes wrong.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Pull back until the crossing band is thin against the wide plate, while the brown side and the red side are drawn closer in strength than the fear implied.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "A5",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L15",
+      "text": "Watch what the animal does about it.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] You lower the lamp toward the water; the beam finds the shark shape holding steady under the surface.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "A5",
+      "state": {
+        "setting": "marine",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L16",
+      "text": "It doesn't hold the line. It moves it.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Cut into the shark: the red plane inside the body slides down one shade step while the river outside stays brown.",
+      "claim_ids": [
+        "C16",
+        "C5"
+      ],
+      "block": "A5",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      },
+      "emph": [
+        "moves"
+      ]
+    },
+    {
+      "id": "L17",
+      "text": "Where does it get in?",
+      "shot": "POV",
+      "visual_intent": "[gill_wall] Tight on the gill from outside: brown water on the move, the sheet visible as a pale seam, your lamp beam raking across it.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L18",
+      "text": "Follow the water to the wall.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The camera tracks along the arrow to the sheet and stops there, the pale seam filling the frame.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B2",
+      "pause_before": 0.5,
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L19",
+      "text": "A sheet of tissue, river on its left face, blood on its right.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The seam opens into a wide pale sheet across the frame, brown left, red right, every plane one shade step from the next.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L20",
+      "text": "It stays open.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The sheet holds; no door and no shutter is drawn anywhere on it, and arrows pass the whole time.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L21",
+      "text": "Water goes through for as long as the sides differ.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The brown plane and the red plane are held at a fixed distance while arrows pass; a slow loop shows the gap staying open.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L22",
+      "text": "Water it gains, it has to lose.",
+      "shot": "POV",
+      "visual_intent": "[body_cutaway] Back to you at the bank, lamp on the shark; inside the body a small pale gauge fills a little at a time.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L23",
+      "text": "So the river's whole attack lands at the gill.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Wide plate: every arrow in the river funnels to the one pale sheet.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L24",
+      "text": "The shark doesn't fight there.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] The sheet is unchanged while the body behind it shifts one shade; nothing on the sheet itself moves.",
+      "claim_ids": [
+        "C15",
+        "C16"
+      ],
+      "block": "B3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L25",
+      "text": "It turns the water away somewhere else.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Inside the body a thin channel lights and runs down toward the belly, away from the gill.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L26",
+      "text": "Not at the wall.",
+      "shot": "OTHER",
+      "visual_intent": "[gill_wall] Hard cut back to the sheet, still open, arrows still crossing it.",
+      "claim_ids": [
+        "C15"
+      ],
+      "block": "B4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L27",
+      "text": "Behind it.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Cut to the body: the red plane and the organs drawn flat, one small organ at the back of the belly beginning to glow.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "B4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L28",
+      "text": "So look past the wall, at what holds the water.",
+      "shot": "POV",
+      "visual_intent": "[body_cutaway] Pull back through the gill into the body; your lamp beam is a thin cone from outside and reaches only the first layer of it.",
+      "claim_ids": [
+        "C16",
+        "C14"
+      ],
+      "block": "B4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L29",
+      "text": "The answer is in the blood.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The red plane fills the frame; small pale blocks are visible packed inside it.",
+      "claim_ids": [
+        "C14",
+        "C16"
+      ],
+      "block": "B4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L30",
+      "text": "Behind the wall, the blood is carrying a load.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Push in on the red plane: small pale blocks sit in it, closely packed in rows.",
+      "claim_ids": [
+        "C14"
+      ],
+      "block": "C1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L31",
+      "text": "The load holds water in.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Each pale block is drawn with a thin brown ring of water held against it.",
+      "claim_ids": [
+        "C14"
+      ],
+      "block": "C1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L32",
+      "text": "Urea is the name for most of it.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] One pale block is pulled out of the rows and held large in the middle of the frame, still wearing its ring of water.",
+      "claim_ids": [
+        "C14"
+      ],
+      "block": "C2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L33",
+      "text": "The shark lets that load fall to about half.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The blocks thin out across the plane, packed rows becoming spaced rows, and the held water leaves with them.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "C2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      },
+      "emph": [
+        "half"
+      ]
+    },
+    {
+      "id": "L34",
+      "text": "The salts fall with it.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Two smaller kinds of block, drawn a shade darker, drop out of the plane and drift off the frame edge.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L35",
+      "text": "The river didn't set those numbers.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The brown outside the body is held flat and still while the inside keeps changing.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L36",
+      "text": "The shark did.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The body outline is lit and the river is dropped one shade; the whole change is drawn inside the animal.",
+      "claim_ids": [
+        "C16"
+      ],
+      "block": "C3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L37",
+      "text": "It doesn't thin its blood to river strength.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Split frame: the brown side drawn pale and thin, the red side still dense and darker than the river beside it.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L38",
+      "text": "It stops at a setting it can hold.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The blocks settle into even spacing and stop thinning; the plate holds still.",
+      "claim_ids": [
+        "C4",
+        "C5"
+      ],
+      "block": "C4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L39",
+      "text": "The river sets the problem. The shark sets the answer.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] Bank: you with the lamp; the river is flat and unchanged, while the shark under it is drawn one shade different.",
+      "claim_ids": [
+        "C5"
+      ],
+      "block": "C4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L40",
+      "text": "An organ set that new strength.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] One organ at the back of the belly lights up and the rest of the plate goes one shade down.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "C5",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L41",
+      "text": "Find it.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] The lit organ stays lit while the frame pushes toward it.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "C5",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L42",
+      "text": "What set that strength?",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Close on the lit organ, a flat lumpy shape against the red plane, drawn with no label at all.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L43",
+      "text": "The liver builds the urea.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The organ opens into a simple factory shape: pale blocks moving along a belt and dropping into the blood.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L44",
+      "text": "Send the shark back to the sea, and the build opens up again.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The belt speeds up, more blocks dropping per beat, while the frame edge turns sea-blue.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L45",
+      "text": "Nearly three times the output.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The rows of blocks on the belt widen from a narrow band to a broad one, drawn as movement and never as digits.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      },
+      "emph": [
+        "three"
+      ]
+    },
+    {
+      "id": "L46",
+      "text": "Same organ, opposite direction.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The belt reverses; the sea-blue drains away and brown comes back at the frame edge.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D3",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L47",
+      "text": "So in the river the tap is turning down.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] A tap on the organ turns until the stream of blocks narrows to a line.",
+      "claim_ids": [
+        "C17",
+        "C14"
+      ],
+      "block": "D4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L48",
+      "text": "The tap opens when the water turns salty again.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The tap turns back the other way and the stream widens to its earlier width.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L49",
+      "text": "So how salty a shark is, comes from inside the shark.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] Pull back: the organ is one small lit shape inside a large quiet body.",
+      "claim_ids": [
+        "C17"
+      ],
+      "block": "D4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L50",
+      "text": "Then the water has to leave.",
+      "shot": "OTHER",
+      "visual_intent": "[body_cutaway] A thin channel from the belly fills and runs toward the back of the body.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "D4",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L51",
+      "text": "Where does it leave?",
+      "shot": "POV",
+      "visual_intent": "[body_cutaway] You are drawn small at the frame edge with the lamp, looking into the cut body, the channel lit.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L52",
+      "text": "The kidney holds water back.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] Two flat kidneys light up, drawn as filters with water stopping at the mesh.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E1",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L53",
+      "text": "It filters, then takes most of the water and the urea back.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] Water and blocks hit the mesh; most of them bounce back to the body side and a thin line passes through.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L54",
+      "text": "In the river it lets more go.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The passing line thickens and the returned portion shrinks on the same frame.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E2",
+      "state": {
+        "setting": "dilute",
+        "flow": "inward",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L55",
+      "text": "A trickle becomes a stream.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The outlet line grows from a thread to a broad flat band.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L56",
+      "text": "It still reclaims most of the urea it filters.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The mesh catches nearly every pale block and returns it; a few pass through with the stream.",
+      "claim_ids": [
+        "C18"
+      ],
+      "block": "E3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L57",
+      "text": "The other organ pushes salt out.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] A second organ lights up, a small gland with a wide outlet of its own.",
+      "claim_ids": [
+        "C19"
+      ],
+      "block": "E3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L58",
+      "text": "In salt water it works hard.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The gland's outlet runs full, salt grains drawn as small squares leaving the body.",
+      "claim_ids": [
+        "C19"
+      ],
+      "block": "E3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "running",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L59",
+      "text": "Here it slows.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The gland's outlet narrows to a thread.",
+      "claim_ids": [
+        "C19",
+        "C21"
+      ],
+      "block": "E3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L60",
+      "text": "The kidney and the gland pull opposite ways.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] Two needles on one dial, one at each end of its travel, drawn flat and with no numbers.",
+      "claim_ids": [
+        "C19",
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L61",
+      "text": "Watch the needles.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The dial fills the frame and the two needles hold still for a beat.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L62",
+      "text": "The gland's needle falls.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The left needle drops through one long arc.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L63",
+      "text": "The kidney's climbs.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The right needle rises on the same frame.",
+      "claim_ids": [
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L64",
+      "text": "They cross.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The two needles pass through each other and keep going.",
+      "claim_ids": [
+        "C19",
+        "C21"
+      ],
+      "block": "E4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L65",
+      "text": "The salt gland stands down.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The gland dims one shade and its outlet closes.",
+      "claim_ids": [
+        "C19"
+      ],
+      "block": "E5",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L66",
+      "text": "The kidney takes the work.",
+      "shot": "OTHER",
+      "visual_intent": "[organ_closeup] The kidney brightens and the stream runs out of its outlet.",
+      "claim_ids": [
+        "C19",
+        "C21"
+      ],
+      "block": "E5",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L67",
+      "text": "That trade has a price.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] Hard cut to a vertical water column with the shark shape floating mid-frame and a weight bar hanging under it.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F1",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L68",
+      "text": "In the river the animal is heavier in the water.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] The weight bar grows and the shark sinks one step down the column.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F1",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L69",
+      "text": "The lift comes from the liver's low density.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] The liver is drawn as a pale shape inside the body and a small upward arrow leaves it.",
+      "claim_ids": [
+        "C23",
+        "C24"
+      ],
+      "block": "F2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L70",
+      "text": "Keep the liver's density, and it would need to be eight times bigger.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] A second liver outline grows far past the body outline, a wide pale shape running off the frame edge.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      },
+      "emph": [
+        "eight"
+      ]
+    },
+    {
+      "id": "L71",
+      "text": "It builds no bigger liver.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] The outline snaps back to the body's own size.",
+      "claim_ids": [
+        "C24"
+      ],
+      "block": "F3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L72",
+      "text": "Same size. Less dense.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] The liver holds its size and goes one shade paler, its outline unchanged.",
+      "claim_ids": [
+        "C24"
+      ],
+      "block": "F3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L73",
+      "text": "The river charges it in lift, not in salt.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] Two columns side by side with no labels: the salt column stays flat while the lift column tips.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L74",
+      "text": "And it pays in swimming.",
+      "shot": "OTHER",
+      "visual_intent": "[sink_scale] The shark's tail beats faster while the body holds its place in the column.",
+      "claim_ids": [
+        "C23"
+      ],
+      "block": "F4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L75",
+      "text": "The bill is paid out of sight.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] Bank: you with the lamp on flat brown water, the shark shape passing under the beam, drawn the same as it was at the bank in L02.",
+      "claim_ids": [
+        "C23",
+        "C24"
+      ],
+      "block": "F4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L76",
+      "text": "Now stand on the bank with the lamp.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] Wide: you at the bank, lamp lit, the river brown and flat to the frame edges.",
+      "claim_ids": [
+        "C34"
+      ],
+      "block": "G1",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L77",
+      "text": "In this water you see about a meter.",
+      "shot": "POV",
+      "visual_intent": "[lamp_cone] The beam is drawn as a short cone that ends in flat brown; past its end the water is one single shade.",
+      "claim_ids": [
+        "C34"
+      ],
+      "block": "G1",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      },
+      "emph": [
+        "meter"
+      ]
+    },
+    {
+      "id": "L78",
+      "text": "The lamp shows you brown, and then brown.",
+      "shot": "POV",
+      "visual_intent": "[lamp_cone] The far end of the cone is filled with the same brown as the near end; no shape is drawn inside it.",
+      "claim_ids": [
+        "C34"
+      ],
+      "block": "G1",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L79",
+      "text": "The shark doesn't use it.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] Cut to the shark's head in the dark, your lamp cone behind it and not touching it.",
+      "claim_ids": [
+        "C35"
+      ],
+      "block": "G2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L80",
+      "text": "It reads pressure down a line from head to tail.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] A line of small tubes is drawn along the flank and pressure waves from the water bend it as they pass.",
+      "claim_ids": [
+        "C35"
+      ],
+      "block": "G2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L81",
+      "text": "Pores on its head pick up weak electric fields.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] Small pores light on the snout; a buried flatfish shape under the sand sends rings up to them.",
+      "claim_ids": [
+        "C35"
+      ],
+      "block": "G2",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L82",
+      "text": "Its eyes are smaller than its close relatives'.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] Two eyes drawn side by side at the same distance: the shark's a small dot, a cousin's a wide disc.",
+      "claim_ids": [
+        "C33"
+      ],
+      "block": "G3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L83",
+      "text": "Small, because here they matter less.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] The small eye stays dim while the flank line and the snout pores brighten.",
+      "claim_ids": [
+        "C33"
+      ],
+      "block": "G3",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L84",
+      "text": "The river is plain to its skin.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[shark_senses] The whole plate becomes the sense field: contours of pressure running over the body from snout to tail.",
+      "claim_ids": [
+        "C35"
+      ],
+      "block": "G4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L85",
+      "text": "And blank to your lamp.",
+      "shot": "POV",
+      "visual_intent": "[lamp_cone] Hard cut: your short cone in flat brown, ending in nothing drawn.",
+      "claim_ids": [
+        "C33",
+        "C34"
+      ],
+      "block": "G4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L86",
+      "text": "The fin cuts the surface and keeps going.",
+      "shot": "REVERSE:the shark",
+      "visual_intent": "[river_bank] A surface line across the frame: a fin breaks it and travels past the edge of the cone.",
+      "claim_ids": [
+        "C35"
+      ],
+      "block": "G4",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L87",
+      "text": "So you leave.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] You turn from the water and wade out, lamp low, the fin still moving behind you.",
+      "claim_ids": [],
+      "block": "G5",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "on"
+      }
+    },
+    {
+      "id": "L88",
+      "text": "You click the lamp off.",
+      "shot": "POV",
+      "visual_intent": "[river_bank] Your thumb on the switch; the cone collapses and the frame drops one shade.",
+      "claim_ids": [
+        "C34"
+      ],
+      "block": "G5",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "off"
+      },
+      "sfx_hint": "click-off"
+    },
+    {
+      "id": "L89",
+      "text": "Not lost.",
+      "shot": "OTHER",
+      "visual_intent": "[river_bank] One-star card reading NOT LOST. over the brown water, with the fin still cutting the surface behind it.",
+      "claim_ids": [],
+      "block": "G5",
+      "state": {
+        "setting": "dilute",
+        "flow": "handled",
+        "gland": "stood_down",
+        "lamp": "off"
+      },
+      "on_screen_text": "NOT LOST."
+    }
+  ],
+  "self_check": {
+    "all_factual_lines_mapped": true,
+    "weak_claims": [
+      {
+        "line": "L04",
+        "issue": "C3 (H) gives ocean at about 35 parts per thousand and fresh water at 0; C4 (M, abstract only) gives the blood at 595 mOsm/kg against river water at 3. The line states only the qualitative direction (the blood carries salt, the river does not) and speaks no number, so it does not lean on C4's abstract-only values."
+      },
+      {
+        "line": "L11",
+        "issue": "C4 is M because its osmolarity figures sit in the abstract only. The spoken claim is the direction of the difference at sea (blood 940 against seawater 980-1,000 mOsm/kg, so the blood sits a little under), and 'a little under' keeps that as a small gap. Derivation shown for the checker: because 940 is below 980-1,000, water leaves the animal across the gill at sea, which is what the plate's small outward arrow draws; the words stop at the difference and never narrate that departure."
+      },
+      {
+        "line": "L14",
+        "issue": "C16 (H) is a measured halving in lab-acclimated juvenile bull sharks, not a wild adult swimming upstream; this is the scope limit the whole blood chapter carries. 'The size of it is where the fear goes wrong' points at the measured size of the change without stating a figure."
+      },
+      {
+        "line": "L16",
+        "issue": "C16/C5 are H but measured across acclimation (days to weeks) in juveniles. 'It moves it' narrates the animal changing its own setting, which is the reading the arc rests on (C36, M synthesis) but the line itself names only the shift C16 measures. No time is spoken."
+      },
+      {
+        "line": "L31",
+        "issue": "C14 (H) says urea is generally more than 30 percent of plasma osmolarity and that elasmobranchs hold urea, TMAO and ions to stay slightly saltier than seawater. 'The load holds water in' renders the osmotic role; the 30 percent figure and the word TMAO are not spoken."
+      },
+      {
+        "line": "L32",
+        "issue": "C14 (H): urea is the largest single share of that load (more than 30 percent), so 'most of it' is the claim's own hedge, not an absolute. Urea is named once in the whole script and immediately explained by what it does."
+      },
+      {
+        "line": "L33",
+        "issue": "C16 (H): urea falls from 293 to 151 mM and the review calls it 'about a half'. The line says 'about half' and no other figure is spoken in the chapter. Derivation check for the checker: 151/293 is about 0.515, so 'about half' recomputes."
+      },
+      {
+        "line": "L37-L38",
+        "issue": "C5 (H) gives fresh-water sodium 208 and chloride 203 mM against sea-water 289 and 296, and C4 (M) gives blood at 595 against river water at 3 mOsm/kg. The blood is not brought to river strength; it settles well above it. No figure is spoken, so the M claim carries no number."
+      },
+      {
+        "line": "L39",
+        "issue": "The split of agency ('the river sets the problem, the shark sets the answer') is C5 plus C16 read together: the river's concentration is measured at 3 mOsm/kg while the blood's new setting is the animal's. This is the arc's reading (C36, M synthesis) and is phrased as a division of labour, not as a mechanism claim about a wild animal."
+      },
+      {
+        "line": "L44-L45",
+        "issue": "C17 (H) is a 2.7-fold rise in hepatic urea production when a bull shark moves from fresh water back to seawater. The line says 'nearly three times', which recomputes (2.7 rounds to nearly three), and it conditions on the return to the sea, which is exactly what the source measured."
+      },
+      {
+        "line": "L49",
+        "issue": "C17 (H) locates the urea in the liver. 'How salty a shark is, comes from inside the shark' is the chapter's turn and rests on that organ being the source of the load; it claims nothing about the size of the effect in a wild adult."
+      },
+      {
+        "line": "L53",
+        "issue": "C18 (H): the kidney reclaims 70-99 percent of the urea it filters. 'Most of the water and the urea' keeps the hedge and speaks no percentage; the 70-99 figure stays on screen as the returning blocks."
+      },
+      {
+        "line": "L55",
+        "issue": "C18 (H): urine flow rises twenty- to fifty-fold on acclimation to dilute water. The line speaks no number; the fold change is drawn as the outlet going from a thread to a band. Scope limit: laboratory acclimation, not a measured field rate."
+      },
+      {
+        "line": "L57-L59",
+        "issue": "C19 (H) calls the rectal gland the main salt-excretion organ in seawater; C21 (M, abstract only) measures its pump activity falling from 9.2 to 5.6 in fresh water. 'The other organ pushes salt out' keeps the gland's job without claiming it is the only route, and 'here it slows' states the measured direction only. No unit, no enzyme name and no percentage is spoken."
+      },
+      {
+        "line": "L62-L64",
+        "issue": "C21 is M (abstract only): rectal gland 5.6 in fresh water against 9.2 in seawater, kidney 8.4 against 3.3, juvenile bull sharks. The two needles are drawn from those two directions and no number is spoken; the crossing is a drawing of the measured reversal, not a measured event in one animal."
+      },
+      {
+        "line": "L68",
+        "issue": "C23 is M (body-density measurements plus a hydromechanical model): fresh water makes a bull shark two to three times more negatively buoyant. 'Heavier in the water' is that measured direction with no multiplier spoken."
+      },
+      {
+        "line": "L69",
+        "issue": "C24 (M) says fresh-water bull sharks keep liver sizes similar to marine forms but with lower density, described as the compensation available to them; C23 links liver density to buoyancy. 'The lift comes from the liver's low density' states that link and names no tissue chemistry."
+      },
+      {
+        "line": "L70",
+        "issue": "W5 derivation, recomputable from C23: holding the same submerged weight needs a liver 3- to 4-fold larger if density falls, and 8-fold larger if density is unchanged. The line conditions explicitly on keeping the density, so the correct factor is eight, not three to four. The M claim is abstract-only, and the line uses 'would need', not a measured outcome."
+      },
+      {
+        "line": "L71-L72",
+        "issue": "C24 (M): actual livers are of similar size with lower density, so the animal does not build the eight-fold organ. The two lines state size (unchanged) and density (lower) separately so the picture and the words match."
+      },
+      {
+        "line": "L73",
+        "issue": "C23 (M) is a buoyancy measurement, so the cost the river imposes is lift. The contrast with salt is the arc's framing, supported by C5 (the blood keeps a setting well above the river) and by C22 (no measurable water-balance change), so the line says the charge is not in salt without claiming the animal is unharmed."
+      },
+      {
+        "line": "L74",
+        "issue": "W5 derivation from C23: greater negative buoyancy means more swimming to hold depth (the research's drawable list item eight). No speed, no energy figure and no duration is spoken."
+      },
+      {
+        "line": "L77",
+        "issue": "C34 (H): Louisiana records come from water with 0.1-2 m visibility. 'About a meter' sits inside that recorded range and is scoped to 'this water'. The review's own caution that a catch rate is not a habitat preference is respected by never claiming the shark prefers murk: the catch-rate beat was cut rather than hedged."
+      },
+      {
+        "line": "L82-L83",
+        "issue": "C33 (H) is a museum statement that bull sharks have smaller eyes than close relatives and that the literature reads this as vision mattering less in turbid water. The line keeps the comparison ('close relatives') and the inference stays soft ('matter less'); no line says the animal is blind."
+      },
+      {
+        "line": "L84-L86",
+        "issue": "C35 (H): a lateral line of fluid-filled tubes head to tail senses pressure and moving water, and ampullae of Lorenzini detect weak electric fields at close range. No voltage is spoken, because the museum page gives none. The fin at the surface is staging on the same claim's water, not a new fact."
+      },
+      {
+        "line": "L87-L89",
+        "issue": "Staging, not a shark outcome: you leave, you click the lamp off, and the card reads NOT LOST. The card is the selected ending's own line and rests on C35 (the animal reads this water) rather than on any claim about survival, harm or how long it stays."
+      }
+    ],
+    "absolutes": [],
+    "added_beats": [
+      "The mascot ('you') wading with the lamp, the POV shots from the bank and the shot/reverse-shot cut at L79 into the shark's senses: from the concept's `character` note and STORYTELLING_RULES section 2, not a beat of the story_arc.",
+      "Chapter seven is concept C's reversal (C33, C34, C35) replacing concept B's own chapter seven (the outside 'nothing changed' beat built on C22), exactly as the gate-2 selection specifies. No line from B's old chapter seven remains.",
+      "The 'you leave / lamp off / NOT LOST.' ending, which belongs to the replaced chapter and is kept because the selected ending replaces the chapter, not the button."
+    ],
+    "whole_script": {
+      "continuity": "Ledger fixed before writing: setting, flow, gland, lamp. setting is 'marine' for L01-L15 and 'dilute' from L16 (the cut-away where the blood plane slides down) to the end; flow is 'inward' while the water only crosses the gill (L01-L54) and 'handled' from L55 when the kidney output becomes a stream; gland is 'running' to L58 and 'stood_down' from L59; lamp is 'on' to L87 and 'off' for L88-L89. The last line, 'Not lost.', is spoken over the card with the lamp already off, so it names the state the story ends in (river water handled inside a shark that reads it, your light out) and not an earlier one. No line names a value the story has left: 'off' occurs only after the click, and no line says the water is still only coming in after the kidney has taken over.",
+      "subject_spoken_at": "L02, 'You lower a bull shark into river water and step back': the noun is spoken before any he/she/they. L01 carries no pronoun, and the rest of the film says 'it' and 'the shark', never an unnamed 'he'.",
+      "repetition": "Pairs checked and cut. (a) 'The lamp shows you brown, and then brown.' and a draft 'past that, the lamp is guessing' were one idea, so the second was cut. (b) 'It has to work to hold its depth' and 'it pays in swimming' were one idea, so the first was cut. (c) 'The animal stays light and pays elsewhere' repeated 'it pays in swimming', so it was cut. (d) 'A trickle becomes a stream' and 'the stream carries the water back out' were one idea, so the second was cut. (e) 'The two organs pull in opposite ways' and 'the salt gland stands down / the kidney takes the work' were kept apart on purpose: the first is the dial's two directions, the second is the handover that follows the crossing. (f) 'Half the load' was cut from the blood chapter after 'fall to about half', because both named the same measured change.",
+      "narration_vs_visual": "Every line checked against its own picture. L04 says the blood is salty and the river is not while the pale blocks are drawn only on the red side. L11 says the blood sits a little under the sea's strength over a plate where the sea is the deeper color. L24 says the shark does not fight at the wall over a sheet that does not move. L33 says the load falls to about half while the drawn blocks thin from packed rows to spaced ones, which is a halving of the drawn count, not a number. L45 says nearly three times over a belt that widens, with no digits. L70 says eight times bigger while the second liver outline runs off the frame, so the drawing cannot be measured against the first and does not pretend to be to scale. L77 says about a meter over a cone whose length is drawn as one meter at the plate's own scale. L78 says brown and then brown over a cone filled with one flat brown. L85 says blank to your lamp over a cone with no shape inside it.",
+      "outcomes": "Outcomes inside the premise are either the mechanism's stated consequence or staging on the viewer. L16 (the animal moves its own setting), L36 (the shark, not the river, sets the values) and L49 (the setting comes from an organ inside) rest on C16, C5 and C17, which are measured. L62-L64 (the needles cross) is C21's measured reversal drawn, not an observed event in one animal. L68-L74 (heavier, more swimming) is C23's measured buoyancy plus its stated consequence, with no time and no energy figure. L87-L89 is the viewer leaving and switching the lamp off, which is not a claim about the shark. No line says who wins, how long the animal stays, whether it is safe, or that it swims off; the film never depicts a swelling, a stranding or a death."
+    }
+  },
+  "ending_note": "The last frame is the card NOT LOST. over flat brown water with the fin still cutting the surface, after your lamp has gone out. The ending names the state the story reaches: the river is handled inside the animal and unreadable outside it.",
+  "flip_note": "L18 is the flip: the camera stops looking at the whole animal and goes to the surface where the water crosses, which is the film's first change of side. The second change of side is L79, where the plate is handed to the shark's senses and stays there until L85.",
+  "voice_blocks_note": "Paragraph mode: lines sharing a block are one Kokoro call. Pauses sit only on block heads (L02 1.0 for the title, L18 0.5 on the flip). Blocks are lettered by chapter: A1-A5, B1-B4, C1-C5, D1-D4, E1-E5, F1-F4, G1-G5.",
+  "revision": "First long-form script for this production: landscape 16:9, seven chapters, 89 lines, 617 words. Written to the gate-2 selection (concept B's chapters one to six, then concept C's chapter seven as the reversal). Numbers: at most one spoken per chapter (A none, B none, C 'about half', D 'nearly three times', E none, F 'eight times', G 'about a meter'); every other measurement is carried by movement on the plate. No absolute appears in any spoken line, so self_check.absolutes is empty. TMAO, millimoles and the organ-chemistry table are never spoken, and urea is named once and explained by what it does. No line depicts a swelling, a burst or a death, and no line narrates who wins or how long an animal stays."
+}

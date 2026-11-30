@@ -1,0 +1,1 @@
+{"ts": "2026-11-27T20:12:33+00:00", "role": "fact_checker", "model_key": "glm-flash-ocgo", "model_id": "opencode-go/glm-5.3-flash", "tier": 1, "ok": true, "error": null, "seconds": 54.968, "usage": {}, "escalate_reason": null}

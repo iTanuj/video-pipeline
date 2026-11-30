@@ -1,0 +1,291 @@
+{
+  "slug": "flashlight-ocean",
+  "chosen_title": null,
+  "titles": [
+    {
+      "title": "What Do Deep-Sea Eyes See When Your Light Turns On?",
+      "features": {
+        "chars": 51,
+        "words": 10,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 1.0,
+        "niche_overlap_raw": 16.9569,
+        "matched_terms": [
+          "deep",
+          "sea",
+          "eyes",
+          "light",
+          "turns",
+          "deep sea"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 9,
+        "clarity": 9,
+        "accuracy": 9,
+        "mean": 9.0,
+        "reason": "Directly matches reverse-shot premise and blue/red vision payoff."
+      },
+      "score": 0.655,
+      "rank": 1,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "The Deep Left a One-Star Review",
+      "features": {
+        "chars": 31,
+        "words": 6,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.5674,
+        "niche_overlap_raw": 9.6211,
+        "matched_terms": [
+          "deep",
+          "left",
+          "star",
+          "review"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 10,
+        "clarity": 6,
+        "accuracy": 8,
+        "mean": 8.0,
+        "reason": "Punchline matches 'One star. Too bright'; review wording is implied."
+      },
+      "score": 0.6518,
+      "rank": 2,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "You Turned On Your Light. The Deep Turned On Its.",
+      "features": {
+        "chars": 49,
+        "words": 10,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.5651,
+        "niche_overlap_raw": 9.5819,
+        "matched_terms": [
+          "turned",
+          "light",
+          "deep",
+          "turned"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 9,
+        "clarity": 7,
+        "accuracy": 8,
+        "mean": 8.0,
+        "reason": "Poetic but grounded in bioluminescence and 'the deep just saw you'."
+      },
+      "score": 0.6513,
+      "rank": 3,
+      "top_3": true,
+      "judged": true
+    },
+    {
+      "title": "Why Divers Switch to Red Light at 3,500 Meters",
+      "features": {
+        "chars": 46,
+        "words": 9,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.5861,
+        "niche_overlap_raw": 9.9379,
+        "matched_terms": [
+          "switch",
+          "red",
+          "light",
+          "500",
+          "meters"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 7,
+        "clarity": 8,
+        "accuracy": 7,
+        "mean": 7.33,
+        "reason": "Red-light rationale is in script, but general diver practice is implied."
+      },
+      "score": 0.6265,
+      "rank": 4,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "What If the Deep Can See Your Dive Light?",
+      "features": {
+        "chars": 41,
+        "words": 9,
+        "front_loaded": false,
+        "starts_with_what_if": true,
+        "niche_overlap": 0.4231,
+        "niche_overlap_raw": 7.174,
+        "matched_terms": [
+          "deep",
+          "dive",
+          "light"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 8,
+        "clarity": 8,
+        "accuracy": 8,
+        "mean": 8.0,
+        "reason": "Premise is animal vision under diver light; script pays it off."
+      },
+      "score": 0.6158,
+      "rank": 5,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "Your Dive Light May Blind the Deep",
+      "features": {
+        "chars": 34,
+        "words": 7,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.4231,
+        "niche_overlap_raw": 7.174,
+        "matched_terms": [
+          "dive",
+          "light",
+          "deep"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 7,
+        "clarity": 8,
+        "accuracy": 9,
+        "mean": 8.0,
+        "reason": "Script explicitly says lights like yours may have blinded them."
+      },
+      "score": 0.6158,
+      "rank": 6,
+      "top_3": false,
+      "judged": true
+    },
+    {
+      "title": "One Fish Down There Sees Your Red Light",
+      "features": {
+        "chars": 39,
+        "words": 8,
+        "front_loaded": false,
+        "starts_with_what_if": false,
+        "niche_overlap": 0.3992,
+        "niche_overlap_raw": 6.7685,
+        "matched_terms": [
+          "fish",
+          "red",
+          "light"
+        ],
+        "banned_hits": [],
+        "duplicate_of_hook": false
+      },
+      "judge": {
+        "curiosity": 6,
+        "clarity": 7,
+        "accuracy": 7,
+        "mean": 6.67,
+        "reason": "Loosejaw can see red, but seeing your beam is not explicit."
+      },
+      "score": 0.5498,
+      "rank": 7,
+      "top_3": false,
+      "judged": true
+    }
+  ],
+  "top_3": [
+    "What Do Deep-Sea Eyes See When Your Light Turns On?",
+    "The Deep Left a One-Star Review",
+    "You Turned On Your Light. The Deep Turned On Its."
+  ],
+  "description": "Switch your light on 3,500 meters down and the deep looks back.\nTheir eyes are built for blue, so your white beam gives you away.\nRed hides you from most of them. Most.\nWatch to the last line to find out who was really being watched.",
+  "hashtags": [
+    "#Shorts",
+    "#DeepSea",
+    "#MarineBiology",
+    "#Bioluminescence",
+    "#Diving"
+  ],
+  "tags": [
+    "deep sea",
+    "marine biology",
+    "bioluminescence",
+    "loosejaw",
+    "dragonfish",
+    "deep sea diving",
+    "marine snow",
+    "red light diving",
+    "ocean facts",
+    "deep sea creatures",
+    "vent shrimp",
+    "underwater",
+    "ocean depths",
+    "diving lights",
+    "deep ocean"
+  ],
+  "pinned_comment": "White beam or red beam at 3,500 meters: which light are you switching on, and why?",
+  "srt_mismatches": [],
+  "srt_cue_count": 52,
+  "consistency_warnings": [],
+  "sources": [
+    {
+      "publisher": "Marine Ecology Progress Series (peer reviewed)",
+      "title": "Raymond & Widder 2007: Behavioral responses of two deep-sea fish species to red, far-red, and white light",
+      "url": "https://int-res.com/abstracts/meps/v350/p291-298"
+    },
+    {
+      "publisher": "MBARI",
+      "title": "Three quarters of deep-sea animals can make their own light",
+      "url": "https://www.mbari.org/?p=86796"
+    },
+    {
+      "publisher": "Nature (peer reviewed correspondence)",
+      "title": "Herring, Gaten & Shelton. Are vent shrimps blinded by science? Nature 398:116",
+      "url": "https://www.nature.com/articles/18142"
+    },
+    {
+      "publisher": "Nature (peer reviewed)",
+      "title": "Douglas et al. 1998, Nature: Enhanced retinal longwave sensitivity using a chlorophyll-derived photosensitiser in Malacosteus niger",
+      "url": "https://link.springer.com/article/10.1038/30871"
+    },
+    {
+      "publisher": "NOAA National Ocean Service",
+      "title": "What is the deepest part of the ocean? / average depth",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    }
+  ],
+  "niche": {
+    "source": "/Users/tanuj/Projects/video-pipeline/.cache/niche-scan/harvest-2026-11-21-month.jsonl",
+    "rows": 20145
+  },
+  "models": {
+    "packager": {
+      "model_key": "glm-flash",
+      "model_id": "zai-org/glm-5.3-flash"
+    },
+    "judge": {
+      "model_key": "deepseek-flash",
+      "model_id": "deepseek-ai/deepseek-v4.1-flash-1017"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+# Contact sheet intent (send this WITH the sheet to any image reviewer)
+
+Tiles are labelled with the scene id. Judge each tile against ITS intent below; elements named in the intent are deliberate.
+
+- **S01** `hook_closeup` deliberate: title=['WHAT IF…', 'YOU PUT A CHAMELEON', 'IN…, titleHold=1.6
+  - L01 "What color are mirrors?" | state: hue=green, signal=rest, copies=single | intent: Frame zero: one mirror tile fills the frame and the lid drops onto it; by 0.35 s the tile lights and a green flank slides across it; the premise title sits on the lid.
+- **S02** `box_topdown` deliberate: overlay=swatch, keeperMood=calm
+  - L02 "Seal a chameleon in a mirror box, and you'd expect silver." | state: hue=green, signal=rest, copies=single | intent: Top-down: the animal centered on a graphite floor between four mirror walls; a flat gray swatch in one corner stands for the silver everyone expects.
+- **S03** `chameleon_flank` deliberate: keeper=edge, keeperMood=calm
+  - L03 "He stays green." | state: hue=green, signal=rest, copies=single | intent: Close on the flank at resting green; all four walls hold the same green, none of them gray; the corner swatch flips from gray to green.
+- **S04** `mirror_split` deliberate: keeperMood=calm
+  - L04 "The walls have no color to lend." | state: hue=green, signal=rest, copies=single | intent: Hard split frame: the wall drawn as an empty plane with no fill on the left, the animal's eye on the right, one arrow leaving the skin and striking the plane.
+- **S05** `mirror_split` deliberate: keeperMood=calm
+  - L05 "They hand back his own color, one step weaker." | state: hue=green, signal=rest, copies=single | intent: The arrow bends off the plane and lands on the flank one shade dimmer; inside the wall there are no shapes at all, only flat graphite.
+- **S06** `chameleon_flank` deliberate: ruler=True, swatchFlip=1, keeperMood=calm
+  - L06 "That color is mostly a message." | state: hue=green, signal=show, copies=single | intent: The skin patches under the chin flare one band up the ramp; the wall copy flares one shade behind; no leaf, twig or background shape anywhere in the box.
+- **S07** `copy_fan` deliberate: keeper=bubble, keeperMood=calm, keeperAt=lid
+  - L07 "So the box reads as a crowd." | state: hue=green, signal=show, copies=crowd | intent: Three walls each hold a copy of him on the same frame, the keeper's face pressed to the lid outside the glass with a calm reaction bubble.
+- **S08** `chameleon_flank` deliberate: ruler=True, swatchFlip=1, keeper=bubble, keeperMood=worried
+  - L08 "Up from green he goes yellow." | state: hue=yellow, signal=show, copies=crowd | intent: Flank drawn as a color ruler: the green band slides up to yellow and fills; the wall band follows one step behind.
+- **S09** `chameleon_flank` deliberate: ruler=True, swatchFlip=1, keeperMood=calm
+  - L09 "Then orange." | state: hue=orange, signal=show, copies=crowd | intent: The yellow band slides to orange across the whole flank; the wall band follows one step behind.
+  - L10 "Then red." | state: hue=red, signal=show, copies=crowd | intent: Orange steps to red across the flank; the wall copy goes red one shade back and stays there.
+- **S10** `chameleon_flank` deliberate: ruler=True, swatchFlip=1, keeperMood=calm
+  - L11 "The change takes a couple of minutes." | state: hue=red, signal=show, copies=crowd | intent: The flank holds red; one short arc in the corner of frame sweeps out and stops, marking the couple of minutes, with no digits drawn.
+- **S11** `glass_push` deliberate: keeper=recede
+  - L12 "Now look back from inside the glass." | state: hue=red, signal=show, copies=crowd | intent: Camera pushes through the glass; the keeper's face recedes behind the plane; we end inside the mirror looking out at the animal.
+- **S12** `reverse_view` deliberate: keeper=silhouette
+  - L13 "Same red. Same shape. Same instant." | state: hue=red, signal=show, copies=crowd | intent: Reverse: the copy stands head-on at the far side, the same red and the same proportions, tail at the same angle; the wall behind it holds another copy, which is further away and so drawn smaller.
+  - L14 "Him." | state: hue=red, signal=show, copies=crowd | intent: Tight on the copy's eye, a flat red disc; behind it the wall holds another eye, smaller and dimmer, at the same angle.
+- **S13** `gauge_pair` deliberate: keeper=silhouette
+  - L15 "Brightness runs on its own channel." | state: hue=red, signal=show, copies=crowd | intent: Two separate gauges beside his flank: the hue gauge pinned at red and still, the brightness gauge climbing.
+- **S14** `diagram_plate` deliberate: -
+  - L16 "In contests, brighter males close in." | state: hue=red, signal=show, copies=crowd | intent: Cut outside the box to a flat diagram: two male silhouettes facing off, the brighter of the two stepping forward while the other holds its ground.
+- **S15** `box_topdown` deliberate: overlay=copies, keeper=over, keeperMood=worried
+  - L17 "So he pushes the display brighter." | state: hue=red, signal=show, copies=crowd | intent: Wide on the box: his stripe flares one step brighter, the flank flat and broad at signal red, tail curled; the wall copies red on the same frame, each one a step back.
+- **S16** `reverse_view` deliberate: gaugeTo=0.86
+  - L18 "The copy brightens on the same frame." | state: hue=red, signal=show, copies=crowd | intent: Push in as his flare finishes: the copy's gauge rises on the same frame and lands one notch under his (one bounce returns about seven eighths, C5).
+- **S17** `mirror_split` deliberate: gaugePinned=True, keeper=bubble, keeperMood=shocked
+  - L19 "He cannot drive his rival away." | state: hue=red, signal=stall, copies=crowd | intent: Hard split through the glass: the near red panel flares and the far panel flares the same on the same frame; the corner gauge stays pinned at the top of its travel.
+- **S18** `diagram_plate` deliberate: -
+  - L20 "In other lizards, a mirror settles nothing." | state: hue=red, signal=stall, copies=crowd | intent: Cut outside the box to a flat diagram: one lizard silhouette facing its copy with a crossed-out rank ladder between them; then the box returns.
+- **S19** `box_topdown` deliberate: overlay=ring, keeper=bubble, keeperMood=worried
+  - L21 "There is no mirror color to find." | state: hue=red, signal=stall, copies=crowd | intent: Pull back over the whole box: four lit walls, each carrying only a copy of him and no flat background color of its own; the animal a small red shape in the middle.
+- **S20** `reverse_view` deliberate: -
+  - L22 "Every wall is only ever him." | state: hue=red, signal=stall, copies=crowd | intent: Push in on one wall: the copy is his exact silhouette in his exact red, and behind it another, dimmer.
+- **S21** `copy_fan` deliberate: keeperMood=calm
+  - L23 "Copies behind copies, each step dimmer." | state: hue=red, signal=stall, copies=many | intent: Top-down again: copies recede toward every corner, each one a step dimmer and a step further off, every one of them the same hue.
+- **S22** `box_topdown` deliberate: overlay=copies, keeper=off, keeperMood=squint
+  - L24 "All red." | state: hue=red, signal=stall, copies=many | intent: Hard cut to the box full of red copies, each one dimmer than the last; three frames to black.

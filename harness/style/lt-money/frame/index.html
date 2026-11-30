@@ -1,0 +1,138 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-money style frame. Grid, clip-reveal and precise ease after Lemo-Opuscar swiss-motion (MIT);
+     pinned pencil notes with un-closed rings after dataviz (MIT); faceless figures after pictogram-motion (MIT). -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #EAE8E3; }
+#stage, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- graphite: grainy alpha so pencil strokes read as pencil, never as vector lines -->
+    <filter id="graphite" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.15" result="gm"/>
+      <feComposite in="SourceGraphic" in2="gm" operator="in"/>
+    </filter>
+  </defs>
+  <g id="world"></g>
+</svg>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script>
+// ---------- palette: page, paper, ink, greys, ONE signal colour (the brand accent) ----------
+const C = { page: '#EAE8E3', paper: '#FFFFFF', ink: '#111214', g1: '#C9C6BF', g2: '#8C8A85', grid: '#E4E1DA', pencil: '#4A4743', acc: LT.BRAND.accent };
+const NS = 'http://www.w3.org/2000/svg';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+// the one precise ease: cubic-bezier(.7,0,.2,1)
+function bez(x1, y1, x2, y2) { return t => { t = clamp(t); let u = t; for (let i = 0; i < 8; i++) { const x = 3 * (1 - u) ** 2 * u * x1 + 3 * (1 - u) * u * u * x2 + u ** 3 - t; const dx = 3 * (1 - u) ** 2 * x1 + 6 * (1 - u) * u * (x2 - x1) + 3 * u * u * (1 - x2); if (Math.abs(dx) < 1e-6) break; u -= x / dx; u = clamp(u); } return 3 * (1 - u) ** 2 * u * y1 + 3 * (1 - u) * u * u * y2 + u ** 3; }; }
+const snap = bez(.7, 0, .2, 1);
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function el(tag, attrs = {}, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function txt(parent, s, attrs) { const e = el('text', attrs, parent); e.textContent = s; return e; }
+
+// ---------- grid: 12 columns, 96 px margins, 24 px gutters, 24 px baseline ----------
+const M = 96, G = 24, COL = (1920 - 2 * M - 11 * G) / 12;   // 122
+const cx = i => M + i * (COL + G);                           // column start
+const W = document.getElementById('world');
+const A = {};
+
+// pencil (dataviz): wobbly un-closed ring and leader, drawn with a fixed seed
+function pencilRing(parent, x, y, rx, ry, seed, a0 = 0.35) {
+  const r = rng(seed), pts = []; const ph = r() * 6;
+  for (let i = 0; i <= 64; i++) { const a = a0 + (Math.PI * 2 - 0.55) * i / 64; const k = 1 + 0.025 * Math.sin(a * 3 + ph) + (r() - 0.5) * 0.006; pts.push([x + Math.cos(a) * rx * k * (1 + i / 900), y + Math.sin(a) * ry * k]); }
+  return el('path', { d: 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L'), fill: 'none', stroke: C.pencil, 'stroke-width': 3.8, 'stroke-linecap': 'round', filter: 'url(#graphite)' }, parent);
+}
+function pencilLine(parent, pts, seed, w = 3) {
+  const r = rng(seed); let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; d += ` Q${(x0 + x1) / 2 + (r() - 0.5) * 10} ${(y0 + y1) / 2 + (r() - 0.5) * 10} ${x1} ${y1}`; }
+  return el('path', { d, fill: 'none', stroke: C.pencil, 'stroke-width': w, 'stroke-linecap': 'round', filter: 'url(#graphite)' }, parent);
+}
+// pictogram figure (pictogram-motion): disc head, capsule torso, round-capped limbs; far limbs mixed toward the ground; no face
+function figure(parent, x, y, H, col, farCol, pose = 0) {
+  const g = el('g', { transform: `translate(${x} ${y})` }, parent);
+  const lw = H * 0.085, hip = -H * 0.42, sh = -H * 0.76;
+  const limb = (x0, y0, x1, y1, c) => el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: c, 'stroke-width': lw, 'stroke-linecap': 'round' }, g);
+  const s = pose ? 1 : -1;
+  limb(0, hip, s * H * 0.08, -lw / 2, farCol); limb(0, sh + lw * 0.4, s * -H * 0.1, hip + H * 0.06, farCol);              // far leg, far arm
+  el('rect', { x: -H * 0.075, y: sh - H * 0.02, width: H * 0.15, height: hip - sh + H * 0.06, rx: H * 0.075, fill: col }, g); // torso
+  limb(0, hip, s * -H * 0.07, -lw / 2, col); limb(0, sh + lw * 0.4, s * H * 0.09, hip + H * 0.08, col);                 // near leg, near arm
+  el('circle', { cx: 0, cy: sh - H * 0.13, r: H * 0.095, fill: col }, g);
+  return g;
+}
+
+function build() {
+  el('rect', { width: 1920, height: 1080, fill: C.page }, W);
+  // right page = paper (the artifact), from column 4
+  A.paper = el('rect', { x: cx(4) - G, y: 0, width: 1920 - cx(4) + G, height: 1080, fill: C.paper }, W);
+  // faint grid on the paper (columns + baseline rows every 4 baselines)
+  const gr = el('g', { stroke: C.grid, 'stroke-width': 1 }, W); A.grid = gr;
+  for (let i = 4; i < 12; i++) { el('line', { x1: cx(i), x2: cx(i), y1: 0, y2: 1080 }, gr); el('line', { x1: cx(i) + COL, x2: cx(i) + COL, y1: 0, y2: 1080 }, gr); }
+
+  // caption rows (1 px rule + small medium note)
+  const row = (x, y, w, s, col = C.ink) => { el('line', { x1: x, x2: x + w, y1: y, y2: y, stroke: col, 'stroke-width': 1 }, W); return txt(W, s, { x, y: y + 28, 'font-size': 19, 'font-weight': 500, fill: col, 'letter-spacing': '0.02em' }); };
+  row(cx(0), 96, COL * 4 + G * 3, '02 · Money psychology');
+  row(cx(4), 96, COL * 7 + G * 6, 'Fig. 3   How a price is read, left to right');
+
+  // left page: the narration line as layout (grey lead-in + bold statement)
+  const lp = el('g', {}, W); A.lp = lp;
+  txt(lp, 'The left-digit effect', { x: cx(0), y: 696, 'font-size': 28, 'font-weight': 500, fill: C.g2 });
+  ['Your brain reads', 'the first digit,', 'then mostly stops', 'reading.'].forEach((s, i) =>
+    txt(lp, s, { x: cx(0) - 3, y: 768 + i * 62, 'font-size': 56, 'font-weight': 800, fill: C.ink, 'letter-spacing': '-0.02em' }));
+
+  // right page: the giant price, optically flush left on column 4
+  const pr = el('g', {}, W); A.pr = pr;
+  const T = el('text', { x: cx(4) - 18, y: 560, 'font-size': 420, 'font-weight': 800, 'letter-spacing': '-0.045em' }, pr);
+  [['$', C.ink], ['9', C.acc], ['.99', C.g1]].forEach(([s, c]) => { const sp = el('tspan', { fill: c }, T); sp.textContent = s; });
+  // measure glyph boxes for the notes
+  const n9 = T.getExtentOfChar(1), nd = T.getExtentOfChar(2), n99 = T.getExtentOfChar(4);
+  A.box9 = n9;
+
+  // pencil notes (pinned to the marks they explain)
+  const pn = el('g', {}, W); A.pn = pn;
+  const r9x = n9.x + n9.width / 2, r9y = n9.y + n9.height * 0.56;
+  pencilRing(pn, r9x, r9y, n9.width * 0.62, n9.height * 0.38, 11);
+  pencilLine(pn, [[r9x + 18, n9.y + n9.height * 0.18 - 36], [r9x + 70, 128 + 38], [r9x + 120, 150]], 12);
+  const note1 = txt(pn, 'read first: the price', { x: r9x + 134, y: 158, 'font-size': 27, 'font-weight': 500, fill: C.pencil, transform: `rotate(-2 ${r9x + 134} 150)` });
+  txt(pn, 'now "feels like nine"', { x: r9x + 134, y: 192, 'font-size': 27, 'font-weight': 500, fill: C.pencil, transform: `rotate(-2 ${r9x + 134} 184)` });
+  // bracket under .99
+  const bx0 = nd.x + 6, bx1 = n99.x + n99.width - 6, by = 600;
+  pencilLine(pn, [[bx0, by - 10], [bx0 + 4, by], [(bx0 + bx1) / 2, by + 3], [bx1 - 4, by], [bx1, by - 10]], 13, 2.6);
+  txt(pn, 'weighed last, and least', { x: bx0 + 8, y: by + 44, 'font-size': 27, 'font-weight': 500, fill: C.pencil, transform: `rotate(-1.5 ${bx0} ${by + 40})` });
+
+  // pictogram row: which one feels cheaper? (illustrative split)
+  const pp = el('g', {}, W); A.pp = pp;
+  const base = 930, H = 120;
+  txt(pp, '$10.00', { x: cx(4), y: 760, 'font-size': 30, 'font-weight': 800, fill: C.g2 });
+  txt(pp, '$9.99', { x: cx(7), y: 760, 'font-size': 30, 'font-weight': 800, fill: C.ink });
+  for (let i = 0; i < 4; i++) figure(pp, cx(4) + 40 + i * 70, base, H, C.g1, '#DEDBD5', i % 2);
+  for (let i = 0; i < 8; i++) figure(pp, cx(7) + 40 + i * 70, base, H, C.ink, '#77767A', i % 2);
+  el('line', { x1: cx(4), x2: cx(11) + COL, y1: base + 8, y2: base + 8, stroke: C.ink, 'stroke-width': 2 }, pp);
+  txt(pp, '4 of 12', { x: cx(4), y: base + 50, 'font-size': 19, 'font-weight': 500, fill: C.g2 });
+  txt(pp, '8 of 12 say it feels cheaper', { x: cx(7), y: base + 50, 'font-size': 19, 'font-weight': 500, fill: C.ink });
+  txt(pp, 'A one-cent gap, read as a one-dollar gap.', { x: cx(11) + COL, y: base + 50, 'font-size': 19, 'font-weight': 500, fill: C.g2, 'text-anchor': 'end' });
+}
+
+function buildHud() { LT.placeVideoBadge(document.getElementById('hudlayer'), { k: 'a', tile: 'ink' }); }
+
+// clip-reveal helper: element rises out of a clip rect below its baseline (never fades)
+function render(t) {
+  const tr = (g, dy) => g.setAttribute('transform', `translate(0 ${dy})`);
+  tr(A.pr, 120 * (1 - snap(seg(t, 0.0, 0.5)))); A.pr.setAttribute('opacity', t < 0.0 ? 0 : 1);
+  A.lp.setAttribute('opacity', t < 0.5 ? 0 : 1); tr(A.lp, 40 * (1 - snap(seg(t, 0.5, 0.9))));
+  A.pn.setAttribute('opacity', seg(t, 1.0, 1.3));   // pencil: in the film it is written on; the frame shows it done
+  A.pp.setAttribute('opacity', t < 1.2 ? 0 : 1); tr(A.pp, 60 * (1 - snap(seg(t, 1.2, 1.6))));
+}
+window.DUR = 3; window.render = render;
+document.fonts.load("800 420px 'Archivo'").then(() => document.fonts.load("500 28px 'Archivo'")).then(() => document.fonts.ready).then(() => {
+  build(); buildHud(); render(0); window.READY = true;
+});
+</script>
+</body></html>

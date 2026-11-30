@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "03_factcheck.json (stage 3 fact check: line pass + whole-script pass)",
+  "type": "object",
+  "required": ["checker_model", "lines", "script_pass", "summary"],
+  "properties": {
+    "checker_model": {"type": "string"},
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["line", "verdict", "note"],
+        "properties": {
+          "line": {"type": "string", "pattern": "^L[0-9]{2,3}$"},
+          "claim_ids": {"type": "array", "items": {"type": "string"}},
+          "sources_opened": {"type": "array", "items": {"type": "string"}},
+          "verdict": {"enum": ["OK", "REWORD", "UNSOURCED"]},
+          "quote": {"type": "string"},
+          "derivation": {"type": "string", "description": "W5: the recomputed geometry/arithmetic, when the line rests on one"},
+          "note": {"type": "string"},
+          "suggested_text": {"type": "string", "minLength": 2}
+        },
+        "if": {"properties": {"verdict": {"enum": ["REWORD", "UNSOURCED"]}}},
+        "then": {"required": ["suggested_text"]}
+      }
+    },
+    "script_pass": {
+      "type": "object",
+      "required": ["continuity", "unnamed_subject", "repetition", "narration_vs_visual", "untested_outcomes"],
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["lines", "problem", "fix"],
+          "properties": {
+            "lines": {"type": "array", "items": {"type": "string"}},
+            "problem": {"type": "string"},
+            "fix": {"type": "string"}
+          }
+        }
+      }
+    },
+    "summary": {"type": "string"}
+  }
+}

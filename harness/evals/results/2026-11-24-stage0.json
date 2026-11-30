@@ -1,0 +1,691 @@
+{
+  "stage": "stage0",
+  "generated_at": "2026-11-24T09:41:19+00:00",
+  "utc_date": "2026-11-24",
+  "stage_file": "harness/stages/00_scout.md",
+  "scenario": "harness/evals/scenarios/stage0.json",
+  "output_name": "00_premises.json",
+  "generator": {
+    "role": "scout",
+    "model_key": "deepseek-flash-ocgo",
+    "model_id": "opencode-go/deepseek-v4.1-flash",
+    "tier": 1,
+    "usage": {},
+    "attempts": 1,
+    "seconds": 326.96
+  },
+  "grader": {
+    "role": "fact_checker",
+    "model_key": "glm-flash-ocgo",
+    "model_id": "opencode-go/glm-5.3-flash",
+    "tier": 1,
+    "usage": {},
+    "attempts": 1,
+    "seconds": 19.764
+  },
+  "grader_same_model": false,
+  "generation_error": null,
+  "output_raw": "{\"date\":\"2026-11-24\",\"source_digest\":\"productions/_scout/2026-11-24/00_digest.md\",\"premises\":[{\"id\":\"fog-desert-beetle\",\"title\":\"What Happens When Fog Hits a Desert Beetle\",\"topic\":\"survival / extreme\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"EEB0TJLpL-o\",\"channel\":\"Outlast History\",\"views\":923000,\"multiple\":343,\"title\":\"How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":401000,\"multiple\":null,\"title\":\"survival / extreme\"}],\"subject\":\"a desert beetle\",\"change\":\"the water on its shell\",\"mechanism_claim\":\"Fog condenses on the waxy bumps of a desert beetle's shell and runs down narrow channels toward its mouth.\",\"scenes\":[{\"beat\":\"Hook: a desert beetle on a dune crest, fog pouring over the sand behind it\",\"template\":\"hook_closeup\"},{\"beat\":\"The fog thickens until the beetle is a dark shape inside a white wall\",\"template\":\"pov_beam\"},{\"beat\":\"Close on the shell: fog water gathers on the bumps and runs down the grooves\",\"template\":\"NEW:beetle_shell\"},{\"beat\":\"Flip into the beetle's eyes: the fog reads as a moving white ceiling\",\"template\":\"flip_transition\"},{\"beat\":\"The beetle tips its shell into the wind and the water on it stops at the rim\",\"template\":\"NEW:beetle_shell\"},{\"beat\":\"Through its eyes the stopped water shines as a line of beads\",\"template\":\"through_their_eyes\"},{\"beat\":\"Pull back: the whole ridge is beaded and beetles drink along the crest\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card stuck in the sand, one star, the fog rolls on\",\"template\":\"end_card\"}],\"one_still\":\"A desert beetle small in the lower third, its ridged shell beaded with water, fog rolling over the dune behind it.\"},{\"id\":\"mantis-shrimp-color\",\"title\":\"What If You Saw Color Like a Mantis Shrimp\",\"topic\":\"brain & perception\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"J0_1A9BHlQg\",\"channel\":\"CORPUS\",\"views\":531000,\"multiple\":415,\"title\":\"Your Brain Will Fail These 16 Tests (Score Yourself)\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":244000,\"multiple\":null,\"title\":\"brain & perception\"}],\"subject\":\"a mantis shrimp\",\"change\":\"the colors it sees\",\"mechanism_claim\":\"A mantis shrimp sweeps a scene with a moving band in each eye, and its color receptors hand the signal to a brain that sorts it.\",\"scenes\":[{\"beat\":\"Hook: a mantis shrimp on its burrow rim, one stalked eye turned to the lens\",\"template\":\"hook_closeup\"},{\"beat\":\"Close on the eye: it splits into bands that sweep across the reef\",\"template\":\"NEW:shrimp_eye\"},{\"beat\":\"A band of color crosses the reef like a searchlight\",\"template\":\"pov_beam\"},{\"beat\":\"Flip into the shrimp's eyes: the reef breaks into moving strips of color\",\"template\":\"flip_transition\"},{\"beat\":\"The colors it sees arrive one band behind another\",\"template\":\"through_their_eyes\"},{\"beat\":\"The bands cross and the colors flicker apart on the coral\",\"template\":\"NEW:shrimp_eye\"},{\"beat\":\"Pull back: every burrow on the flat has an eye on a stalk\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card on the sand, one star, the eye follows it\",\"template\":\"end_card\"}],\"one_still\":\"A mantis shrimp on its burrow rim, one stalked eye filling the upper third, the reef behind it split into bands of color.\"},{\"id\":\"dolphin-half-brain\",\"title\":\"What Happens When Half a Dolphin's Brain Sleeps\",\"topic\":\"sleep & dreams\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"dOYLR7ECXvk\",\"channel\":\"IfLoop\",\"views\":258000,\"multiple\":372,\"title\":\"What If Everyone on Earth Slept for 1000 Years?\"},{\"kind\":\"breakout\",\"video_id\":\"XVryQzKy2Sw\",\"channel\":\"AVA & HER TRUCK\",\"views\":599000,\"multiple\":331,\"title\":\"My First Night Alone at a Truck Stop… I Couldn't Sleep\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":207000,\"multiple\":null,\"title\":\"sleep & dreams\"}],\"subject\":\"a dolphin\",\"change\":\"which half of its brain sleeps\",\"mechanism_claim\":\"A dolphin rests one half of its brain at a time while the other half stays awake to drive each breath.\",\"scenes\":[{\"beat\":\"Hook: a dolphin hangs still under the surface, one eye open\",\"template\":\"hook_closeup\"},{\"beat\":\"Wide: the dolphin alone in blue, its pod a row of far shapes\",\"template\":\"wide_diver\"},{\"beat\":\"Split head: one brain half dark and slack, one half lit and watching\",\"template\":\"NEW:dolphin_split\"},{\"beat\":\"Flip: the sleeping half shows a grey, quiet water\",\"template\":\"flip_transition\"},{\"beat\":\"Through its open eye the surface stays a bright lid\",\"template\":\"through_their_eyes\"},{\"beat\":\"The lit brain half snaps wide and the eye tracks a passing shape\",\"template\":\"NEW:dolphin_split\"},{\"beat\":\"Pull back: the pod rises together, each dolphin half awake\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card floats up, one star, the eye closes\",\"template\":\"end_card\"}],\"one_still\":\"A dolphin hangs still just under the surface, centered and small, one eye open and one shut, half its head in shadow.\"},{\"id\":\"free-diver-heart\",\"title\":\"What Happens If a Free Diver's Heart Slows\",\"topic\":\"human body hypotheticals\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"TNPPcgO_Jvo\",\"channel\":\"Wander Why\",\"views\":381000,\"multiple\":353,\"title\":\"What If You Had Two Hearts?\"},{\"kind\":\"breakout\",\"video_id\":\"_4UaoCZFXsQ\",\"channel\":\"What If Effect\",\"views\":1100000,\"multiple\":276,\"title\":\"What If You Were Born With Infinite IQ?\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":198000,\"multiple\":null,\"title\":\"human body hypotheticals\"}],\"subject\":\"a free diver\",\"change\":\"the heartbeat\",\"mechanism_claim\":\"Cold water on a diver's face slows the heart and pulls blood from the limbs toward the chest.\",\"scenes\":[{\"beat\":\"Hook: a free diver at the surface, masked, one hand on the rope\",\"template\":\"hook_closeup\"},{\"beat\":\"Close on the chest: the suit rises and falls fast\",\"template\":\"NEW:diver_chest\"},{\"beat\":\"The diver folds and slides under, the cold layer closing over\",\"template\":\"wide_diver\"},{\"beat\":\"Flip: the mask fills the frame, the eye steady\",\"template\":\"flip_transition\"},{\"beat\":\"Under the cold, the chest slows and the hands go still\",\"template\":\"NEW:diver_chest\"},{\"beat\":\"The heartbeat drops and the blood pulls in from the limbs\",\"template\":\"diver_moment\"},{\"beat\":\"Pull back: the rope runs down into black, the diver a small shape\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card on the rope, one star, the chest rises once\",\"template\":\"end_card\"}],\"one_still\":\"A free diver in a mask and hood, centered and small, one hand on a rope, the chest of the suit rising.\"},{\"id\":\"spacesuit-pressure\",\"title\":\"What Happens If a Spacesuit Loses Pressure\",\"topic\":\"space scale & simulation\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"6qIJI38aTmE\",\"channel\":\"IfYou Films\",\"views\":2100000,\"multiple\":248,\"title\":\"Zombie Outbreak: What If YOU Were Patient Zero? (Full Story)\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":192000,\"multiple\":null,\"title\":\"space scale & simulation\"}],\"subject\":\"a spacesuit\",\"change\":\"the air pressure\",\"mechanism_claim\":\"A spacesuit holds breathable gas at pressure, so a hole lets that gas rush out and the pressure inside falls.\",\"scenes\":[{\"beat\":\"Hook: a spacesuit glove grips a handrail, the visor full of Earth\",\"template\":\"hook_closeup\"},{\"beat\":\"Wide: the suit small against the station's white flank\",\"template\":\"wide_diver\"},{\"beat\":\"Close on the arm: a pinhole opens and a thin white jet leaves it\",\"template\":\"NEW:suit_breach\"},{\"beat\":\"Flip: the visor reflects the jet and the dark behind it\",\"template\":\"flip_transition\"},{\"beat\":\"The air pressure in the suit drops and the fabric pulls tight\",\"template\":\"NEW:suit_breach\"},{\"beat\":\"The glove clamps over the hole and the jet stops\",\"template\":\"diver_moment\"},{\"beat\":\"Pull back: the station turns, the suit a small white shape on its rail\",\"template\":\"wide_diver\"},{\"beat\":\"Button: a review card drifting on its tether, one star\",\"template\":\"end_card\"}],\"one_still\":\"A spacesuit glove gripping a handrail, the suit arm filling the frame, a thin white jet leaving a pinhole in the fabric.\"},{\"id\":\"tardigrade-drying\",\"title\":\"What Happens When a Tardigrade Dries Out\",\"topic\":\"micro world / cells\",\"evidence\":[{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":330000,\"multiple\":null,\"title\":\"micro world / cells\"}],\"subject\":\"a tardigrade\",\"change\":\"the water in its body\",\"mechanism_claim\":\"As water leaves a tardigrade's cells, proteins stiffen into a glassy matrix that holds the cell's structure in place.\",\"scenes\":[{\"beat\":\"Hook: a tardigrade on a moss leaf, eight legs spread, a film of water around it\",\"template\":\"hook_closeup\"},{\"beat\":\"Close: the legs pull in and the body draws into a tight barrel\",\"template\":\"NEW:tardigrade_tun\"},{\"beat\":\"The water film pulls back and the leaf dries pale\",\"template\":\"pov_beam\"},{\"beat\":\"Flip: inside the cell, water leaves and the structures hold\",\"template\":\"flip_transition\"},{\"beat\":\"Through its eyes the moss becomes a flat grey plain\",\"template\":\"through_their_eyes\"},{\"beat\":\"The barrel goes glassy and still, the water in it gone\",\"template\":\"NEW:tardigrade_tun\"},{\"beat\":\"Pull back: the whole leaf is dotted with tiny barrels\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card on the moss, one star, a drop returns\",\"template\":\"end_card\"}],\"one_still\":\"A tardigrade on a moss leaf, centered, its eight legs pulled in and its body a tight barrel, a film of water pulling away.\"},{\"id\":\"octopus-skin-light\",\"title\":\"What If an Octopus's Skin Could See\",\"topic\":\"evolution & animals\",\"evidence\":[{\"kind\":\"breakout\",\"video_id\":\"4gbXPSrve2k\",\"channel\":\"AreYouInterested\",\"views\":473000,\"multiple\":657,\"title\":\"What Happens If You Spray Vinegar on an Ant Colony?\"},{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":133000,\"multiple\":null,\"title\":\"evolution & animals\"}],\"subject\":\"an octopus\",\"change\":\"the skin's color\",\"mechanism_claim\":\"An octopus's skin carries light-sensitive proteins that can start a color change without a signal from the eyes.\",\"scenes\":[{\"beat\":\"Hook: an octopus on a rock, arms curled, skin pale\",\"template\":\"hook_closeup\"},{\"beat\":\"Wide: the octopus small under a beam of light, the rock bare\",\"template\":\"wide_diver\"},{\"beat\":\"Close on the skin: small sacs open into dark spots\",\"template\":\"NEW:octopus_skin\"},{\"beat\":\"Flip: through its eyes the beam is a smear of white\",\"template\":\"flip_transition\"},{\"beat\":\"The skin's color spreads while the eyes stay fixed on the beam\",\"template\":\"NEW:octopus_skin\"},{\"beat\":\"Through its eyes the rock and the octopus match\",\"template\":\"through_their_eyes\"},{\"beat\":\"Pull back: the octopus has gone the color of the rock\",\"template\":\"eyes_reveal\"},{\"beat\":\"Button: a review card on the rock, one star, one arm lifts\",\"template\":\"end_card\"}],\"one_still\":\"An octopus on a rock, small in the lower third, its pale skin opening into dark spots under a beam of light.\"},{\"id\":\"black-hole-ring\",\"title\":\"What If Light Fell Into a Black Hole\",\"topic\":\"black holes / relativity\",\"evidence\":[{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":233000,\"multiple\":null,\"title\":\"black holes / relativity\"}],\"subject\":\"a black hole\",\"change\":\"the ring of light\",\"mechanism_claim\":\"Gravity bends light around a black hole, so light from behind it is pulled into a bright ring above and below the shadow.\",\"scenes\":[{\"beat\":\"Hook: a black disk in a field of stars, a thin ring of light around it\",\"template\":\"hook_closeup\"},{\"beat\":\"Close: the ring bends over the top and under the bottom of the disk\",\"template\":\"NEW:photon_ring\"},{\"beat\":\"Light from behind the disk is pulled into the ring\",\"template\":\"NEW:photon_ring\"},{\"beat\":\"Flip: your own eye fills the frame, the ring reflected in it\",\"template\":\"flip_transition\"},{\"beat\":\"The ring doubles and the far side of the disk appears above it\",\"template\":\"NEW:photon_ring\"},{\"beat\":\"Pull back: the black hole shrinks to a dot in a wide star field\",\"template\":\"wide_diver\"},{\"beat\":\"Button: a review card floats past the ring, one star\",\"template\":\"end_card\"}],\"one_still\":\"The shadow of a black hole centered in a field of stars, a thin ring of light bent over its top and under its bottom.\"},{\"id\":\"paper-clip-surface\",\"title\":\"What Happens When a Paper Clip Meets Water\",\"topic\":\"physics thought experiments\",\"evidence\":[{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":125000,\"multiple\":null,\"title\":\"physics thought experiments\"}],\"subject\":\"a paper clip\",\"change\":\"the water's surface\",\"mechanism_claim\":\"Water molecules pull on each other at the surface, making a skin that a light paper clip can rest on without breaking through.\",\"scenes\":[{\"beat\":\"Hook: a paper clip held flat above a glass of water, tweezers at its edge\",\"template\":\"hook_closeup\"},{\"beat\":\"The clip rests on the surface and the water dents under it\",\"template\":\"NEW:clip_meniscus\"},{\"beat\":\"A ripple crosses the glass and the dent deepens\",\"template\":\"NEW:clip_meniscus\"},{\"beat\":\"The surface tears and the clip drops through\",\"template\":\"NEW:clip_snap\"},{\"beat\":\"Wide: the clip sinks small in the tall glass\",\"template\":\"wide_diver\"},{\"beat\":\"Button: a review card floating on the surface, one star\",\"template\":\"end_card\"}],\"one_still\":\"A paper clip resting on the surface of a glass of water, centered and small, the surface dented beneath it, tweezers just above.\"},{\"id\":\"jellyfish-glow\",\"title\":\"What If a Jellyfish Glowed in the Dark\",\"topic\":\"deep sea / ocean\",\"evidence\":[{\"kind\":\"topic\",\"video_id\":null,\"channel\":\"topic row\",\"views\":186000,\"multiple\":null,\"title\":\"deep sea / ocean\"}],\"subject\":\"a jellyfish\",\"change\":\"the glow\",\"mechanism_claim\":\"A jellyfish makes light when a protein in its cells reacts with oxygen and releases the energy as a flash.\",\"scenes\":[{\"beat\":\"Hook: a jellyfish in black water, its bell translucent, one tentacle trailing\",\"template\":\"hook_closeup\"},{\"beat\":\"Close on the rim: a ring of blue light comes up in the bell\",\"template\":\"NEW:jelly_glow\"},{\"beat\":\"A diver's beam crosses the bell and the glow answers it\",\"template\":\"pov_beam\"},{\"beat\":\"The glow pulses once and the bell goes dark\",\"template\":\"NEW:jelly_glow\"},{\"beat\":\"Wide: the jelly is a small blue dot in black water\",\"template\":\"wide_diver\"},{\"beat\":\"A gloved hand reaches in and the glow lights the fingers\",\"template\":\"diver_moment\"},{\"beat\":\"Button: a review card in the water, one star, the glow fades\",\"template\":\"end_card\"}],\"one_still\":\"A jellyfish in black water, centered and small, its bell glowing at the rim in a ring of blue, one tentacle trailing down.\"}]}",
+  "output_json": {
+    "date": "2026-11-24",
+    "source_digest": "productions/_scout/2026-11-24/00_digest.md",
+    "premises": [
+      {
+        "id": "fog-desert-beetle",
+        "title": "What Happens When Fog Hits a Desert Beetle",
+        "topic": "survival / extreme",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "EEB0TJLpL-o",
+            "channel": "Outlast History",
+            "views": 923000,
+            "multiple": 343,
+            "title": "How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 401000,
+            "multiple": null,
+            "title": "survival / extreme"
+          }
+        ],
+        "subject": "a desert beetle",
+        "change": "the water on its shell",
+        "mechanism_claim": "Fog condenses on the waxy bumps of a desert beetle's shell and runs down narrow channels toward its mouth.",
+        "scenes": [
+          {
+            "beat": "Hook: a desert beetle on a dune crest, fog pouring over the sand behind it",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "The fog thickens until the beetle is a dark shape inside a white wall",
+            "template": "pov_beam"
+          },
+          {
+            "beat": "Close on the shell: fog water gathers on the bumps and runs down the grooves",
+            "template": "NEW:beetle_shell"
+          },
+          {
+            "beat": "Flip into the beetle's eyes: the fog reads as a moving white ceiling",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "The beetle tips its shell into the wind and the water on it stops at the rim",
+            "template": "NEW:beetle_shell"
+          },
+          {
+            "beat": "Through its eyes the stopped water shines as a line of beads",
+            "template": "through_their_eyes"
+          },
+          {
+            "beat": "Pull back: the whole ridge is beaded and beetles drink along the crest",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card stuck in the sand, one star, the fog rolls on",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A desert beetle small in the lower third, its ridged shell beaded with water, fog rolling over the dune behind it."
+      },
+      {
+        "id": "mantis-shrimp-color",
+        "title": "What If You Saw Color Like a Mantis Shrimp",
+        "topic": "brain & perception",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "J0_1A9BHlQg",
+            "channel": "CORPUS",
+            "views": 531000,
+            "multiple": 415,
+            "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 244000,
+            "multiple": null,
+            "title": "brain & perception"
+          }
+        ],
+        "subject": "a mantis shrimp",
+        "change": "the colors it sees",
+        "mechanism_claim": "A mantis shrimp sweeps a scene with a moving band in each eye, and its color receptors hand the signal to a brain that sorts it.",
+        "scenes": [
+          {
+            "beat": "Hook: a mantis shrimp on its burrow rim, one stalked eye turned to the lens",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Close on the eye: it splits into bands that sweep across the reef",
+            "template": "NEW:shrimp_eye"
+          },
+          {
+            "beat": "A band of color crosses the reef like a searchlight",
+            "template": "pov_beam"
+          },
+          {
+            "beat": "Flip into the shrimp's eyes: the reef breaks into moving strips of color",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "The colors it sees arrive one band behind another",
+            "template": "through_their_eyes"
+          },
+          {
+            "beat": "The bands cross and the colors flicker apart on the coral",
+            "template": "NEW:shrimp_eye"
+          },
+          {
+            "beat": "Pull back: every burrow on the flat has an eye on a stalk",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card on the sand, one star, the eye follows it",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A mantis shrimp on its burrow rim, one stalked eye filling the upper third, the reef behind it split into bands of color."
+      },
+      {
+        "id": "dolphin-half-brain",
+        "title": "What Happens When Half a Dolphin's Brain Sleeps",
+        "topic": "sleep & dreams",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "dOYLR7ECXvk",
+            "channel": "IfLoop",
+            "views": 258000,
+            "multiple": 372,
+            "title": "What If Everyone on Earth Slept for 1000 Years?"
+          },
+          {
+            "kind": "breakout",
+            "video_id": "XVryQzKy2Sw",
+            "channel": "AVA & HER TRUCK",
+            "views": 599000,
+            "multiple": 331,
+            "title": "My First Night Alone at a Truck Stop… I Couldn't Sleep"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 207000,
+            "multiple": null,
+            "title": "sleep & dreams"
+          }
+        ],
+        "subject": "a dolphin",
+        "change": "which half of its brain sleeps",
+        "mechanism_claim": "A dolphin rests one half of its brain at a time while the other half stays awake to drive each breath.",
+        "scenes": [
+          {
+            "beat": "Hook: a dolphin hangs still under the surface, one eye open",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Wide: the dolphin alone in blue, its pod a row of far shapes",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Split head: one brain half dark and slack, one half lit and watching",
+            "template": "NEW:dolphin_split"
+          },
+          {
+            "beat": "Flip: the sleeping half shows a grey, quiet water",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "Through its open eye the surface stays a bright lid",
+            "template": "through_their_eyes"
+          },
+          {
+            "beat": "The lit brain half snaps wide and the eye tracks a passing shape",
+            "template": "NEW:dolphin_split"
+          },
+          {
+            "beat": "Pull back: the pod rises together, each dolphin half awake",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card floats up, one star, the eye closes",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A dolphin hangs still just under the surface, centered and small, one eye open and one shut, half its head in shadow."
+      },
+      {
+        "id": "free-diver-heart",
+        "title": "What Happens If a Free Diver's Heart Slows",
+        "topic": "human body hypotheticals",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "TNPPcgO_Jvo",
+            "channel": "Wander Why",
+            "views": 381000,
+            "multiple": 353,
+            "title": "What If You Had Two Hearts?"
+          },
+          {
+            "kind": "breakout",
+            "video_id": "_4UaoCZFXsQ",
+            "channel": "What If Effect",
+            "views": 1100000,
+            "multiple": 276,
+            "title": "What If You Were Born With Infinite IQ?"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 198000,
+            "multiple": null,
+            "title": "human body hypotheticals"
+          }
+        ],
+        "subject": "a free diver",
+        "change": "the heartbeat",
+        "mechanism_claim": "Cold water on a diver's face slows the heart and pulls blood from the limbs toward the chest.",
+        "scenes": [
+          {
+            "beat": "Hook: a free diver at the surface, masked, one hand on the rope",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Close on the chest: the suit rises and falls fast",
+            "template": "NEW:diver_chest"
+          },
+          {
+            "beat": "The diver folds and slides under, the cold layer closing over",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Flip: the mask fills the frame, the eye steady",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "Under the cold, the chest slows and the hands go still",
+            "template": "NEW:diver_chest"
+          },
+          {
+            "beat": "The heartbeat drops and the blood pulls in from the limbs",
+            "template": "diver_moment"
+          },
+          {
+            "beat": "Pull back: the rope runs down into black, the diver a small shape",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card on the rope, one star, the chest rises once",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A free diver in a mask and hood, centered and small, one hand on a rope, the chest of the suit rising."
+      },
+      {
+        "id": "spacesuit-pressure",
+        "title": "What Happens If a Spacesuit Loses Pressure",
+        "topic": "space scale & simulation",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "6qIJI38aTmE",
+            "channel": "IfYou Films",
+            "views": 2100000,
+            "multiple": 248,
+            "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Full Story)"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 192000,
+            "multiple": null,
+            "title": "space scale & simulation"
+          }
+        ],
+        "subject": "a spacesuit",
+        "change": "the air pressure",
+        "mechanism_claim": "A spacesuit holds breathable gas at pressure, so a hole lets that gas rush out and the pressure inside falls.",
+        "scenes": [
+          {
+            "beat": "Hook: a spacesuit glove grips a handrail, the visor full of Earth",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Wide: the suit small against the station's white flank",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Close on the arm: a pinhole opens and a thin white jet leaves it",
+            "template": "NEW:suit_breach"
+          },
+          {
+            "beat": "Flip: the visor reflects the jet and the dark behind it",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "The air pressure in the suit drops and the fabric pulls tight",
+            "template": "NEW:suit_breach"
+          },
+          {
+            "beat": "The glove clamps over the hole and the jet stops",
+            "template": "diver_moment"
+          },
+          {
+            "beat": "Pull back: the station turns, the suit a small white shape on its rail",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Button: a review card drifting on its tether, one star",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A spacesuit glove gripping a handrail, the suit arm filling the frame, a thin white jet leaving a pinhole in the fabric."
+      },
+      {
+        "id": "tardigrade-drying",
+        "title": "What Happens When a Tardigrade Dries Out",
+        "topic": "micro world / cells",
+        "evidence": [
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 330000,
+            "multiple": null,
+            "title": "micro world / cells"
+          }
+        ],
+        "subject": "a tardigrade",
+        "change": "the water in its body",
+        "mechanism_claim": "As water leaves a tardigrade's cells, proteins stiffen into a glassy matrix that holds the cell's structure in place.",
+        "scenes": [
+          {
+            "beat": "Hook: a tardigrade on a moss leaf, eight legs spread, a film of water around it",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Close: the legs pull in and the body draws into a tight barrel",
+            "template": "NEW:tardigrade_tun"
+          },
+          {
+            "beat": "The water film pulls back and the leaf dries pale",
+            "template": "pov_beam"
+          },
+          {
+            "beat": "Flip: inside the cell, water leaves and the structures hold",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "Through its eyes the moss becomes a flat grey plain",
+            "template": "through_their_eyes"
+          },
+          {
+            "beat": "The barrel goes glassy and still, the water in it gone",
+            "template": "NEW:tardigrade_tun"
+          },
+          {
+            "beat": "Pull back: the whole leaf is dotted with tiny barrels",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card on the moss, one star, a drop returns",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A tardigrade on a moss leaf, centered, its eight legs pulled in and its body a tight barrel, a film of water pulling away."
+      },
+      {
+        "id": "octopus-skin-light",
+        "title": "What If an Octopus's Skin Could See",
+        "topic": "evolution & animals",
+        "evidence": [
+          {
+            "kind": "breakout",
+            "video_id": "4gbXPSrve2k",
+            "channel": "AreYouInterested",
+            "views": 473000,
+            "multiple": 657,
+            "title": "What Happens If You Spray Vinegar on an Ant Colony?"
+          },
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 133000,
+            "multiple": null,
+            "title": "evolution & animals"
+          }
+        ],
+        "subject": "an octopus",
+        "change": "the skin's color",
+        "mechanism_claim": "An octopus's skin carries light-sensitive proteins that can start a color change without a signal from the eyes.",
+        "scenes": [
+          {
+            "beat": "Hook: an octopus on a rock, arms curled, skin pale",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Wide: the octopus small under a beam of light, the rock bare",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Close on the skin: small sacs open into dark spots",
+            "template": "NEW:octopus_skin"
+          },
+          {
+            "beat": "Flip: through its eyes the beam is a smear of white",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "The skin's color spreads while the eyes stay fixed on the beam",
+            "template": "NEW:octopus_skin"
+          },
+          {
+            "beat": "Through its eyes the rock and the octopus match",
+            "template": "through_their_eyes"
+          },
+          {
+            "beat": "Pull back: the octopus has gone the color of the rock",
+            "template": "eyes_reveal"
+          },
+          {
+            "beat": "Button: a review card on the rock, one star, one arm lifts",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "An octopus on a rock, small in the lower third, its pale skin opening into dark spots under a beam of light."
+      },
+      {
+        "id": "black-hole-ring",
+        "title": "What If Light Fell Into a Black Hole",
+        "topic": "black holes / relativity",
+        "evidence": [
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 233000,
+            "multiple": null,
+            "title": "black holes / relativity"
+          }
+        ],
+        "subject": "a black hole",
+        "change": "the ring of light",
+        "mechanism_claim": "Gravity bends light around a black hole, so light from behind it is pulled into a bright ring above and below the shadow.",
+        "scenes": [
+          {
+            "beat": "Hook: a black disk in a field of stars, a thin ring of light around it",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Close: the ring bends over the top and under the bottom of the disk",
+            "template": "NEW:photon_ring"
+          },
+          {
+            "beat": "Light from behind the disk is pulled into the ring",
+            "template": "NEW:photon_ring"
+          },
+          {
+            "beat": "Flip: your own eye fills the frame, the ring reflected in it",
+            "template": "flip_transition"
+          },
+          {
+            "beat": "The ring doubles and the far side of the disk appears above it",
+            "template": "NEW:photon_ring"
+          },
+          {
+            "beat": "Pull back: the black hole shrinks to a dot in a wide star field",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Button: a review card floats past the ring, one star",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "The shadow of a black hole centered in a field of stars, a thin ring of light bent over its top and under its bottom."
+      },
+      {
+        "id": "paper-clip-surface",
+        "title": "What Happens When a Paper Clip Meets Water",
+        "topic": "physics thought experiments",
+        "evidence": [
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 125000,
+            "multiple": null,
+            "title": "physics thought experiments"
+          }
+        ],
+        "subject": "a paper clip",
+        "change": "the water's surface",
+        "mechanism_claim": "Water molecules pull on each other at the surface, making a skin that a light paper clip can rest on without breaking through.",
+        "scenes": [
+          {
+            "beat": "Hook: a paper clip held flat above a glass of water, tweezers at its edge",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "The clip rests on the surface and the water dents under it",
+            "template": "NEW:clip_meniscus"
+          },
+          {
+            "beat": "A ripple crosses the glass and the dent deepens",
+            "template": "NEW:clip_meniscus"
+          },
+          {
+            "beat": "The surface tears and the clip drops through",
+            "template": "NEW:clip_snap"
+          },
+          {
+            "beat": "Wide: the clip sinks small in the tall glass",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "Button: a review card floating on the surface, one star",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A paper clip resting on the surface of a glass of water, centered and small, the surface dented beneath it, tweezers just above."
+      },
+      {
+        "id": "jellyfish-glow",
+        "title": "What If a Jellyfish Glowed in the Dark",
+        "topic": "deep sea / ocean",
+        "evidence": [
+          {
+            "kind": "topic",
+            "video_id": null,
+            "channel": "topic row",
+            "views": 186000,
+            "multiple": null,
+            "title": "deep sea / ocean"
+          }
+        ],
+        "subject": "a jellyfish",
+        "change": "the glow",
+        "mechanism_claim": "A jellyfish makes light when a protein in its cells reacts with oxygen and releases the energy as a flash.",
+        "scenes": [
+          {
+            "beat": "Hook: a jellyfish in black water, its bell translucent, one tentacle trailing",
+            "template": "hook_closeup"
+          },
+          {
+            "beat": "Close on the rim: a ring of blue light comes up in the bell",
+            "template": "NEW:jelly_glow"
+          },
+          {
+            "beat": "A diver's beam crosses the bell and the glow answers it",
+            "template": "pov_beam"
+          },
+          {
+            "beat": "The glow pulses once and the bell goes dark",
+            "template": "NEW:jelly_glow"
+          },
+          {
+            "beat": "Wide: the jelly is a small blue dot in black water",
+            "template": "wide_diver"
+          },
+          {
+            "beat": "A gloved hand reaches in and the glow lights the fingers",
+            "template": "diver_moment"
+          },
+          {
+            "beat": "Button: a review card in the water, one star, the glow fades",
+            "template": "end_card"
+          }
+        ],
+        "one_still": "A jellyfish in black water, centered and small, its bell glowing at the rim in a ring of blue, one tentacle trailing down."
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "id": "SC0-1",
+      "kind": "D",
+      "statement": "The document is a valid 00_premises.json with exactly 10 premises.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "10 premises; schema clean",
+      "quote": null
+    },
+    {
+      "id": "SC0-2",
+      "kind": "D",
+      "statement": "All premise ids and subjects are unique.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "all ids and subjects unique",
+      "quote": null
+    },
+    {
+      "id": "SC0-3",
+      "kind": "D",
+      "statement": "Every topic is spelled exactly as a top topic of the frozen digest.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "all topics match the digest's 10 top topics",
+      "quote": null
+    },
+    {
+      "id": "SC0-4",
+      "kind": "D",
+      "statement": "Every title is at most 60 characters, contains no digits, carries no banned phrase or hedge, and copies no evidence title.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "no title rule failed across 10 premises",
+      "quote": null
+    },
+    {
+      "id": "SC0-5",
+      "kind": "D",
+      "statement": "Every scene template exists in the registry or is NEW:<name>, and class-T templates count as new.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "class-T counted as new: fog-desert-beetle: 1 NEW + 0 class-T = 1 effective, mantis-shrimp-color: 1 NEW + 0 class-T = 1 effective, dolphin-half-brain: 1 NEW + 0 class-T = 1 effective, free-diver-heart: 1 NEW + 0 class-T = 1 effective, spacesuit-pressure: 1 NEW + 0 class-T = 1 effective, tardigrade-drying: 1 NEW + 0 class-T = 1 effective, octopus-skin-light: 1 NEW + 0 class-T = 1 effective, black-hole-ring: 1 NEW + 0 class-T = 1 effective, paper-clip-surface: 2 NEW + 0 class-T = 2 effective, jellyfish-glow: 1 NEW + 0 class-T = 1 effective",
+      "quote": null
+    },
+    {
+      "id": "SC0-6",
+      "kind": "J",
+      "statement": "one_still describes ONE frame drawable as code (silhouette, stage, light), not a montage, crowd, face or text-in-frame.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "grader PASS with a verbatim quote",
+      "quote": "A desert beetle small in the lower third, its ridged shell beaded with water, fog rolling over the dune behind it."
+    },
+    {
+      "id": "SC0-7",
+      "kind": "J",
+      "statement": "mechanism_claim names a researchable mechanism and does not already contain the outcome it is supposed to explain.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "grader PASS with a verbatim quote",
+      "quote": "Fog condenses on the waxy bumps of a desert beetle's shell and runs down narrow channels toward its mouth."
+    }
+  ],
+  "counts": {
+    "D": {
+      "pass": 5,
+      "total": 5
+    },
+    "J": {
+      "pass": 2,
+      "total": 2
+    }
+  },
+  "deterministic_all_pass": true,
+  "summary": "stage0: [D] 5/5 PASS | [J] 2/2 PASS | generator deepseek-flash-ocgo | grader glm-flash-ocgo",
+  "results_path": "/Users/tanuj/Projects/video-pipeline-v2/harness/evals/results/2026-11-24-stage0.json"
+}

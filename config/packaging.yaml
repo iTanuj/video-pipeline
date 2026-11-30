@@ -1,0 +1,52 @@
+# Packaging rules for the YouTube upload stage (`studio package <slug>`).
+#
+# Tier-0 ranking (studio/package.py):
+#   score = w.judge        * (mean_judge_score / 10)
+#         + w.niche_overlap* niche_overlap          (0..1 over the candidate set)
+#         + w.front_loaded * front_loaded           (0 or 1)
+#         + w.short_title  * (chars <= short_title_max_chars)
+#         + w.banned_hit   * number_of_banned_hits
+#         + w.duplicate_of_hook * duplicate_of_hook
+# Weights are unbounded; negative ones are penalties, not fractions of a budget.
+weights:
+  judge: 0.45
+  niche_overlap: 0.25
+  front_loaded: 0.15
+  short_title: 0.15
+  banned_hit: -0.5
+  duplicate_of_hook: -0.3
+
+# A title at or under this length is not truncated in the feed.
+short_title_max_chars: 50
+
+# Hard title ceiling enforced by the schema (YouTube truncates around here).
+max_title_chars: 60
+
+# Phrases this audience punishes. Matched case-insensitively as substrings.
+banned_phrases:
+  - "you won't believe"
+  - "you wont believe"
+  - "insane"
+  - "shocking"
+  - "gone wrong"
+  - "!!!"
+  - "must watch"
+  - "you need to see"
+  - "mind blowing"
+  - "mind-blowing"
+  - "cursed"
+  - "exposed"
+  - "destroyed"
+  - "nobody expected"
+  - "clickbait"
+
+# Read-only niche scan output used as style reference. The newest
+# `harvest-*.jsonl` inside this directory wins unless --niche-data is passed.
+# This is the v2 cache, written by `studio scout --run`. Relative paths are
+# relative to the repo root; `~/...` works too.
+niche_scan_dir: .cache/niche-scan
+
+# House spelling for titles, description and the pinned comment: "us" or "uk".
+# The generator is told to follow it, and the description is checked against
+# the script so a leftover British spelling is flagged instead of shipped.
+spelling: us

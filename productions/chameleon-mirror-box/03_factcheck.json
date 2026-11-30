@@ -1,0 +1,205 @@
+{
+  "checker_model": "zai-org/glm-5.3-flash",
+  "lines": [
+    {
+      "line": "L02",
+      "claim_ids": ["C74"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "A household mirror is the standard of a colourless surface; nobody would call one tinted.",
+      "note": "The line speaks the myth as an expectation ('you'd expect silver'), which L03 then breaks; C74 is the myth-correction claim. That mirrors read as silver/colourless to a naive eye is exactly what S1 states, and S4 confirms silver is the classic mirror coating ('the reflective layer is usually some metal like silver'). Premise setup on a sourced expectation, owning the wrong answer the story corrects."
+    },
+    {
+      "line": "L03",
+      "claim_ids": ["C28"],
+      "sources_opened": ["S11"],
+      "verdict": "OK",
+      "quote": "background skin shifts from the baseline state (green) to yellow/orange",
+      "note": "Green is the measured baseline state of an adult male panther chameleon before excitation; the line states only the baseline. Scope: panther chameleons (S11), declared in the research scope limits."
+    },
+    {
+      "line": "L04",
+      "claim_ids": ["C20", "C21"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "A plane mirror yields a real-looking undistorted image, while a curved mirror may distort, magnify, or reduce the image in various ways, while keeping the lines, contrast, sharpness, colors, and other image properties intact.",
+      "note": "The mirror preserves the incoming colors and adds none of its own, so the wall has no color to lend. S1 agrees: one reflection returns the light with only a one-percent bias the eye cannot see."
+    },
+    {
+      "line": "L05",
+      "claim_ids": ["C20", "C21", "C1"],
+      "sources_opened": ["S1", "S4", "S7"],
+      "verdict": "OK",
+      "quote": "one reflection keeps 87.7 per cent at its best, at 543 nanometres",
+      "derivation": "One bounce off a rear-silvered household mirror returns 0.877 of the light at 543 nm (C5, modeled). 0.877 is about seven eighths, so the copy comes back about one eighth dimmer than the display it returns: dimmer by a step, never equal and never brighter. The color spread across the visible is only about one percent per reflection (0.877 green, 0.868 red, 0.863 blue), invisible in a single bounce, so the spoken line stays qualitative ('one step weaker') and speaks no percentage. C1 (H, S7: no mirror reflects all the light) licenses the direction; the 0.877 figure is M and modeled and stays out of the spoken words.",
+      "note": "Direction and wording check out: the return is his own spectrum minus about an eighth of the light."
+    },
+    {
+      "line": "L06",
+      "claim_ids": ["C31", "C32"],
+      "sources_opened": ["S12"],
+      "verdict": "OK",
+      "quote": "whereas marked chromatic change is most prevalent in social contexts",
+      "note": "The hedge 'mostly' matches the source's 'most prevalent'. Scope: 21 lineages of southern African dwarf chameleons (S12), not the panther chameleon of C26-C30; the line claims no scope beyond 'that color', and its visual shows signaling (a flare) with no background shape anywhere in the box to match."
+    },
+    {
+      "line": "L07",
+      "claim_ids": ["C68"],
+      "sources_opened": ["S12"],
+      "verdict": "OK",
+      "quote": "our results suggest that the evolution of the ability to exhibit striking changes in colour evolved as a strategy to facilitate social signalling and not, as popularly believed, camouflage",
+      "note": "The signal is aimed at other chameleons, so a box of copies reads as an audience of receivers; C68's own 'so' clause makes the same move. The crowd itself is optics (C20/C21, cited at L04-L05) plus staging; no count is spoken, and the state ledger moves copies to 'crowd' on this line."
+    },
+    {
+      "line": "L08",
+      "claim_ids": ["C28", "C44"],
+      "sources_opened": ["S11", "S20"],
+      "verdict": "OK",
+      "quote": "change from its camo green to noticeable hues of yellow, orange, or even red",
+      "note": "C44 is an expert quotation (Milinkovitch, S20), not a trial; the first ramp step (green to yellow) also rests on the measured C28 ('from the baseline state (green) to yellow/orange', S11). The line speaks the quote's own first hue and no seconds."
+    },
+    {
+      "line": "L09",
+      "claim_ids": ["C44"],
+      "sources_opened": ["S20"],
+      "verdict": "OK",
+      "quote": "change from its camo green to noticeable hues of yellow, orange, or even red",
+      "note": "Second hue of the quoted list; the order yellow-then-orange is the list's own order. Expert quotation, M, declared in weak_claims; nothing measured is spoken."
+    },
+    {
+      "line": "L10",
+      "claim_ids": ["C44"],
+      "sources_opened": ["S20"],
+      "verdict": "OK",
+      "quote": "change from its camo green to noticeable hues of yellow, orange, or even red",
+      "note": "'Or even red' is the terminal hue of the quoted list; C28 adds that red becomes brighter during excitation (S11). The ramp presents the list as a sequence, one reading the script's weak_claims declare; the spoken words add no measurement."
+    },
+    {
+      "line": "L11",
+      "claim_ids": ["C28"],
+      "sources_opened": ["S11"],
+      "verdict": "OK",
+      "quote": "This process occurs within a couple of minutes and is fully reversible",
+      "note": "Near-verbatim, in words only, with no digits on screen or in voice. The reversibility half is not spoken (no line says the red fades), which keeps the ending 'All red.' safe against C28's reversibility."
+    },
+    {
+      "line": "L13",
+      "claim_ids": ["C18", "C19", "C20"],
+      "sources_opened": ["S4", "S5", "S12", "S1"],
+      "verdict": "OK",
+      "quote": "The mirror forms a virtual image of whatever is in the opposite angle from the viewer, meaning that objects in the image appear to exist in a direct line of sight—behind the surface of the mirror—at an equal distance from their position in front of the mirror.",
+      "derivation": "C19: the image sits as far behind the glass as the object sits in front, so with the animal at distance d from a wall the copy stands 2d away. Light crossing 2d at 3x10^8 m/s adds about 6.7 nanoseconds per metre of box, so the copy shows the same instant of his display at any human scale — 'same instant' is continuous reflection, not a measured latency. C18: the plane image is undistorted, so his proportions match — 'same shape'. At 2d the copy subtends half the angle he would at d, so its apparent size is smaller; the line therefore says 'same shape' and never 'same size' (the video #2 failure), and the visual honors this by drawing the deeper copy smaller. Same red: the return preserves his spectrum (C20, S1/S4).",
+      "note": "All three properties recomputed rather than matched; the one property that would fail ('same size') is absent from the spoken words."
+    },
+    {
+      "line": "L14",
+      "claim_ids": ["C20"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "Light that bounces off a mirror forms an image of whatever is in front of it",
+      "note": "The image is literally of him; 'Him.' names the copy as the rival the premise needs, which C44's expert quote supports ('in this instance, to itself in a mirror'). No new fact beyond the optics."
+    },
+    {
+      "line": "L15",
+      "claim_ids": ["C29"],
+      "sources_opened": ["S11"],
+      "verdict": "OK",
+      "quote": "panther chameleons of both sexes and all ages can strongly modulate the brightness of the skin through dispersion of these pigments",
+      "note": "Brightness is a pigment-based channel distinct from the structural hue channel (C26-C28); 'runs on its own channel' is the mechanism stated with no numbers."
+    },
+    {
+      "line": "L16",
+      "claim_ids": ["C49"],
+      "sources_opened": ["S13"],
+      "verdict": "OK",
+      "quote": "maximum stripe brightness explained 71% of the variation in approach likelihood",
+      "note": "Scope carried into the line by 'In contests': 10 adult male veiled chameleons, 45 staged contests (S13). 'Close in' is the source's approach measure; the 71 and 83 percent figures stay unspoken."
+    },
+    {
+      "line": "L17",
+      "claim_ids": ["C29"],
+      "sources_opened": ["S11"],
+      "verdict": "OK",
+      "quote": "can strongly modulate the brightness of the skin through dispersion of these pigments",
+      "note": "C29 gives the fast brightness channel; the act itself (pushing the display brighter at a copy) is staging on comparable situations — C49's contest brightness gradient and C44's expert-quoted mirror response — exactly as the script's weak_claims declare. No level and no maximum is named. See untested_outcomes."
+    },
+    {
+      "line": "L18",
+      "claim_ids": ["C18", "C20"],
+      "sources_opened": ["S4", "S1", "S5"],
+      "verdict": "OK",
+      "quote": "while keeping the lines, contrast, sharpness, colors, and other image properties intact",
+      "derivation": "The copy's radiance is his own light returned: one bounce gives 0.877 of his brightness (C5), so the near copy sits one step under him and deeper copies another step down each (C1). It moves when he moves, with a nanosecond path lag (L13 derivation), so at every frame the copy is as bright as he has pushed the display, minus one invisible step. 'Already shines that bright' is true as a ceiling: he can never stand above it, and at Short scale a 12-percent-per-bounce difference reads as level — the same modeling the script declares at L05.",
+      "note": "The ceiling reading is what licenses L19; the drawing-level question is raised in the continuity pass."
+    },
+    {
+      "line": "L19",
+      "claim_ids": ["C18", "C20"],
+      "sources_opened": ["S5", "S4", "S1"],
+      "verdict": "OK",
+      "quote": "The 3D illusion mirror effect is produced whenever there are two parallel reflective surfaces which can bounce a beam of light back and forth an indefinite (theoretically infinite) number of times.",
+      "note": "The absolute 'cannot' is licensed by the mechanism (W2): every display he gives the wall comes back as his own display (C18/C20), so the superiority that drives a real rival away (C49, spoken at L16) can never exist against a copy. The line states no outcome — nothing is said about what the animal does at the stall. C72 (M synthesis) is deliberately uncited, matching the script's declaration."
+    },
+    {
+      "line": "L20",
+      "claim_ids": ["C53"],
+      "sources_opened": ["S24"],
+      "verdict": "OK",
+      "quote": "as true social communication does not occur during interaction with mirror images, rank relationships can never be established",
+      "note": "Green anoles (S24) — a different family, and the line says 'in other lizards' as required. 'Settles nothing' equals no rank can be established; the line claims nothing about chameleons in the box and its diagram sits outside it."
+    },
+    {
+      "line": "L21",
+      "claim_ids": ["C21"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "while keeping the lines, contrast, sharpness, colors, and other image properties intact",
+      "note": "The wall adds no color of its own, so there is no mirror color to find — C21's 'cannot invent a background colour', answering the hook question of L01. The per-bounce green tint (C12, about one percent, invisible per bounce) is a bias on the returned light, not a color the wall offers to match, so it does not contradict the line; the script speaks no tint and needs none."
+    },
+    {
+      "line": "L22",
+      "claim_ids": ["C20", "C21"],
+      "sources_opened": ["S4", "S1"],
+      "verdict": "OK",
+      "quote": "Light that bounces off a mirror forms an image of whatever is in front of it",
+      "note": "Every wall faces him, so every wall forms an image of him; 'every' and 'only' are the optics license (C20/C21), declared in self_check.absolutes. No copy count is spoken."
+    },
+    {
+      "line": "L23",
+      "claim_ids": ["C1", "C6", "C9"],
+      "sources_opened": ["S7", "S1", "S5"],
+      "verdict": "OK",
+      "quote": "Each successive reflection adds four more centimeters to the total (the third reflection appears 11 centimeters deep, fourth 15 centimeters, and so on).",
+      "derivation": "C9 (S5): successive images sit twice the mirror gap further off — 3, 7, 11, 15 cm for a 2 cm gap, each step adding 4 cm; scaled to any box, each copy is one step further away. C6 arithmetic on the modeled 0.877 per bounce (C5): 0.877^10 = e^(10 x ln 0.877) = e^-1.313 = 0.269, about 27 percent of the light; 0.877^30 = e^-3.938 = 0.020, about 2 percent. Each step multiplies by about seven eighths, so each copy is one step dimmer than the last, all the same hue — 'copies behind copies, each step dimmer' with no percentage and no copy count spoken.",
+      "note": "C1 (S7: 'No mirror reflects 100% of the light that strikes it') licenses the dimming direction; the recomputed figures stay unspoken."
+    },
+    {
+      "line": "L24",
+      "claim_ids": ["C20", "C44"],
+      "sources_opened": ["S20", "S1"],
+      "verdict": "OK",
+      "quote": "change from its camo green to noticeable hues of yellow, orange, or even red",
+      "note": "He reached red at L10 and no line takes it back (C28 says the change is reversible and no line claims it holds forever); every copy returns his current spectrum (C20), so 'All red.' is true of every copy and names the story's last state. The button passes the continuity check."
+    }
+  ],
+  "script_pass": {
+    "continuity": [
+      {
+        "lines": ["L05", "L18"],
+        "problem": "L05 speaks and draws the wall's return as his color 'one step weaker', but L18 speaks 'The copy already shines that bright' over two gauges drawn level — a listener hears the copy dimmer early and exactly equal late, with no line reconciling the two.",
+        "fix": "Keep both spoken lines and reconcile the drawings: at L18 land the copy's gauge one notch under his, close enough that the two bars read as one at Short scale (one bounce returns about seven eighths of the light), and draw every other return the same one-notch step down. Do not fix it by making the copy brighter than him anywhere — never above him is the optic that licenses L19."
+      }
+    ],
+    "unnamed_subject": [],
+    "repetition": [],
+    "narration_vs_visual": [],
+    "untested_outcomes": [
+      {
+        "lines": ["L17", "L18", "L19"],
+        "problem": "The escalation arc inside the box — he pushes brighter, the copy already matches, he cannot win — has no direct source: nobody has watched a chameleon in a mirror-lined box (the research lists the box as unverified). The comparable evidence is contest brightening (C49), the expert-quoted mirror response (C44), and the optics (C18/C20).",
+        "fix": "Hold the current wording: every line states a mechanism or its consequence and none states what the animal does at the stall — no concession, no giving-up, no duration, no winner. Any revision must keep that discipline; the moment a line narrates an observed outcome inside the box, it is untested by definition."
+      }
+    ]
+  },
+  "summary": "Line pass: 22 of 22 claim-bearing lines OK, each with an exact quote from a source opened live today (S1, S4, S5, S7, S11, S12, S13, S20, S24 all fetched). Derivations recomputed rather than matched: L05 (one bounce returns 0.877, about seven eighths), L13 (image at 2d, nanosecond lag, half the subtended angle — 'same shape' kept, 'same size' correctly absent), L18 (the copy's ceiling one step under him), L23 (0.877^10 about 27 percent, 0.877^30 about 2 percent). Scope discipline holds: L20 keeps 'in other lizards' for the green anole result (C53), L06 keeps 'mostly' for the dwarf-chameleon signaling result, L16 keeps 'in contests' for the 10-male/45-contest study, and no line speaks a percentage, a digit, or an observed box outcome. Script pass: the hue/signal/copies ledger is clean, the last line names the last state ('All red.'), the noun is spoken at L02 before the first pronoun at L03, and the W6 candidates were checked and pass — L04/L21 share claim C21 but carry different visuals and jobs (mechanism setup vs hook payoff), and L13/L22/L23 carry distinct claims. Two findings: one continuity tension between L05's 'one step weaker' and L18's level gauges (fix the drawings, not the words), and one untested_outcomes record for the L17-L19 escalation arc, which is staging on comparable-situation evidence plus optics and must never grow an observed outcome inside the box. This checker did not write the script and re-opened every cited source itself."
+}

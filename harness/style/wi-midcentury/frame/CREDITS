@@ -1,0 +1,10 @@
+wi-midcentury proof stills: asset sources & licences
+
+Artwork      Everything drawn procedurally in code (engine/, scenes.js). No generated images or video.
+             engine/toon.js, engine/chars.js, engine/icons.js are copied unchanged from Lemo-Opuscar styles/midcentury-toon/demo (439b98a).
+             engine/you.js ("You") is original to this style.
+Fonts        Oleo Script (Soytutype), Alfa Slab One (JM Solé), Jost (indestructible type*): SIL Open Font License 1.1,
+             files fetched by tools/fonts.sh from google/fonts (pinned commit), licences in fonts/OFL-*.txt.
+Colour       Channel Red #E12D27 sampled from the channel's own Short thumbnail (20261120_cNu-s2TQkiw).
+Style        Grammar learned from 1950s limited animation, classroom films and mid-century illustration.
+             No character, design, lettering or music from any studio or artist is reproduced.

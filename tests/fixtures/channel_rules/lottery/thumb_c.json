@@ -1,0 +1,4 @@
+{ "layout": "object", "ground": "page",
+  "lines": ["HARDER", "ON PURPOSE."],
+  "object": { "type": "ticket", "price": "$2", "label": "ONE PLAY",
+              "before": 175223510, "after": 292201338 } }

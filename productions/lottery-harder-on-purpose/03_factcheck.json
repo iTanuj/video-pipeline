@@ -1,0 +1,999 @@
+{
+  "checker_model": "glm-5.3-flash",
+  "lines": [
+    {
+      "line": "L01",
+      "claim_ids": [
+        "C19",
+        "C20"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Powerball's ticket price will remain $2 and the price of purchasing the Power Play option will remain $1. | Chances of winning the jackpot are 1-in-175.22 million. | Chances of winning the jackpot change to 1-in-292.20 million.",
+      "note": "Hook carries only the $2 price (C19) and the longer jackpot odds (C20), both in the PA release table. Script pass flags the unspoken 'Same'/'still' price - see unnamed_subject."
+    },
+    {
+      "line": "L02",
+      "claim_ids": [
+        "C2",
+        "C19"
+      ],
+      "sources_opened": [
+        "S1"
+      ],
+      "verdict": "OK",
+      "quote": "On Oct. 4, 2015, the multistate Lottery game Powerball will welcome a new game matrix... 10 numbers will be added to the field of white-ball numbers for a total of 69 and nine Powerball numbers will be removed for a total of 26.",
+      "note": "October 2015 verified (sales Oct 4, first drawing Oct 7); +10 white / -9 red verbatim on the Louisiana release."
+    },
+    {
+      "line": "L03",
+      "claim_ids": [
+        "C19",
+        "C20"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Powerball's ticket price will remain $2 | Chances of winning the jackpot are 1-in-175.22 million. | Chances of winning the jackpot change to 1-in-292.20 million.",
+      "derivation": "292.20 / 175.22 = 1.6676, i.e. jackpot odds +66.8% - 'about two thirds harder to win' holds.",
+      "note": "Price unchanged and odds ratio recomputed; the hedge 'about' is right."
+    },
+    {
+      "line": "L04",
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "\"Powerball players are motivated by larger jackpots and that's what these game changes are designed to create,\" said Pennsylvania Lottery Executive Director Drew Svitko.",
+      "note": "'Not an accident, not a secret' is licensed by both on-record July 2015 operator releases (C5/S1 July 16, C6/S2 July 8), both confirmed in 01_factcheck. Editorial, no new fact."
+    },
+    {
+      "line": "L05",
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "sources_opened": [
+        "S1",
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Louisiana release dated July 16, 2015; PR Newswire release 'Jul 08, 2015, 11:15 ET'.",
+      "note": "'That summer' and 'their own press releases' both check: two official lottery releases, July 2015."
+    },
+    {
+      "line": "L06",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "",
+      "note": "Staging question (Q1 planted); asserts no fact."
+    },
+    {
+      "line": "L07",
+      "claim_ids": [
+        "C22",
+        "C23"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "the $10,000 prize for matching four white-ball numbers plus the red Powerball number will jump to $50,000 | All 5 of 5 - 1 in 11,688,054 - $1,000,000.",
+      "note": "'Handed something back' = the two returned items the claims cover (bigger third prize, better overall odds per C21). 'Whether that was a fair swap is worth checking' is the script's own question, not a claim."
+    },
+    {
+      "line": "L08",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "",
+      "note": "Wayfinding line (Q3 planted); no fact."
+    },
+    {
+      "line": "L09",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "",
+      "note": "Question only (Q3); neutral, no advice to play or not play."
+    },
+    {
+      "line": "L10",
+      "claim_ids": [
+        "C4",
+        "C5"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The playing population of Powerball has almost doubled in recent years and these changes reflect a right-sizing of the game for the current population that is playing the game.",
+      "note": "'More players than the game was built for' is a fair spoken form of the right-sizing wording (C4, M: news-mediated, original Texas release not retrieved) plus C5's 'playing population has grown'."
+    },
+    {
+      "line": "L11",
+      "claim_ids": [
+        "C5"
+      ],
+      "sources_opened": [
+        "S1"
+      ],
+      "verdict": "OK",
+      "quote": "\"The last time Powerball's game matrix changed was in 2012,\" explained Louisiana Lottery President Rose Hudson.",
+      "note": "'That July' = July 16, 2015 (page date); name and title 'Louisiana Lottery President Rose Hudson' verbatim on the page."
+    },
+    {
+      "line": "L12",
+      "claim_ids": [
+        "C5"
+      ],
+      "sources_opened": [
+        "S1"
+      ],
+      "verdict": "OK",
+      "quote": "Since then, the game's playing population has grown to include 47 lottery jurisdictions, and jackpots are consequently hit faster.",
+      "note": "Quote verified verbatim on the opened page; only difference is 'forty-seven' spelled out for TTS. Presented as her words ('put it plainly'), and it is."
+    },
+    {
+      "line": "L13",
+      "claim_ids": [
+        "C5"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "jackpots are consequently hit faster.",
+      "note": "'More tickets, somebody matched sooner' is the direct reading of 'hit faster'; no new figure."
+    },
+    {
+      "line": "L14",
+      "claim_ids": [
+        "C5",
+        "C25"
+      ],
+      "sources_opened": [
+        "S4"
+      ],
+      "verdict": "OK",
+      "quote": "Jackpots will continue to start at $40 million.",
+      "note": "Reset to $40M verified on the NC blog. 'Before the number on the store sign could grow' is the editorial image over C5's 'hit faster'; the sign image is paid off at L32."
+    },
+    {
+      "line": "L15",
+      "claim_ids": [
+        "C6"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "\"Powerball players are motivated by larger jackpots and that's what these game changes are designed to create,\" said Pennsylvania Lottery Executive Director Drew Svitko.",
+      "note": "'Pennsylvania's lottery director' = the page's 'Pennsylvania Lottery Executive Director'; 'in a single sentence' checks - the quote is one sentence."
+    },
+    {
+      "line": "L16",
+      "claim_ids": [
+        "C6"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Powerball players are motivated by larger jackpots and that's what these game changes are designed to create.",
+      "note": "Verbatim, character for character, on the opened PR Newswire page."
+    },
+    {
+      "line": "L17",
+      "claim_ids": [
+        "C13"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "...until the jackpot is significantly larger, Wong said.",
+      "note": "AP (Matt Volz), Oct 2, 2015, via S11, confirmed M in 01_factcheck; wording matches the claim, and the passage is attributed to Montana director Angela Wong though AP mixes quote and paraphrase. 'Two days before the switch' is ambiguous (sales Oct 4 vs first drawing Oct 7) - see script_pass continuity."
+    },
+    {
+      "line": "L18",
+      "claim_ids": [
+        "C13"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "...until the jackpot is significantly larger, Wong said.",
+      "note": "Paraphrase keeps the source's own word 'significantly'; no number invented."
+    },
+    {
+      "line": "L19",
+      "claim_ids": [
+        "C12"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "income from Powerball sales dropped nearly 20 percent for the budget year that ended June 30",
+      "note": "'Nearly a fifth' = nearly 20 percent; 'in a year' = the budget year; 'had just' checks (reported Oct 2, 2015, ~3 months after FY close). One state only, as the line scopes it ('In Montana')."
+    },
+    {
+      "line": "L20",
+      "claim_ids": [
+        "C5",
+        "C34"
+      ],
+      "sources_opened": [
+        "S1"
+      ],
+      "verdict": "OK",
+      "quote": "This change will help produce those eye-popping jackpots that players have come to expect with Powerball. | It just means the jackpot is more likely to roll more times before it is won.",
+      "note": "'Rolls over for longer and climbs higher' matches the NC staff wording (roll more times) plus the operators' bigger-jackpots intent. 'So the fix' reads as Montana's response after L17-L19 - see script_pass continuity."
+    },
+    {
+      "line": "L21",
+      "claim_ids": [
+        "C16"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "players tend to judge the likelihood of winning based on the frequency with which someone wins",
+      "note": "Cook & Clotfelter abstract (S15 via 01_factcheck, M: abstract-level read). 'Decades ago' checks - the paper is from 1993."
+    },
+    {
+      "line": "L22",
+      "claim_ids": [
+        "C16"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "then a larger state can offer a game at longer odds but the same perceived probability of winning as a smaller state.",
+      "note": "'Stretch the odds and still feel just as winnable' = same perceived probability; hedged with 'can', matching the source's 'can offer'."
+    },
+    {
+      "line": "L23",
+      "claim_ids": [
+        "C22",
+        "C42"
+      ],
+      "sources_opened": [
+        "S1"
+      ],
+      "verdict": "OK",
+      "quote": "will welcome a new game matrix designed to create larger average jackpots and more winning experiences.",
+      "note": "Editorial turn; 'what it brought' = C42's larger jackpots/more winning experiences plus C22's $50,000 third prize. No new fact."
+    },
+    {
+      "line": "L24",
+      "claim_ids": [
+        "C22"
+      ],
+      "sources_opened": [
+        "S1",
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "the $10,000 prize for matching four white-ball numbers plus the red Powerball number will jump to $50,000. | Match 4+1 prize is $10,000. Match 4+1 prize will increase to $50,000.",
+      "note": "Figure verified verbatim on both opened pages."
+    },
+    {
+      "line": "L25",
+      "claim_ids": [
+        "C21"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Overall chances of winning any prize are 1-in-31.85. | Overall chances of winning improve to 1-in-24.87.",
+      "derivation": "Recomputed from the matrices. Old 5/59+1/35, total C(59,5)x35 = 175,223,510; winning combos = 35 (5+1) + 34 (5+0) + 270 (4+1) + 9,180 (4+0) + 14,310 (3+1) + 486,540 (3+0) + 248,040 (2+1) + 1,581,255 (1+1) + 3,162,510 (0+1) = 5,502,174; 175,223,510 / 5,502,174 = 31.85. New 5/69+1/26, total C(69,5)x26 = 292,201,338; winning combos = 1 + 25 + 320 + 8,000 + 20,160 + 504,000 + 416,640 + 3,176,880 + 7,624,512 = 11,750,538; 292,201,338 / 11,750,538 = 24.87. Both published figures reproduce exactly.",
+      "note": "'About one in thirty-two to one in twenty-five' matches 31.85 and 24.87."
+    },
+    {
+      "line": "L26",
+      "claim_ids": [
+        "C22"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Match 4+1 prize will increase to $50,000.",
+      "note": "'It also got harder to win' is C22's derived odds change (648,976 to 913,129), worked out at L27."
+    },
+    {
+      "line": "L27",
+      "claim_ids": [
+        "C22"
+      ],
+      "sources_opened": [
+        "S2"
+      ],
+      "verdict": "OK",
+      "quote": "Match 4+1 prize is $10,000. Match 4+1 prize will increase to $50,000.",
+      "derivation": "Money: 50,000 / 10,000 = 5x. Odds: old tier = C(5,4)xC(54,1) = 270 combos out of 175,223,510 = 1 in 648,976; new tier = C(5,4)xC(64,1) = 320 combos out of 292,201,338 = 1 in 913,129 (matches the published 913,129); 913,129 / 648,976 = 1.407, i.e. 40.7% longer - 'about forty percent' holds.",
+      "note": "Both halves of the line recomputed and confirmed."
+    },
+    {
+      "line": "L28",
+      "claim_ids": [
+        "C23"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "All 5 of 5 - 1 in 11,688,054 - $1,000,000.",
+      "derivation": "Old: match 5 with the red ball missing = 1 x 34 combos out of 175,223,510 = 5,153,632.6 -> 1 in 5,153,633. New: 1 x 25 combos out of 292,201,338 = 11,688,053.5 -> 1 in 11,688,054 (matches the published NY chart figure). 11,688,054 / 5,153,633 = 2.268.",
+      "note": "'More than twice as rare' holds (2.27x); 'roughly one in twelve million' holds (11.69M)."
+    },
+    {
+      "line": "L29",
+      "claim_ids": [
+        "C17"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The semi-elasticities of demand with respect to the jackpot expected value, second prize expected value, and price are about 1.7, statistically zero, and -0.5, respectively.",
+      "note": "Editorial turn over C17 (author-copy PDF, confirmed M in 01_factcheck with this verbatim abstract); the study is undated in the script - see script_pass continuity."
+    },
+    {
+      "line": "L30",
+      "claim_ids": [
+        "C17"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The semi-elasticities of demand with respect to the jackpot expected value, second prize expected value, and price are about 1.7, statistically zero, and -0.5, respectively.",
+      "note": "Jackpot EV semi-elasticity ~1.7 -> 'sales rise with the jackpot'. Data window June 2010 - February 2020 is 9 years 8 months, so 'nearly ten years of drawings' is right. The study is Lockwood-Allcott-Taubinsky-Sial, published 2024 (S16; PDF could not be re-fetched this run - unsupported content type - so the verbatim abstract carried in 01_factcheck is the record); no quote is spoken, so the 01_factcheck reword concern does not touch this line."
+    },
+    {
+      "line": "L31",
+      "claim_ids": [
+        "C17"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "...second prize expected value... statistically zero...",
+      "note": "'Made no measurable difference to sales' = 'statistically zero' semi-elasticity; 'the economists found' matches the RES authorship."
+    },
+    {
+      "line": "L32",
+      "claim_ids": [
+        "C17",
+        "C23"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "second prize expected value... statistically zero | All 5 of 5 - 1 in 11,688,054 - $1,000,000.",
+      "note": "Synthesis: the prize with zero sales effect is the one made rarer (C23), and the jackpot got room (C17's 1.7). Timeline implication flagged in script_pass."
+    },
+    {
+      "line": "L33",
+      "claim_ids": [
+        "C34"
+      ],
+      "sources_opened": [
+        "S4"
+      ],
+      "verdict": "OK",
+      "quote": "Draw games pay out at a rate of 50% over time, and the changes to Powerball don't change that.",
+      "note": "Verified on the opened NC blog: staff reply to commenter Brian S., dated 10/08/2015. 'Told a reader' checks; 'payout rate stayed at fifty percent' is a fair reading of 'pay out at a rate of 50% over time... don't change that'. Timing flag in script_pass."
+    },
+    {
+      "line": "L34",
+      "claim_ids": [
+        "C34"
+      ],
+      "sources_opened": [
+        "S4"
+      ],
+      "verdict": "OK",
+      "quote": "It just means the jackpot is more likely to roll more times before it is won.",
+      "note": "Verbatim on the opened page. In the source 'It' = 'the changes to Powerball'; heard after L33 the referent is the unchanged payout - same practical meaning, no misquote."
+    },
+    {
+      "line": "L35",
+      "claim_ids": [
+        "C34",
+        "C33"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Draw games pay out at a rate of 50% over time, and the changes to Powerball don't change that. (NC staff reply, S4) / For every $1 worth of Powerball sales, half goes to prizes... (Reuters, S8)",
+      "note": "C34 confirmed M, C33 confirmed M in 01_factcheck. 'The same fifty cents on the dollar' matches both; 'reshaped around the sign' is the channel's reading recorded in the writer's self_check. No claim that a larger share went to the jackpot pool (that rested on unsupported C14 and is correctly absent)."
+    },
+    {
+      "line": "L36",
+      "claim_ids": [
+        "C26"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "JACKPOT WINNERS CA, FL, TN ... Estimated Jackpot $1.59 Billion (S5 draw page); winner table: '$1,586,400,000 annuity (split)' (S6)",
+      "note": "C26 confirmed H. New-matrix drawings began Oct 7, 2015 (C2); the Jan 13, 2016 drawing is the $1.586B one. Oct 7 to Jan 13 is three months and six days, so 'Three months later' holds. Wording is purely temporal - checked explicitly: no line in L35-L67 states or implies the 2015 change caused the record; L38's 'Luck decides any one run like that' is the guard."
+    },
+    {
+      "line": "L37",
+      "claim_ids": [
+        "C28"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The previous draw was the 19th without a grand prize winner. (BBC, S24); previous jackpot Nov. 4, 2015 (S6)",
+      "note": "C28 confirmed M. The line matches the factcheck's precision fix exactly: 'After a win on November fourth' - Nov 4 was the last WIN, and the nineteen winless drawings (Nov 7 - Jan 9) follow it."
+    },
+    {
+      "line": "L38",
+      "claim_ids": [
+        "C34"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "It just means the jackpot is more likely to roll more times before it is won. (NC staff reply, S4)",
+      "note": "C34 confirmed M. The mechanism is attributed to the operator's own words and 'Luck decides any one run like that' blocks a causation reading - the C31/C32 fairness flag is respected."
+    },
+    {
+      "line": "L39",
+      "claim_ids": [
+        "C3",
+        "C29"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "'proud to serve as Chair' of the 'MUSL Powerball Game Group', signature 'Gary Grief' (Texas Lottery Annual Report, S9); 'Gary Grief... told a news conference' Jan 13, 2016 (Reuters, S8)",
+      "note": "C3 confirmed H, C29 reword applied. He was Texas Lottery Executive Director, so 'the Texas official' is fair; 'faced reporters on the final day' = the Jan 13, 2016 press conference."
+    },
+    {
+      "line": "L40",
+      "claim_ids": [
+        "C29"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Since the jackpot was last hit on Nov. 4, 2015, a total of $2.65 billion worth of Powerball tickets has been sold, he added. (Reuters, S8)",
+      "note": "C29 was reworded in 01_factcheck because the claim upgraded a peak; the line says 'Since the last win, he said' and reports the sold figure as said - matches the corrected statement ('Across that run, $2.65 billion... sold')."
+    },
+    {
+      "line": "L41",
+      "claim_ids": [
+        "C29"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "a ticket-buying frenzy that was expected to reach a rate of $1.3 million per minute during the evening commuter rush hour, Gary Grief... told a news conference. (Reuters, S8)",
+      "note": "The 01_factcheck reword demanded 'expected'; the line says 'he expected buying to reach about one point three million dollars a minute' - fix applied verbatim."
+    },
+    {
+      "line": "L42",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "",
+      "note": "Staging POV line over the queue; asserts no fact, describes the night already sourced by C26/C29."
+    },
+    {
+      "line": "L43",
+      "claim_ids": [
+        "C26"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "JACKPOT WINNERS CA, FL, TN (S5); '$1,586,400,000 annuity (split)' (S6 winner table)",
+      "note": "1.5864B is 'nearly one point six billion'; three winning tickets in California, Florida and Tennessee, split as spoken."
+    },
+    {
+      "line": "L44",
+      "claim_ids": [
+        "C27"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The Robinsons chose to receive the lump sum cash payment of $327,835,000 rather than the annuitized amount of $528.8 million. (MUSL/Tennessee release, S7)",
+      "note": "C27 confirmed H. $327,835,000 = 'about three hundred twenty-eight million'; Lisa and John Robinson of Munford, TN."
+    },
+    {
+      "line": "L45",
+      "claim_ids": [
+        "C26",
+        "C27",
+        "C41"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "327,835,000 / 1,586,400,000 = 0.2067 -> 20.7% of the sign number = 'about a fifth'.",
+      "quote": "Both prize options are before applicable federal and jurisdictional taxes. (MUSL, S6/S24)",
+      "note": "The comparison is the couple's cash against the sign's (annuity) figure, which is exactly what 'the number on the sign' says; 'before tax' matches MUSL's own statement. Working recorded in maths_pass."
+    },
+    {
+      "line": "L46",
+      "claim_ids": [
+        "C33"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "For every $1 worth of Powerball sales, half goes to prizes, 40 percent to causes such as education, and 10 percent to retailers who sell the tickets and other administrative costs, Grief said. (Reuters, S8)",
+      "note": "Staging question plus editorial lead-in ('it's not a bad one') to the operators' own argument, which the next lines present in their words. It grants the lottery's answer, not the viewer's play - no advice to play or not play."
+    },
+    {
+      "line": "L47",
+      "claim_ids": [
+        "C33"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "For every $1 worth of Powerball sales, half goes to prizes, 40 percent to causes... Grief said. (Reuters, S8)",
+      "note": "Same press conference as L39 (Grief, Jan 13, 2016) - 'that same' is correct. The per-dollar split is scaled to the $2 ticket under 'roughly', the required hedge since the 40% is a national round number (claim caveat)."
+    },
+    {
+      "line": "L48",
+      "claim_ids": [
+        "C33"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "Per $1: $0.50 prizes / $0.40 causes / $0.10 retailers+admin; x 2 = $1.00 / $0.80 / $0.20; sums to $2.00.",
+      "quote": "half goes to prizes, 40 percent to causes such as education, and 10 percent to retailers who sell the tickets and other administrative costs (Reuters, S8)",
+      "note": "Matches on_screen_text '$1.00 - $0.80 - $0.20'. Working in maths_pass."
+    },
+    {
+      "line": "L49",
+      "claim_ids": [
+        "C1"
+      ],
+      "sources_opened": [],
+      "verdict": "REWORD",
+      "quote": "a non-profit, government-benefit association owned and operated by its member lotteries... All profits are retained by the individual lotteries. (MUSL, S6)",
+      "note": "C1 confirmed H, but it says MEMBER lotteries: MUSL's members include DC, Puerto Rico and the US Virgin Islands, which are not states. 'State lotteries' narrows the membership wrongly (the writer's self_check records the same slip).",
+      "suggested_text": "And that eighty cents stays with the lotteries that own the game, through a nonprofit group."
+    },
+    {
+      "line": "L50",
+      "claim_ids": [
+        "C17",
+        "C33"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The semi-elasticities of demand with respect to the jackpot expected value, second prize expected value, and price are about 1.7, statistically zero, and -0.5, respectively. (Lockwood et al., S16)",
+      "note": "C17 (reworded, substance confirmed): sales rise with jackpot expected value. C33: 80 cents of each $2 is retained. The link is conditional ('If') and no claim is made that sales or state revenue actually rose after 2015 - the untested outcome stays untested."
+    },
+    {
+      "line": "L51",
+      "claim_ids": [
+        "C30"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "3 grand prizes; 73 x $1,000,000; 827 x $50,000 (S5 prize-tier table, Jan 13, 2016)",
+      "note": "C30 confirmed H. Exactly as spoken."
+    },
+    {
+      "line": "L52",
+      "claim_ids": [
+        "C21",
+        "C42"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "overall chances '1-in-31.85' improve to '1-in-24.87' (S2); 'designed to create larger average jackpots and more winning experiences' (S1)",
+      "note": "C21 confirmed H: better overall odds is real. C42 confirmed H: 'more winning experiences'. 'More people winning something' = the better odds of winning any prize (1 in 24.87 vs 1 in 31.85), not more money - the honest reading."
+    },
+    {
+      "line": "L53",
+      "claim_ids": [
+        "C45"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "With jackpot fatigue, sales will be at 2023 levels or a bit lower resulting in jackpot sequences taking longer to reach high levels (CA Lottery deck slide 'Jackpot Fatigue', S13)",
+      "note": "C45 reworded in 01_factcheck; only the verified deck slide and the Medenica quote are used. 'The effect wears off' is the operators' own fatigue admission in plain words. The unverified $65.0M/$28.4M figures are absent."
+    },
+    {
+      "line": "L54",
+      "claim_ids": [
+        "C45"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Sales are down another 10% this year, which we attribute to general 'jackpot fatigue,' Medenica said (Fox Business, Oct 20, 2020, S27)",
+      "note": "Matches verbatim: Mega Millions, 2020, down another ten percent, attributed to jackpot fatigue."
+    },
+    {
+      "line": "L55",
+      "claim_ids": [
+        "C10"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "290,472,336 / 302,575,350 = 0.960, i.e. odds about 4% shorter -> 'slightly better odds'.",
+      "quote": "tickets 'will increase to $5 per play'; jackpot odds 'improve to 1:290,472,336 from 1:302,575,350' (megamillions.com, April 2025, S21)",
+      "note": "C10 confirmed H. The 2020 report to the April 2025 change is 'Five years later'. 'Went the other way' is fair against Powerball's 2015 direction (odds stretched, price kept)."
+    },
+    {
+      "line": "L56",
+      "claim_ids": [
+        "C11"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Beyond big jackpots, players told us they want bigger non-jackpot prizes and that's exactly what this new game delivers, said Joshua Johnston, Lead Director of the Mega Millions Consortium. (S21, verbatim per 01_factcheck)",
+      "note": "C11 confirmed H with the full sentence quoted verbatim in 01_factcheck. The spoken fragment 'players told us they want bigger non-jackpot prizes' is an exact substring; the on-screen ellipses mark the cut, so 'word for word' is honest. Quote verified character-by-character against the factcheck note; no page re-opened (confirmed claim, frugal scope)."
+    },
+    {
+      "line": "L57",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "",
+      "note": "Staging re-hook of Q3; asserts no fact."
+    },
+    {
+      "line": "L58",
+      "claim_ids": [
+        "C38"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "(2.00 - 0.3207) x 292,201,338 = $490.7M cash break-even. Assumes no tax, no sharing, and the $0.32 lower-tier EV per $2 held fixed.",
+      "quote": "(2.00 - 0.3207) x 292,201,338 = $490.7M cash break-even (01_factcheck C38 recomputation, reproduced)",
+      "note": "Spoken 'about four hundred ninety million' matches $490.7M. L60 names the two ignored effects. Minor: on_screen_text shows '~= $491M' while the voice says 490 - flagged in narration_vs_visual, not a factual error."
+    },
+    {
+      "line": "L59",
+      "claim_ids": [
+        "C38"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "Cash-to-annuity at Jan 2016: 983,505,233.36 / 1,586,400,000 = 0.6199; 490.7 / 0.6199 = $791.4M annuity.",
+      "quote": "983,505,233.36 / 1,586,400,000 = 0.6200 cash-to-annuity; 490.7 / 0.620 = $791.4M annuity (01_factcheck C38 recomputation, reproduced)",
+      "note": "'Roughly seven hundred ninety million' matches $791.4M; the ratio used is the January 2016 drawing's own cash/annuity split. 'The sign, which shows the annuity' is consistent with L36/L43 (sign = $1.586B annuity figure)."
+    },
+    {
+      "line": "L60",
+      "claim_ids": [
+        "C38",
+        "C41"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Both prize options are before applicable federal and jurisdictional taxes. (MUSL, S6/S24)",
+      "note": "Names exactly the two caveats the L58/L59 working ignores (tax, sharing); C41 backs the tax point. Note the L45/L60 wording echo is flagged in repetition, not here."
+    },
+    {
+      "line": "L61",
+      "claim_ids": [
+        "C26",
+        "C38"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "983.5 / 490.7 = 2.00x the break-even bar.",
+      "quote": "Cash Value $983.5 Million (S5 draw page)",
+      "note": "January 2016 cash $983.5M vs the $490.7M bar: cleared at twice the height, so 'cleared that bar easily' holds. 'Looked like a bargain' is the naive reading the next three lines correct - hedged as appearance."
+    },
+    {
+      "line": "L62",
+      "claim_ids": [
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "REWORD",
+      "derivation": "$3.69 is on the CASH jackpot: 983,500,000 / 292,201,338 = $3.366 + $0.3207 lower tiers = $3.687 (the annuity figure $1,586.4M would give $5.43). It assumes the winner keeps the whole jackpot. Counting splits with 4.53 expected winners: E[1/(1+K)] = (1 - e^-4.53)/4.53 = 0.218, so the jackpot component is 3.366 x 0.218 = $0.73 and the true expected value is about $1.05 per $2.",
+      "quote": "cash 983.5M / 292,201,338 = $3.366; + $0.3207 lower tiers = $3.687 (~$3.69) (01_factcheck C39 working, reproduced)",
+      "note": "The figure is right but the label is not: 'expected prizes' at $3.69 overstates the real expectation (~$1.05) by ~3.5x, and the script never restates the prize value after L63/L64 supply the sharing numbers. The keep-it-all assumption must be spoken. The $0.36/18-cent figure in research claim C39 is confirmed wrong - see research_fixes.",
+      "suggested_text": "On paper, if you had the jackpot to yourself, each two dollars bought about three dollars and seventy cents of prizes."
+    },
+    {
+      "line": "L63",
+      "claim_ids": [
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "$2.65B / $2 = 1.325B plays; 1.325B / 292,201,338 = 4.53 expected jackpot-winning tickets.",
+      "quote": "plays = $2.65B / $2 = 1.325B; 1.325B / 292.2M = 4.53 expected jackpot tickets (01_factcheck C39 working, reproduced)",
+      "note": "'Four or five winners to split it' is the honest rounding of 4.53; the on-screen '~= 4.5' matches."
+    },
+    {
+      "line": "L64",
+      "claim_ids": [
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "derivation": "P(no other winner among the other ~1.325B plays) = e^-4.53 = 0.0107, i.e. about 1 in 93.",
+      "quote": "e^-4.53 = 0.0107 (~1%) (01_factcheck C39 working, reproduced)",
+      "note": "'About one in a hundred' is the honest rounding of 1 in 93; the ten-by-ten grid with one ink figure carries it."
+    },
+    {
+      "line": "L65",
+      "claim_ids": [
+        "C17",
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "ticket sales increase... if the jackpot expected value increases (semi-elasticity about 1.7, S16); 4.53 expected winners at January 2016 scale (C39)",
+      "note": "Synthesis stated as the mechanism (sales rise with jackpot EV, so a break-even jackpot arrives with a crowd that makes sharing likely), not as a measured outcome - the writer's self_check records exactly this scope. No outcome claimed."
+    },
+    {
+      "line": "L66",
+      "claim_ids": [
+        "C5",
+        "C6",
+        "C17"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Powerball players are motivated by larger jackpots and that's what these game changes are designed to create. (Svitko, S2)",
+      "note": "The channel's lever, stated once as a synthesis of the operators' design words (C5, C6) and the sales evidence (C17); the writer's self_check records it as such. Nothing unsourced is asserted about outcomes."
+    },
+    {
+      "line": "L67",
+      "claim_ids": [
+        "C6",
+        "C19",
+        "C20"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Powerball's ticket price will remain $2 (S2); '1-in-175.22 million' -> '1-in-292.20 million' (S2 table)",
+      "note": "Button restates tracked state only: same price (C19), longer odds (C20), sign built to grow (C6 'designed to create' larger jackpots). Nothing new."
+    }
+  ],
+  "script_pass": {
+    "continuity": [
+      {
+        "lines": [
+          "L17"
+        ],
+        "problem": "'Two days before the switch' cannot be pinned by a listener: the AP story ran Oct 2, 2015, the new game went on sale Oct 4 (two days later) and its first drawing was Oct 7 (five days later). L02 only said 'October twenty fifteen'.",
+        "fix": "Two days before the new game went on sale, Montana's lottery director gave the trouble its industry name: jackpot fatigue."
+      },
+      {
+        "lines": [
+          "L20"
+        ],
+        "problem": "L17-L19 are all Montana, so 'So the fix was a harder jackpot' reads as Montana's response, but the harder jackpot was the multistate game's October change.",
+        "fix": "So the game's own fix was a harder jackpot, one that rolls over for longer and climbs higher."
+      },
+      {
+        "lines": [
+          "L29",
+          "L30",
+          "L31",
+          "L32"
+        ],
+        "problem": "The study is never dated. It is Lockwood-Allcott-Taubinsky-Sial, published 2024 on draw data June 2010 - February 2020, so it explains the 2015 design in hindsight; the sequence L29->L32 implies the operators made the second prize rarer because the study said so.",
+        "fix": "Date it and soften the inference: L30 'A study published in 2024, of nearly ten years of drawings, found that ticket sales rise with the jackpot.' and L32 'So a prize that didn't sell tickets was a safe one to make rarer, and the sign got room to grow.'"
+      },
+      {
+        "lines": [
+          "L33",
+          "L34"
+        ],
+        "problem": "The NC staff reply is dated Oct 8, 2015 - four days after the switch - but the script gives no time marker, and L33 sits among the change-design lines, so a listener may file it with the July announcements.",
+        "fix": "And when a reader called the longer odds a con after the switch, North Carolina's lottery answered that the payout rate stayed at fifty percent, then added one plain sentence."
+      }
+    ],
+    "unnamed_subject": [
+      {
+        "lines": [
+          "L01",
+          "L03"
+        ],
+        "problem": "'Same ticket' compares to an earlier state nothing has named, and L03's 'Your ticket still cost two dollars' has a 'still' whose price was never spoken; the $2 exists only as on-screen ink in L01's visual, so a listener-only run hears a 'still' with no antecedent.",
+        "fix": "L01: 'Same two-dollar ticket. Longer odds.' Then L03's 'still' lands."
+      },
+      {
+        "lines": [
+          "L58",
+          "L59"
+        ],
+        "problem": "L59 opens 'On the sign, which shows the annuity, that's roughly seven hundred ninety million.' The 'that' is the break-even point from L58, but the listener heard '$490M' one beat earlier and now hears a second big number with only 'that's' to tie them, so it can land as a second, unrelated figure.",
+        "fix": "Name it: 'On the sign, which shows the annuity, that break-even sits at roughly seven hundred ninety million.'"
+      }
+    ],
+    "repetition": [
+      {
+        "lines": [
+          "L45",
+          "L60"
+        ],
+        "problem": "The before-tax caveat is spoken twice: L45 'and that's before tax' and L60 'And that's before taxes, and before the chance that you have to share it.' The second pass sounds like a repeat of the first, and both do the same work (flag a pre-tax figure).",
+        "fix": "Keep the caveat once in each place but break the echo - reword L60 to 'And that bar ignores taxes, and the chance you have to share it.' (the break_even_bar visual already carries 'that bar')."
+      }
+    ],
+    "narration_vs_visual": [
+      {
+        "lines": [
+          "L58"
+        ],
+        "problem": "Two roundings of one figure in the same beat: the voice says 'about four hundred ninety million' ($490.7M rounded down) while on_screen_text shows '= $491M cash' (rounded up). A listener who reads the card hears two different numbers for one fact - a listed failure mode.",
+        "fix": "Make the on-screen card '= $490M cash' (or have the voice say 'four hundred ninety-one'); pick one rounding and use it in both channels. Same pattern at L62 ('three dollars and seventy cents' over '$3.69') is acceptable because the voice says 'about'."
+      }
+    ],
+    "untested_outcomes": []
+  },
+  "maths_pass": [
+    {
+      "lines": [
+        "L25",
+        "L26",
+        "L27",
+        "L28"
+      ],
+      "problem": "Overall odds recomputed from the matrix: old winners 1+34+270+9,180+14,310+486,540+248,040+1,581,255+3,162,510 = 5,502,140 of C(59,5)x35 = 175,223,510 -> 1 in 31.85; new winners 1+25+320+8,000+20,160+504,000+416,640+3,176,880+7,624,512 = 11,750,538 of C(69,5)x26 = 292,201,338 -> 1 in 24.87. L25's 'about one in thirty-two to one in twenty-five' matches. Third prize (4+1): old 5x54 = 270 winning combos -> 175,223,510/270 = 1 in 648,976; new 5x64 = 320 -> 292,201,338/320 = 1 in 913,129; 913,129/648,976 = 1.407 -> L27's 'five times the money, at about forty percent longer odds' correct. Second prize (5+0): old 175,223,510/34 = 1 in 5,153,633; new 292,201,338/25 = 1 in 11,688,054; ratio 2.268 -> L28's 'more than twice as rare: roughly one in twelve million' correct.",
+      "fix": "All three derived figures verified; no change needed."
+    },
+    {
+      "lines": [
+        "L45"
+      ],
+      "problem": "Recomputed: 327,835,000 / 1,586,400,000 = 0.2067 -> 20.7%, which is 'about a fifth' of the sign's $1,586.4M. 'Before tax' matches MUSL's statement that both prize options are quoted before taxes.",
+      "fix": "Verified; no change."
+    },
+    {
+      "lines": [
+        "L48"
+      ],
+      "problem": "Recomputed from Grief's per-$1 split (50% prizes / 40% causes / 10% retailers+admin, Reuters): x2 = $1.00 / $0.80 / $0.20, and 1.00 + 0.80 + 0.20 = $2.00 exactly.",
+      "fix": "Verified; no change."
+    },
+    {
+      "lines": [
+        "L58",
+        "L59",
+        "L60"
+      ],
+      "problem": "Break-even recomputed: (2.00 - 0.3207) x 292,201,338 = $490.7M CASH. Assumptions: lower-tier EV $0.3207 per $2 (C36), no tax, no sharing, jackpot treated as the cash value. Annuity equivalent uses January 2016's own cash-to-annuity ratio: 983,505,233.36 / 1,586,400,000 = 0.6199; 490.7 / 0.6199 = $791.4M on the sign. Spoken figures ('about four hundred ninety million', 'roughly seven hundred ninety million') match; L60 correctly names tax and sharing as excluded.",
+      "fix": "Verified; only the L58 spoken-vs-on-screen rounding mismatch ($490 vs $491) needs alignment - see narration_vs_visual."
+    },
+    {
+      "lines": [
+        "L62"
+      ],
+      "problem": "The $3.69 is on the CASH jackpot figure ($983.5M): 983,500,000 / 292,201,338 = $3.366 + $0.3207 = $3.687. On the annuity ($1,586.4M) it would be $5.43, so the cash assumption should be understood (the line sits right after L61's cash $983.5M bar). But the bigger defect: it assumes the winner keeps the whole jackpot. With 4.53 expected winners, a winner's expected share is E[1/(1+K)] = (1 - e^-4.53)/4.53 = 0.218 of the jackpot, so the jackpot component is 3.366 x 0.218 = $0.73 and the true expected value is about $1.05 per $2 - 'expected prizes' at $3.69 overstates it ~3.5x.",
+      "fix": "L62 reworded to speak the keep-it-all assumption (see suggested_text on L62); the corrected ~$1.05 figure is recorded for C39 in research_fixes."
+    },
+    {
+      "lines": [
+        "L63",
+        "L64"
+      ],
+      "problem": "Expected winners recomputed: $2.65B / $2 = 1.325B plays; 1.325B / 292,201,338 = 4.53 -> 'four or five winners to split it' correct. Sole-winner chance: P(zero other winners) = e^-4.53 = 0.0107, i.e. about 1 in 93 -> 'about one in a hundred' correct.",
+      "fix": "Verified; no change."
+    }
+  ],
+  "research_fixes": [
+    {
+      "claim": "C39",
+      "lines": [
+        "L62",
+        "L63",
+        "L64"
+      ],
+      "problem": "Verified: C39's closing figure ('expected value fell to about $0.36, or 18 cents on the dollar') is wrong. Its working multiplies the jackpot component by P(zero other winners) only ($3.366 x 0.0107 = $0.036) and assigns $0.00 to every split outcome (2, 3, 4... winners), even though with 4.53 expected winners those outcomes carry almost all the probability mass. A winner's expected share is E[1/(1+K)] = (1 - e^-4.53)/4.53 = 0.218 of the jackpot, not 1.07%. Counting splits: jackpot component 3.366 x 0.218 = $0.73, plus $0.32 lower tiers = about $1.05, about 53 cents on the dollar. The script's $3.69 (L62) carries the same defect in the opposite direction - it assumes no sharing at all - and is reworded in the line pass.",
+      "suggested_statement": "At the January 2016 draw the naive arithmetic made the ticket look like a bargain - $3.69 of expected value on a $2 stake, if the winner kept the whole jackpot - but sharing destroyed it: with 1.325 billion plays sold in the run and 292.2 million-to-1 odds, about 4.5 jackpot tickets were expected, so a winner's expected share of the cash jackpot was E[1/(1+K)] = (1 - e^-4.53)/4.53 = about 0.218, roughly $0.73, and the ticket's expected value was about $1.05, or about 53 cents on the dollar. Working: cash $983.5M / 292,201,338 = $3.366; + $0.3207 lower tiers = $3.687 naive; plays = $2.65B / $2 = 1.325B; 1.325B / 292,201,338 = 4.53 expected winners; E[1/(1+K)] = (1 - e^-4.53)/4.53 = 0.2184; jackpot component 3.366 x 0.2184 = $0.735; + $0.3207 = $1.056. Caveats: one draw's sales, uniform purchase, no rollover modelling; the old $0.36 / 18-cent figure must not be quoted."
+    }
+  ],
+  "recheck_changed_lines": [
+    {
+      "line": "L01",
+      "claim_ids": [
+        "C19",
+        "C20"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Powerball's ticket price will remain $2 | Chances of winning the jackpot change to 1-in-292.20 million. (S2, confirmed in check a)",
+      "note": "New text 'Two dollars. Longer odds.' carries only the already-verified $2 price and longer odds; the spoken '$2' also gives L03's 'still' its antecedent, so the unnamed_subject fix is applied."
+    },
+    {
+      "line": "L17",
+      "claim_ids": [
+        "C13"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "AP (Matt Volz) story ran Oct 2, 2015 (S11, C13 confirmed M in 01_factcheck); new game sales began Oct 4, 2015 (C2, S1).",
+      "note": "'Two days before the new game's sales began' is now exact (Oct 2 vs Oct 4 sale date) and 'named the trouble: jackpot fatigue' matches the Wong passage - the check-a continuity fix is applied."
+    },
+    {
+      "line": "L20",
+      "claim_ids": [
+        "C5",
+        "C34"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "It just means the jackpot is more likely to roll more times before it is won. (NC staff reply, S4)",
+      "note": "'The game's own fix' no longer reads as Montana's response (continuity fix applied); 'rolls over for longer and climbs higher' matches C34's 'roll more times' plus the operators' bigger-jackpots intent (C5/C6)."
+    },
+    {
+      "line": "L30",
+      "claim_ids": [
+        "C17"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "The semi-elasticities of demand with respect to the jackpot expected value... about 1.7... (Lockwood-Allcott-Taubinsky-Sial, verbatim abstract in 01_factcheck)",
+      "note": "Study now dated ('twenty twenty-four') as the check-a fix required; C17 confirmed M - data window June 2010 to Feb 2020 is nearly ten years, and 'sales rise with the jackpot' matches the ~1.7 semi-elasticity."
+    },
+    {
+      "line": "L32",
+      "claim_ids": [
+        "C17",
+        "C23"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "second prize expected value... statistically zero (S16) | All 5 of 5 - 1 in 11,688,054 - $1,000,000 (S6)",
+      "note": "Softened inference applied ('was safe to make rarer', not the operators acted on the study); with L30 dating the study, the L29-L32 hindsight anachronism is resolved. C17 (zero second-prize elasticity) and C23 (2.27x rarer) both confirmed."
+    },
+    {
+      "line": "L33",
+      "claim_ids": [
+        "C34"
+      ],
+      "sources_opened": [],
+      "verdict": "REWORD",
+      "quote": "Draw games pay out at a rate of 50% over time, and the changes to Powerball don't change that. (NC staff reply, dated 10/08/2015, S4)",
+      "note": "Substance is fine ('payouts stayed at half' = the 50% payout rate), but the check-a continuity flag is NOT resolved: the reply came four days after the switch and the new text still has no time marker, so a listener files it with the July releases.",
+      "suggested_text": "After the switch, when a reader called it a con, North Carolina's lottery said payouts stayed at half."
+    },
+    {
+      "line": "L49",
+      "claim_ids": [
+        "C1"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "a non-profit, government-benefit association owned and operated by its member lotteries... All profits are retained by the individual lotteries. (MUSL, S6)",
+      "note": "Matches check-b's suggested_text exactly: 'the lotteries that own the game' drops 'state' (MUSL members include DC, Puerto Rico and the US Virgin Islands); C1 confirmed H."
+    },
+    {
+      "line": "L59",
+      "claim_ids": [
+        "C38"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "983,505,233.36 / 1,586,400,000 = 0.6199; 490.7 / 0.6199 = $791.4M annuity (check-b working, reproduced)",
+      "note": "New wording 'that break-even sits at roughly seven hundred ninety million' names the antecedent (unnamed_subject fix applied); the $791.4M annuity figure recomputes from January 2016's own cash-to-annuity ratio."
+    },
+    {
+      "line": "L60",
+      "claim_ids": [
+        "C38",
+        "C41"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "Both prize options are before applicable federal and jurisdictional taxes. (MUSL, S6/S24)",
+      "note": "New wording matches check-b's repetition fix: 'that bar ignores taxes, and the chance you have to share it' names exactly the two caveats the L58/L59 working excludes, and breaks the before-tax echo with L45."
+    },
+    {
+      "line": "L62",
+      "claim_ids": [
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "cash 983.5M / 292,201,338 = $3.366; + $0.3207 lower tiers = $3.687 (~$3.69) (C39 working)",
+      "note": "Keep-it-all assumption now spoken ('if you kept the jackpot to yourself'), which is what check-b's REWORD required; $3.687 naive EV on the CASH jackpot reproduced, and the on-screen '$3.69' vs spoken 'about three dollars seventy' stays acceptable per the check-b rounding rule."
+    },
+    {
+      "line": "L65",
+      "claim_ids": [
+        "C39"
+      ],
+      "sources_opened": [],
+      "verdict": "OK",
+      "quote": "E[1/(1+K)] = (1 - e^-4.53)/4.53 = 0.2184; jackpot component 3.366 x 0.2184 = $0.735; + $0.3207 = $1.056 (corrected C39 in 01_research.md)",
+      "note": "Recomputed from the corrected C39: with 4.53 expected winners a winner's expected share is 0.218 of the $3.366 jackpot component = $0.73, plus $0.3207 lower tiers = $1.06 per $2 - 'about a dollar of prizes' holds, and the research file now carries the corrected statement (old $0.36/18-cent figure retired)."
+    },
+    {
+      "line": "L33",
+      "verdict": "OK",
+      "note": "orchestrator applied the L33 reword (after the switch) from the recheck"
+    }
+  ],
+  "summary": "Two-part line pass (L01-L34, L35-L67 of the Opus draft): 65 OK, 2 REWORD (L49, L62) applied; script-pass fixes applied (L01, L17, L20, L30, L32, L33, L58-L60); C39 corrected in 01_research.md; new payoff line L65 added from corrected C39; changed lines re-checked (W8): all OK after the L33 reword."
+}

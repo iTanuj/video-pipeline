@@ -1,0 +1,146 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-scams motion demo (12 s, 30 fps). Case LT-014 continues: exhibit 05 "The second fee" (stamp slam),
+     dot wipe, exhibit 06 "Where it went" (the money trail across a pinned board, stamp slam).
+     Parts from ../parts (copied next to this page by build.sh). Numbers are illustrative. Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #EFE6D6; }
+#stage, #paper, #fx, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+#paper { mix-blend-mode: multiply; pointer-events: none; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<canvas id="paper" width="1920" height="1080"></canvas>
+<canvas id="fx" width="1920" height="1080"></canvas>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script type="module">
+import { C, el, txt, seg, eOut, eIn, eio, back, lerp, tf, show, defs, halftoneD, radial, buildPaper, drawGrain, dotWipe, captionBar, captionIn, clipRise } from './parts/dossier.js';
+import { stamp, slam } from './parts/stamp.js';
+import { exhibitNumeral, exhibitCard, slip, boardPin } from './parts/exhibit.js';
+import { ledger, settle } from './parts/ledger.js';
+
+// ---- beat grid: 100 BPM, one beat = 0.6 s. Stamps on beats 5 and 18, wipe centred on beat 10 ----
+const BEAT = 0.6, T_STAMP_A = 5 * BEAT, T_WIPE = 10 * BEAT, T_STAMP_B = 18 * BEAT, WIPE_D = 0.44;
+const svg = document.getElementById('stage');
+let A = {}, B = {}, cam, hudLine, wipe;
+
+function sceneA(root) {
+  const g = el('g', {}, root);
+  el('rect', { width: 1920, height: 1080, fill: C.paper }, g);
+  A.num = exhibitNumeral(el('g', {}, g), '05');
+  A.halo = el('path', { fill: C.over, style: 'mix-blend-mode:multiply', opacity: 0.85 }, g);
+  // headline: rises as one line out of a mask (misregistration shadow + ink)
+  A.hl = clipRise(g, { y: 150, h: 205 });
+  txt(A.hl.g, 'The second fee.', { x: 128, y: 318, 'font-size': 120, 'font-weight': 900, fill: C.over, style: 'mix-blend-mode:multiply', 'letter-spacing': '-0.03em', transform: 'translate(8 8)' });
+  txt(A.hl.g, 'The second fee.', { x: 128, y: 318, 'font-size': 120, 'font-weight': 900, fill: C.ink, 'letter-spacing': '-0.03em' });
+  A.lg = ledger(g, [['DAY 42 · "TAX" PAID', '$9,640'], ['DAY 44 · NEW "RELEASE DEPOSIT"', '$14,460'], ['BALANCE YOU CAN WITHDRAW', '$0']], { x: 134, y: 400, w: 680 });
+  // exhibit 05: the platform's notice, a cut-paper card
+  A.card = el('g', {}, g);
+  exhibitCard(A.card, { w: 520, h: 660, tag: 'EXHIBIT 05', seed: 31, draw: (f, w, h) => {
+    const x0 = -w / 2 + 44, y0 = -h / 2;
+    el('rect', { x: -w / 2 + 14, y: y0 + 14, width: w - 28, height: 78, fill: C.ink }, f);
+    txt(f, 'RISK CONTROL NOTICE', { x: x0, y: y0 + 64, 'font-size': 25, 'font-weight': 700, fill: C.paper, 'letter-spacing': '0.1em' });
+    txt(f, 'Account under review.', { x: x0, y: y0 + 160, 'font-size': 38, 'font-weight': 800, fill: C.ink, 'letter-spacing': '-0.01em' });
+    txt(f, 'Withdrawals stay paused until', { x: x0, y: y0 + 212, 'font-size': 27, 'font-weight': 500, fill: C.ink });
+    txt(f, 'a release deposit is paid:', { x: x0, y: y0 + 248, 'font-size': 27, 'font-weight': 500, fill: C.ink });
+    txt(f, '$14,460', { x: x0 - 4, y: y0 + 366, 'font-size': 104, 'font-weight': 900, fill: C.ink, 'letter-spacing': '-0.02em' });
+    el('line', { x1: x0, x2: w / 2 - 44, y1: y0 + 404, y2: y0 + 404, stroke: C.ink, 'stroke-width': 2 }, f);
+    txt(f, 'REF. KX-20931 · DUE IN 24 H', { x: x0, y: y0 + 446, 'font-size': 23, 'font-weight': 700, fill: C.ink, 'letter-spacing': '0.08em' });
+    el('rect', { x: -150, y: y0 + 520, width: 300, height: 76, rx: 38, fill: 'none', stroke: C.ink, 'stroke-width': 4 }, f);
+    txt(f, 'PAY NOW', { x: 0, y: y0 + 568, 'font-size': 28, 'font-weight': 800, fill: C.ink, 'text-anchor': 'middle', 'letter-spacing': '0.1em' });
+  } });
+  A.stamp = stamp(g, 'ACCOUNT FROZEN', { size: 62 });
+  A.cap = captionBar(g, [['Pay the "tax", and a new fee appears: a ', 0], ['release deposit', 1], ['.', 0]]);
+  return g;
+}
+
+const NODES = [['YOUR BANK', '+0 MIN'], ['WALLET A', '+12 MIN'], ['WALLET B', '+31 MIN'], ['EXCHANGE', '+52 MIN']];
+const NX = [330, 820, 1310, 1800], NY = 600, LEG = [7.2, 8.4, 9.6], LEG_D = 0.6, EXIT = [10.2, 10.55];
+function sceneB(root) {
+  const g = el('g', {}, root);
+  el('rect', { width: 1920, height: 1080, fill: C.paper }, g);
+  B.num = exhibitNumeral(el('g', {}, g), '06');
+  el('path', { d: halftoneD({ step: 22, angle: 15, f: (x, y) => Math.max(0, 1 - Math.min(1920 - x, 1080 - y) / 240) ** 1.4, maxK: 0.6 }), fill: C.over, style: 'mix-blend-mode:multiply', opacity: 0.8 }, g);
+  B.hl = clipRise(g, { y: 150, h: 205 });
+  txt(B.hl.g, 'Where it went.', { x: 128, y: 318, 'font-size': 150, 'font-weight': 900, fill: C.over, style: 'mix-blend-mode:multiply', 'letter-spacing': '-0.03em', transform: 'translate(8 8)' });
+  txt(B.hl.g, 'Where it went.', { x: 128, y: 318, 'font-size': 150, 'font-weight': 900, fill: C.ink, 'letter-spacing': '-0.03em' });
+  // the pinned board pans; strings are drawn ahead of the money
+  B.board = el('g', {}, g);
+  B.strings = [];
+  const ends = [...NX, 2600];
+  for (let i = 0; i < 4; i++) {
+    const l = el('line', { x1: ends[i], y1: NY, x2: ends[i + 1], y2: NY, stroke: C.ink, 'stroke-width': 2.5, 'stroke-linecap': 'round' }, B.board);
+    l.dataset.len = ends[i + 1] - ends[i]; B.strings.push(l);
+  }
+  B.pins = NODES.map(([t, s], i) => { const p = boardPin(B.board, { title: t, sub: s, seed: 51 + i * 5 }); return p; });
+  B.slip = slip(B.board, { amount: '$9,640', label: 'TRANSFER' });
+  B.stamp = stamp(g, 'CASHED OUT', { size: 66 });
+  B.cap = captionBar(g, [['Your ', 0], ['$9,640', 1], [' crosses three wallets in under an hour.', 0]]);
+  return g;
+}
+
+function build() {
+  defs(svg);
+  cam = el('g', {}, svg);
+  A.root = sceneA(cam); B.root = sceneB(cam);
+  const hud = el('g', {}, svg);   // HUD: case chip + exhibit line, top-left (the top-right corner is the badge's)
+  el('rect', { x: 128, y: 56, width: 196, height: 42, rx: 8, fill: C.ink }, hud);
+  txt(hud, 'CASE LT-014', { x: 144, y: 85, 'font-size': 22, 'font-weight': 800, fill: C.paper, 'letter-spacing': '0.08em' });
+  hudLine = txt(hud, '', { x: 342, y: 85, 'font-size': 22, 'font-weight': 700, fill: C.ink, 'letter-spacing': '0.08em' });
+  wipe = dotWipe(el('g', {}, svg), { cell: 96, color: C.over });
+  LT.placeVideoBadge(document.getElementById('hudlayer'), { k: 'a', tile: 'ink' });
+}
+
+function render(t) {
+  const inB = t >= T_WIPE;
+  show(A.root, !inB); show(B.root, inB);
+  hudLine.textContent = `PIG-BUTCHERING SCAM · EXHIBIT ${inB ? '06' : '05'} / 06`;
+  let shake = { dx: 0, dy: 0 }, push = 1, pc = [960, 540];
+  if (!inB) {
+    A.num.setAttribute('transform', `translate(0 ${520 * (1 - back(seg(t, 0.0, 0.5), 1.2))})`);
+    const k = 0.6 * (1 + 0.04 * Math.sin(t * 2.1));   // idle: halo breathing ±4 %
+    A.halo.setAttribute('d', halftoneD({ step: 22, angle: 15, f: radial(1510, 540, 460, 1.3), maxK: k }));
+    A.hl.set(190 * (1 - back(seg(t, 0.15, 0.6), 1.3)));
+    tf(A.card, 1510, 560 + 900 * (1 - back(seg(t, 0.55, 1.05), 1.25)), 1, -3);
+    settle(A.lg, t, 0.9, 0.3);
+    shake = slam(A.stamp, t, T_STAMP_A, { x: 1515, y: 740, rot: -9 });
+    captionIn(A.cap, t, T_STAMP_A + 0.35, 128 + A.cap.w / 2, 968);
+    push = lerp(1, 1.05, eio(seg(t, 1.6, T_WIPE))); pc = [1510, 580];   // slow push-in = scrutiny
+  } else {
+    B.num.setAttribute('transform', `translate(0 ${520 * (1 - back(seg(t, T_WIPE + 0.05, T_WIPE + 0.55), 1.2))})`);
+    B.hl.set(190 * (1 - back(seg(t, T_WIPE + 0.2, T_WIPE + 0.65), 1.3)));
+    // pan across the board as the money moves
+    const pan = -440 * eio(seg(t, LEG[0], EXIT[0]));
+    B.board.setAttribute('transform', `translate(${pan} 0)`);
+    const pinAt = [6.6, LEG[0] + 0.02, LEG[1] + 0.02, LEG[2] + 0.02];
+    B.pins.forEach((p, i) => { const q = seg(t, pinAt[i], pinAt[i] + 0.3); show(p, t >= pinAt[i]); tf(p, NX[i], NY - 30 * (1 - back(q, 1.4))); });
+    const strAt = [LEG[0] - 0.4, LEG[1] - 0.4, LEG[2] - 0.4, EXIT[0] - 0.3];
+    B.strings.forEach((l, i) => { const L = +l.dataset.len, p = seg(t, strAt[i], strAt[i] + (i < 3 ? 0.42 : 0.35)); l.setAttribute('stroke-dasharray', `${L * p} ${L}`); show(l, p > 0); });
+    // the object of the chase: rides the string, eased between pins, never teleports
+    let x = NX[0];
+    for (let i = 0; i < 3; i++) if (t >= LEG[i]) x = lerp(NX[i], NX[i + 1], eio(seg(t, LEG[i], LEG[i] + LEG_D)));
+    if (t >= EXIT[0]) x = lerp(NX[3], 2500, eIn(seg(t, EXIT[0], EXIT[1])));
+    const sIn = seg(t, 6.75, 7.1);
+    show(B.slip, t >= 6.75 && t < EXIT[1] + 0.05);
+    tf(B.slip, x, NY - 92 - 700 * (1 - back(sIn, 1.3)), 1, -2);
+    shake = slam(B.stamp, t, T_STAMP_B, { x: 1420, y: 430, rot: -8 });
+    captionIn(B.cap, t, LEG[0], 128 + B.cap.w / 2, 968);
+  }
+  const [cx, cy] = pc;
+  cam.setAttribute('transform', `translate(${shake.dx} ${shake.dy}) translate(${cx} ${cy}) scale(${push}) translate(${-cx} ${-cy})`);
+  const u = (t - (T_WIPE - WIPE_D / 2)) / WIPE_D; wipe(u);
+  drawGrain(document.getElementById('fx'), Math.round(t * 30));
+}
+window.DUR = 12;
+window.render = render;
+window.EV = [{ t: T_STAMP_A, type: 'stamp' }, { t: T_WIPE - WIPE_D / 2, type: 'wipe' }, ...LEG.map(t => ({ t, type: 'slide' })), { t: T_STAMP_B, type: 'stamp' }];
+for (const w of ['900 150px', '800 42px', '700 25px', '500 27px']) await document.fonts.load(`${w} 'Archivo'`);
+await document.fonts.ready;
+build(); window.HL_CHECK = t => { render(t); const h = A.hl.g.lastChild.getBoundingClientRect(), c = A.card.getBoundingClientRect(); return { t, hlRight: Math.round(h.right), cardLeft: Math.round(c.left), gap: Math.round(c.left - h.right) }; }; buildPaper(document.getElementById('paper')); render(0); window.READY = true;
+</script>
+</body></html>

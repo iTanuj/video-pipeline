@@ -1,0 +1,61 @@
+{
+  "checker_model": "zai-org/glm-5.3-flash",
+  "lines": [
+    {
+      "line": "L02",
+      "claim_ids": ["C74"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "One reflection in a household mirror is colourless to the eye: it returns about 87 per cent of the light, and the difference between the best-returned and the worst-returned visible colours is about one per cent.",
+      "note": "The line voices the popular expectation ('you'd expect silver, box gray, gone') that C74 explicitly breaks: a mirror returns the chameleon's own current color rather than a background to match. The myth is spoken as an expectation only, so the line stays true while setting up the reversal."
+    },
+    {
+      "line": "L15",
+      "claim_ids": ["C29", "C49"],
+      "sources_opened": ["S11", "S13"],
+      "verdict": "OK",
+      "quote": "Males that achieved brighter stripe coloration were more likely to approach their opponent, and those that attained brighter head coloration were more likely to win fights",
+      "note": "Staging line on the measured brightness gradient. S11 shows brightness is a fast, separately modulated pigment channel (C29) and S13 ties maximum stripe brightness to approach and winning (C49). No specific figure is spoken, so the line claims no more than the sources show."
+    },
+    {
+      "line": "L16",
+      "claim_ids": ["C72"],
+      "sources_opened": ["S12", "S13", "S31"],
+      "verdict": "REWORD",
+      "quote": "Obviously, the reflected 'intruder' will match each display exactly.",
+      "note": "Only the copy half of the standoff is sourced: the reflection matches every display exactly. No source shows the chameleon itself holding its ground indefinitely, and the box has never been tested, so 'Neither gives way.' asserts an unobserved outcome. Reworded to keep the line's job (the standoff persists) while staying inside what S31 and S12 support.",
+      "suggested_text": "He cannot drive his rival away."
+    },
+    {
+      "line": "L17",
+      "claim_ids": ["C20", "C21"],
+      "sources_opened": ["S1", "S4"],
+      "verdict": "OK",
+      "quote": "A plane mirror yields a real-looking undistorted image ... while keeping the lines, contrast, sharpness, visual colors, and other image properties intact.",
+      "note": "S1 puts the spectral bias of one reflection at about one percent (82 to 87.7 percent returned across the visible band) and S4 confirms a plane mirror keeps image colors intact, so 'copies each shade' is accurate: the wall returns his shades nearly unchanged and cannot invent a background."
+    },
+    {
+      "line": "L19",
+      "claim_ids": ["C44", "C72"],
+      "sources_opened": ["S20", "S11", "S31"],
+      "verdict": "REWORD",
+      "quote": "This process occurs within a couple of minutes and is fully reversible",
+      "note": "The red mirror display itself is real (S20: males immediately shift to yellow, orange, or red at a mirror rival), but 'never fades' is an unbounded claim no source supports; S11 shows the color change is fully reversible, so the display lasts only as long as the animal sustains it. Reworded to keep the emphasis on red while bounding it by the animal's own display."
+    },
+    {
+      "line": "L01",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "note": "Hook question addressed to the viewer; states no fact and carries no claims, so it needs no sourcing."
+    },
+    {
+      "line": "L10",
+      "claim_ids": [],
+      "sources_opened": [],
+      "verdict": "OK",
+      "note": "Camera direction for staging; states no fact and carries no claims, so it needs no sourcing."
+    }
+  ],
+  "summary": "Revision-2 line check complete: L02, L15, and L17 are OK against the opened sources, and the two empty-claim staging lines L01 and L10 state no facts. The two flagged lines both rest on the untested C72 synthesis: L16's 'Neither gives way.' credits the chameleon with a stance only the sourced reflection side shows, and L19's 'Here the red never fades.' is unbounded where S11 shows the color change is fully reversible. Both were reworded to keep their story jobs while claiming no more than the sources support."
+}

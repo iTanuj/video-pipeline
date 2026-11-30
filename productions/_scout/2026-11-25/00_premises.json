@@ -1,0 +1,650 @@
+{
+  "date": "2026-11-25",
+  "source_digest": "productions/_scout/2026-11-25/00_digest.md",
+  "premises": [
+    {
+      "id": "shadow-leaves-you",
+      "title": "What If Your Shadow Left You Standing",
+      "topic": "physics thought experiments",
+      "family": "second-person",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "2fDVRWoc6vk",
+          "channel": "The If Lab",
+          "views": 742000,
+          "multiple": 473,
+          "title": "What If You Could Read Minds?"
+        },
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 125000,
+          "multiple": null,
+          "title": "physics thought experiments"
+        }
+      ],
+      "subject": "you in a lamplit room",
+      "change": "the shadow standing where you stood",
+      "mechanism_claim": "A shadow is only the part of a surface that your body keeps the light from reaching, so its outline is set by the lamp and the wall rather than by anything the shadow does.",
+      "scenes": [
+        {
+          "beat": "Hook: a lamp clicks on in a dark room and a body's shadow snaps onto the back wall, taller than the body that threw it.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: the room from above, one lamp in a corner, your silhouette on the boards and its shadow reaching past you to the wall.",
+          "template": "NEW:shadow_plate"
+        },
+        {
+          "beat": "Change: you step to the side and the shadow stays where it was, still standing.",
+          "template": "NEW:shadow_plate"
+        },
+        {
+          "beat": "You raise one arm and the shadow's arm comes up a moment after yours.",
+          "template": "NEW:shadow_plate"
+        },
+        {
+          "beat": "You set a second lamp down and a second shadow arrives, and both of them are wrong.",
+          "template": "NEW:two_lamps"
+        },
+        {
+          "beat": "Reverse: down the beam, the wall shows nothing the light reaches and everything the light misses.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "Turn: you paint the wall white and the shadow thins, because it is only the shape of your body's absence.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Return: you switch the lamp off and the shadow has nowhere left to be; the dark is even across the boards.",
+          "template": "NEW:shadow_plate"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Not a thing.' and it lies on the boards with no shadow under it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A wide lamplit room in landscape: one lamp low at the left, a body silhouette standing mid-frame, and its long shadow standing on the back wall a step to the right of it."
+    },
+    {
+      "id": "gecko-loses-its-grip",
+      "title": "What Happens If You Dust a Gecko's Feet",
+      "topic": "evolution & animals",
+      "family": "do-x-to-thing",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "XIPXI0Qwt5E",
+          "channel": "HiddenMachinery",
+          "views": 431000,
+          "multiple": 755,
+          "title": "What Happens If You Pour Salt on a Slug?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "4gbXPSrve2k",
+          "channel": "AreYouInterested",
+          "views": 473000,
+          "multiple": 657,
+          "title": "What Happens If You Spray Vinegar on an Ant Colony?"
+        }
+      ],
+      "subject": "a gecko",
+      "change": "the toes losing their grip",
+      "mechanism_claim": "A gecko holds on with a dense mat of microscopic hairs whose tips are pulled so close to a surface that weak molecular attraction binds them to it, and a film of dust keeps the tips too far away to bind.",
+      "scenes": [
+        {
+          "beat": "Hook: a gecko hangs upside-down under a pale ceiling, one splayed foot in the lamp's light.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: cut into one toe, a dense mat of microscopic hairs with every tip pulled flat against the ceiling.",
+          "template": "NEW:toe_pad"
+        },
+        {
+          "beat": "Change: grey grit settles into the mat and the hairs no longer reach the surface.",
+          "template": "NEW:toe_pad"
+        },
+        {
+          "beat": "You stand on a chair under the gecko with a brush and a bag of dust.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You dust the foot and the gecko slides down the ceiling a finger's width before it stops.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Reverse: through the gecko's eye the smooth ceiling is a field of loose grit with a few clean patches left.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Turn: the gecko lifts that foot and draws it through its own mouth, and the grit comes away.",
+          "template": "NEW:toe_pad"
+        },
+        {
+          "beat": "Clean again, the foot presses down and holds with no slide at all.",
+          "template": "NEW:toe_pad"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Wiped it clean.' and a clean foot is set on the corner of it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A gecko hangs upside-down on a pale ceiling in wide landscape, one splayed foot in the foreground with its hair mat grey with dust while the other feet stay clean."
+    },
+    {
+      "id": "wood-frog-freezes-solid",
+      "title": "What Happens When a Wood Frog Freezes Solid",
+      "topic": "survival / extreme",
+      "family": "do-x-to-thing",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "EEB0TJLpL-o",
+          "channel": "Outlast History",
+          "views": 923000,
+          "multiple": 343,
+          "title": "How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)"
+        }
+      ],
+      "subject": "a wood frog",
+      "change": "ice spreading under the skin",
+      "mechanism_claim": "Ice forming in a wood frog starts in the narrow spaces between its cells, where dissolved sugar has drawn the water out of the cells, so the cells shrink instead of being torn.",
+      "scenes": [
+        {
+          "beat": "Hook: a wood frog sits on wet leaves and frost creeps across the leaf toward its front foot.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: cut into its back, skin, then the narrow gaps between cells, with one ice needle starting in a gap.",
+          "template": "NEW:ice_gap"
+        },
+        {
+          "beat": "Change: ice runs along the gaps and the frog's outline stiffens, one eye filming over white.",
+          "template": "NEW:ice_gap"
+        },
+        {
+          "beat": "You crouch over the frozen frog on a flat of white frost, small against the open ground.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You hold the lamp on it and nothing in the body moves; your own breath fogs the air above it.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "Turn: the sun comes over the flat and a bead of water runs off its back.",
+          "template": "NEW:ice_gap"
+        },
+        {
+          "beat": "Reverse: through the frog's eye the thawed world is a smear of light, wet leaf and your shadow on the ground.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Return: the front foot takes hold of the leaf and pulls.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Woke up anyway.' and the frog is already out of the frame.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a wood frog sits stiff on brown leaves, a fan of ice needles spreading from under its skin across the leaf, one eye filmed white."
+    },
+    {
+      "id": "shark-in-river-water",
+      "title": "What Happens If You Put a Shark in River Water",
+      "topic": "survival / extreme",
+      "family": "do-x-to-thing",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "XIPXI0Qwt5E",
+          "channel": "HiddenMachinery",
+          "views": 431000,
+          "multiple": 755,
+          "title": "What Happens If You Pour Salt on a Slug?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "EEB0TJLpL-o",
+          "channel": "Outlast History",
+          "views": 923000,
+          "multiple": 343,
+          "title": "How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)"
+        }
+      ],
+      "subject": "a bull shark",
+      "change": "water crossing into the gills",
+      "mechanism_claim": "A shark's blood holds more salt than river water, so water crosses the thin wall of its gills into its tissues, and the shark has to pass that water out again to stay in balance.",
+      "scenes": [
+        {
+          "beat": "Hook: a dorsal fin cuts the surface of a brown river, with the muddy bank close behind it.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: cut into one gill, a thin wall of blood vessels with the river on one side and the blood on the other.",
+          "template": "NEW:gill_flow"
+        },
+        {
+          "beat": "Change: water crosses that wall inward, and arrows of it push into the flank behind the gills.",
+          "template": "NEW:gill_flow"
+        },
+        {
+          "beat": "You stand waist-deep in the river, small between two muddy banks.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You drop the lamp under the surface and the silt turns to brown soup around the shape passing you.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "Turn: the shark turns and holds its head downstream, where the water runs saltier.",
+          "template": "NEW:gill_flow"
+        },
+        {
+          "beat": "Reverse: through its eye the river is a narrow brown tube with one bright way out at the far end.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Return: it slides over the bar and the salt taste comes back into the water around you.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Wrong river.' and the fin crosses in front of it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a grey shark swims just under a brown river surface, its fin breaking the water, with a cut-away window on its flank showing arrows of water crossing inward at the gills."
+    },
+    {
+      "id": "last-one-awake",
+      "title": "What If You Were the Last One Awake",
+      "topic": "sleep & dreams",
+      "family": "last-person-time",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "Yg_mebAr8tk",
+          "channel": "IFBEYOND",
+          "views": 311000,
+          "multiple": 470,
+          "title": "What If You Were the Last Man on Earth?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "dOYLR7ECXvk",
+          "channel": "IfLoop",
+          "views": 258000,
+          "multiple": 372,
+          "title": "What If Everyone on Earth Slept for 1000 Years?"
+        }
+      ],
+      "subject": "the last person awake",
+      "change": "the room closing to a ring",
+      "mechanism_claim": "Staying awake builds up a chemical in the brain that sleep clears away, so the longer a person stays awake the more of it there is to clear.",
+      "scenes": [
+        {
+          "beat": "Hook: one window still lit in a dark row of windows, a figure standing at the glass.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: the whole street below, every window dark and one lamp burning behind the glass.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Change: the edges of the room close in as a ring, and only the middle of what you look at stays sharp.",
+          "template": "NEW:closing_ring"
+        },
+        {
+          "beat": "You read the same line twice and the words slide under each other.",
+          "template": "NEW:closing_ring"
+        },
+        {
+          "beat": "The lamp is on, then off, then on again, with no one touching it.",
+          "template": "NEW:closing_ring"
+        },
+        {
+          "beat": "Turn: you look down at the street and every dark window has a sleeping shape behind it; the town was never empty.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Reverse: through your own eye the street is a row of pale rectangles and one of them is yours.",
+          "template": "flip_transition"
+        },
+        {
+          "beat": "Return: you sit down on the floor with the lamp beside you and the ring opens out to the walls.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Just sleep.' and the lamp clicks off above it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape one lit window in a dark row of windows at night, a lone figure at the glass with the lamp behind them and the street empty below."
+    },
+    {
+      "id": "first-forest-floor",
+      "title": "What If You Woke Up in the First Forest",
+      "topic": "evolution & animals",
+      "family": "last-person-time",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "myAGmeMR_vQ",
+          "channel": "The Hidden Why",
+          "views": 1800000,
+          "multiple": 454,
+          "title": "What If You Woke Up 20,000 Years Ago?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "4gbXPSrve2k",
+          "channel": "AreYouInterested",
+          "views": 473000,
+          "multiple": 657,
+          "title": "What Happens If You Spray Vinegar on an Ant Colony?"
+        }
+      ],
+      "subject": "you in the first forest",
+      "change": "the rock splitting under a root",
+      "mechanism_claim": "A root that thickens inside a crack in rock wedges it apart, and the grit that falls out holds water and gives moss and seedlings somewhere to take hold.",
+      "scenes": [
+        {
+          "beat": "Hook: a pale trunk stands in mist with a person-sized gap of bare rock at its base.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: the ground as it was, flat grey rock in every direction, no soil, shallow roots lying across it.",
+          "template": "NEW:root_crack"
+        },
+        {
+          "beat": "Change: a root thickens inside a crack and the rock opens along the line of it.",
+          "template": "NEW:root_crack"
+        },
+        {
+          "beat": "You stand in the gap with rock walls either side of you and the root overhead.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Rain runs into the crack, the split widens and grit collects at the bottom of it.",
+          "template": "NEW:root_crack"
+        },
+        {
+          "beat": "Turn: green is already in the grit, small seedlings rooted in crushed rock.",
+          "template": "NEW:root_crack"
+        },
+        {
+          "beat": "Reverse: you look back the way you came and the flat you landed on is under trunks now.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Return: you put your hand down and it comes up with soil, not stone.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'New ground.' and a root is already crossing it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a huge pale trunk fills the left of the frame in mist, a small figure stands at its base on bare grey rock, and a black crack runs out of the root toward the viewer."
+    },
+    {
+      "id": "squid-erases-its-shadow",
+      "title": "Every Kind of Light the Deep Sea Makes",
+      "topic": "deep sea / ocean",
+      "family": "every-explained",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "UbUifWj5Hog",
+          "channel": "Beep Explores",
+          "views": 260000,
+          "multiple": 422,
+          "title": "Every Kind of Rain in the Universe, Explained in 10 minutes"
+        },
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 186000,
+          "multiple": null,
+          "title": "deep sea / ocean"
+        }
+      ],
+      "subject": "a deep-sea squid",
+      "change": "its own shadow disappearing",
+      "mechanism_claim": "Light made inside an animal's skin can be aimed downward to match the faint light coming from above, which takes away the dark shape its body would otherwise throw.",
+      "scenes": [
+        {
+          "beat": "Hook: a squid hangs in black water under a faint pale ceiling of light.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: through its eye the water above is a bright ceiling and everything below is a dark shape with an outline.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Change: a row of small lights switches on down its belly and matches the ceiling above it.",
+          "template": "NEW:glow_under"
+        },
+        {
+          "beat": "You hang below with your lamp, small, and the shape that was over you is gone.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "The lights throw one hard flash and the water in front of them goes white.",
+          "template": "NEW:glow_under"
+        },
+        {
+          "beat": "A cloud of glowing specks spills where ink would come from and hangs in the water.",
+          "template": "NEW:light_cloud"
+        },
+        {
+          "beat": "A single light on a stalk reaches out in front of its mouth and pulses.",
+          "template": "NEW:light_cloud"
+        },
+        {
+          "beat": "Turn: you sweep your lamp across it and every light on the animal goes out at once.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Nothing to see.' and the dark closes over it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a squid hangs in black water with a row of small lights down its belly matched to the pale ceiling above it, and a diver's lamp burning far below."
+    },
+    {
+      "id": "eye-fills-the-gap",
+      "title": "Every Kind of Trick Your Eye Plays on You",
+      "topic": "brain & perception",
+      "family": "every-explained",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "WlXX8rdUVYc",
+          "channel": "Clever Explainer",
+          "views": 607000,
+          "multiple": 397,
+          "title": "Every Dimension From 0D to 11D Explained in 10 Minutes"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "J0_1A9BHlQg",
+          "channel": "CORPUS",
+          "views": 531000,
+          "multiple": 415,
+          "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+        }
+      ],
+      "subject": "your eye",
+      "change": "the gap filling itself in",
+      "mechanism_claim": "The back of the eye has a spot with no light-catching cells, and the brain fills that spot with the pattern around it, so a hole in the picture is never seen as a hole.",
+      "scenes": [
+        {
+          "beat": "Hook: a lit white wall with a small dark gap at the edge of a painted ring.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: the eye in cut-away, a stalk of nerve at the back and one spot where no light-catching cells sit.",
+          "template": "NEW:eye_plate"
+        },
+        {
+          "beat": "Change: the gap fills with the pattern around it and the ring closes as if it was never broken.",
+          "template": "NEW:eye_plate"
+        },
+        {
+          "beat": "You stand in a bare room facing the white wall, small under the lamp.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You stare at a red square until it goes, and the white wall grows a green square in the same place.",
+          "template": "NEW:eye_plate"
+        },
+        {
+          "beat": "You watch lines run one way, then the still wall runs the other way.",
+          "template": "NEW:eye_plate"
+        },
+        {
+          "beat": "Turn: you flick your eyes across the room and the world arrives in small jumps, with the moving part missing.",
+          "template": "NEW:eye_plate"
+        },
+        {
+          "beat": "Return: you look back at the wall and the gap is still there, and still invisible.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Filled in.' and the card's own edge is unbroken.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a lit white wall with a painted ring on it and a dark gap at the ring's edge, and a small figure standing in front of it facing the wall."
+    },
+    {
+      "id": "blood-runs-backwards",
+      "title": "What If Your Blood Ran Backwards",
+      "topic": "human body hypotheticals",
+      "family": "second-person",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "TNPPcgO_Jvo",
+          "channel": "Wander Why",
+          "views": 381000,
+          "multiple": 353,
+          "title": "What If You Had Two Hearts?"
+        }
+      ],
+      "subject": "you, standing still",
+      "change": "the blood sliding back down the leg",
+      "mechanism_claim": "Blood returning up the legs is pushed by the squeeze of the muscles around the veins, and flaps inside the veins shut behind each push so it cannot slide back down.",
+      "scenes": [
+        {
+          "beat": "Hook: a leg in cut-away with one vein rising from the ankle, blood climbing it in steps.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: inside the vein, a pair of flaps closing behind each push from the calf.",
+          "template": "NEW:valve_flaps"
+        },
+        {
+          "beat": "Change: the flaps stop closing and the blood slides back down between pushes.",
+          "template": "NEW:valve_flaps"
+        },
+        {
+          "beat": "You stand still in a bare room, small, both feet flat on the boards.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "The ankles fill and the boot tops bite into them.",
+          "template": "NEW:filling_legs"
+        },
+        {
+          "beat": "Turn: your sight closes to a bright ring and the floor comes up to meet you.",
+          "template": "NEW:filling_legs"
+        },
+        {
+          "beat": "Return: flat on the boards, the blood runs level and the ring opens again.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "You lift your feet onto a chair and the ankles go down.",
+          "template": "NEW:filling_legs"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Lie down.' and it is set on the floor beside you.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a bare leg drawn in cut-away fills the middle of the frame, one vein swollen dark from ankle to knee, and the boards of a bare room below it."
+    },
+    {
+      "id": "splinter-comes-out",
+      "title": "What Happens If You Push a Splinter Into Your Finger",
+      "topic": "human body hypotheticals",
+      "family": "do-x-to-thing",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "TNPPcgO_Jvo",
+          "channel": "Wander Why",
+          "views": 381000,
+          "multiple": 353,
+          "title": "What If You Had Two Hearts?"
+        },
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 198000,
+          "multiple": null,
+          "title": "human body hypotheticals"
+        }
+      ],
+      "subject": "a splinter",
+      "change": "the splinter rising to the surface",
+      "mechanism_claim": "Skin answers a splinter by sending cells that wall it off and fluid that lifts it, so a foreign body is carried back out the way it came in.",
+      "scenes": [
+        {
+          "beat": "Hook: a fingertip in the lamp's light with a dark splinter standing in the skin.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Setup: cut into the finger, the splinter under the surface with a torn path behind it.",
+          "template": "NEW:swarm_plate"
+        },
+        {
+          "beat": "Change: cells crowd the splinter from every side and the skin above it goes red and tight.",
+          "template": "NEW:swarm_plate"
+        },
+        {
+          "beat": "You hold the finger under the tap, small at a big sink.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You dig at it with a needle and it only goes deeper.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Turn: fluid gathers under the skin and lifts the splinter toward the surface.",
+          "template": "NEW:swarm_plate"
+        },
+        {
+          "beat": "The crowd keeps coming, more of it than the splinter deserves.",
+          "template": "NEW:swarm_plate"
+        },
+        {
+          "beat": "Time passes in the plate and the splinter rides up in a ridge of skin.",
+          "template": "NEW:swarm_plate"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Pushed out.' and the fingertip presses it flat.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "In wide landscape a fingertip fills the middle of the frame under a lamp, a dark splinter standing in the skin and a red ridge of it pushing up around the shaft."
+    }
+  ]
+}

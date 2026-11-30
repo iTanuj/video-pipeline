@@ -1,0 +1,76 @@
+{
+  "gates": [
+    {
+      "gate": "0_scout",
+      "file": "productions/_scout/2026-11-25/shortlist.md",
+      "sha256": "f81aa5fc9ebec27d526c14df9e5e489fca07211e30923e7eaa5ca2ce33b702af",
+      "decided_by": "user",
+      "at": "2026-11-24T19:18:47Z",
+      "note": "picked shark-in-river-water (user, 2026-11-25)"
+    },
+    {
+      "gate": "2_concept",
+      "file": "02_concepts.json",
+      "sha256": "c430a229778fc27386c6909e8e8b33f71f0b5c3840d7f5323d1fff23bcb9c5bb",
+      "decided_by": "user",
+      "at": "2026-11-25T02:34:53Z",
+      "note": "B with C's ending; title 'What Happens If You Put a Shark in River Water'"
+    },
+    {
+      "gate": "3_script",
+      "file": "03_script.json",
+      "sha256": "189133b460bed1548a1453359209a207ed07c99191a5734a9d33ed2549035565",
+      "decided_by": "user",
+      "at": "2026-11-25T04:22:18Z",
+      "note": "approved long-form rewrite (52 lines, 659 words), 2026-11-25"
+    },
+    {
+      "gate": "3_script",
+      "file": "03_script.json",
+      "sha256": "e1831ab1362501acf08ab2b599064bffeb1e9b776f6ebe11e6438c54995e3c80",
+      "decided_by": "user",
+      "at": "2026-11-25T05:45:42Z",
+      "note": "approved 776-word script with cold-water chapter, speed 0.90 (clip B), 2026-11-25"
+    },
+    {
+      "gate": "5_storyboard",
+      "file": "05_storyboard.json",
+      "sha256": "671f51912926f0f2553c42332f3599cf74a25905088086a6a5e8c6cc908fb12f",
+      "decided_by": "user",
+      "at": "2026-11-26T04:18:38Z",
+      "note": "user approved the stills 2026-11-26 (preview v7); S35 accepted as 5th still hold"
+    },
+    {
+      "gate": "5_storyboard",
+      "file": "05_storyboard.json",
+      "sha256": "8cb0fe9850d38dc8ac484cb991b4f0b9a8044760183f87c3c941121012d500f0",
+      "decided_by": "orchestrator",
+      "at": "2026-11-26T06:27:01Z",
+      "note": "sound only: music_plan (user-picked Slowly running) + 13 sfx added; scenes and captions identical to user-approved v8 (timeline diff checked)"
+    },
+    {
+      "gate": "8_preview",
+      "file": "productions/shark-in-river-water/renders/final_mastered.mp4",
+      "sha256": "1abd0ef09855db7bc2d60c35595516b6f178c9685c9f5675c50aa4ee148d20a9",
+      "decided_by": "user",
+      "at": "2026-11-26T06:36:04Z",
+      "note": "user watched final cut with music: letsgo"
+    },
+    {
+      "gate": "5_storyboard",
+      "file": "05_storyboard.json",
+      "sha256": "f04d62d55d56bb0011034cfdef65f8e496e8d1092522565fbc826fb36415b24b",
+      "decided_by": "orchestrator",
+      "at": "2026-11-26T09:13:51Z",
+      "note": "captionStyle none + 18 slide-in callouts (user picked D1 2026-11-26); 7 placements and 6 texts corrected by orchestrator after a contact-sheet check; scenes unchanged"
+    },
+    {
+      "gate": "8_preview",
+      "file": "productions/shark-in-river-water/renders/final_mastered.mp4",
+      "sha256": "70056c072ddf3d59c0f894e82710a6521da00c03b53fec7506dd95958ef230b3",
+      "decided_by": "user",
+      "at": "2026-11-26T11:24:33Z",
+      "note": "user rewatched callout cut 2026-11-26: 'Fine'. Accepts QA FAIL on stillness (S17 .42, S38 .45, S45 .44) and subject_stillness (S37 51.0, S44 61.8); same pictures as approved cut, earlier pass came from caption motion. captions.srt upload required."
+    }
+  ]
+}

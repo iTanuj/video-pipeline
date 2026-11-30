@@ -1,0 +1,81 @@
+# Thresholds for the final QA gate (`studio qa <slug>`).
+#
+# Every value here is a gate the finished render must clear. The gate measures
+# the file itself with FFmpeg; nothing is taken on trust from an earlier stage.
+# Change a number here rather than editing studio/qa.py.
+
+video:
+  # Fallback frame size: the gate reads width/height from the timeline being
+  # checked, and uses these only if that timeline has none.
+  width: 1080
+  height: 1920
+  fps: 30
+  # How far the finished file may drift from the timeline before it blocks.
+  duration_tolerance_seconds: 1.0
+
+picture:
+  # A black stretch longer than this fails the gate.
+  black_min_duration_seconds: 0.5
+  # Unexplained freezes longer than this fail; a scene may hold its own tail.
+  freeze_min_duration_seconds: 1.0
+  freeze_max_unexplained_seconds: 2.5
+  hold_tail_fraction: 0.35
+  hold_tail_max_seconds: 3.0
+  # Scene stillness: consecutive frames are compared as 270x480 grey images.
+  # A frame pair is "still" when the mean absolute luma difference, normalised
+  # to 0-1, is below still_frame_delta. 0.00235 is 0.6/255, about two thirds of
+  # one code value. A scene whose still fraction exceeds still_scene_max is
+  # dead air and fails the gate. The pilot's 16 of 19 scenes cleared it.
+  still_frame_delta: 0.00235
+  still_scene_max_fraction: 0.40
+  # Deliberate holds: the user may approve a long-form film freezing a scene on
+  # purpose (a cold kill, an end card). The storyboard records
+  # qa.hold_reason on that scene and both stillness checks then report its
+  # numbers without counting it. Honoured only on a landscape film, at most
+  # still_hold_max_scenes scenes, each no longer than still_hold_max_seconds;
+  # otherwise both checks fail and say why. Thresholds above never move.
+  still_hold_max_scenes: 5
+  still_hold_max_seconds: 8.5
+  # Subject stillness: the whole-frame metric above is fooled by a slow zoom or
+  # drift of a grainy background, which changes every pixel while the subject
+  # sits frozen. This second metric estimates the global translation between
+  # frames (phase correlation on blurred, halved grey frames), undoes it, then
+  # diffs the middle subject_centre_fraction of the frame - or a per-scene
+  # qa.subject_rect [x,y,w,h] in 1080x1920 coords when the timeline gives one.
+  # Per frame pair the compensated diff below subject_still_delta counts as
+  # still; a scene whose subject is still for more than subject_still_max_pct
+  # of its length fails the gate. Both checks report: this one catches a frozen
+  # subject inside a moving shot, the old one catches a truly static scene.
+  subject_still_delta: 0.006
+  subject_still_max_pct: 50.0
+  subject_centre_fraction: 0.60
+  # Motion mask: burned-in captions and callout pills move even when the picture
+  # underneath is frozen, so both stillness checks ignore the bands below. Each
+  # band is [x, y, w, h] as a fraction of the frame; the default is the bottom
+  # caption strip of each format (landscape: the lower fifth, portrait: the
+  # lower third). Bands apply only when the film burns captions in; with
+  # captionStyle none that strip is scene art and still counts as motion.
+  # Masked pixels are set equal in both frames and dropped from the average, so
+  # they cannot add motion or dilute the delta measured on the rest of the
+  # frame. A scene may also carry its own qa.mask_rects [[x,y,w,h], ...] in
+  # frame pixels (a callout pill); those are masked in any style. Set
+  # motion_mask_enabled false to measure the raw file again.
+  motion_mask_enabled: true
+  motion_mask_bands:
+    landscape: [[0.0, 0.80, 1.0, 0.20]]
+    portrait: [[0.0, 0.70, 1.0, 0.30]]
+
+audio:
+  # Platform normalisation target. The mastered file must land inside the
+  # tolerance or upload will change the gain unexpectedly.
+  loudness_lufs: -14.0
+  loudness_tolerance_lu: 1.0
+  true_peak_dbtp: -1.0
+
+captions:
+  # Fraction of spoken time that must be covered by a visible caption line.
+  min_coverage: 0.90
+
+cues:
+  # Warn (do not fail) when a stretch this long has no SFX cue and no scene cut.
+  gap_seconds: 5.0

@@ -1,0 +1,9 @@
+# Videos the Studio app must never delete.
+#
+# Editable by hand: add `- slug: <name>` with a short `reason:`. The reason is shown
+# on the video's page instead of a Delete button, and a delete request is refused.
+protected:
+  - slug: flashlight-ocean
+    reason: The app's own tests and picture checks use this video.
+  - slug: chameleon-mirror-box
+    reason: The app's own tests and picture checks use this video.

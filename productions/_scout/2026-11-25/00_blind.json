@@ -1,0 +1,174 @@
+{
+  "premises": [
+    {
+      "id": "shadow-leaves-you",
+      "answer": {
+        "subject": "A person alone in a lamplit room experimenting with the shadows their body casts on a wall and floor.",
+        "change": "The shadows shift and multiply as lamps are added and moved, then are erased when a wall is painted white and the lamps are switched off.",
+        "what_happens": "A lamp clicks on and a body's shadow snaps onto the wall, taller than the body itself. The person steps aside but the shadow stays put, and an arm raised is echoed a beat late. A second lamp brings a second wrong shadow. Looking down the beam, the wall shows only what light misses. The wall is painted white and the shadow thins to the shape of the body's absence, then the lamp is switched off and the dark becomes even. It ends on a one-star card reading 'Not a thing.' lying on the boards with no shadow under it."
+      },
+      "raw": "{\"subject\": \"A person alone in a lamplit room experimenting with the shadows their body casts on a wall and floor.\", \"change\": \"The shadows shift and multiply as lamps are added and moved, then are erased when a wall is painted white and the lamps are switched off.\", \"what_happens\": \"A lamp clicks on and a body's shadow snaps onto the wall, taller than the body itself. The person steps aside but the shadow stays put, and an arm raised is echoed a beat late. A second lamp brings a second wrong shadow. Looking down the beam, the wall shows only what light misses. The wall is painted white and the shadow thins to the shape of the body's absence, then the lamp is switched off and the dark becomes even. It ends on a one-star card reading 'Not a thing.' lying on the boards with no shadow under it.\"}",
+      "passed": true,
+      "matched_subject": [
+        "lamplit",
+        "room"
+      ],
+      "matched_change": [
+        "shado"
+      ]
+    },
+    {
+      "id": "gecko-loses-its-grip",
+      "answer": {
+        "subject": "A gecko hanging upside-down on a ceiling, one dusty foot splayed in the light.",
+        "change": "The foot goes from clean, to a dust-covered mat of hairs that loses grip, to being brushed and licked clean again, and finally regains a firm hold.",
+        "what_happens": "The gecko hangs under a ceiling with one foot in the light. A close-up shows its toe covered in dense hairs, but grey grit settles into them so the hairs stop reaching the surface and it starts to slip. A person stands on a chair and dusts the foot, and the gecko slides a little. From the gecko's view the ceiling is loose grit with a few clean patches. The gecko lifts the foot, draws it through its mouth to clean off the grit, then presses it down and holds firmly with no sliding. The video ends with a one-star card reading 'Wiped it clean.' and a clean foot set on the card's corner."
+      },
+      "raw": "{\"subject\": \"A gecko hanging upside-down on a ceiling, one dusty foot splayed in the light.\", \"change\": \"The foot goes from clean, to a dust-covered mat of hairs that loses grip, to being brushed and licked clean again, and finally regains a firm hold.\", \"what_happens\": \"The gecko hangs under a ceiling with one foot in the light. A close-up shows its toe covered in dense hairs, but grey grit settles into them so the hairs stop reaching the surface and it starts to slip. A person stands on a chair and dusts the foot, and the gecko slides a little. From the gecko's view the ceiling is loose grit with a few clean patches. The gecko lifts the foot, draws it through its mouth to clean off the grit, then presses it down and holds firmly with no sliding. The video ends with a one-star card reading 'Wiped it clean.' and a clean foot set on the card's corner.\"}",
+      "passed": true,
+      "matched_subject": [
+        "gecko"
+      ],
+      "matched_change": [
+        "grip",
+        "toes"
+      ]
+    },
+    {
+      "id": "wood-frog-freezes-solid",
+      "answer": {
+        "subject": "a wood frog frozen solid on brown leaves, ice needles fanning out from under its skin and one eye filmed white",
+        "change": "frost creeps across the leaf and ice runs through the gaps between its cells until the frog stiffens and its eye films over, then the sun thaws it and the ice clears",
+        "what_happens": "the frog freezes solid under a spreading fan of ice and its body goes still, then the sun comes out, a bead of water runs off its back, its thawed eye opens on a smear of light, and its front foot grips the leaf and pulls it out of frame, with a card reading 'Woke up anyway.'"
+      },
+      "raw": "{\"subject\": \"a wood frog frozen solid on brown leaves, ice needles fanning out from under its skin and one eye filmed white\", \"change\": \"frost creeps across the leaf and ice runs through the gaps between its cells until the frog stiffens and its eye films over, then the sun thaws it and the ice clears\", \"what_happens\": \"the frog freezes solid under a spreading fan of ice and its body goes still, then the sun comes out, a bead of water runs off its back, its thawed eye opens on a smear of light, and its front foot grips the leaf and pulls it out of frame, with a card reading 'Woke up anyway.'\"}",
+      "passed": true,
+      "matched_subject": [
+        "frog",
+        "wood"
+      ],
+      "matched_change": [
+        "ice",
+        "skin",
+        "sprea"
+      ]
+    },
+    {
+      "id": "shark-in-river-water",
+      "answer": {
+        "subject": "A grey shark swimming up a brown freshwater river, shown both outside (dorsal fin breaking the muddy surface) and inside via a cut-away of its gills with water arrows crossing inward.",
+        "change": "The water drawn across the gill wall visibly shifts from fresh river water inward into the shark's blood, then the river itself turns saltier as the shark reaches and crosses back over the salt bar.",
+        "what_happens": "The shark swims into the wrong (freshwater) river; a cutaway shows water crossing its gill wall into the blood as it pumps water through the gills. 'You' stand waist-deep in the river, drop a lamp, and watch silt cloud around the passing shape. The shark turns to hold its head downstream where the water runs saltier, sees the narrow bright way out, slides back over the bar into salt water, and a one-star card reads 'Wrong river.' with the fin crossing in front of it."
+      },
+      "raw": "{\"subject\": \"A grey shark swimming up a brown freshwater river, shown both outside (dorsal fin breaking the muddy surface) and inside via a cut-away of its gills with water arrows crossing inward.\", \"change\": \"The water drawn across the gill wall visibly shifts from fresh river water inward into the shark's blood, then the river itself turns saltier as the shark reaches and crosses back over the salt bar.\", \"what_happens\": \"The shark swims into the wrong (freshwater) river; a cutaway shows water crossing its gill wall into the blood as it pumps water through the gills. 'You' stand waist-deep in the river, drop a lamp, and watch silt cloud around the passing shape. The shark turns to hold its head downstream where the water runs saltier, sees the narrow bright way out, slides back over the bar into salt water, and a one-star card reads 'Wrong river.' with the fin crossing in front of it.\"}",
+      "passed": true,
+      "matched_subject": [
+        "shark"
+      ],
+      "matched_change": [
+        "cross",
+        "gills",
+        "water"
+      ]
+    },
+    {
+      "id": "last-one-awake",
+      "answer": {
+        "subject": "A person alone in a lit room at night, looking out over a dark street from a window.",
+        "change": "The scene shifts from a wide view of one lit window and a dark town, through a tightening, blurring frame and a flickering lamp, to a reverse view through the viewer's own eye, ending in a dim room with a 'Just sleep.' card as the lamp goes out.",
+        "what_happens": "A lone figure stands at a lit window above an empty dark street. The frame narrows into a ring that keeps only the center sharp, and a line of text doubles and slides beneath itself. The lamp turns off and on by itself. Looking down, the viewer sees a sleeping shape in every dark window, realizing the town was never empty. The view reverses to show the street as pale rectangles, one of them the viewer's own. The viewer sits on the floor beside the lamp as the ring opens wide, and a one-star card reads 'Just sleep.' before the lamp clicks off."
+      },
+      "raw": "{\"subject\": \"A person alone in a lit room at night, looking out over a dark street from a window.\", \"change\": \"The scene shifts from a wide view of one lit window and a dark town, through a tightening, blurring frame and a flickering lamp, to a reverse view through the viewer's own eye, ending in a dim room with a 'Just sleep.' card as the lamp goes out.\", \"what_happens\": \"A lone figure stands at a lit window above an empty dark street. The frame narrows into a ring that keeps only the center sharp, and a line of text doubles and slides beneath itself. The lamp turns off and on by itself. Looking down, the viewer sees a sleeping shape in every dark window, realizing the town was never empty. The view reverses to show the street as pale rectangles, one of them the viewer's own. The viewer sits on the floor beside the lamp as the ring opens wide, and a one-star card reads 'Just sleep.' before the lamp clicks off.\"}",
+      "passed": true,
+      "matched_subject": [
+        "person"
+      ],
+      "matched_change": [
+        "ring",
+        "room"
+      ]
+    },
+    {
+      "id": "first-forest-floor",
+      "answer": {
+        "subject": "A pale tree trunk in mist, standing on bare grey rock with a crack running from its root, and a small human figure at its base.",
+        "change": "The bare rock ground transforms into soil: a root thickens and splits the rock, rain collects grit, seedlings take root, and the landscape gradually fills with tree trunks until the rock is replaced by new soil.",
+        "what_happens": "A person stands in a misty landscape beside a huge pale trunk on flat grey rock with no soil. A root thickens inside a crack and the rock opens along it, leaving the viewer standing in a gap with rock walls and the root overhead. Rain runs into the widening split and grit collects at the bottom, where green seedlings take root in the crushed rock. Looking back, the flat ground is now covered in trunks, and when the person puts a hand down it comes up with soil instead of stone. The video ends on a one-star card reading 'New ground.' with a root already crossing it."
+      },
+      "raw": "{\"subject\": \"A pale tree trunk in mist, standing on bare grey rock with a crack running from its root, and a small human figure at its base.\", \"change\": \"The bare rock ground transforms into soil: a root thickens and splits the rock, rain collects grit, seedlings take root, and the landscape gradually fills with tree trunks until the rock is replaced by new soil.\", \"what_happens\": \"A person stands in a misty landscape beside a huge pale trunk on flat grey rock with no soil. A root thickens inside a crack and the rock opens along it, leaving the viewer standing in a gap with rock walls and the root overhead. Rain runs into the widening split and grit collects at the bottom, where green seedlings take root in the crushed rock. Looking back, the flat ground is now covered in trunks, and when the person puts a hand down it comes up with soil instead of stone. The video ends on a one-star card reading 'New ground.' with a root already crossing it.\"}",
+      "passed": false,
+      "matched_subject": [],
+      "matched_change": [
+        "rock",
+        "root",
+        "split"
+      ]
+    },
+    {
+      "id": "squid-erases-its-shadow",
+      "answer": {
+        "subject": "A squid hanging in black water, its belly lined with small lights matched to a pale ceiling of light above, while a diver's lamp glows far below.",
+        "change": "The squid's belly lights switch on, flash hard to whiten the water, spill a cloud of glowing specks like ink, extend a pulsing light on a stalk, then all its lights cut out at once when the diver's lamp sweeps across it.",
+        "what_happens": "A squid drifts in dark water beneath a faint ceiling of light, seen from a diver's viewpoint. Its row of belly lights turn on to match the ceiling, then emit one hard flash that whites out the water. A cloud of glowing specks spills from it like ink, and a single light on a stalk pulses in front of its mouth. When the diver sweeps the lamp over it, every light on the squid goes out at once, and a card reading 'Nothing to see.' closes out as the dark swallows it."
+      },
+      "raw": "{\"subject\": \"A squid hanging in black water, its belly lined with small lights matched to a pale ceiling of light above, while a diver's lamp glows far below.\", \"change\": \"The squid's belly lights switch on, flash hard to whiten the water, spill a cloud of glowing specks like ink, extend a pulsing light on a stalk, then all its lights cut out at once when the diver's lamp sweeps across it.\", \"what_happens\": \"A squid drifts in dark water beneath a faint ceiling of light, seen from a diver's viewpoint. Its row of belly lights turn on to match the ceiling, then emit one hard flash that whites out the water. A cloud of glowing specks spills from it like ink, and a single light on a stalk pulses in front of its mouth. When the diver sweeps the lamp over it, every light on the squid goes out at once, and a card reading 'Nothing to see.' closes out as the dark swallows it.\"}",
+      "passed": false,
+      "matched_subject": [
+        "squid"
+      ],
+      "matched_change": []
+    },
+    {
+      "id": "eye-fills-the-gap",
+      "answer": {
+        "subject": "The eye's blind spot and how the brain fills in missing vision.",
+        "change": "A dark gap at the edge of a painted ring fills in with the surrounding pattern, the ring closes as if never broken, and later a red square fades while a green square appears in its place on the wall.",
+        "what_happens": "A small figure stands in a bare room facing a lit white wall with a painted ring that has a gap at its edge. A cut-away shows the eye with a stalk of nerve at the back and one spot with no light-catching cells. The gap fills in with the surrounding pattern and the ring closes as if unbroken. The person then stares at a red square until it vanishes and a green square grows in the same spot, watches lines run one way while the still wall seems to run the other, and flicks their eyes across the room so the world arrives in small jumps with the moving part missing. Looking back, the gap is still there and still invisible. A one-star card reads 'Filled in.' with its own edge unbroken."
+      },
+      "raw": "{\"subject\": \"The eye's blind spot and how the brain fills in missing vision.\", \"change\": \"A dark gap at the edge of a painted ring fills in with the surrounding pattern, the ring closes as if never broken, and later a red square fades while a green square appears in its place on the wall.\", \"what_happens\": \"A small figure stands in a bare room facing a lit white wall with a painted ring that has a gap at its edge. A cut-away shows the eye with a stalk of nerve at the back and one spot with no light-catching cells. The gap fills in with the surrounding pattern and the ring closes as if unbroken. The person then stares at a red square until it vanishes and a green square grows in the same spot, watches lines run one way while the still wall seems to run the other, and flicks their eyes across the room so the world arrives in small jumps with the moving part missing. Looking back, the gap is still there and still invisible. A one-star card reads 'Filled in.' with its own edge unbroken.\"}",
+      "passed": true,
+      "matched_subject": [
+        "eye"
+      ],
+      "matched_change": [
+        "gap"
+      ]
+    },
+    {
+      "id": "blood-runs-backwards",
+      "answer": {
+        "subject": "A bare leg shown in medical cut-away, its swollen dark vein and the surrounding calf, standing on the boards of a bare room.",
+        "change": "The one-way flaps inside the vein stop closing, so pooled blood slides back down instead of being pushed up; later the feet and swollen ankles lift onto a chair and the ankles go down.",
+        "what_happens": "The video explains venous return: blood is pushed up the leg vein in steps by flaps that close behind each calf squeeze, until the flaps fail and blood slides back down between pushes. The person stands still and the ankles swell against their boot tops, then faints as vision narrows to a bright ring and the floor rises. Flat on the floor, the blood levels out and sight returns. Lifting the feet onto a chair drains the ankles, and a one-star card reading 'Lie down.' is set on the floor beside them."
+      },
+      "raw": "{\"subject\": \"A bare leg shown in medical cut-away, its swollen dark vein and the surrounding calf, standing on the boards of a bare room.\", \"change\": \"The one-way flaps inside the vein stop closing, so pooled blood slides back down instead of being pushed up; later the feet and swollen ankles lift onto a chair and the ankles go down.\", \"what_happens\": \"The video explains venous return: blood is pushed up the leg vein in steps by flaps that close behind each calf squeeze, until the flaps fail and blood slides back down between pushes. The person stands still and the ankles swell against their boot tops, then faints as vision narrows to a bright ring and the floor rises. Flat on the floor, the blood levels out and sight returns. Lifting the feet onto a chair drains the ankles, and a one-star card reading 'Lie down.' is set on the floor beside them.\"}",
+      "passed": true,
+      "matched_subject": [
+        "standing"
+      ],
+      "matched_change": [
+        "back",
+        "blood",
+        "down",
+        "leg"
+      ]
+    },
+    {
+      "id": "splinter-comes-out",
+      "answer": {
+        "subject": "A dark splinter lodged in a fingertip, seen in close-up under a lamp.",
+        "change": "The splinter goes from sitting under intact skin to being slowly worked toward the surface as the surrounding flesh swells red, fluids gather beneath it, and a ridge of skin rises around the shaft until it is finally pushed out.",
+        "what_happens": "A finger with a splinter is shown under bright light, then cut open to reveal the splinter buried beneath the skin with a torn path behind it. Immune cells crowd in and the skin turns red and tight. Held under a tap, the splinter only digs deeper when poked with a needle. Fluid then gathers and lifts the splinter upward, the crowd of cells keeps swelling more than the splinter deserves, and over time it rides up in a ridge of skin until the fingertip presses a one-star 'Pushed out.' card flat."
+      },
+      "raw": "{\"subject\": \"A dark splinter lodged in a fingertip, seen in close-up under a lamp.\", \"change\": \"The splinter goes from sitting under intact skin to being slowly worked toward the surface as the surrounding flesh swells red, fluids gather beneath it, and a ridge of skin rises around the shaft until it is finally pushed out.\", \"what_happens\": \"A finger with a splinter is shown under bright light, then cut open to reveal the splinter buried beneath the skin with a torn path behind it. Immune cells crowd in and the skin turns red and tight. Held under a tap, the splinter only digs deeper when poked with a needle. Fluid then gathers and lifts the splinter upward, the crowd of cells keeps swelling more than the splinter deserves, and over time it rides up in a ridge of skin until the fingertip presses a one-star 'Pushed out.' card flat.\"}",
+      "passed": true,
+      "matched_subject": [
+        "splinter"
+      ],
+      "matched_change": [
+        "splin",
+        "surfa"
+      ]
+    }
+  ]
+}

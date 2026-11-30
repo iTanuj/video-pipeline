@@ -1,0 +1,229 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-scams style frame. Techniques: halftone(), paper + grain and stamp filter after
+     Lemo-Opuscar halftone-dossier (MIT); scissor-cut edges after spy-titles (MIT). Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #EFE6D6; }
+#stage, #paper, #fx, #hudlayer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+#paper { mix-blend-mode: multiply; pointer-events: none; }
+#fx { pointer-events: none; }
+.mul { mix-blend-mode: multiply; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="stampInk" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="11" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="3" seed="21" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 6.2" result="gm"/>
+      <feComposite in="d" in2="gm" operator="in"/>
+    </filter>
+    <filter id="paperShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="6" result="b"/>
+      <feFlood flood-color="#2A2218" flood-opacity="0.32"/><feComposite in2="b" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="world"></g>
+</svg>
+<canvas id="paper" width="1920" height="1080"></canvas>
+<canvas id="fx" width="1920" height="1080"></canvas>
+<div id="hudlayer"></div>
+<script src="logos.js"></script>
+<script src="badge.js"></script>
+<script>
+// ---------- palette: paper ground, one dark ink, one overprint grey, the brand accent ----------
+const C = { paper: '#EFE6D6', screen: '#F7F1E6', ink: '#161A22', over: '#A99F8F', fog: '#DCD1BE', sleeve: '#4A453F', acc: LT.BRAND.accent };
+const NS = 'http://www.w3.org/2000/svg';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = t => 1 - Math.pow(1 - clamp(t), 3), eIn = t => clamp(t) ** 3;
+const back = (t, s = 1.6) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function el(tag, attrs = {}, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function txt(parent, s, attrs) { const e = el('text', attrs, parent); e.textContent = s; return e; }
+
+// halftone: rotated grid of dots, radius from a density field (after halftone-dossier)
+function halftone(parent, { x0 = 0, y0 = 0, w = 1920, h = 1080, step = 22, angle = 15, color, f, maxK = 0.66, attrs = {} }) {
+  const a = angle * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a);
+  const n = Math.ceil(Math.hypot(w, h) / step / 2) + 2; let d = '';
+  for (let i = -n; i <= n; i++) for (let j = -n; j <= n; j++) {
+    const u = i * step, v = j * step, x = x0 + w / 2 + u * ca - v * sa, y = y0 + h / 2 + u * sa + v * ca;
+    if (x < x0 - step || x > x0 + w + step || y < y0 - step || y > y0 + h + step) continue;
+    const s = clamp(f(x, y)); if (s < 0.05) continue; const r = s * step * maxK;
+    d += `M${(x - r).toFixed(1)} ${y.toFixed(1)}a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(2 * r).toFixed(1)} 0a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(-2 * r).toFixed(1)} 0`;
+  }
+  return el('path', { d, fill: color, ...attrs }, parent);
+}
+const radial = (cx, cy, R, pw = 1.2) => (x, y) => Math.pow(clamp(1 - Math.hypot(x - cx, y - cy) / R), pw);
+
+// scissor-cut edge (after spy-titles): resample every ~10 px, displace along the normal by smooth noise; cut once, cache
+function cutPath(pts, { amp = 1.8, seed = 1, stepPx = 10 } = {}) {
+  const r = rng(seed), out = [];
+  const ph = [r() * 6.28, r() * 6.28, r() * 6.28];
+  let acc = 0;
+  for (let i = 0; i < pts.length; i++) {
+    const [x0, y0] = pts[i], [x1, y1] = pts[(i + 1) % pts.length];
+    const L = Math.hypot(x1 - x0, y1 - y0), n = Math.max(1, Math.round(L / stepPx));
+    const nx = -(y1 - y0) / (L || 1), ny = (x1 - x0) / (L || 1);
+    for (let k = 0; k < n; k++) {
+      const u = k / n, s = acc + u * L;
+      let dd = amp * (0.6 * Math.sin(s * 0.021 + ph[0]) + 0.4 * Math.sin(s * 0.057 + ph[1]));
+      if (r() < 0.012) dd -= 1.6;   // rare notch
+      out.push([x0 + (x1 - x0) * u + nx * dd, y0 + (y1 - y0) * u + ny * dd]);
+    }
+    acc += L;
+  }
+  return 'M' + out.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') + ' Z';
+}
+function roundRect(x, y, w, h, r, seg = 6) {
+  const P = [], cs = [[x + w - r, y + r, -90], [x + w - r, y + h - r, 0], [x + r, y + h - r, 90], [x + r, y + r, 180]];
+  for (const [cx, cy, a0] of cs) for (let i = 0; i <= seg; i++) { const a = (a0 + 90 * i / seg) * Math.PI / 180; P.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); }
+  return P;
+}
+function stampEl(parent, str, { size = 64, color = C.acc, padX = 34, padY = 18, border = 8 } = {}) {
+  const g = el('g', {}, parent), inner = el('g', { filter: 'url(#stampInk)' }, g);
+  const t = txt(inner, str, { x: 0, y: size * 0.36, 'font-size': size, 'font-weight': 900, fill: color, 'text-anchor': 'middle', 'letter-spacing': '0.02em' });
+  const w = t.getComputedTextLength() + padX * 2, h = size * 1.02 + padY * 2;
+  el('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 14, fill: 'none', stroke: color, 'stroke-width': border }, inner);
+  el('rect', { x: -w / 2 + border * 1.7, y: -h / 2 + border * 1.7, width: w - border * 3.4, height: h - border * 3.4, rx: 8, fill: 'none', stroke: color, 'stroke-width': border * 0.35 }, inner);
+  inner.insertBefore(inner.lastChild, t); inner.insertBefore(inner.lastChild, t);
+  return g;
+}
+
+// ---------- paper + grain (after halftone-dossier) ----------
+function buildPaper() {
+  const cv = document.getElementById('paper'), ctx = cv.getContext('2d'), r = rng(3);
+  const small = document.createElement('canvas'); small.width = 96; small.height = 54;
+  const sctx = small.getContext('2d'), sim = sctx.createImageData(96, 54);
+  for (let i = 0; i < sim.data.length; i += 4) { const v = 243 + r() * 12; sim.data[i] = sim.data[i + 1] = sim.data[i + 2] = v; sim.data[i + 3] = 255; }
+  sctx.putImageData(sim, 0, 0); ctx.imageSmoothingEnabled = true; ctx.drawImage(small, 0, 0, 1920, 1080);
+  const b = ctx.getImageData(0, 0, 1920, 1080);
+  for (let i = 0; i < b.data.length; i += 4) { const n = (r() - 0.5) * 22; b.data[i] = clamp(b.data[i] + n, 0, 255); b.data[i + 1] = clamp(b.data[i + 1] + n, 0, 255); b.data[i + 2] = clamp(b.data[i + 2] + n - 4, 0, 255); }
+  ctx.putImageData(b, 0, 0);
+  const gr = ctx.createRadialGradient(960, 540, 420, 960, 540, 1150);
+  gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(120,100,80,0.30)');
+  ctx.fillStyle = gr; ctx.fillRect(0, 0, 1920, 1080);
+  ctx.strokeStyle = 'rgba(140,120,100,0.16)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(960, 0); ctx.lineTo(962, 1080); ctx.stroke();
+}
+function drawFx(frame) {
+  const ctx = document.getElementById('fx').getContext('2d'); ctx.clearRect(0, 0, 1920, 1080);
+  const r = rng(1000 + Math.floor(frame / 2));
+  ctx.fillStyle = 'rgba(250,244,232,0.7)';
+  for (let i = 0; i < 420; i++) { ctx.beginPath(); ctx.arc(r() * 1920, r() * 1080, 0.6 + r() * 1.6, 0, 7); ctx.fill(); }
+  ctx.fillStyle = 'rgba(22,26,34,0.22)';
+  for (let i = 0; i < 70; i++) { ctx.beginPath(); ctx.arc(r() * 1920, r() * 1080, 0.6 + r() * 1.2, 0, 7); ctx.fill(); }
+}
+
+// ---------- the card: CASE LT-014, exhibit 04 "the exit fee" ----------
+const W = document.getElementById('world');
+const A = {};  // animated groups
+function build() {
+  el('rect', { width: 1920, height: 1080, fill: C.paper }, W);
+  // giant halftone numeral, bleeding off the bottom-left (numbered exhibits)
+  const num = el('g', {}, W);
+  el('clipPath', { id: 'numClip' }, num).appendChild(Object.assign(el('text', { x: -30, y: 1215, 'font-size': 820, 'font-weight': 900, 'letter-spacing': '-0.04em' }), { textContent: '04' }));
+  txt(num, '04', { x: -30, y: 1215, 'font-size': 820, 'font-weight': 900, fill: C.fog, 'letter-spacing': '-0.04em' });
+  const hg = el('g', { 'clip-path': 'url(#numClip)', class: 'mul' }, num);
+  halftone(hg, { x0: -40, y0: 520, w: 900, h: 560, step: 22, angle: 45, color: C.over, f: (x, y) => 0.25 + 0.55 * clamp((y - 600) / 480), maxK: 0.62 });
+  A.num = num;
+
+  // halo of dots behind the exhibit: dot density = tension
+  A.halo = halftone(W, { step: 22, angle: 15, color: C.over, f: radial(1340, 500, 470, 1.3), maxK: 0.6, attrs: { class: 'mul', opacity: 0.85 } });
+
+  // headline with misregistration shadow
+  const hl = el('g', {}, W);
+  txt(hl, 'The exit fee.', { x: 128, y: 318, 'font-size': 150, 'font-weight': 900, fill: C.over, class: 'mul', 'letter-spacing': '-0.03em', transform: 'translate(8 8)' });
+  txt(hl, 'The exit fee.', { x: 128, y: 318, 'font-size': 150, 'font-weight': 900, fill: C.ink, 'letter-spacing': '-0.03em' });
+  A.hl = hl;
+
+  // ledger: the bureaucratic apparatus
+  const lg = el('g', { transform: 'translate(134 392)' }, W);
+  const rows = [['DAY 41 OF THE "INVESTMENT"', ''], ['BALANCE THE APP SHOWS', '$48,200'], ['BALANCE YOU CAN WITHDRAW', '$0']];
+  rows.forEach(([k, v], i) => {
+    const y = i * 58;
+    el('line', { x1: 0, x2: 640, y1: y, y2: y, stroke: C.ink, 'stroke-width': i ? 1.5 : 3 }, lg);
+    txt(lg, k, { x: 0, y: y + 40, 'font-size': 25, 'font-weight': 700, fill: C.ink, 'letter-spacing': '0.06em' });
+    if (v) txt(lg, v, { x: 640, y: y + 41, 'font-size': 32, 'font-weight': 800, fill: C.ink, 'text-anchor': 'end' });
+  });
+  el('line', { x1: 0, x2: 640, y1: 174, y2: 174, stroke: C.ink, 'stroke-width': 3 }, lg);
+  A.lg = lg;
+
+  // the exhibit: a cut-paper phone held by a cut-paper hand (spy-titles silhouettes)
+  const ex = el('g', {}, W); A.ex = ex;
+  const ph = el('g', { transform: 'translate(1340 520) rotate(-5)', filter: 'url(#paperShadow)' }, ex);
+  el('path', { d: cutPath(roundRect(-215, -400, 430, 800, 58), { amp: 2.0, seed: 7 }), fill: C.ink }, ph);
+  el('path', { d: cutPath(roundRect(-188, -360, 376, 712, 30), { amp: 1.4, seed: 8 }), fill: C.screen }, ph);
+  // screen: a fake gain chart
+  txt(ph, 'PORTFOLIO', { x: -150, y: -300, 'font-size': 20, 'font-weight': 700, fill: C.ink, 'letter-spacing': '0.12em' });
+  txt(ph, '+412%', { x: -152, y: -228, 'font-size': 74, 'font-weight': 900, fill: C.ink, 'letter-spacing': '-0.02em' });
+  const pts = [[-150, 40], [-110, 22], [-70, 30], [-30, -10], [10, -2], [50, -60], [90, -70], [150, -150]];
+  const chartF = (x, y) => { // under the line, denser toward the bottom
+    const lx = x - 1340, ly = y - 520; if (lx < -150 || lx > 150) return 0;
+    let yy = 40; for (let i = 0; i < pts.length - 1; i++) if (lx >= pts[i][0] && lx <= pts[i + 1][0]) { const u = (lx - pts[i][0]) / (pts[i + 1][0] - pts[i][0]); yy = lerp(pts[i][1], pts[i + 1][1], u); }
+    return ly > yy + 8 && ly < 120 ? 0.35 + 0.45 * clamp((ly - yy) / 140) : 0;
+  };
+  halftone(ph, { x0: 1340 - 1340 - 170, y0: -200, w: 340, h: 360, step: 14, angle: 45, color: C.over, f: (x, y) => chartF(x + 1340, y + 520), maxK: 0.6, attrs: { class: 'mul' } });
+  el('polyline', { points: pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: C.ink, 'stroke-width': 7, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, ph);
+  el('line', { x1: -150, x2: 150, y1: 120, y2: 120, stroke: C.ink, 'stroke-width': 2 }, ph);
+  el('rect', { x: -150, y: 210, width: 300, height: 76, rx: 38, fill: 'none', stroke: C.ink, 'stroke-width': 4 }, ph);
+  txt(ph, 'WITHDRAW', { x: 0, y: 258, 'font-size': 28, 'font-weight': 800, fill: C.ink, 'text-anchor': 'middle', 'letter-spacing': '0.1em' });
+  // hand: a cut-paper silhouette from the lower right; the thumb presses WITHDRAW (paper keyline = cut gap)
+  const hand = el('g', { filter: 'url(#paperShadow)' }, ex);
+  el('path', { d: cutPath([[1580, 905], [1920, 760], [1920, 1080], [1700, 1080]], { amp: 2.2, seed: 21 }), fill: C.sleeve }, hand);
+  el('path', { d: cutPath([[1470, 860], [1560, 812], [1650, 850], [1700, 960], [1640, 1040], [1540, 1010], [1478, 940]], { amp: 1.6, seed: 22 }), fill: C.ink, stroke: C.paper, 'stroke-width': 3 }, hand);
+  el('path', { d: cutPath([[1488, 884], [1420, 812], [1404, 786], [1416, 770], [1438, 772], [1530, 846]], { amp: 1.0, seed: 23 }), fill: C.ink, stroke: C.paper, 'stroke-width': 3 }, hand);
+
+  // the stamp: the verdict, in the accent
+  A.stamp = stampEl(W, 'PAY 20% FIRST', { size: 66 });
+
+  // caption bar (narration line), keyword in the accent
+  const cap = el('g', {}, W); A.cap = cap;
+  const parts = [['To withdraw $48,200, the app first demands a ', C.paper], ['20% "tax"', C.acc], ['.', C.paper]];
+  const ct = el('text', { x: 0, y: 0, 'font-size': 42, 'font-weight': 800 }, cap);
+  parts.forEach(([s, col]) => { const sp = el('tspan', { fill: col }, ct); sp.textContent = s; });
+  const tw = ct.getComputedTextLength(), padX = 36, hh = 74;
+  ct.setAttribute('x', -tw / 2); ct.setAttribute('y', 15);
+  const sh = el('rect', { x: -tw / 2 - padX + 7, y: -hh / 2 + 7, width: tw + padX * 2, height: hh, rx: 14, fill: C.over, class: 'mul' });
+  const bar = el('rect', { x: -tw / 2 - padX, y: -hh / 2, width: tw + padX * 2, height: hh, rx: 14, fill: C.ink });
+  cap.insertBefore(bar, ct); cap.insertBefore(sh, bar);
+  A.capW = tw + padX * 2;
+}
+
+// HUD (HTML layer, never boiled): case chip top-left, badge top-right
+function buildHud() {
+  const H = document.getElementById('hudlayer');
+  H.innerHTML = `<div style="position:absolute;left:128px;top:56px;display:flex;gap:18px;align-items:center;font-family:Archivo;font-variant-numeric:tabular-nums">
+    <span style="background:${C.ink};color:${C.paper};font-weight:800;font-size:22px;letter-spacing:.08em;padding:9px 16px;border-radius:8px">CASE LT-014</span>
+    <span style="color:${C.ink};font-weight:700;font-size:22px;letter-spacing:.08em">PIG-BUTCHERING SCAM · EXHIBIT 04 / 06</span></div>`;
+  LT.placeVideoBadge(H, { k: 'a', tile: 'ink' });
+}
+
+// ---------- render(t): entrances (overshoot), stamp slam at 1.10 s; the style frame is t = 2 ----------
+function render(t) {
+  const tf = (g, x, y, s = 1, r = 0) => g.setAttribute('transform', `translate(${x} ${y}) rotate(${r}) scale(${s})`);
+  const op = (g, o) => g.setAttribute('opacity', o);
+  op(A.hl, seg(t, 0.05, 0.12)); tf(A.hl, 0, 40 * (1 - back(seg(t, 0.05, 0.45))));
+  op(A.lg, seg(t, 0.3, 0.4)); A.lg.setAttribute('transform', `translate(134 ${392 + 30 * (1 - back(seg(t, 0.3, 0.7)))})`);
+  const pe = seg(t, 0.2, 0.62); op(A.ex, seg(t, 0.2, 0.26)); tf(A.ex, 0, 160 * (1 - back(pe)));
+  // stamp slam: 2.6x -> 1x in 0.09 s, damped bounce
+  const t0 = 1.10, p = seg(t, t0 - 0.09, t0), after = Math.max(0, t - t0);
+  const bounce = 1 + 0.05 * Math.sin(after * 30) * Math.exp(-after * 9);
+  op(A.stamp, t < t0 - 0.09 ? 0 : (p < 1 ? 0.3 + 0.7 * p : 0.93));
+  tf(A.stamp, 1350, 640, lerp(2.6, 1, eIn(p)) * bounce, 8);
+  const cp = seg(t, 1.35, 1.75); op(A.cap, seg(t, 1.35, 1.47));
+  tf(A.cap, 826, 968 + 40 * (1 - eOut(cp)), lerp(0.8, 1, back(cp)), -0.6 * (1 - cp));
+  drawFx(Math.round(t * 30));
+}
+window.DUR = 3;
+window.render = render;
+document.fonts.load("900 150px 'Archivo'").then(() => document.fonts.load("700 25px 'Archivo'")).then(() => document.fonts.ready).then(() => {
+  build(); buildHud(); buildPaper(); render(0); window.READY = true;
+});
+</script>
+</body></html>

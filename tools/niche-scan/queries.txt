@@ -1,0 +1,66 @@
+# Query sets for niche_scan.py
+# One search query per line. [core] runs with --set core (fast), [full] adds the rest.
+# Keep queries phrased the way a viewer would type them; YouTube search decides what ranks.
+
+[core]
+what if you stopped
+what if you
+what happens to your body
+what happens if you
+why do we
+science explained
+what if earth stopped spinning
+what if you never slept
+inside your body animation
+how your brain works
+bottom of the ocean pressure
+what if you fell into a black hole
+how big is the universe
+why do we age
+science shorts
+what if you were made of antimatter
+
+[full]
+what if science
+what would happen if science
+why do we science explained
+human body explained animation
+space facts short
+physics paradox explained
+thought experiment explained
+biology explained animation
+psychology brain facts
+if you stopped
+deep sea ocean science
+math visualised explained
+why does your body
+how does your body
+science explained animation
+space explained short
+physics explained animation
+kurzgesagt
+asapscience
+quantum physics explained
+how the universe works
+microscopic world
+what your body does
+the science of
+if you did this for 30 days
+why is the sky
+brain explained
+evolution explained
+chemistry explained animation
+what if the moon disappeared
+science in 60 seconds
+1 minute science
+explained in 60 seconds
+why is space silent
+how small is an atom
+time dilation explained
+quantum physics simply explained
+what if gravity disappeared
+why do we dream
+can you survive on mars
+how deep is the ocean
+what is inside a black hole
+why does time feel faster

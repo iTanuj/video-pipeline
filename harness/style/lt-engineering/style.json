@@ -1,0 +1,11 @@
+{
+ "slug": "lt-engineering",
+ "en": "Lever Theory · Engineering",
+ "based_on": "iso-infographic",
+ "borrows": ["blueprint"],
+ "library_version": "439b98a",
+ "created": "2026-11-26",
+ "line": "A neutral isometric diorama with one orange subject, opened by white-on-blue blueprint cutaway insets.",
+ "brand": "lever-theory",
+ "size": "1920x1080"
+}

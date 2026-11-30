@@ -1,0 +1,64 @@
+# Single source of truth for model routing (MODEL_USAGE_POLICY.md §3).
+# Change a model here; nothing else in the project names a model.
+#
+# providers: how to reach a model.
+#   kind: openai   -> direct OpenAI-compatible HTTP (used by studio/llm.py at runtime)
+#   kind: opencode -> only reachable through `opencode run -m <id>` (used for coding workers)
+# roles: which model does which job, by tier. Fallbacks never leave the role's tier.
+#
+# Provider policy (user decision 2026-11-23): OpenCode Go is PRIMARY for cheap (tier 1)
+# models (*-ocgo keys, gpt-luna). Hive is the BACKUP, kept configured (deepseek-flash,
+# glm-flash) for when OpenCode Go is down, over quota or rate-limited. No other
+# providers without asking the user. The user may pin a model for one job; that is a
+# per-job choice, not a policy change.
+
+providers:
+  opencode-go:
+    kind: opencode   # PRIMARY: `opencode run -m opencode-go/<model>` (OpenCode Go account)
+  hive:               # BACKUP
+    kind: openai
+    base_url: https://api-sf1.deploy.com/api/v1
+    api_key_env: HIVEAI_API_KEY
+  opencode:
+    kind: opencode   # only the tier-3 claude-sonnet manual-escalation slot uses this
+
+models:
+  # Policy 2026-11-23: OpenCode Go is PRIMARY, Hive is BACKUP. Tier-1 roles list the
+  # *-ocgo keys first and the Hive keys (deepseek-flash, glm-flash) last; candidate
+  # order is fallback order (studio/llm.py). tests/test_llm.py pins this order and the
+  # "only opencode-go + hive (+ tier-3 claude-sonnet)" provider rule.
+  # PRIMARY tier-1 workers (OpenCode Go account), via `opencode run -m <id>`.
+  deepseek-flash-ocgo: {provider: opencode-go, id: opencode-go/deepseek-v4.1-flash, tier: 1, vision: true}  # default worker
+  glm-flash-ocgo:      {provider: opencode-go, id: opencode-go/glm-5.3-flash,       tier: 1, vision: true}   # fallback / independent checker
+  deepseek-pro-ocgo:   {provider: opencode-go, id: opencode-go/deepseek-v4-pro,   tier: 2, vision: false}  # tier-2 reviewer (probe 2026-11-24: NO image input, text only)
+  glm-pro-ocgo:        {provider: opencode-go, id: opencode-go/glm-5.3,                tier: 2, vision: false}  # tier-2 reviewer #2 (probe 2026-11-24: text only)
+  muse-spark-ocgo:     {provider: opencode-go, id: opencode-go/muse-spark-1.3-contributor, tier: 2, vision: true}  # tier-2 IMAGE reviewer (probe 2026-11-24: reads images)
+  gpt-luna:            {provider: opencode-go, id: opencode-go/gpt-6-luna,          tier: 1, vision: true}  # allowed tier-1 option; no role until a trial decides (not in roles)
+  # BACKUP tier-1 workers (Hive, direct OpenAI-compatible HTTP).
+  deepseek-flash:   {provider: hive, id: deepseek-ai/deepseek-v4.1-flash-1017, tier: 1, vision: false}  # BACKUP (Hive)
+  glm-flash:        {provider: hive, id: zai-org/glm-5.3-flash,               tier: 1, vision: true}   # BACKUP (Hive)
+  # Tier-3 manual escalation slot (never used for routine work).
+  claude-sonnet:    {provider: opencode, id: opencode/claude-sonnet-5-5,      tier: 3, vision: true}
+
+# Free-Pi (npx free-pi-cli@latest) is an interactive agent with no API: usable by hand
+# as a coding agent, never by the pipeline. See AUDIT.md §5.
+
+roles:
+  orchestrator:      {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  scout:             {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  researcher:        {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  scriptwriter:      {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  fact_checker:      {tier: 1, models: [glm-flash-ocgo, deepseek-flash-ocgo, glm-flash, deepseek-flash]}   # must differ from scriptwriter's model
+  storyboarder:      {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  remotion_engineer: {tier: 1, models: [deepseek-flash-ocgo, glm-flash-ocgo, deepseek-flash, glm-flash]}
+  packager:          {tier: 1, models: [glm-flash-ocgo, deepseek-flash-ocgo, glm-flash, deepseek-flash]}
+  vision_qa:         {tier: 1, models: [glm-flash-ocgo, glm-flash]}   # vision-capable only
+  # Tier-2 reviewer (restored 2026-11-24 on the user's OK): DeepSeek V4 Pro on OpenCode Go. Text only
+  # (no image input): it adjudicates from qa_report.json + the vision critique text; GLM does the looking.
+  reviewer:          {tier: 2, models: [deepseek-pro-ocgo, glm-pro-ocgo]}   # TEXT reviewers (second one = fallback)
+  image_reviewer:    {tier: 2, models: [muse-spark-ocgo]}                    # looks at stills / contact sheets
+  creative_director: {tier: 3, models: [claude-sonnet], manual_only: true}
+
+budget:
+  claude_calls_per_video: 1       # policy §5: one consolidated creative review
+  claude_calls_hard_warn: 2       # second review only for a significant unresolved problem

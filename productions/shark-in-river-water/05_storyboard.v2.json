@@ -1,0 +1,2370 @@
+{
+ "title": "What Happens If You Put a Shark in River Water",
+ "version": 2,
+ "format": "landscape",
+ "palette": "river",
+ "audio_src": "shark-in-river-water/voice.wav",
+ "bed": {
+  "src": "sfx/ambient_bed.mp3",
+  "volume": 0.06,
+  "open": 0.12
+ },
+ "draw_note": "One shape per substance, unchanged across every plate and every scale: WATER is a pale drop with a tail; SALT is a pale square with one shaded half; UREA is a round grain; a BLOOD CELL is a rimmed oval with a dark nucleus. Nothing else stands in for a substance: no other dot, blob, speck or line ever means water, salt, urea or blood. No charts and no instruments: no dials with hands (except the one plain dial in WideBodyCutaway), no bars, no ticks, no markers, no labels, no numbers. Where a rate or a size differs, the substance itself shows it.",
+ "merge_note": "48 scenes for 61 spoken lines: the pairs that carry one beat share a scene on two word anchors (L08+L09, L11+L12, L13+L14, L19+L20, L22+L23, L24+L25, L32+L33, L35+L36, L41+L42, L43+L44, L49+L50, L54+L55, L61+L62). Every other line has its own scene. Nothing is over 9.0 s measured and nothing under 1.3 s.",
+ "sound_note": "Restraint: narration carries the film. One continuous underwater bed (ambient_bed) under every stretch, so no scene is scored silent; the bed ducks under each spoken block. Cues exist only where something on screen causes them: drops crossing the wall, the shark entering, the dial ticks, the kidney stream, the fin breaking the surface, the switch at the end. Two long bed-only stretches carry the film's quiet: the cold chapter and the bank after it (S34-S41), where nothing on screen makes a sound the watcher could hear, and the final act, where the lamp finds nothing. That quiet is the point, not a gap. No music: music is stage 5.",
+ "needs_new": [
+  {
+   "template": "WideRiverBank",
+   "purpose": "The only place the watcher stands: a side section of a flat brown river with the mascot on the bank and the lamp at the hip.",
+   "props": {
+    "setup": "\"bank_wide\" | \"bank_lamp\" | \"bank_water\" | \"bank_dark\" = \"bank_wide\"",
+    "lamp": "\"on\" | \"off\" = \"on\"",
+    "shark": "\"released\" | \"gone\" = \"gone\"",
+    "front": "\"none\" | \"far\" = \"none\"",
+    "card": "\"\" | \"NOT LOST\" = \"\""
+   },
+   "scenes": [
+    "S02",
+    "S40",
+    "S41",
+    "S48"
+   ],
+   "why": "Base drawings: 1. bank = the approved SharkStyle BankPlate, unchanged: surface line at y 430, two sky steps above, the far bank strip with one lit top edge, two brown water steps and the shallow bed below, the mascot waist-deep at x 340, reeds, the lamp at the hip, the near bank in the bottom-left corner. Every setup is a camera framing over that one drawing (centre point, zoom): bank_wide (860,540) 1.0; bank_lamp (760,520) 0.92; bank_water (1120,520) 1.3, low over the water with the mascot's legs at the left edge; bank_dark (760,470) 1.15, on the exit. States: lamp=on|off; shark=released|gone; front=none|far; card empty or NOT LOST. shark=gone means out of sight, never injured and never dead. The last frame is black with one pale surface line and the card."
+  },
+  {
+   "template": "WideGillWall",
+   "purpose": "The gill and the wall: the chamber the water crosses, the plates it passes, and the sheet of cells it goes through.",
+   "props": {
+    "setup": "\"rack\" | \"filament\" | \"wall\" | \"wall_blood\" | \"wall_press\" | \"wall_sea\" | \"wall_seam\" | \"wall_sheet\" = \"rack\"",
+    "water": "\"river\" | \"sea\" = \"river\"",
+    "band": "\"off\" | \"thin\" | \"steady\" | \"press\" | \"solid\" = \"off\"",
+    "salt": "\"none\" | \"packed\" | \"thin\" = \"packed\"",
+    "state": "\"open\" | \"held\" | \"solid\" = \"open\""
+   },
+   "scenes": [
+    "S01",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11"
+   ],
+   "why": "Base drawings: 3, all the approved Gill.tsx plates, drawn as their own full-frame pictures. (a) rack: the gill chamber, three near arches each carrying a comb of thin pale plates, flat brown river behind and between them, drops crossing from the river side into the blood behind the last arch. (b) filament: eight thin plates on one stem at y 676, each plate carrying a channel of rimmed red cells up one side and down the other, river drops with tails coming in between the plates. (c) wall: the sheet cut across, flat brown river at the left, one layer of flat pale cells with dark nuclei and visible seams down the middle, dark red blood with rimmed nucleated cells and pale salt squares at the right. Framings over them (centre point, zoom, 1920x1080): rack (960,540) 1.0; filament (960,540) 1.0; wall (960,540) 1.0; wall_blood over wall at (1420,540) 2.2; wall_press over wall at (960,460) 1.7; wall_sea over wall at (960,500) 0.95, pulled up so the slate surface band sits on the top edge; wall_seam over wall at (900,700) 4.0; wall_sheet over wall at (960,540) 3.2. States: water=river|sea changes the left face and adds that slate surface band; band=off|thin|steady|press|solid changes how many drops with tails cross and how fast; salt=none|packed|thin changes the squares on the blood face; state=open|held|solid changes whether the cell layer moves. Read wide to close: rack (S01), the two faces of the wall (S03-S07), the filament (S08), then the cell layer itself (S09-S11). Never draw a door, gate, shutter, arrow, marker, ring, dial, bar or label: the crossing is the moving substance, and the kit's yellow look-here rings are not used anywhere on this template."
+  },
+  {
+   "template": "WideBodyCutaway",
+   "purpose": "Inside the shark: one blood channel, the two grain shapes, the one dial the shark turns, and the rear organs (kidneys and rectal salt gland) that move the water and the salt.",
+   "props": {
+    "setup": "\"body_wide\" | \"channel_mid\" | \"blood_macro\" | \"pair_wide\" | \"dial_mid\" | \"dial_shark\" | \"kidney_wide\" | \"kidney_macro\" | \"stream_mid\" | \"gland_mid\" | \"outlets\" | \"duct_wide\" = \"body_wide\"",
+    "grain": "\"full\" | \"half\" | \"thin\" | \"none\" = \"thin\"",
+    "depth": "\"deep\" | \"pale\" | \"held\" | \"salt\" = \"held\"",
+    "hand": "\"none\" | \"river\" = \"none\"",
+    "shark": "\"none\" | \"on_dial\" = \"none\"",
+    "duct": "\"idle\" | \"kidney\" | \"gland\" = \"kidney\""
+   },
+   "scenes": [
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S26",
+    "S27"
+   ],
+   "why": "Base drawings: 4. (a) cutaway = the approved render/src/kit/cast/shark/SharkCutaway.tsx drawing, unchanged and used as one of the bases: nose to the right, tail to the left, gill arch near the right edge, ivory liver in the front half, two flat kidneys and the small pale lobed rectal gland at the REAR, left of centre, one red channel through the cavity with round urea grains and pale salt squares, flat brown river outside the body outline along the top. (b) channel = one blood channel in cross-section running left to right, deep red with grain inside, the body wall above it and brown water outside that wall. (c) dial = that same channel with one plain round dial mounted flat on its river-side wall, no face, no numbers, nothing drawn on it, a pale river band along the bottom edge and an old sea band along the top edge. (d) kidney = one flat kidney drawn large with six ridged inner plates and its tube leaving the bottom edge into open brown water. Framings (centre point, zoom, 1920x1080): body_wide over cutaway (960,540) 1.0; kidney_wide over cutaway (600,520) 1.9; gland_mid over cutaway (560,530) 3.0; outlets over cutaway (580,520) 2.4; duct_wide over cutaway (700,520) 1.7; channel_mid over channel (960,540) 1.0; blood_macro over channel (1100,520) 2.6; pair_wide over channel (960,540) 0.9, the second river channel drawn beside the blood channel; dial_mid over dial (960,520) 1.0; dial_shark over dial (960,520) 1.5; kidney_macro over kidney (960,480) 1.0; stream_mid over kidney (960,760) 1.5. States: grain=full|half|thin|none; depth=deep|pale|held|salt, the channel's red one step at a time; hand=none|river; shark=none|on_dial; duct=idle|kidney|gland. The salt gland is the rectal gland at the REAR in every scene: gland_mid, outlets and duct_wide are framed on the rear organs beside the two kidneys and its short duct runs to the rear vent, never to the head. No charts and no instruments beyond that one plain dial: the streams of salt squares and water drops carry every difference in rate."
+  },
+  {
+   "template": "WideSinkScale",
+   "purpose": "The price of the river, carried by weight: a hanging spring, the liver as the only float, and then the swimming that pays the bill out of sight.",
+   "props": {
+    "setup": "\"scale_hang\" | \"float\" | \"float_scale\" | \"float_back\" | \"float_light\" | \"swim_charge\" = \"scale_hang\"",
+    "load": "\"river\" | \"gone\" = \"river\"",
+    "float": "\"river\" | \"lift\" | \"big\" | \"pale\" = \"river\"",
+    "tail": "\"slow\" | \"fast\" = \"slow\"",
+    "charge": "\"none\" | \"swim\" = \"none\""
+   },
+   "scenes": [
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33"
+   ],
+   "why": "Base drawings: 2. (a) hang = a side section at the river: the surface line across the top edge, one rope, a plain spring scale (a coil between two plates, no face, no numbers), the shark hanging by the tail with its nose to the right, the river bed and a silt slope across the bottom third. (b) swim = open brown water, the shark level and swimming, the surface line above and the river bed below, no scale anywhere. Framings (centre point, zoom, 1920x1080): scale_hang over hang (900,470) 1.0; float over hang (900,330) 1.5; float_scale over hang (960,430) 0.9; float_back over hang (900,520) 1.0; float_light over hang (900,430) 1.2; swim_charge over swim (960,540) 1.0. States: load=river|gone; float=river|lift|big|pale; tail=slow|fast; charge=none|swim. The load is carried only by the object and the animal: the spring's length and how deep the shark hangs. No dial, no pointer, no marker, no number and no scale face anywhere on this template."
+  },
+  {
+   "template": "WideColdWater",
+   "purpose": "Cold, not salt, as the limit: the river and its lagoons from above with one pale blue front as the only hard edge in them.",
+   "props": {
+    "setup": "\"front\" | \"lagoon_fill\" | \"lagoon_after\" | \"inlet\" | \"mouth\" | \"river\" = \"front\"",
+    "front": "\"sliding\" | \"pressing\" | \"set\" | \"sharp\" | \"line\" | \"edge\" = \"sliding\"",
+    "shark": "\"one\" | \"three\" | \"still\" | \"split\" | \"held\" | \"none\" = \"one\"",
+    "place": "\"river\" | \"lagoon\" | \"inlet\" | \"mouth\" = \"river\"",
+    "ice": "\"none\" | \"forming\" | \"set\" = \"none\""
+   },
+   "scenes": [
+    "S34",
+    "S35",
+    "S36",
+    "S37",
+    "S38",
+    "S39"
+   ],
+   "why": "Base drawings: 3, all from above. (a) river_plate: flat brown water edge to edge, both banks as thin sand edges, one pale blue front. (b) basin_plate: a shallow lagoon behind a barrier bar with pale sand bars on both sides, no bank and no mascot. (c) mouth_plate: a river mouth into the sea with sand spits on both sides, brown above and slate below, the channel narrowing up the frame. Framings (centre point, zoom, 1920x1080): front over river_plate (960,540) 1.0; river over river_plate (960,540) 0.75; lagoon_fill over basin_plate (960,540) 1.0; lagoon_after over basin_plate (960,560) 0.95; inlet over mouth_plate (860,460) 1.7; mouth over mouth_plate (960,540) 1.0. States: front=sliding|pressing|set|sharp|line|edge; shark=one|three|still|split|held|none; place=river|lagoon|inlet|mouth; ice=none|forming|set. Living sharks cruise with staggered tail beats; only the sharks the cold killed in S36 go still, one after another. The front line is the front itself: nothing is drawn on it, no mark and no label. This chapter must look nothing like the first river plates: from above, one front, no bank, no mascot."
+  },
+  {
+   "template": "WideOrganCloseup",
+   "purpose": "The liver as the organ that sets the number, and the rectal salt gland easing at its rear outlet.",
+   "props": {
+    "setup": "\"liver\" | \"liver_measure\" | \"liver_loop\" | \"gland_ease\" = \"liver\"",
+    "outlet": "\"open\" | \"narrow\" = \"narrow\"",
+    "stack": "\"none\" | \"sea\" = \"none\"",
+    "float": "\"river\" = \"river\"",
+    "loop": "\"open\" | \"closed\" = \"open\"",
+    "water": "\"river\" = \"river\""
+   },
+   "scenes": [
+    "S18",
+    "S19",
+    "S20",
+    "S25"
+   ],
+   "why": "Base drawings: 2. (a) liver_plate = the front half of the opened body, drawn from the same anatomy as SharkCutaway: the ivory lobed liver filling the middle, its pipe into the red channel at the right, the gill arch at the right edge, the body outline along the top with flat brown river outside it, a slate edge of sea water in the top right corner, round grains only at the pipe mouth. (b) gland_plate = the REAR of the same body: the compact pale lobed rectal gland beside the two flat kidneys, its short duct to the rear vent, the sea edge cue along the frame edge. Framings (centre point, zoom, 1920x1080): liver over liver_plate (1100,520) 1.7; liver_measure over liver_plate (900,500) 1.25, the liver to the left third and room for two stacks of round grains beside it; liver_loop over liver_plate (960,520) 1.0; gland_ease over gland_plate (700,540) 1.6. States: outlet=open|narrow; stack=none|sea, the tall stack about three times the short one and no numbers on any face; float=river; loop=open|closed; water=river. Never draw a second gland at the head: the salt gland is the rectal gland at the rear, and gland_ease is that gland's outlet."
+  },
+  {
+   "template": "WideSharkSenses",
+   "purpose": "What the river says to the shark when the lamp cannot: the lateral line, the head ampullae, the small eye, and the fin still cutting the surface.",
+   "props": {
+    "setup": "\"line\" | \"pores\" | \"eyes\" | \"fin\" = \"line\"",
+    "channel": "\"pressure\" | \"electric\" | \"sight\" | \"surface\" = \"pressure\"",
+    "pores": "\"closed\" | \"open\" | \"lit\" = \"closed\"",
+    "eye": "\"small\" | \"compare\" = \"small\"",
+    "fin": "\"none\" | \"cut\" = \"none\""
+   },
+   "scenes": [
+    "S43",
+    "S44",
+    "S45",
+    "S47"
+   ],
+   "why": "Base drawings: 3. (a) head = the shark from the front, head on, mouth closed, the small flat eye set high, one row of small dark lateral-line pores running from the snout back along the flank toward the tail, brown water and three silt streaks. (b) heads = the shark's head in profile at the left of the frame and a cousin's head with a big round eye at the right, both drawn to the same scale in the same brown water. (c) fin = the fin cutting the surface film, a pale sky band above, brown water below, a thin wake from the tip. Framings (centre point, zoom, 1920x1080): line over head (960,520) 1.0; pores over head (760,480) 2.2; eyes over heads (960,520) 1.0; fin over fin (960,500) 1.0. States: channel=pressure|electric|sight|surface; pores=closed|open|lit; eye=small|compare; fin=none|cut. Two organs, two names: the lateral-line pores are the one row snout to tail in line; the head ampullae dots are a cluster across the snout in pores and are new dots, never that row reused. The eye must read smaller than the cousin's, never small enough to look sick."
+  },
+  {
+   "template": "WideLampCone",
+   "purpose": "The lamp from inside its own light: a cone that stops about a metre out, and the split where the lamp fails and the fin succeeds.",
+   "props": {
+    "setup": "\"cone_sweep\" | \"split_lamp\" = \"cone_sweep\"",
+    "reach": "\"meter\" = \"meter\"",
+    "beam": "\"steady\" | \"split\" = \"steady\"",
+    "fin": "\"none\" | \"far\" = \"none\""
+   },
+   "scenes": [
+    "S42",
+    "S46"
+   ],
+   "why": "Base drawings: 1. cone_plate = the water at lamp height: the surface film across the top edge, the lamp cone entering from the left as a hard-edged pale wedge that ends about a metre out and meets the same brown one step darker, open brown beyond it, a fin at the right that can cut the film. Framings over it (centre point, zoom, 1920x1080): cone_sweep (700,470) 1.0; split_lamp (960,440) 0.85. States: reach=meter; beam=steady|split; fin=none|far, present past the end of the light and never lit. The cone's far end must be visibly brown, not a fade to black, and nothing in frame tells the cone where the fin is."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "line_ids": [
+    "L01"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "rack",
+    "water": "river",
+    "band": "off",
+    "salt": "none",
+    "state": "open",
+    "crossAt": 0
+   },
+   "composition": "Wide on the approved rack drawing, zoom 1.0, centre (960,540): the cut gill chamber fills the frame. Three near arches run from the top edge to the bottom, each carrying a comb of thin pale plates; flat brown river shows between and behind them, dark red at the right third where the blood runs behind the last arch. Foreground: the nearest arch, dark, across the bottom edge. Background: a second row of arches, dimmed. The title sits across the top band over the river side. No marker ring; the moving drop carries the eye.",
+   "motion": "A pale drop with a tail is already on the middle comb at frame 0 and travels from the river side into the blood behind the arch, landing as \"gets\" is spoken.",
+   "anchors": {
+    "crossAt": {
+     "line": "L01",
+     "word": "gets",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     520,
+     380
+    ]
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": {
+      "from": "crossAt"
+     },
+     "role": "foley",
+     "purpose": "a drop crosses the gill slit into the blood channel",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-10",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "line_ids": [
+    "L02"
+   ],
+   "template": "WideRiverBank",
+   "props": {
+    "setup": "bank_wide",
+    "lamp": "on",
+    "shark": "released",
+    "front": "none",
+    "card": "",
+    "enterAt": 0
+   },
+   "composition": "Side section of a flat brown river: two sky steps at the top, the far bank a strip with one lit top edge, the surface line at y 430, two brown water steps under it and the shallow bed sloping down to the right. The mascot stands waist-deep at x 340, arms out; a shark silhouette slides from the hands into the water at centre. Foreground: near-bank reeds bottom left and the lamp glowing at the hip. Background: the far bank and the surface line.",
+   "motion": "At \"into\" the shark leaves the hands and the surface breaks into a pale V; at \"watch\" the mascot's arms come down and the V spreads.",
+   "anchors": {
+    "enterAt": {
+     "line": "L02",
+     "word": "into",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     780,
+     520,
+     420,
+     300
+    ]
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": {
+      "from": "enterAt"
+     },
+     "role": "foley",
+     "purpose": "the shark's body meets the river surface and breaks it",
+     "perspective": "mid",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-02",
+     "volume": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "line_ids": [
+    "L03"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall",
+    "water": "river",
+    "band": "off",
+    "salt": "none",
+    "state": "open",
+    "sheetAt": 0,
+    "otherAt": 0
+   },
+   "composition": "The wall drawing at zoom 1.0, centred (960,540): flat brown river fills the left half of the frame to x 880, dark red blood the right half from x 1000. At frame 0 the strip between them is empty, the two faces meeting along one thin line. Nothing else is in frame: no label, no arrow, no gap drawn as a rope or a saw edge.",
+   "motion": "At \"sits\" one continuous layer of flat pale cells is drawn from the top edge to the bottom edge between the two faces, its nuclei and seams appearing as it goes; at \"other\" the red face fills with rimmed ovals with dark nuclei and pale salt squares with shaded halves, so the two sides name themselves.",
+   "anchors": {
+    "sheetAt": {
+     "line": "L03",
+     "word": "sits",
+     "offset": 0.0
+    },
+    "otherAt": {
+     "line": "L03",
+     "word": "other",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     860,
+     240,
+     220,
+     600
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S04",
+   "line_ids": [
+    "L04"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_blood",
+    "water": "river",
+    "band": "thin",
+    "salt": "packed",
+    "state": "open",
+    "crossAt": 0
+   },
+   "composition": "Push into the blood face of the wall drawing, centre (1420,540), zoom 2.2: packed pale salt squares with shaded halves fill the right two thirds of the frame shoulder to shoulder; the cell layer runs along the left edge with two nuclei and two seams; a strip of brown river shows beyond it at the far left. Foreground: three salt squares in sharp focus, large. Background: the packed layer receding, one step dimmer.",
+   "motion": "At \"crosses\" one pale drop with a tail leaves the river face, passes through the cell layer and enters the packed salt; the squares shift aside one step and close behind it.",
+   "anchors": {
+    "crossAt": {
+     "line": "L04",
+     "word": "crosses",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     430,
+     360,
+     380,
+     360
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S05",
+   "line_ids": [
+    "L05"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall",
+    "water": "river",
+    "band": "steady",
+    "salt": "packed",
+    "state": "open",
+    "bandAt": 0,
+    "holdAt": 0
+   },
+   "composition": "The wall drawing again at zoom 1.0, centred (960,540): brown left half, red right half, the one cell layer down the middle at x 890-1010; the crossing is now a column of six pale drops with tails spread evenly from y 200 to y 880, nose to the layer. Foreground: the lowest drop, large and sharp at the bottom edge. Background: the layer running to both edges.",
+   "motion": "At \"keeps\" the crossing thickens from one drop to six; at \"different\" the six hold their spacing and keep crossing while the red and the brown on both sides stay exactly as salty as they were.",
+   "anchors": {
+    "bandAt": {
+     "line": "L05",
+     "word": "keeps",
+     "offset": 0.0
+    },
+    "holdAt": {
+     "line": "L05",
+     "word": "different",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     300,
+     300,
+     420
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S06",
+   "line_ids": [
+    "L06"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_sea",
+    "water": "sea",
+    "band": "thin",
+    "salt": "none",
+    "state": "open",
+    "outAt": 0
+   },
+   "composition": "The wall drawing pulled up and back, centre (960,500), zoom 0.95: flat slate sea fills the left two thirds, dark red blood the right third, the one cell layer between them, and along the top edge a thin slate band with the surface line on it, the sea edge cue the organ plates use. One pale drop with a tail sits on the red face near the layer.",
+   "motion": "At \"below\" the red face is drawn a hair lower than the slate face, the blood a little below the sea's saltiness, and the single drop starts its outward crossing; it moves slowly and stops at the far edge.",
+   "anchors": {
+    "outAt": {
+     "line": "L06",
+     "word": "below",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     1150,
+     380,
+     340,
+     320
+    ]
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "outAt"
+     },
+     "role": "punctuation",
+     "purpose": "the plate flips from the river to the sea",
+     "perspective": "mid",
+     "priority": "support",
+     "sfx_id": "artisticdude-swishes-swish-4",
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "line_ids": [
+    "L07"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_press",
+    "water": "river",
+    "band": "press",
+    "salt": "thin",
+    "state": "held",
+    "floodAt": 0,
+    "pressAt": 0
+   },
+   "composition": "Push one step in on the wall, centre (960,460), zoom 1.7: the cell layer runs down the middle of the frame, the brown column close and bright on the left, the red on the right, the layer bowing a hair toward the red at mid-frame. Nine pale drops with tails crowd the brown face, nose to the layer.",
+   "motion": "At \"drops\" the last slate of the sea drains off the top left and mud-brown floods in behind it; at \"harder\" the band of drops doubles in width and the cell layer bows inward toward the blood, which does not open.",
+   "anchors": {
+    "floodAt": {
+     "line": "L07",
+     "word": "drops",
+     "offset": 0.0
+    },
+    "pressAt": {
+     "line": "L07",
+     "word": "harder",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     830,
+     280,
+     280,
+     480
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S08",
+   "line_ids": [
+    "L08",
+    "L09"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "filament",
+    "water": "river",
+    "band": "press",
+    "salt": "thin",
+    "state": "held",
+    "directionAt": 0,
+    "sizeAt": 0,
+    "pushAt": 0
+   },
+   "composition": "The filament drawing at zoom 1.0, centred (960,540): eight thin pale plates stand in a row on one stem at y 676, each plate with a channel of rimmed red cells running up its far side and down its near side; above them, flat brown river with pale drops with tails coming down between the plates; behind and below them, the red blood. Right third: the blood holds a very large store of pale salt squares, hundreds of them packed to the frame edge.",
+   "motion": "Five drops cross during the scene, entering the plates one after another. At \"direction\" the band of drops runs fast across the plates, river to blood; at \"size\" the camera pulls back one step and the store of salt squares behind the plates opens to fill the right half, hundreds of squares against those five drops, so the size of the effect is drawn against the size of the fear; at \"wall\" the camera pushes in past the last plate until the plate's own sheet of flat cells fills the frame and the five drops slow to a crawl.",
+   "anchors": {
+    "directionAt": {
+     "line": "L08",
+     "word": "direction",
+     "offset": 0.0
+    },
+    "sizeAt": {
+     "line": "L08",
+     "word": "size",
+     "offset": 0.0
+    },
+    "pushAt": {
+     "line": "L09",
+     "word": "wall",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     980,
+     180,
+     380,
+     520
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S09",
+   "line_ids": [
+    "L10"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_seam",
+    "water": "river",
+    "band": "steady",
+    "salt": "packed",
+    "state": "open",
+    "thinAt": 0
+   },
+   "composition": "Tight on one seam of the cell layer, centre (900,700), zoom 4.0: the frame is almost all cell, two flat pale cells meeting in one curved seam across the middle, each with a single dark nucleus, the seam a thin line and no opening anywhere in it. Left edge: the brown river face with three pale drops with tails pressed flat against the cells. Right edge: red with two rimmed ovals.",
+   "motion": "At \"thin\" the seam thins until the two nuclei read through it; the drops and the rimmed ovals on both faces lean in and stop against the layer, and nothing crosses.",
+   "anchors": {
+    "thinAt": {
+     "line": "L10",
+     "word": "thin",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     380,
+     520,
+     300
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S10",
+   "line_ids": [
+    "L11",
+    "L12"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_sheet",
+    "water": "river",
+    "band": "solid",
+    "salt": "packed",
+    "state": "solid",
+    "bareAt": 0,
+    "nonAt": 0,
+    "throughAt": 0
+   },
+   "composition": "Extreme close on the cell layer along its length, centre (960,540), zoom 3.2: one layer of flat pale cells spans the frame from top to bottom, five nuclei and four seams legible, and that layer is the only thing between the two faces. Left: the river face, pale drops with tails nose to the cells. Right: the blood face, rimmed ovals with dark nuclei and pale salt squares, nose to nose across one cell thickness.",
+   "motion": "At \"bare\" the camera tracks down the layer and the cells stay one unbroken sheet the whole way; at \"door\" the track still finds no opening; at \"shutter\" one drop and one rimmed oval pass straight through the layer, one after the other, and the layer stays whole behind them.",
+   "anchors": {
+    "bareAt": {
+     "line": "L11",
+     "word": "bare",
+     "offset": 0.0
+    },
+    "nonAt": {
+     "line": "L12",
+     "word": "door",
+     "offset": 0.0
+    },
+    "throughAt": {
+     "line": "L12",
+     "word": "shutter",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     860,
+     400,
+     300,
+     260
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S11",
+   "line_ids": [
+    "L13",
+    "L14"
+   ],
+   "template": "WideGillWall",
+   "props": {
+    "setup": "wall_blood",
+    "water": "river",
+    "band": "press",
+    "salt": "packed",
+    "state": "held",
+    "holdAt": 0,
+    "turnAt": 0
+   },
+   "composition": "The camera pushed past the cell layer into the blood face, centre (1300,540), zoom 2.4: dark red fills the frame, packed pale salt squares drift in it, rimmed ovals with dark nuclei pass through; behind them at the left edge the cell layer lies out of focus and still. Foreground: the nearest salt square. Background: the red plane, alive.",
+   "motion": "At \"fight\" the red behind the layer re-forms, its squares and cells crowding and settling, while the cell layer at the left edge holds perfectly still; at \"blood\" the camera pushes the last step and the salt squares fill the frame.",
+   "anchors": {
+    "holdAt": {
+     "line": "L13",
+     "word": "fight",
+     "offset": 0.0
+    },
+    "turnAt": {
+     "line": "L14",
+     "word": "blood",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     520,
+     380
+    ]
+   },
+   "sfx": [
+    {
+     "src": "whoosh",
+     "at": {
+      "from": "turnAt"
+     },
+     "role": "punctuation",
+     "purpose": "the camera turns off the wall into the blood",
+     "perspective": "mid",
+     "priority": "support",
+     "sfx_id": "artisticdude-swishes-swish-7",
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "line_ids": [
+    "L15"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "body_wide",
+    "grain": "full",
+    "depth": "deep",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "packAt": 0,
+    "drawAt": 0
+   },
+   "composition": "The approved cut-away drawing at zoom 1.0, centred (960,540): the animal opened down the flank, nose to the right, tail to the left, the gill arch near the right edge, the ivory liver in the front half, and at the rear, left of centre, the two flat kidneys with the small pale lobed rectal gland beside them. One red channel runs the length of the cavity, round urea grains and pale salt squares packed in it; flat brown river outside the body outline along the top.",
+   "motion": "At \"holding\" the grain packs until the red shows only in seams; at \"draw\" both shapes of grain lean toward the gill wall and a thin film of pale drops with tails forms on its inner face.",
+   "anchors": {
+    "packAt": {
+     "line": "L15",
+     "word": "holding",
+     "offset": 0.0
+    },
+    "drawAt": {
+     "line": "L15",
+     "word": "draw",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     340,
+     520,
+     400
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S13",
+   "line_ids": [
+    "L16"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "channel_mid",
+    "grain": "half",
+    "depth": "deep",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "halfAt": 0
+   },
+   "composition": "Mid on the blood channel, centre (960,540), zoom 1.0: the channel runs left to right as a tube of deep red, its wall along the top edge with flat brown river outside it. Round urea grains fill the near half below the tube's midline, pale salt squares the far half, rimmed ovals with dark nuclei between them. Foreground: one round grain in focus, large. Background: the tube narrowing toward the gill at the right.",
+   "motion": "At \"lowers\" every second urea grain fades out until about half remain; the red keeps exactly its colour, and the brown outside presses one step harder on the wall.",
+   "anchors": {
+    "halfAt": {
+     "line": "L16",
+     "word": "lowers",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     760,
+     360,
+     460,
+     380
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S14",
+   "line_ids": [
+    "L17"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "blood_macro",
+    "grain": "thin",
+    "depth": "pale",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "saltAt": 0,
+    "lightAt": 0
+   },
+   "composition": "Macro inside the blood, centre (1100,520), zoom 2.6: pale salt squares with shaded halves tumble past in the near field; behind them rimmed ovals with dark nuclei fill the far field; the red between is one flat step. Foreground: three salt squares. Background: the red going soft.",
+   "motion": "At \"come\" the salt squares thin out in step with the urea until half remain; at \"salty\" the incoming river water lightens the red one step, the chapter's single colour move, completing what the salt thinning began.",
+   "anchors": {
+    "saltAt": {
+     "line": "L17",
+     "word": "come",
+     "offset": 0.0
+    },
+    "lightAt": {
+     "line": "L17",
+     "word": "salty",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     380,
+     400,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S15",
+   "line_ids": [
+    "L18"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "pair_wide",
+    "grain": "thin",
+    "depth": "pale",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "pairAt": 0
+   },
+   "composition": "The channel drawing pulled wide, centre (960,540), zoom 0.9: two channels run side by side down the frame with one continuous wall between them at x 960. Left: the blood channel, deep red with thin grain. Right: a second channel of thin river-brown water. The two colours meet only at that wall.",
+   "motion": "At \"whole\" the river channel is drawn in beside the blood, top to bottom; the blood keeps its colour and the gap between the deep red and the thin brown stays visible the whole way down.",
+   "anchors": {
+    "pairAt": {
+     "line": "L18",
+     "word": "whole",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     600,
+     320,
+     760,
+     420
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S16",
+   "line_ids": [
+    "L19",
+    "L20"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "dial_mid",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "river",
+    "shark": "none",
+    "duct": "idle",
+    "settleAt": 0,
+    "handAt": 0,
+    "stayAt": 0
+   },
+   "composition": "The dial drawing at zoom 1.0, centre (960,520): the blood channel runs across the middle at one fixed depth of red, a pale river band lies along the bottom edge, an old sea band along the top edge. Where the channel meets the river side, one plain round dial mounted flat on the channel wall, no face, no numbers, no hand drawn on it; a hand rests on its rim.",
+   "motion": "From frame 0 the pale river band at the bottom edge and the old sea band at the top edge keep drifting one step past each other. At \"stops\" the red settles and holds; at \"decide\" the hand turns the dial a hair and the dial does not move; at \"stays\" the red is unchanged, so the held colour reads as a decision against moving water.",
+   "anchors": {
+    "settleAt": {
+     "line": "L19",
+     "word": "stops",
+     "offset": 0.0
+    },
+    "handAt": {
+     "line": "L20",
+     "word": "decide",
+     "offset": 0.0
+    },
+    "stayAt": {
+     "line": "L20",
+     "word": "stays",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     380,
+     420,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "handAt"
+     },
+     "role": "foley",
+     "purpose": "a hand rests on the river dial and the dial does not move",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "kenney-rpg-metal-click",
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "line_ids": [
+    "L21"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "dial_shark",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "on_dial",
+    "duct": "idle",
+    "turnAt": 0
+   },
+   "composition": "Tight on the dial, centre (960,520), zoom 1.5: the plain round dial fills the middle of the frame. At frame 0 the hand is already gone and the pectoral fin of a small shark already rests on the dial's rim at the right; behind, the red channel holds one flat step.",
+   "motion": "The whole scene is one notch: at \"did\" the fin turns the dial one notch and a small notch cuts round with it; the red does not move.",
+   "anchors": {
+    "turnAt": {
+     "line": "L21",
+     "word": "did",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     460,
+     420,
+     300
+    ]
+   },
+   "sfx": [
+    {
+     "src": "tick",
+     "at": {
+      "from": "turnAt"
+     },
+     "role": "foley",
+     "purpose": "the shark's fin turns the dial one notch",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "kenney-rpg-metal-click",
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "line_ids": [
+    "L22",
+    "L23"
+   ],
+   "template": "WideOrganCloseup",
+   "props": {
+    "setup": "liver",
+    "outlet": "open",
+    "stack": "none",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "makeAt": 0,
+    "openAt": 0
+   },
+   "composition": "The liver plate at zoom 1.7, centre (1100,520): the ivory liver fills the middle of the frame, soft and lobed, its pipe leaving at the right into the red channel; the body outline runs along the top with flat brown river outside it, the gill arch sits at the right edge, and a slate edge of sea water lies in the top right corner. Foreground: the pipe mouth.",
+   "motion": "At \"made\" round grains form at the pipe mouth and slide into the channel; at \"opens\" the mouth widens and the grains leave in a faster, wider line.",
+   "anchors": {
+    "makeAt": {
+     "line": "L22",
+     "word": "made",
+     "offset": 0.0
+    },
+    "openAt": {
+     "line": "L23",
+     "word": "opens",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     980,
+     420,
+     420,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S19",
+   "line_ids": [
+    "L24",
+    "L25"
+   ],
+   "template": "WideOrganCloseup",
+   "props": {
+    "setup": "liver_measure",
+    "outlet": "narrow",
+    "stack": "sea",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "stackAt": 0,
+    "downAt": 0
+   },
+   "composition": "The liver plate at zoom 1.25, centre (900,500): the liver sits in the left third; beside it, on the same floor, stand two stacks of round grains, a short one and one about three times its height. No numbers, no labels: the height ratio is the whole message. Foreground: the short stack. Background: the tall stack, tops level with the upper third.",
+   "motion": "At \"three\" the tall stack builds grain by grain until it stands three times the short one; at \"down\" the camera pushes in on the liver, which never left frame, its pipe narrows and the grain leaves as a slow single line.",
+   "anchors": {
+    "stackAt": {
+     "line": "L24",
+     "word": "three",
+     "offset": 0.0
+    },
+    "downAt": {
+     "line": "L25",
+     "word": "down",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     760,
+     240,
+     520,
+     520
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S20",
+   "line_ids": [
+    "L26"
+   ],
+   "template": "WideOrganCloseup",
+   "props": {
+    "setup": "liver_loop",
+    "outlet": "narrow",
+    "stack": "none",
+    "float": "river",
+    "loop": "closed",
+    "water": "river",
+    "loopAt": 0
+   },
+   "composition": "The liver plate pulled back to zoom 1.0, centre (960,520): the front half of the body with the liver small at its centre, the pipe and the red channel drawn as one closed loop around it and back to its own mouth; flat brown river outside the body outline along the top. Foreground: the liver. Background: the loop running the whole frame.",
+   "motion": "At \"sets\" the loop closes: one round grain leaves the liver, runs the channel the whole way round and returns to the liver; the river outside stays flat.",
+   "anchors": {
+    "loopAt": {
+     "line": "L26",
+     "word": "sets",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     520,
+     260,
+     880,
+     480
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S21",
+   "line_ids": [
+    "L27"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "kidney_wide",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "leaveAt": 0
+   },
+   "composition": "The cut-away pushed in on the rear, centre (600,520), zoom 1.9: the two flat kidneys lie side by side along the spine, dark and ridged; the small pale lobed rectal gland sits beside them at the rear end, at the left of the frame; one thin tube leaves them toward the vent in the belly wall; the red channel arrives from the right. Foreground: the kidneys. Background: the channel coming down.",
+   "motion": "At \"leave\" a pale drop with a tail reaches the kidneys, and the vent lets one drop out into the river outside.",
+   "anchors": {
+    "leaveAt": {
+     "line": "L27",
+     "word": "leave",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     420,
+     520,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": {
+      "from": "leaveAt"
+     },
+     "role": "foley",
+     "purpose": "the first water leaves the rear duct",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-15",
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "line_ids": [
+    "L28"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "kidney_macro",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "returnAt": 0,
+    "backAt": 0
+   },
+   "composition": "One kidney drawn large, centre (960,480), zoom 1.0: a flat ridged organ fills the frame, its inner plates running across it as six ridges; the tube leaves at the bottom edge into open brown water. Round grains and pale drops with tails arrive along the top edge in the blood. Foreground: the ridges. Background: the brown below.",
+   "motion": "At \"most\" nearly all the grains and drops turn and climb back up into the blood; at \"back\" the returned grain crowds the red channel above the kidney while two drops carry on down the tube.",
+   "anchors": {
+    "returnAt": {
+     "line": "L28",
+     "word": "most",
+     "offset": 0.0
+    },
+    "backAt": {
+     "line": "L28",
+     "word": "back",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     360,
+     480,
+     400
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S23",
+   "line_ids": [
+    "L29"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "stream_mid",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "trickleAt": 0,
+    "streamAt": 0
+   },
+   "composition": "The kidney base pushed down to its tube mouth, centre (960,760), zoom 1.5: the tube leaves the organ at the top edge and opens into open brown water; the mouth is one plain round opening, brown on every side and no wall drawn around it. Foreground: the mouth. Background: the brown water going flat.",
+   "motion": "At \"trickle\" one thin thread of pale drops with tails leaves the mouth and hangs; at \"stream\" the thread becomes a full jet that pushes the brown aside and spreads.",
+   "anchors": {
+    "trickleAt": {
+     "line": "L29",
+     "word": "trickle",
+     "offset": 0.0
+    },
+    "streamAt": {
+     "line": "L29",
+     "word": "stream",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     760,
+     560,
+     460,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "plip",
+     "at": {
+      "from": "streamAt"
+     },
+     "role": "foley",
+     "purpose": "the kidney stream hits the river and spreads",
+     "perspective": "mid",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-06",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "line_ids": [
+    "L30"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "gland_mid",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "gland",
+    "workAt": 0
+   },
+   "composition": "The cut-away pushed in on the rear organs, centre (560,530), zoom 3.0: the compact pale lobed rectal gland fills the middle of the frame beside the two flat kidneys, which run off the right edge; its short duct leaves the gland downward to the vent in the belly wall at the bottom of the frame, and through that vent a dense band of pale salt squares pours out. A slate edge of sea water sits along the right edge as a cue, not a background.",
+   "motion": "At \"works\" the duct opens wide and the band of salt squares doubles in width, still pouring.",
+   "anchors": {
+    "workAt": {
+     "line": "L30",
+     "word": "works",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     380,
+     520,
+     380
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S25",
+   "line_ids": [
+    "L31"
+   ],
+   "template": "WideOrganCloseup",
+   "props": {
+    "setup": "gland_ease",
+    "outlet": "narrow",
+    "stack": "none",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "easeAt": 0,
+    "fallAt": 0
+   },
+   "composition": "The rear gland plate pushed in on its outlet, centre (700,540), zoom 1.6: the pale lobed rectal gland fills the left two thirds of the frame, its short duct at the right opening small; the two kidneys are just visible behind it at the left edge. Foreground: three pale salt squares mid-flight. Background: the gland surface, dim.",
+   "motion": "At \"eases\" the exit narrows to half its width; at \"falls\" the salt squares drop out of the stream one by one and drift down.",
+   "anchors": {
+    "easeAt": {
+     "line": "L31",
+     "word": "eases",
+     "offset": 0.0
+    },
+    "fallAt": {
+     "line": "L31",
+     "word": "falls",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     880,
+     420,
+     380,
+     320
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S26",
+   "line_ids": [
+    "L32",
+    "L33"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "outlets",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "gland",
+    "fallAt": 0,
+    "climbAt": 0,
+    "crossAt": 0
+   },
+   "composition": "The cut-away framed on the two real outlets at the rear, centre (580,520), zoom 2.4: the rectal gland's duct on the left and the kidney's tube on the right, both opening through the belly wall into open water at the bottom of the frame, the two organs behind them and the red channel coming in from the right. Outside: the gland's stream of pale salt squares and the kidney's stream of pale drops with tails, side by side.",
+   "motion": "At \"falls\" the gland's stream of salt squares thins to a few; at \"climbs\" the kidney's stream of drops thickens and widens; at \"cross\" the two widths pass each other, the drop stream now the wide one and the salt stream the thin one, so the stronger side has visibly swapped with nothing in frame but the two streams.",
+   "anchors": {
+    "fallAt": {
+     "line": "L32",
+     "word": "falls",
+     "offset": 0.0
+    },
+    "climbAt": {
+     "line": "L32",
+     "word": "climbs",
+     "offset": 0.0
+    },
+    "crossAt": {
+     "line": "L33",
+     "word": "cross",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     620,
+     400,
+     720,
+     400
+    ]
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": {
+      "from": "climbAt"
+     },
+     "role": "foley",
+     "purpose": "the kidney's stream thickens as the gland's thins out",
+     "perspective": "mid",
+     "priority": "support",
+     "sfx_id": "rubberduck-water-40-splash-06",
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S27",
+   "line_ids": [
+    "L34"
+   ],
+   "template": "WideBodyCutaway",
+   "props": {
+    "setup": "duct_wide",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "takeAt": 0,
+    "downAt": 0
+   },
+   "composition": "The cut-away one step back from the outlets, centre (700,520), zoom 1.7: the rear organs in frame with both ducts at the vent. The kidney's tube stands open and its stream of pale drops with tails runs on; the gland's duct is drawn shut along its length and no stream leaves it. Foreground: the two ducts. Background: the organs.",
+   "motion": "At \"takes\" the kidney's tube holds and its stream widens one notch; at \"down\" the gland's duct closes and the gland dims out to the body's own shade.",
+   "anchors": {
+    "takeAt": {
+     "line": "L34",
+     "word": "takes",
+     "offset": 0.0
+    },
+    "downAt": {
+     "line": "L34",
+     "word": "down",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     420,
+     560,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S28",
+   "line_ids": [
+    "L35",
+    "L36"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "scale_hang",
+    "load": "river",
+    "float": "river",
+    "tail": "slow",
+    "charge": "none",
+    "priceAt": 0,
+    "heavyAt": 0
+   },
+   "composition": "Side section at the river: one rope from the surface line across the top edge, a plain spring scale on it, a coil between two plates and no face at all, and the shark hanging by the tail below, nose to the right, body heavy and level; the spring is drawn long and thin, near the end of its travel. The river bed and a silt slope fill the bottom third.",
+   "motion": "At \"price\" the spring stretches to its long length and the shark sinks a hand's width; at \"heavier\" the spring stretches one notch more and the tail starts beating fast, drawn as three blurred tail shapes.",
+   "anchors": {
+    "priceAt": {
+     "line": "L35",
+     "word": "price",
+     "offset": 0.0
+    },
+    "heavyAt": {
+     "line": "L36",
+     "word": "heavier",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     200,
+     420,
+     520
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S29",
+   "line_ids": [
+    "L37"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "float",
+    "load": "river",
+    "float": "lift",
+    "tail": "slow",
+    "charge": "none",
+    "liftAt": 0
+   },
+   "composition": "Inside the body: the ivory liver drawn as a pale float above the hanging shark, joined to it by one straight line, the float filling the upper half of the frame and the shark small below at the bottom edge; the spring above, short. Foreground: the float. Background: the river bed, soft.",
+   "motion": "At \"lift\" the float pulls the line, the shark's body rises one notch, and the spring above shortens by the same notch.",
+   "anchors": {
+    "liftAt": {
+     "line": "L37",
+     "word": "lift",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     300,
+     460,
+     400
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S30",
+   "line_ids": [
+    "L38"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "float_scale",
+    "load": "river",
+    "float": "big",
+    "tail": "slow",
+    "charge": "none",
+    "growAt": 0,
+    "depthAt": 0
+   },
+   "composition": "The same float drawn eight times its size, filling the upper two thirds of the frame, the line still attached and running down to the small shark at the bottom edge; the spring above at its short length. No face, no numbers.",
+   "motion": "At \"eight\" the float grows in eight even steps; at \"depth\" the shark's body rises until its back rests on the surface line at the top edge, the depth that size would hold, and it stays.",
+   "anchors": {
+    "growAt": {
+     "line": "L38",
+     "word": "eight",
+     "offset": 0.0
+    },
+    "depthAt": {
+     "line": "L38",
+     "word": "depth",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     240,
+     800,
+     460
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S31",
+   "line_ids": [
+    "L39"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "float_back",
+    "load": "river",
+    "float": "river",
+    "tail": "slow",
+    "charge": "none",
+    "backAt": 0
+   },
+   "composition": "The float back at river size in the upper half of the frame, the line slack; below, the shark hangs low again with its back well under the surface line; the spring long. Foreground: the small float. Background: the hanging shark.",
+   "motion": "At \"does\" the float snaps back to its small size in one beat, the shark sinks back to its old depth and the spring stretches again: it does not grow a bigger liver.",
+   "anchors": {
+    "backAt": {
+     "line": "L39",
+     "word": "does",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     380,
+     360
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S32",
+   "line_ids": [
+    "L40"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "float_light",
+    "load": "river",
+    "float": "pale",
+    "tail": "slow",
+    "charge": "none",
+    "paleAt": 0,
+    "riseAt": 0
+   },
+   "composition": "The float keeps its size, the line taut, and the shark hangs below it inside the body; the surface line across the top edge is the depth it would reach. Foreground: the float. Background: the shark rising toward the surface line.",
+   "motion": "At \"density\" the float's colour drains one step, ivory to pale ivory, and not one step further; at \"down\" the shark's body rises one notch without the float growing, the lighter density doing the lifting.",
+   "anchors": {
+    "paleAt": {
+     "line": "L40",
+     "word": "density",
+     "offset": 0.0
+    },
+    "riseAt": {
+     "line": "L40",
+     "word": "down",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     860,
+     300,
+     420,
+     380
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S33",
+   "line_ids": [
+    "L41",
+    "L42"
+   ],
+   "template": "WideSinkScale",
+   "props": {
+    "setup": "swim_charge",
+    "load": "gone",
+    "float": "river",
+    "tail": "fast",
+    "charge": "swim",
+    "saltOutAt": 0,
+    "swimAt": 0,
+    "goneAt": 0
+   },
+   "composition": "No scale in frame: the shark swims level in open brown water, nose to the right, tail beating hard, the surface line across the top edge and the river bed across the bottom; no salt anywhere in frame. Foreground: the tail. Background: the water going flat.",
+   "motion": "At \"salt\" the last pale salt square drifts out of the frame; at \"swimming\" the tail blurs into a fast beat and the body holds depth; at \"sight\" the water flattens and the shark sinks out of view below the bottom edge.",
+   "anchors": {
+    "saltOutAt": {
+     "line": "L41",
+     "word": "salt",
+     "offset": 0.0
+    },
+    "swimAt": {
+     "line": "L41",
+     "word": "swimming",
+     "offset": 0.0
+    },
+    "goneAt": {
+     "line": "L42",
+     "word": "sight",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     420,
+     560,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": {
+      "from": "swimAt"
+     },
+     "role": "foley",
+     "purpose": "the tail beats against the river and pushes water back",
+     "perspective": "mid",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-01",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S34",
+   "line_ids": [
+    "L43",
+    "L44"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "front",
+    "front": "sliding",
+    "shark": "three",
+    "place": "river",
+    "ice": "none",
+    "frontAt": 0,
+    "holdAt": 0,
+    "yearsAt": 0
+   },
+   "composition": "The river plate from above: flat brown water fills the frame, both banks thin sand edges at the left and right, a pale blue front sliding down from the top edge and the brown going flat grey where it passes. Below the front, three young shark shapes cruise slowly along the brown, nose to the right, staggered one behind another, tails mid-beat.",
+   "motion": "At \"river\" the blue front slides down a third of the frame; at \"fresh\" it stops dead and the water below stays brown; at \"years\" the three sharks are simply still in frame, spread across the brown with their tails caught mid-beat: the front holds and they are still there, not frozen.",
+   "anchors": {
+    "frontAt": {
+     "line": "L43",
+     "word": "river",
+     "offset": 0.0
+    },
+    "holdAt": {
+     "line": "L44",
+     "word": "fresh",
+     "offset": 0.0
+    },
+    "yearsAt": {
+     "line": "L44",
+     "word": "years",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     400,
+     240,
+     1000,
+     300
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S35",
+   "line_ids": [
+    "L45"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "lagoon_fill",
+    "front": "pressing",
+    "shark": "three",
+    "place": "lagoon",
+    "ice": "forming",
+    "winterAt": 0,
+    "coldAt": 0
+   },
+   "composition": "The basin plate from above: a shallow lagoon behind a barrier bar, brown water in it, pale sand bars on both sides, the blue front pressed through the whole water column from the top edge, pale sheets of ice forming along both banks. No bank, no mascot, no lamp.",
+   "motion": "At \"winter\" the blue front fills the basin from the top edge down; at \"four\" pale sheets form along both banks and the water goes grey.",
+   "anchors": {
+    "winterAt": {
+     "line": "L45",
+     "word": "winter",
+     "offset": 0.0
+    },
+    "coldAt": {
+     "line": "L45",
+     "word": "four",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     420,
+     260,
+     980,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S36",
+   "line_ids": [
+    "L46"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "lagoon_after",
+    "front": "set",
+    "shark": "still",
+    "place": "lagoon",
+    "ice": "set",
+    "stillAt": 0
+   },
+   "composition": "The same basin from above with the cold across all of it: pale grey water, the sand bars, and three shark shapes inside, gone still and pale against the brown, well apart from each other. Foreground: the near bar. Background: the far bank. Nothing is bleeding and nothing is injured; they are simply still.",
+   "motion": "At \"killed\" the three shapes stop, one after another, and fade one step paler while the grey water holds.",
+   "anchors": {
+    "stillAt": {
+     "line": "L46",
+     "word": "killed",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     600,
+     380,
+     760,
+     280
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S37",
+   "line_ids": [
+    "L47"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "inlet",
+    "front": "sharp",
+    "shark": "split",
+    "place": "inlet",
+    "ice": "none",
+    "snapAt": 0,
+    "splitAt": 0
+   },
+   "composition": "The mouth plate pushed up the channel, centre (860,460), zoom 1.7: a narrow inlet from above, sand on both sides, the blue front arriving as one sharp line straight across it; six small shark shapes sit on the line, three on each side. Foreground: the channel mouth. Background: the sand.",
+   "motion": "At \"snap\" the sharp line cuts across the inlet in one move; at \"displaced\" the three on the seaward side swim out through the mouth and the three upriver stay.",
+   "anchors": {
+    "snapAt": {
+     "line": "L47",
+     "word": "snap",
+     "offset": 0.0
+    },
+    "splitAt": {
+     "line": "L47",
+     "word": "displaced",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     340,
+     620,
+     360
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S38",
+   "line_ids": [
+    "L48"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "mouth",
+    "front": "line",
+    "shark": "held",
+    "place": "mouth",
+    "ice": "none",
+    "lineAt": 0,
+    "limitAt": 0
+   },
+   "composition": "The mouth plate at zoom 1.0, centred (960,540): a wide river mouth from above, brown water above, slate sea below, sand spits on both sides. One pale line is drawn across the mouth, the front's own edge, and a shark shape is held on the river side of it. Nothing is drawn on the line: no mark, no tick, no label.",
+   "motion": "At \"mouth\" the pale front line draws across the mouth from spit to spit; at \"limit\" the shark reaches the line, stops, and does not cross it.",
+   "anchors": {
+    "lineAt": {
+     "line": "L48",
+     "word": "mouth",
+     "offset": 0.0
+    },
+    "limitAt": {
+     "line": "L48",
+     "word": "limit",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     380,
+     840,
+     320
+    ]
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": {
+      "from": "limitAt"
+     },
+     "role": "foley",
+     "purpose": "the shark stops at the front line and the water it pushed goes still",
+     "perspective": "mid",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-04",
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S39",
+   "line_ids": [
+    "L49",
+    "L50"
+   ],
+   "template": "WideColdWater",
+   "props": {
+    "setup": "river",
+    "front": "edge",
+    "shark": "none",
+    "place": "river",
+    "ice": "none",
+    "unbrokenAt": 0,
+    "coldAt": 0
+   },
+   "composition": "The river plate pulled back to zoom 0.75, centre (960,540): the whole river runs from the top edge to the bottom, brown and unbroken, the banks thin at both edges, the blue front the only hard edge in it, cutting across the lower third. No shark in frame.",
+   "motion": "At \"not\" the brown runs unbroken past the blue edge, top to bottom; at \"Cold\" the frame holds on the blue edge while the brown behind it settles back to its usual colour.",
+   "anchors": {
+    "unbrokenAt": {
+     "line": "L49",
+     "word": "not",
+     "offset": 0.0
+    },
+    "coldAt": {
+     "line": "L50",
+     "word": "Cold",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     300,
+     560,
+     1100,
+     240
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S40",
+   "line_ids": [
+    "L51"
+   ],
+   "template": "WideRiverBank",
+   "props": {
+    "setup": "bank_lamp",
+    "lamp": "on",
+    "shark": "gone",
+    "front": "far",
+    "card": "",
+    "seeAt": 0
+   },
+   "composition": "The bank plate one step back, centre (760,520), zoom 0.92: the mascot stands waist-deep at the left, the lamp lit at the hip throwing a short cone into the brown water; the pale band of the cold front lies far out at the right; reeds bottom left; the far bank along the top.",
+   "motion": "At \"leaves\" the cone sweeps the water once and stops short of the pale band, which does not move.",
+   "anchors": {
+    "seeAt": {
+     "line": "L51",
+     "word": "leaves",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     620,
+     420,
+     760,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S41",
+   "line_ids": [
+    "L53"
+   ],
+   "template": "WideRiverBank",
+   "props": {
+    "setup": "bank_water",
+    "lamp": "on",
+    "shark": "gone",
+    "front": "none",
+    "card": "",
+    "standAt": 0,
+    "closeAt": 0
+   },
+   "composition": "The bank plate pushed low over the water, centre (1120,520), zoom 1.3: the mascot's legs at the left edge, the lamp cone reaching out across the frame, the surface closing over the place where the shark went in as one slow ring spreading on flat brown water, the surface line at the top edge. Foreground: the ring. Background: flat brown water.",
+   "motion": "At \"stand\" the cone steadies on the water and stops at its metre; at \"water\" the last ring closes and the surface is flat.",
+   "anchors": {
+    "standAt": {
+     "line": "L53",
+     "word": "stand",
+     "offset": 0.0
+    },
+    "closeAt": {
+     "line": "L53",
+     "word": "water",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     460,
+     520,
+     300
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S42",
+   "line_ids": [
+    "L54",
+    "L55"
+   ],
+   "template": "WideLampCone",
+   "props": {
+    "setup": "cone_sweep",
+    "reach": "meter",
+    "beam": "steady",
+    "fin": "far",
+    "metreAt": 0,
+    "sweepAt": 0,
+    "finAt": 0
+   },
+   "composition": "Low over the water on the cone plate at zoom 1.0, centred (700,470): the lamp cone enters from the left as a hard-edged pale wedge that ends about a metre out and meets the same brown, one step darker, with open brown beyond it; the surface film runs across the top edge; a fin sits far out at the right, unlit. Nothing else in frame.",
+   "motion": "At \"meter\" the cone shortens to its metre and its far end meets brown; at \"brown\" the beam sweeps right and finds only brown; at \"follows\" the fin far out begins to move through the frame, outside the light.",
+   "anchors": {
+    "metreAt": {
+     "line": "L54",
+     "word": "meter",
+     "offset": 0.0
+    },
+    "sweepAt": {
+     "line": "L54",
+     "word": "brown",
+     "offset": 0.0
+    },
+    "finAt": {
+     "line": "L55",
+     "word": "follows",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     500,
+     420,
+     700,
+     340
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S43",
+   "line_ids": [
+    "L56"
+   ],
+   "template": "WideSharkSenses",
+   "props": {
+    "setup": "line",
+    "channel": "pressure",
+    "pores": "closed",
+    "eye": "small",
+    "fin": "none",
+    "lineAt": 0
+   },
+   "composition": "The head plate at zoom 1.0, centred (960,520): the shark from the front, head on, mouth closed, the small flat eye set high; one row of small dark lateral-line pores runs from the snout back along the flank toward the tail; brown water all around, three silt streaks drifting. Foreground: the snout. Background: the tail, soft.",
+   "motion": "At \"pressure\" one pulse travels down the lateral-line pore row from the snout to the tail, the pores darkening and lifting in sequence as it passes.",
+   "anchors": {
+    "lineAt": {
+     "line": "L56",
+     "word": "pressure",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     520,
+     400,
+     860,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "hum",
+     "at": {
+      "from": "lineAt"
+     },
+     "role": "foley",
+     "purpose": "one pressure pulse travels down the pore row",
+     "perspective": "close",
+     "priority": "support",
+     "sfx_id": "rubberduck-water-40-loop-bubbles-1",
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "line_ids": [
+    "L57"
+   ],
+   "template": "WideSharkSenses",
+   "props": {
+    "setup": "pores",
+    "channel": "electric",
+    "pores": "open",
+    "eye": "small",
+    "fin": "none",
+    "fieldAt": 0,
+    "buriedAt": 0
+   },
+   "composition": "Close on the snout, centre (760,480), zoom 2.2: the front of the head fills the frame, a cluster of small dark head ampullae dots arranged across the snout, new dots and not the flank row; the sand below with a ray shape buried in it; the water clear brown. Foreground: three ampullae dots. Background: the buried shape.",
+   "motion": "At \"weak\" the faint field lines from the buried ray bend up toward the ampullae dots; at \"buried\" the sand stirs over the buried shape and one dot brightens.",
+   "anchors": {
+    "fieldAt": {
+     "line": "L57",
+     "word": "weak",
+     "offset": 0.0
+    },
+    "buriedAt": {
+     "line": "L57",
+     "word": "buried",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     380,
+     520,
+     360
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S45",
+   "line_ids": [
+    "L58"
+   ],
+   "template": "WideSharkSenses",
+   "props": {
+    "setup": "eyes",
+    "channel": "sight",
+    "pores": "lit",
+    "eye": "compare",
+    "fin": "none",
+    "smallAt": 0,
+    "lessAt": 0
+   },
+   "composition": "The heads plate at zoom 1.0, centred (960,520): on the left the shark's head in profile, its eye small and flat and set high; on the right a cousin's head with a big round eye; both in the same brown water, drawn to the same scale. Foreground: the two eyes. Background: brown.",
+   "motion": "At \"smaller\" the two eyes are set side by side for a beat and the size gap is plain; at \"matter\" the big eye dims one step while the lateral-line row on the flanks stays lit.",
+   "anchors": {
+    "smallAt": {
+     "line": "L58",
+     "word": "smaller",
+     "offset": 0.0
+    },
+    "lessAt": {
+     "line": "L58",
+     "word": "matter",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     360,
+     840,
+     320
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S46",
+   "line_ids": [
+    "L59"
+   ],
+   "template": "WideLampCone",
+   "props": {
+    "setup": "split_lamp",
+    "reach": "meter",
+    "beam": "split",
+    "fin": "far",
+    "plainAt": 0,
+    "blankAt": 0
+   },
+   "composition": "The cone plate pulled back to zoom 0.85, centre (960,440): the surface film runs from edge to edge; on the left the lamp cone ends in flat brown, well short of the middle; on the right the fin cuts a clean pale line through the film; brown water on both sides. Foreground: the split line. Background: brown on both halves.",
+   "motion": "At \"plain\" the left half stays empty and brown while the cone holds; at \"blank\" the fin's cut on the right sharpens and the cone on the left dims one step.",
+   "anchors": {
+    "plainAt": {
+     "line": "L59",
+     "word": "plain",
+     "offset": 0.0
+    },
+    "blankAt": {
+     "line": "L59",
+     "word": "blank",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     1000,
+     360,
+     520,
+     320
+    ]
+   },
+   "bed": {
+    "src": "sfx/ambient_bed.mp3",
+    "volume": 0.06
+   }
+  },
+  {
+   "id": "S47",
+   "line_ids": [
+    "L60"
+   ],
+   "template": "WideSharkSenses",
+   "props": {
+    "setup": "fin",
+    "channel": "surface",
+    "pores": "closed",
+    "eye": "small",
+    "fin": "cut",
+    "cutAt": 0,
+    "pastAt": 0
+   },
+   "composition": "The fin plate at zoom 1.0, centred (960,500): the fin alone, cutting the surface film, a pale sky band above, brown water below, a thin wake trailing from the tip; the far edge of the lamp beam sits at the left edge, well behind it. Foreground: the fin. Background: the sky band.",
+   "motion": "At \"cuts\" the fin breaks the film and throws a thin sheet of water; at \"past\" it slides on beyond the left edge of the beam, and the beam does not follow.",
+   "anchors": {
+    "cutAt": {
+     "line": "L60",
+     "word": "cuts",
+     "offset": 0.0
+    },
+    "pastAt": {
+     "line": "L60",
+     "word": "past",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     400,
+     560,
+     340
+    ]
+   },
+   "sfx": [
+    {
+     "src": "swell",
+     "at": {
+      "from": "cutAt"
+     },
+     "role": "foley",
+     "purpose": "the fin breaks the surface film",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "rubberduck-water-40-splash-05",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S48",
+   "line_ids": [
+    "L61",
+    "L62"
+   ],
+   "template": "WideRiverBank",
+   "props": {
+    "setup": "bank_dark",
+    "lamp": "off",
+    "shark": "gone",
+    "front": "none",
+    "card": "NOT LOST",
+    "climbAt": 0,
+    "offAt": 0,
+    "cardAt": 0
+   },
+   "composition": "The bank plate pushed in on the exit, centre (760,470), zoom 1.15: the mascot climbs the near bank, one hand on the lamp switch at the hip; the cone collapses to a dot and the river goes dark. The last frame is black with one thin pale surface line across the top and the card NOT LOST under it. Foreground: the switch hand. Background: black water.",
+   "motion": "At \"climb\" the hand finds the switch; at \"off\" the click collapses the cone to a dot and the frame goes black except the surface line; at \"lost\" the card NOT LOST fades in over the black.",
+   "anchors": {
+    "climbAt": {
+     "line": "L61",
+     "word": "climb",
+     "offset": 0.0
+    },
+    "offAt": {
+     "line": "L61",
+     "word": "off",
+     "offset": 0.0
+    },
+    "cardAt": {
+     "line": "L62",
+     "word": "lost",
+     "offset": 0.0
+    }
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     740,
+     800,
+     140
+    ]
+   },
+   "sfx": [
+    {
+     "src": "click_off",
+     "at": {
+      "from": "offAt"
+     },
+     "role": "foley",
+     "purpose": "the lamp switch clicks off",
+     "perspective": "close",
+     "priority": "foreground",
+     "sfx_id": "kenney-rpg-metal-click",
+     "volume": 0.5
+    }
+   ],
+   "end": {
+    "anchor": {
+     "from": "cardAt"
+    },
+    "hold": 0.4,
+    "captionHold": true
+   }
+  }
+ ]
+}

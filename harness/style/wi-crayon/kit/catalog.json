@@ -1,0 +1,682 @@
+{
+  "_": "wi-crayon kit catalog: the ONE list of names. render (js/), validate.py and KIT.md all read it. Units: x, y are fractions of the 1080x1920 frame (0,0 = top left). Extents (drop, rise, spread, below, fx) are in units of your head radius.",
+  "frame": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "drawings_per_second": 12,
+    "band": [
+      1380,
+      1700
+    ],
+    "title_bottom": 640,
+    "margin": 40
+  },
+  "you_size": {
+    "_": "at scale 1 you are about 1000 px tall: head radius 153 px; the head centre is y; feet are 0.3875*scale below it",
+    "head_r": 0.0797,
+    "feet": 0.3875,
+    "scale_min": 0.4,
+    "scale_max": 1.8
+  },
+  "feelings": [
+    "calm",
+    "curious",
+    "surprise",
+    "shock",
+    "awe",
+    "delight",
+    "pride",
+    "smug",
+    "confusion",
+    "silly",
+    "sad",
+    "worry",
+    "angry",
+    "nervous",
+    "fear",
+    "panic",
+    "cold",
+    "effort",
+    "suspicion"
+  ],
+  "expressions": {
+    "neutral": {
+      "funny": false,
+      "feelings": [
+        "calm",
+        "curious"
+      ],
+      "use": "plain listening face; between jokes, never twice in a row for more than 6 s",
+      "below": 0,
+      "fx": 0
+    },
+    "eyes-pop": {
+      "funny": true,
+      "feelings": [
+        "surprise",
+        "shock",
+        "awe",
+        "curious"
+      ],
+      "use": "a new fact lands: eyes balloon out, tiny pupils, little O mouth",
+      "below": 0,
+      "fx": 0
+    },
+    "jaw-drop": {
+      "funny": true,
+      "feelings": [
+        "shock",
+        "awe",
+        "surprise"
+      ],
+      "use": "the biggest number or reveal: the mouth falls open past the chin",
+      "below": 1.15,
+      "fx": 0
+    },
+    "dizzy": {
+      "funny": true,
+      "feelings": [
+        "confusion",
+        "shock"
+      ],
+      "use": "too much information, a spin, a fall: spiral eyes and orbiting stars",
+      "below": 0,
+      "fx": 1.3
+    },
+    "cross-eyed": {
+      "funny": true,
+      "feelings": [
+        "silly",
+        "confusion"
+      ],
+      "use": "something absurd or gross: eyes cross, tongue out",
+      "below": 0.2,
+      "fx": 0
+    },
+    "smug": {
+      "funny": true,
+      "feelings": [
+        "smug",
+        "pride"
+      ],
+      "use": "you have the superpower and know it: side-eye, one brow up, smirk",
+      "below": 0,
+      "fx": 0
+    },
+    "wobbly-lip": {
+      "funny": true,
+      "feelings": [
+        "sad",
+        "worry"
+      ],
+      "use": "the catch, the cost: shiny eyes, a lower lip that quivers, tears welling",
+      "below": 0,
+      "fx": 0.6
+    },
+    "steam-ears": {
+      "funny": true,
+      "feelings": [
+        "angry"
+      ],
+      "use": "frustration or a hot body: gritted teeth and steam puffing out of both ears",
+      "below": 0,
+      "fx": 1.6
+    },
+    "sweat-sprinkler": {
+      "funny": true,
+      "feelings": [
+        "nervous",
+        "panic",
+        "fear",
+        "worry"
+      ],
+      "use": "rising danger: a nervous grin while sweat sprays from your head like a lawn sprinkler",
+      "below": 0,
+      "fx": 1.6
+    },
+    "starry-eyed": {
+      "funny": true,
+      "feelings": [
+        "delight",
+        "awe"
+      ],
+      "use": "wonder at the ability: star eyes and an open smile",
+      "below": 0,
+      "fx": 0.3
+    },
+    "suspicious": {
+      "funny": true,
+      "feelings": [
+        "suspicion",
+        "curious",
+        "confusion"
+      ],
+      "use": "a claim that sounds too good: one eye squints, the other stays wide",
+      "below": 0,
+      "fx": 0
+    },
+    "big-grin": {
+      "funny": true,
+      "feelings": [
+        "delight",
+        "pride"
+      ],
+      "use": "it works: happy shut eyes, a huge toothy D grin, blush",
+      "below": 0.1,
+      "fx": 0
+    },
+    "teeth-chatter": {
+      "funny": true,
+      "feelings": [
+        "cold",
+        "fear"
+      ],
+      "use": "cold or scared: teeth rattle every drawing, shiver lines beside the head",
+      "below": 0,
+      "fx": 0.6
+    },
+    "puffer-cheeks": {
+      "funny": true,
+      "feelings": [
+        "effort"
+      ],
+      "use": "holding your breath or straining: cheeks balloon past the head, eyes squeezed shut",
+      "below": 0,
+      "fx": 0.9
+    }
+  },
+  "moves": {
+    "_": "dur = seconds the move plays; loop moves repeat for the whole beat; once moves play then settle back to idle. drop/rise/spread = how far your head centre travels down/up/sideways during the move (head radii, measured by kit.js measureMove, plus 0.1). fx = how far comedy doodles reach past your head (head radii). peak = the mid-pose second used on the catalog sheet.",
+    "idle": {
+      "funny": false,
+      "loop": true,
+      "dur": 2.2,
+      "peak": 0.5,
+      "drop": 0.2,
+      "rise": 0.2,
+      "spread": 0.1,
+      "fx": 0,
+      "use": "standing and breathing; the default"
+    },
+    "swim": {
+      "funny": false,
+      "loop": true,
+      "dur": 1.2,
+      "peak": 0.3,
+      "drop": 0.4,
+      "rise": 0.3,
+      "spread": 0.1,
+      "fx": 0,
+      "use": "paddling in water, space or sky (floating settings only)"
+    },
+    "walk": {
+      "funny": false,
+      "loop": true,
+      "dur": 1.1,
+      "peak": 0.27,
+      "drop": 0.1,
+      "rise": 0.3,
+      "spread": 0.1,
+      "fx": 0,
+      "use": "walking on the spot while the camera trucks; street, bedroom, lab-kitchen"
+    },
+    "point": {
+      "funny": false,
+      "loop": false,
+      "dur": 1.0,
+      "peak": 0.6,
+      "drop": 0.2,
+      "rise": 0.2,
+      "spread": 0.4,
+      "fx": 0,
+      "use": "one arm points toward the callout target; pair it with a callout"
+    },
+    "what-if-boing": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.2,
+      "peak": 0.55,
+      "drop": 0.2,
+      "rise": 0.6,
+      "spread": 0.1,
+      "fx": 1.5,
+      "use": "THE SIGNATURE OPENER, only at 0 s: one eyebrow shoots off your head on a crayon spring, curls into a question mark, boings back, and your head jiggles like jelly. Needs about 3 head radii of clear paper above your head (validate.py checks it against the title).",
+      "fx_up": 3.0
+    },
+    "double-take": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.4,
+      "peak": 0.68,
+      "drop": 0.2,
+      "rise": 1.3,
+      "spread": 0.1,
+      "fx": 0.8,
+      "use": "you glance away, glance back, then SNAP: the fact really lands"
+    },
+    "noodle-flail": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.6,
+      "peak": 0.55,
+      "drop": 0.2,
+      "rise": 0.4,
+      "spread": 0.5,
+      "fx": 0.6,
+      "use": "panic or excitement: rubbery arms whirl like wet noodles"
+    },
+    "jelly-land": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.3,
+      "peak": 0.34,
+      "drop": 1.7,
+      "rise": 3.8,
+      "spread": 0.1,
+      "fx": 1.0,
+      "use": "you drop in from above and land like jelly, wobbling; arriving somewhere new"
+    },
+    "freeze-scream": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.5,
+      "peak": 0.7,
+      "drop": 0.2,
+      "rise": 1.0,
+      "spread": 0.4,
+      "fx": 0.8,
+      "use": "terror: you go stiff as a plank, arms up, and shake like a rattled crayon"
+    },
+    "sneaky-tiptoe": {
+      "funny": true,
+      "loop": true,
+      "dur": 2.0,
+      "peak": 0.5,
+      "drop": 1.0,
+      "rise": 0.1,
+      "spread": 0.7,
+      "fx": 0,
+      "use": "trying something risky: crouched, knees high, sneaking"
+    },
+    "head-spin": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.4,
+      "peak": 0.5,
+      "drop": 0.2,
+      "rise": 0.3,
+      "spread": 0.1,
+      "fx": 0.9,
+      "use": "mind blown: your head spins round twice on a stretchy neck"
+    },
+    "rubber-snap": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.4,
+      "peak": 0.5,
+      "drop": 1.2,
+      "rise": 0.5,
+      "spread": 3.3,
+      "fx": 0.8,
+      "use": "a force pulls you: you stretch sideways like a rubber band, then twang back"
+    },
+    "faint-bounce": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.8,
+      "peak": 0.75,
+      "drop": 2.4,
+      "rise": 0.2,
+      "spread": 2.2,
+      "fx": 0.6,
+      "use": "too much: you sway, keel over onto your bottom and bounce twice"
+    },
+    "victory-dance": {
+      "funny": true,
+      "loop": true,
+      "dur": 1.6,
+      "peak": 0.2,
+      "drop": 0.6,
+      "rise": 0.9,
+      "spread": 0.7,
+      "fx": 0.9,
+      "use": "a win: tiny hops, arms pumping, hips wiggling"
+    },
+    "spit-take": {
+      "funny": true,
+      "loop": false,
+      "dur": 1.5,
+      "peak": 0.78,
+      "drop": 0.2,
+      "rise": 0.5,
+      "spread": 0.1,
+      "fx": 3.0,
+      "use": "disbelief: you puff up, then spray a burst of bubbles out of your mouth"
+    }
+  },
+  "opener": "what-if-boing",
+  "sidekick": {
+    "name": "Stub",
+    "_": "a tiny blue crayon stub with a paper wrapper, two dot eyes and stubby legs. NOT used in Shorts: validate.py rejects a scene list that names it. The code stays for long-form scenes.",
+    "disabled_in_shorts": true,
+    "size": 0.11,
+    "moods": {
+      "idle": {
+        "funny": false,
+        "use": "just standing there, blinking"
+      },
+      "unimpressed": {
+        "funny": true,
+        "use": "half-lidded stare and a tapping foot while you freak out"
+      },
+      "panic": {
+        "funny": true,
+        "use": "runs in tiny circles on the spot, sweat flying"
+      },
+      "shocked": {
+        "funny": true,
+        "use": "stretches tall, eyes pop"
+      },
+      "cheer": {
+        "funny": true,
+        "use": "hops up and down, happy"
+      },
+      "sleepy": {
+        "funny": true,
+        "use": "dozes off with Zzz while you explain"
+      }
+    }
+  },
+  "settings": {
+    "underwater": {
+      "floating": true,
+      "use": "sea, lakes, breathing underwater, fish senses",
+      "variants": {
+        "shallow": "sunny water, sand, kelp and fish",
+        "deep": "dark blue deep sea, rocks, a few kelp",
+        "reef": "coral lumps in lemon, plum and caramel, more fish"
+      }
+    },
+    "space": {
+      "floating": true,
+      "use": "space, gravity, planets, the sun",
+      "variants": {
+        "stars": "dark sky full of crayon stars",
+        "planet": "a huge ringed planet behind you",
+        "moon": "standing on a cratered moon"
+      }
+    },
+    "body": {
+      "floating": true,
+      "use": "inside a body: a generic organ tunnel",
+      "variants": {
+        "vessel": "a plum tube with drifting blood cells",
+        "lung": "a cream airway with little air sacs",
+        "gut": "an olive tunnel with soft folds"
+      }
+    },
+    "street": {
+      "floating": false,
+      "use": "everyday life outside: houses, trees, a road",
+      "variants": {
+        "day": "blue sky, sun",
+        "dusk": "caramel evening sky",
+        "night": "dark sky, lit windows, moon"
+      }
+    },
+    "bedroom": {
+      "floating": false,
+      "use": "sleep, dreams, night, home",
+      "variants": {
+        "night": "dark room, moon in the window",
+        "lamp": "night with the lamp on",
+        "morning": "light room, sun in the window"
+      }
+    },
+    "lab-kitchen": {
+      "floating": false,
+      "use": "experiments, food, drinks, heat and cold",
+      "variants": {
+        "lab": "bench with bubbling flasks",
+        "kitchen": "counter, stove, fridge"
+      }
+    },
+    "sky": {
+      "floating": true,
+      "use": "flying, weather, air, falling",
+      "variants": {
+        "day": "blue sky, white clouds, hills far below",
+        "sunset": "caramel sky, low sun",
+        "storm": "plum clouds and lemon lightning"
+      }
+    },
+    "paper": {
+      "floating": true,
+      "use": "blank paper, no world; for a pure character joke or a list moment",
+      "variants": {
+        "plain": "just the paper"
+      }
+    }
+  },
+  "props": {
+    "_": "h = height as a fraction of the frame at scale 1; aspect = width / height. x, y = the prop's centre.",
+    "glass-of-water": {
+      "h": 0.1,
+      "aspect": 0.65,
+      "use": "drinking, water, thirst"
+    },
+    "clock": {
+      "h": 0.13,
+      "aspect": 1.0,
+      "use": "time, speed, waiting (hands spin)"
+    },
+    "phone": {
+      "h": 0.12,
+      "aspect": 0.55,
+      "use": "screens, messages, modern life"
+    },
+    "rocket": {
+      "h": 0.22,
+      "aspect": 0.5,
+      "use": "space travel, speed (flame flickers)"
+    },
+    "brain": {
+      "h": 0.11,
+      "aspect": 1.25,
+      "use": "thinking, memory, the mind"
+    },
+    "ear": {
+      "h": 0.12,
+      "aspect": 0.7,
+      "use": "hearing, sound"
+    },
+    "eye": {
+      "h": 0.1,
+      "aspect": 1.0,
+      "use": "seeing, vision, light"
+    },
+    "heart": {
+      "h": 0.11,
+      "aspect": 1.0,
+      "use": "the heart, blood, pulse (it beats)"
+    },
+    "lungs": {
+      "h": 0.13,
+      "aspect": 1.1,
+      "use": "breathing, air, oxygen (they breathe)"
+    },
+    "coin": {
+      "h": 0.08,
+      "aspect": 1.0,
+      "use": "money, cost, value (it spins)"
+    },
+    "bed": {
+      "h": 0.13,
+      "aspect": 1.9,
+      "use": "sleep, rest"
+    },
+    "car": {
+      "h": 0.1,
+      "aspect": 1.9,
+      "use": "speed, travel, traffic"
+    },
+    "tree": {
+      "h": 0.24,
+      "aspect": 0.55,
+      "use": "nature, oxygen, growth"
+    },
+    "planet": {
+      "h": 0.14,
+      "aspect": 1.7,
+      "use": "planets, worlds, gravity"
+    },
+    "sun": {
+      "h": 0.14,
+      "aspect": 1.0,
+      "use": "heat, light, day"
+    },
+    "moon": {
+      "h": 0.12,
+      "aspect": 1.0,
+      "use": "night, tides, space"
+    },
+    "lightbulb": {
+      "h": 0.12,
+      "aspect": 0.65,
+      "use": "an idea, energy, light (it glows)"
+    },
+    "magnifier": {
+      "h": 0.13,
+      "aspect": 0.75,
+      "use": "looking closer, tiny things"
+    },
+    "thermometer": {
+      "h": 0.16,
+      "aspect": 0.35,
+      "use": "temperature, fever, cold"
+    },
+    "xray": {
+      "h": 0.22,
+      "aspect": 0.7,
+      "use": "inside your body, organs (no skull or bones)"
+    }
+  },
+  "prop_anims": {
+    "none": "still",
+    "bob": "floats up and down",
+    "spin": "turns round and round",
+    "wobble": "rocks side to side",
+    "shake": "rattles every drawing",
+    "pop": "pops in with an overshoot at the beat start"
+  },
+  "mods": {
+    "_": "body changes for the premise, drawn the same crayon way. Listed in you.mods.",
+    "gills": {
+      "use": "three deep slits on each side of the neck"
+    },
+    "big-ears": {
+      "use": "ears twice as big"
+    }
+  },
+  "targets": {
+    "_": "callout targets. you.* parts are offsets from your head centre in head radii (x, y down). prop:<name> needs that prop in the beat; sidekick needs the sidekick in the beat.",
+    "you.head": {
+      "dx": 0,
+      "dy": 0
+    },
+    "you.eyes": {
+      "dx": 0,
+      "dy": -0.1
+    },
+    "you.ears": {
+      "dx": 1.0,
+      "dy": 0.05
+    },
+    "you.mouth": {
+      "dx": 0,
+      "dy": 0.45
+    },
+    "you.hair": {
+      "dx": 0,
+      "dy": -1.0
+    },
+    "you.neck": {
+      "dx": 0,
+      "dy": 1.45
+    },
+    "you.gills": {
+      "dx": 0.33,
+      "dy": 1.45,
+      "needs_mod": "gills"
+    },
+    "you.chest": {
+      "dx": 0,
+      "dy": 2.25
+    },
+    "you.belly": {
+      "dx": 0,
+      "dy": 3.1
+    },
+    "you.arm": {
+      "dx": 1.0,
+      "dy": 2.6
+    },
+    "you.legs": {
+      "dx": 0.3,
+      "dy": 4.2
+    }
+  },
+  "camera": {
+    "_": "zoom = how much bigger things get by the end (push-in) or start (pull-out), about the callout target, else your head. shift = how far the picture slides (fraction of frame).",
+    "hold": {
+      "zoom": 1.0,
+      "use": "still; most beats"
+    },
+    "drift": {
+      "zoom": 1.0,
+      "use": "a slow orbit round you; calm wonder"
+    },
+    "push-in": {
+      "zoom": 1.35,
+      "use": "move in on the callout target (or your face) for the reveal"
+    },
+    "pull-out": {
+      "zoom": 1.35,
+      "use": "start close, pull back to show the world"
+    },
+    "rise": {
+      "zoom": 1.0,
+      "shift_y": 0.06,
+      "use": "the camera lifts; you sink lower in frame; scale and endings"
+    },
+    "truck-left": {
+      "zoom": 1.0,
+      "shift_x": 0.08,
+      "use": "slide sideways, pairs with walk"
+    },
+    "truck-right": {
+      "zoom": 1.0,
+      "shift_x": 0.08,
+      "use": "slide sideways, pairs with walk"
+    },
+    "shake": {
+      "zoom": 1.0,
+      "use": "impact jolt for the first 0.5 s of a beat; pair with a funny move"
+    }
+  },
+  "transitions": {
+    "cut": {
+      "use": "default; most beats"
+    },
+    "scribble-wipe": {
+      "use": "a blue crayon scribble covers the frame top to bottom and reveals the next beat; a change of place"
+    },
+    "iris": {
+      "use": "a crayon circle closes on your head and opens on the next beat; end of a section"
+    },
+    "eraser-swipe": {
+      "use": "an eraser wipes the picture to blank paper left to right, the next beat follows; a time jump"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# A copy of the real lane block, so the tests never read the live config.
+name: The What If Club
+handle: "@TheWhatIfClubTV"
+tagline: What if ...
+youtube_url: https://www.youtube.com/@TheWhatIfClubTV
+lane:
+  id: whatif-science
+  promise: "What if ... : science what-ifs about your body, your senses and the world around you"
+  primary_format: short
+  premise_voice: second-person
+  long_form:
+    rule: expand-a-winner
+    beat: median
+    stats_file: research/channel-audit/public/videos.json
+    stats_max_age_days: 7
+  reach_risk_terms:
+    [swallow, swallowed, poison, poisoning, bleach, dettol, detergent, overdose, gun, guns, weapon,
+     shoot, suicide, self-harm, drug, drugs, gta, gameplay, clip, clips]
+  film_styles: []

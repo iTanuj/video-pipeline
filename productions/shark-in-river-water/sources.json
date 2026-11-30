@@ -1,0 +1,66 @@
+[
+  {
+    "id": "S1",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-leucas/",
+    "title": "Bull Shark (Carcharhinus leucas) species profile",
+    "publisher": "Florida Museum of Natural History, University of Florida (page last updated 02/03/2025)",
+    "accessed": "2026-11-25",
+    "supports": ["C1", "C2", "C10", "C32", "C33"]
+  },
+  {
+    "id": "S2",
+    "url": "https://r.jina.ai/https://sharkresearch.earth.miami.edu/wp-content/uploads/2018/09/Osmoregulation-in-elasmobranchs-a-review-for-fish-biologists-behaviourists-and-ecologists.pdf",
+    "title": "Osmoregulation in elasmobranchs: a review for fish biologists, behaviourists and ecologists",
+    "publisher": "Marine and Freshwater Behaviour and Physiology 39(3):209-228 (Hammerschlag 2006), doi 10.1080/10236240600815820",
+    "accessed": "2026-11-25",
+    "supports": ["C5", "C14", "C15", "C16", "C17", "C18", "C19", "C20", "C22", "C27", "C36"]
+  },
+  {
+    "id": "S3",
+    "url": "https://link.springer.com/article/10.1007/s00360-004-0460-2",
+    "title": "Freshwater to seawater acclimation of juvenile bull sharks (Carcharhinus leucas): plasma osmolytes and Na+/K+-ATPase activity in gill, rectal gland, kidney and intestine",
+    "publisher": "Journal of Comparative Physiology B 175:37-44 (Pillans, Good, Anderson, Hazon & Franklin 2005), doi 10.1007/s00360-004-0460-2 — abstract read only",
+    "accessed": "2026-11-25",
+    "supports": ["C4", "C21", "C36"]
+  },
+  {
+    "id": "S4",
+    "url": "https://r.jina.ai/https://cors.archive.org/download/6-is-vol.-4-2021-gausmann-review-article/6_IS_Vol.4-2021_Gausmann%20(Review%20Article).pdf",
+    "title": "Synopsis of global fresh and brackish water occurrences of the bull shark Carcharhinus leucas Valenciennes, 1839, with comments on distribution and habitat use",
+    "publisher": "Integrative Systematics 4(1) (Gausmann 2021), doi 10.18476/2021.423083 — full text read",
+    "accessed": "2026-11-25",
+    "supports": ["C3", "C6", "C8", "C9", "C10", "C11", "C12", "C13", "C25", "C26", "C28", "C29", "C30", "C31", "C34", "C37", "C38", "C40"]
+  },
+  {
+    "id": "S5",
+    "url": "https://ojs.inidep.edu.ar/index.php/mafis/en/article/view/289",
+    "title": "Who's the biggest fish in the pond? The story of bull sharks (Carcharhinus leucas) in an Australian golf course lake, with a review of the species' low salinity records",
+    "publisher": "Marine and Fishery Sciences (MAFIS) 37(1):5-25 (Gausmann 2024), doi 10.47193/mafis.3712024010105 — abstract read only",
+    "accessed": "2026-11-25",
+    "supports": ["C31"]
+  },
+  {
+    "id": "S6",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+    "title": "Shark Biology",
+    "publisher": "Florida Museum of Natural History, University of Florida (page last updated 06/02/2025)",
+    "accessed": "2026-11-25",
+    "supports": ["C7", "C12", "C33", "C35"]
+  },
+  {
+    "id": "S7",
+    "url": "https://experts.umn.edu/en/publications/mechanical-challenges-to-freshwater-residency-in-sharks-and-rays/",
+    "title": "Mechanical challenges to freshwater residency in sharks and rays",
+    "publisher": "Journal of Experimental Biology 218(7):1099-1110 (Gleiss, Potvin, Keleher, Whitty, Morgan & Goldbogen 2015), doi 10.1242/jeb.114868 — abstract read only",
+    "accessed": "2026-11-25",
+    "supports": ["C23", "C24", "C36"]
+  },
+  {
+    "id": "S8",
+    "url": "https://www.iucnredlist.org/species/39372/2910670",
+    "title": "Carcharhinus leucas (Bull Shark), global assessment",
+    "publisher": "IUCN Red List of Threatened Species 2021: e.T39372A2910670 (Rigby, Espinoza, Derrick, Pacoureau & Dicken 2021), doi 10.2305/IUCN.UK.2021-2.RLTS.T39372A2910670.en",
+    "accessed": "2026-11-25",
+    "supports": ["C39", "C40"]
+  }
+]

@@ -1,0 +1,917 @@
+{
+ "date": "2026-11-28",
+ "window": "month",
+ "seeds_file": "/Users/tanuj/Projects/video-pipeline-v2/tools/niche-radar/seeds.yaml",
+ "niches": [
+  {
+   "id": "science-whatifs",
+   "videos": 3043,
+   "channels": 2802,
+   "profiled_channels": 518,
+   "demand": 114262,
+   "demand_n": 30,
+   "breakout_rate": 0.035,
+   "breakout_denominator": 257,
+   "breakouts": [
+    {
+     "id": "dOYLR7ECXvk",
+     "title": "What If Everyone on Earth Slept for 1000 Years?",
+     "channel": "IfLoop",
+     "subs": 721,
+     "views": 265838,
+     "multiple": 368.7,
+     "age_days": 26.97
+    },
+    {
+     "id": "ByCXMrnK18o",
+     "title": "What If All the Ice Melted? (It's Not 70 Metres)",
+     "channel": "Anatomy of a Disaster",
+     "subs": 4590,
+     "views": 1524355,
+     "multiple": 332.1,
+     "age_days": 14.56
+    },
+    {
+     "id": "rSYEXd3zm3s",
+     "title": "How Big Is Russia, Really?",
+     "channel": "GlobeRot",
+     "subs": 587,
+     "views": 111542,
+     "multiple": 190.0,
+     "age_days": 6.09
+    },
+    {
+     "id": "q1PhnUt5uOo",
+     "title": "Detox Your Brain While Sleeping With Carl Jung Wisdom",
+     "channel": "The Inner Edge",
+     "subs": 639,
+     "views": 75394,
+     "multiple": 118.0,
+     "age_days": 29.09
+    },
+    {
+     "id": "WrX-qzGfCVk",
+     "title": "If All the Ice Melted, These Caribbean Islands Vanish First — All 30 Ranked",
+     "channel": "Caribbean Atlas",
+     "subs": 623,
+     "views": 67370,
+     "multiple": 108.1,
+     "age_days": 10.23
+    },
+    {
+     "id": "TzB5WEi7I18",
+     "title": "What Would Happen If You Fell Into a Black Hole?",
+     "channel": "Superhuman Settings",
+     "subs": 3,
+     "views": 241,
+     "multiple": 80.3,
+     "age_days": 8.63
+    },
+    {
+     "id": "uiZLSXAowwc",
+     "title": "What If the Sun Suddenly Disappeared? What If Ep 1",
+     "channel": "Untold Brahmanda",
+     "subs": 7990,
+     "views": 555614,
+     "multiple": 69.5,
+     "age_days": 27.29
+    },
+    {
+     "id": "9x_ZhkUdlhQ",
+     "title": "(No Ads) 99% Heals You While You Sleep • Deep Sleep • Relieves Stress • Stop Overthinking",
+     "channel": "Glitter Dreamland",
+     "subs": 1400,
+     "views": 95635,
+     "multiple": 68.3,
+     "age_days": 21.8
+    }
+   ],
+   "newcomers": 9,
+   "small_win_share": 0.7,
+   "big_view_share": 0.561,
+   "top_channel_share": 0.106,
+   "big_channels": 19,
+   "lifecycle": "Rising",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "black hole",
+    "ice melted",
+    "1000 years",
+    "30 ranked",
+    "70 metres",
+    "99 heals"
+   ],
+   "spill": 213,
+   "spill_examples": [
+    "I Lived With The Tribe That BREATHES Underwater!",
+    "Why You'd Never Want To Meet A Sperm Whale",
+    "Dying Is Complicated"
+   ],
+   "unusable_queries": [],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 478
+   },
+   "name": "Science what-ifs",
+   "risk": "low",
+   "rpm_band": "Edu & Sci median $10.22 [A]",
+   "style_fit": "iso-infographic",
+   "report_score": 3,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "health-body-facts",
+   "videos": 1362,
+   "channels": 1287,
+   "profiled_channels": 374,
+   "demand": 138211,
+   "demand_n": 30,
+   "breakout_rate": 0.049,
+   "breakout_denominator": 203,
+   "breakouts": [
+    {
+     "id": "7Wg1gXwoLT0",
+     "title": "Why You Shouldn’t Eat Oysters in Months Without an R",
+     "channel": "Oddly",
+     "subs": 80,
+     "views": 18666,
+     "multiple": 233.3,
+     "age_days": 24.84
+    },
+    {
+     "id": "Lc6xsuBFWzk",
+     "title": "4 Worst Everyday Foods for Cancer Risk (And What To Eat Instead)",
+     "channel": "Sehat Ka Safar",
+     "subs": 1740,
+     "views": 324321,
+     "multiple": 186.4,
+     "age_days": 9.35
+    },
+    {
+     "id": "phS5l6tYk-c",
+     "title": "ALL types of mold in your home: which ones we fear for NO reason, and which ones we SHOULD — in 1...",
+     "channel": "Живой Атлас",
+     "subs": 1930,
+     "views": 261125,
+     "multiple": 135.3,
+     "age_days": 15.38
+    },
+    {
+     "id": "2QiVF19a2Q8",
+     "title": "10 Disgusting Foods Early Humans Ate to Survive (Backed by Evidence)!",
+     "channel": "Primal Echoes",
+     "subs": 2,
+     "views": 148,
+     "multiple": 74.0,
+     "age_days": 11.24
+    },
+    {
+     "id": "EsdxVE0IaY4",
+     "title": "The Rise and Fall of Medieval Food Explained in 19 Minutes",
+     "channel": "Plot Provisions",
+     "subs": 9,
+     "views": 648,
+     "multiple": 72.0,
+     "age_days": 16.22
+    },
+    {
+     "id": "EkXMjtHt5fw",
+     "title": "Why do we eat fermented pickles when the rest of the world thinks they're ROTTEN?",
+     "channel": "Już Wiesz!",
+     "subs": 2090,
+     "views": 143644,
+     "multiple": 68.7,
+     "age_days": 5.45
+    },
+    {
+     "id": "nRDIZgW9qB0",
+     "title": "What Happens When You Pour Sugar Into an Ant Colony?",
+     "channel": "Fauna Sticks",
+     "subs": 3040,
+     "views": 206267,
+     "multiple": 67.9,
+     "age_days": 12.38
+    },
+    {
+     "id": "024jWGj1QwM",
+     "title": "The US Government Bred This Tree For SUGAR… So Why Did We STOP Eating It?",
+     "channel": "Wild Pantry Archive",
+     "subs": 81,
+     "views": 5459,
+     "multiple": 67.4,
+     "age_days": 2.96
+    }
+   ],
+   "newcomers": 9,
+   "small_win_share": 0.34,
+   "big_view_share": 0.662,
+   "top_channel_share": 0.101,
+   "big_channels": 39,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "10 disgusting",
+    "19 minutes",
+    "4 worst",
+    "ancient humans",
+    "ant colony",
+    "ate survive"
+   ],
+   "spill": 1015,
+   "spill_examples": [
+    "I Tried Japan’s Rarest Steak!",
+    "ROBLOX EAT EVERYTHING IN THE GROCERY STORE..",
+    "Grand Theft Auto 6 - Part 4 - Lucia Comes Home From Prison"
+   ],
+   "unusable_queries": [
+    {
+     "q": "do you really need 8 hours of sleep",
+     "unusable": 557,
+     "rows": 557,
+     "share": 1.0
+    },
+    {
+     "q": "what happens if you eat moldy bread by accident",
+     "unusable": 179,
+     "rows": 179,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 334
+   },
+   "name": "Health myths & body facts",
+   "risk": "high",
+   "rpm_band": "Health & Sport $1.23 [A]; $3-14 [B]",
+   "style_fit": "iso-infographic",
+   "report_score": 2,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "money-psychology",
+   "videos": 671,
+   "channels": 641,
+   "profiled_channels": 80,
+   "demand": 83919,
+   "demand_n": 28,
+   "breakout_rate": 0.036,
+   "breakout_denominator": 28,
+   "breakouts": [
+    {
+     "id": "WT-dpwuYhZc",
+     "title": "Why Having Less Money Can Cost More | The Poverty Premium | SCARCITY",
+     "channel": "The Would Be",
+     "subs": 128,
+     "views": 59091,
+     "multiple": 461.6,
+     "age_days": 9.5
+    }
+   ],
+   "newcomers": 1,
+   "small_win_share": 0.179,
+   "big_view_share": 0.949,
+   "top_channel_share": 0.18,
+   "big_channels": 49,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "cost poverty",
+    "having less",
+    "less money",
+    "money cost",
+    "poverty premium",
+    "premium scarcity"
+   ],
+   "spill": 682,
+   "spill_examples": [
+    "Calling All Villains - Pilot",
+    "The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)",
+    "ENHYPEN (엔하이픈) 'I Want You' Official MV"
+   ],
+   "unusable_queries": [
+    {
+     "q": "psychology of spending",
+     "unusable": 549,
+     "rows": 549,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 40
+   },
+   "name": "Money psychology",
+   "risk": "medium",
+   "rpm_band": "Finance $2.01 [A] vs $6-40 [B][C]",
+   "style_fit": "lt-money",
+   "report_score": 4,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "macro-finance",
+   "videos": 1806,
+   "channels": 1658,
+   "profiled_channels": 124,
+   "demand": 268132,
+   "demand_n": 30,
+   "breakout_rate": 0.07,
+   "breakout_denominator": 57,
+   "breakouts": [
+    {
+     "id": "cDDttFbIk-Q",
+     "title": "Boomers Are Crashing Out Because Gen Z Won't Buy Their Overpriced Houses",
+     "channel": "Benny Barlow",
+     "subs": 1390,
+     "views": 274122,
+     "multiple": 197.2,
+     "age_days": 25.29
+    },
+    {
+     "id": "-eajs65cndk",
+     "title": "Living in Singapore | The Dark Side of Asia's Most Perfect City | 4K Documentary",
+     "channel": "Living IN",
+     "subs": 2370,
+     "views": 293982,
+     "multiple": 124.0,
+     "age_days": 13.47
+    },
+    {
+     "id": "T7kLIAaIaRg",
+     "title": "Inflation Is Down. Why Is Life Still So Expensive?",
+     "channel": "Curious Contrasts",
+     "subs": 2,
+     "views": 128,
+     "multiple": 64.0,
+     "age_days": 17.77
+    },
+    {
+     "id": "P7DuAwOvXR8",
+     "title": "Why Is Britain So Expensive?",
+     "channel": "The Life Architect",
+     "subs": 8,
+     "views": 442,
+     "multiple": 55.2,
+     "age_days": 27.26
+    }
+   ],
+   "newcomers": 4,
+   "small_win_share": 0.58,
+   "big_view_share": 0.921,
+   "top_channel_share": 0.126,
+   "big_channels": 30,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "4k documentary",
+    "asia's perfect",
+    "because gen",
+    "boomers crashing",
+    "britain expensive",
+    "buy overpriced"
+   ],
+   "spill": 1290,
+   "spill_examples": [
+    "Exploring Abandoned Movie Sets on Google Maps!",
+    "GTA 6 - Stealing a Jet From the Military Base",
+    "OLED iPad Mini is The Most Apple Product They've Ever Appled"
+   ],
+   "unusable_queries": [
+    {
+     "q": "why is housing so expensive in california",
+     "unusable": 396,
+     "rows": 396,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 84
+   },
+   "name": "Macro & finance explainers",
+   "risk": "medium",
+   "rpm_band": "Finance $2.01 [A] vs $6-40 [B][C]",
+   "style_fit": "lt-money",
+   "report_score": 3,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "psychology-behaviour",
+   "videos": 2221,
+   "channels": 1944,
+   "profiled_channels": 527,
+   "demand": 374310,
+   "demand_n": 30,
+   "breakout_rate": 0.014,
+   "breakout_denominator": 294,
+   "breakouts": [
+    {
+     "id": "ryk8dEJprHI",
+     "title": "Why You Avoid Doing Things You Love (Psychology of Procrastination)",
+     "channel": "Psych Plot",
+     "subs": 4,
+     "views": 934,
+     "multiple": 233.5,
+     "age_days": 6.05
+    },
+    {
+     "id": "_4-XVXlxVss",
+     "title": "Why You Feel Guilty for Relaxing (Blame Your Caveman Brain)",
+     "channel": "Old Habit",
+     "subs": 3,
+     "views": 223,
+     "multiple": 74.3,
+     "age_days": 27.38
+    },
+    {
+     "id": "U6ws6w0daBQ",
+     "title": "She Treated Her Mother-in-Law Like a Servant, But... | Learn English Conversation",
+     "channel": "Gen Z English ",
+     "subs": 7440,
+     "views": 372573,
+     "multiple": 50.1,
+     "age_days": 28.36
+    },
+    {
+     "id": "awrwGt7oAdI",
+     "title": "Why You Feel Guilty When You Rest (It’s Not Your Voice)",
+     "channel": "Mums Doodles",
+     "subs": 3,
+     "views": 150,
+     "multiple": 50.0,
+     "age_days": 30.42
+    }
+   ],
+   "newcomers": 4,
+   "small_win_share": 0.08,
+   "big_view_share": 0.809,
+   "top_channel_share": 0.357,
+   "big_channels": 41,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "feel guilty",
+    "avoid doing",
+    "blame caveman",
+    "caveman brain",
+    "doing things",
+    "english conversation"
+   ],
+   "spill": 1979,
+   "spill_examples": [
+    "Exploring Abandoned Movie Sets on Google Maps!",
+    "Calling All Villains - Pilot",
+    "The Dark Side of China’s Perfect Cars"
+   ],
+   "unusable_queries": [
+    {
+     "q": "why you rehearse conversations",
+     "unusable": 572,
+     "rows": 572,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 487
+   },
+   "name": "Psychology & behaviour",
+   "risk": "low",
+   "rpm_band": "Education $2.50-12 [B]",
+   "style_fit": "pictogram-motion",
+   "report_score": 2,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "history-whatifs",
+   "videos": 1511,
+   "channels": 1267,
+   "profiled_channels": 525,
+   "demand": 49132,
+   "demand_n": 30,
+   "breakout_rate": 0.075,
+   "breakout_denominator": 319,
+   "breakouts": [
+    {
+     "id": "Cn2GOEnLUdU",
+     "title": "The Bloodiest WWII Battle You Have Never Heard Of",
+     "channel": "The Unspoken Front",
+     "subs": 146,
+     "views": 59351,
+     "multiple": 406.5,
+     "age_days": 10.08
+    },
+    {
+     "id": "g8ilVkGJbT8",
+     "title": "What If the Roman Empire Never Fell?",
+     "channel": "Beyond One World",
+     "subs": 469,
+     "views": 140179,
+     "multiple": 298.9,
+     "age_days": 20.16
+    },
+    {
+     "id": "Mtl3GOy6MJU",
+     "title": "I Took a Modern Warship to Ancient Rome. They Made Me Emperor.",
+     "channel": "World  Family",
+     "subs": 422,
+     "views": 122965,
+     "multiple": 291.4,
+     "age_days": 7.3
+    },
+    {
+     "id": "7prMGQnO8n4",
+     "title": "Rome Fell 1,500 Years Ago. Why Is Its Border Still on the Map?",
+     "channel": "Rich Map, Poor Map",
+     "subs": 1950,
+     "views": 387485,
+     "multiple": 198.7,
+     "age_days": 9.18
+    },
+    {
+     "id": "CV3hZ-FE9qU",
+     "title": "What If 10 Space Marines Landed in Ancient Rome?",
+     "channel": "Somewhere Worse",
+     "subs": 2490,
+     "views": 401392,
+     "multiple": 161.2,
+     "age_days": 14.3
+    },
+    {
+     "id": "Gh9ENbq-Udg",
+     "title": "Why the Ottoman Conqueror of Constantinople Was Left to Rot Inside the Harem",
+     "channel": "King and Queen: Dark History ",
+     "subs": 315,
+     "views": 47554,
+     "multiple": 151.0,
+     "age_days": 3.34
+    },
+    {
+     "id": "BF5uUFuFuY8",
+     "title": "6 Hours of History: Lost Civilizations, Warriors & Ruthless Rulers",
+     "channel": "Jypes",
+     "subs": 9,
+     "views": 1146,
+     "multiple": 127.3,
+     "age_days": 2.07
+    },
+    {
+     "id": "f_YBPmRWJEE",
+     "title": "What If JFK Had Survived? | Alternate History",
+     "channel": "Crazy Timeline",
+     "subs": 105,
+     "views": 11703,
+     "multiple": 111.5,
+     "age_days": 2.59
+    }
+   ],
+   "newcomers": 22,
+   "small_win_share": 0.7,
+   "big_view_share": 0.365,
+   "top_channel_share": 0.257,
+   "big_channels": 10,
+   "lifecycle": "Emerging",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "never fell",
+    "rome never",
+    "empire never",
+    "roman empire",
+    "alternate history",
+    "1 500"
+   ],
+   "spill": 577,
+   "spill_examples": [
+    "FULL🔥They Bullied the Wrong Cleaner... She Was the Billionaire CEO's Sister—And Sent Them to Prison!",
+    "[FULL]Her parents threw her into Hell, not knowing Lucifer adopted her as heir",
+    "Reborn as Abused Heiress, Mafia Queen Made Whole Family Beg For Mercy,And Won CEO's Heart!"
+   ],
+   "unusable_queries": [
+    {
+     "q": "what if rome never fell",
+     "unusable": 534,
+     "rows": 534,
+     "share": 1.0
+    },
+    {
+     "q": "what if the printing press was never invented",
+     "unusable": 164,
+     "rows": 164,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 485
+   },
+   "name": "History what-ifs",
+   "risk": "medium",
+   "rpm_band": "Edu & Sci $10.22 [A]",
+   "style_fit": "iso-infographic",
+   "report_score": 4,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "scams-consumer",
+   "videos": 1225,
+   "channels": 1087,
+   "profiled_channels": 81,
+   "demand": 603755,
+   "demand_n": 27,
+   "breakout_rate": 0.0,
+   "breakout_denominator": 25,
+   "breakouts": [],
+   "newcomers": 0,
+   "small_win_share": 0.24,
+   "big_view_share": 0.88,
+   "top_channel_share": 0.128,
+   "big_channels": 48,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [],
+   "spill": 1472,
+   "spill_examples": [
+    "Gunmaaster G9 Trailer l Emraan l Genelia l Aparshakti l Deepak M l Aditya D l Himesh l 27 Nov 26",
+    "Reality of Indian Police | What They Told Me in DETENTION | Dhruv Rathee",
+    "Seedhe Mudde Ki Baat : इन कंपनियों के घी खाने लायक नहीं हैं! | Amul Ghee Lab Test Failed"
+   ],
+   "unusable_queries": [
+    {
+     "q": "anatomy of a fake job offer",
+     "unusable": 425,
+     "rows": 425,
+     "share": 1.0
+    },
+    {
+     "q": "how free phone contracts work",
+     "unusable": 480,
+     "rows": 480,
+     "share": 1.0
+    },
+    {
+     "q": "how ponzi schemes work",
+     "unusable": 500,
+     "rows": 500,
+     "share": 1.0
+    },
+    {
+     "q": "why investment scams look real",
+     "unusable": 490,
+     "rows": 490,
+     "share": 1.0
+    }
+   ],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 41
+   },
+   "name": "Scams & consumer protection",
+   "risk": "medium",
+   "rpm_band": "Entertainment $2.43 [A]; Finance if filed as such",
+   "style_fit": "lt-scams",
+   "report_score": 5,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "engineering-logistics",
+   "videos": 414,
+   "channels": 391,
+   "profiled_channels": 80,
+   "demand": 28800,
+   "demand_n": 30,
+   "breakout_rate": 0.109,
+   "breakout_denominator": 64,
+   "breakouts": [
+    {
+     "id": "qY_MeLA41hs",
+     "title": "432 Park Avenue's $3.1B Billionaire Tower Is Cracking Inside — Owners Are Selling at a Loss",
+     "channel": "Fractured Assets",
+     "subs": 6,
+     "views": 6142,
+     "multiple": 1023.7,
+     "age_days": 3.89
+    },
+    {
+     "id": "5gwQlYFTBUc",
+     "title": "How Burj Khalifa Pumps Water 828 Meters Into the Sky",
+     "channel": "Fenn Tvz",
+     "subs": 3,
+     "views": 1106,
+     "multiple": 368.7,
+     "age_days": 22.32
+    },
+    {
+     "id": "ydBO-4fZWFk",
+     "title": "NOAA Weather Radio, GMRS and a Family Plan: What Still Works When the Cell Towers Go Down",
+     "channel": "Off Grid Living Wisdom",
+     "subs": 3,
+     "views": 1051,
+     "multiple": 350.3,
+     "age_days": 26.26
+    },
+    {
+     "id": "cuW2I-qEY0M",
+     "title": "How Did 3 KEEPERS Survive Winter Inside a STONE TOWER on a Rock the SEA Swallows Twice a Day?",
+     "channel": "Lost Ancient Techs",
+     "subs": 6,
+     "views": 1230,
+     "multiple": 205.0,
+     "age_days": 9.84
+    },
+    {
+     "id": "cTf4PQGf0rw",
+     "title": "This Ship LIFTS Entire Cruise Ships. How Does It Work?",
+     "channel": "Machines by Design",
+     "subs": 97,
+     "views": 12537,
+     "multiple": 129.2,
+     "age_days": 3.19
+    },
+    {
+     "id": "YDdIWRr3Yp8",
+     "title": "SO CRAZY‼️ Movable Dam Sluice Gate Opened, Extremely Curved Fishing Rod Grabbed by Big Fish!",
+     "channel": "IKHTIAR MANCING",
+     "subs": 3840,
+     "views": 331236,
+     "multiple": 86.3,
+     "age_days": 15.67
+    },
+    {
+     "id": "Hl3SFJLSkSs",
+     "title": "How 6,500 People Survive At Sea on China's Biggest Cruise Ship?",
+     "channel": "Ferravoy",
+     "subs": 54,
+     "views": 4374,
+     "multiple": 81.0,
+     "age_days": 12.43
+    }
+   ],
+   "newcomers": 7,
+   "small_win_share": 0.42,
+   "big_view_share": 0.76,
+   "top_channel_share": 0.244,
+   "big_channels": 14,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "1b billionaire",
+    "3 1b",
+    "3 keepers",
+    "432 park",
+    "500 people",
+    "6 500"
+   ],
+   "spill": 536,
+   "spill_examples": [
+    "Poora Cruise Book Kar Diya 😍",
+    "GTA 6 Walkthrough Gameplay Part 1 - INTRO (GRAND THEFT AUTO 6)",
+    "GTA 6 - Before You Buy"
+   ],
+   "unusable_queries": [],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 40
+   },
+   "name": "Engineering & logistics",
+   "risk": "low",
+   "rpm_band": "Transport $5.69 [A]",
+   "style_fit": "lt-engineering",
+   "report_score": 5,
+   "trend": null,
+   "history": "not enough history yet"
+  },
+  {
+   "id": "business-breakdowns",
+   "videos": 2481,
+   "channels": 2026,
+   "profiled_channels": 256,
+   "demand": 720896,
+   "demand_n": 30,
+   "breakout_rate": 0.102,
+   "breakout_denominator": 157,
+   "breakouts": [
+    {
+     "id": "DDDOSfNNxRQ",
+     "title": "How All Inclusive Resorts Make Money When It's All Free",
+     "channel": "Economics Decoded",
+     "subs": 899,
+     "views": 700570,
+     "multiple": 779.3,
+     "age_days": 6.05
+    },
+    {
+     "id": "nzZ8nwy2xSY",
+     "title": "How Credit Card Companies Make Money From You (Even If You Pay in Full)",
+     "channel": "Mogulnomics",
+     "subs": 580,
+     "views": 337318,
+     "multiple": 581.6,
+     "age_days": 6.09
+    },
+    {
+     "id": "QRR_RPbJCbU",
+     "title": "Why Only Three Companies Can Build a Jet Engine",
+     "channel": "Hidden Industrial Geo",
+     "subs": 2700,
+     "views": 1414245,
+     "multiple": 523.8,
+     "age_days": 10.08
+    },
+    {
+     "id": "T031dF2CCYA",
+     "title": "The Economics of Owning a Bus Business in Pakistan| Business Case Study ",
+     "channel": "PakBiz",
+     "subs": 1540,
+     "views": 641667,
+     "multiple": 416.7,
+     "age_days": 20.49
+    },
+    {
+     "id": "AyAQ3Bkxamo",
+     "title": "The Real Reason SpaceX Makes Billions (It's Not Rockets)",
+     "channel": "How They Make Billions",
+     "subs": 3140,
+     "views": 1219417,
+     "multiple": 388.3,
+     "age_days": 26.11
+    },
+    {
+     "id": "3DA-J3c-tDE",
+     "title": "How Credit Cards Make Money Even If You Pay in Full",
+     "channel": "Pocket Change",
+     "subs": 489,
+     "views": 165410,
+     "multiple": 338.3,
+     "age_days": 18.26
+    },
+    {
+     "id": "QG8b5rlMmwo",
+     "title": "7 Food Machines That Make Money From Your Kitchen Table",
+     "channel": "Untapped Business",
+     "subs": 2700,
+     "views": 672601,
+     "multiple": 249.1,
+     "age_days": 26.13
+    },
+    {
+     "id": "jx3WB72bJEo",
+     "title": "21 Money-Making Machines You Can Import from China to Start a Home Business",
+     "channel": "Kevin Lee",
+     "subs": 2150,
+     "views": 459179,
+     "multiple": 213.6,
+     "age_days": 21.32
+    }
+   ],
+   "newcomers": 16,
+   "small_win_share": 0.22,
+   "big_view_share": 0.773,
+   "top_channel_share": 0.05,
+   "big_channels": 93,
+   "lifecycle": "Crowded",
+   "confidence": "ok",
+   "confidence_note": "",
+   "subtopics": [
+    "make money",
+    "business case",
+    "case study",
+    "business model",
+    "even pay",
+    "money business"
+   ],
+   "spill": 1094,
+   "spill_examples": [
+    "Reality of Indian Police | What They Told Me in DETENTION | Dhruv Rathee",
+    "Billionaire Pretended His Card Bounced... His Date Laughed on Camera, Then the Waitress Paid",
+    "10 दिन तक चौराहे पर भिखारी बनकर क्यों बैठा करोड़पति? सच जान दुल्हन के उड़े होश 😳"
+   ],
+   "unusable_queries": [],
+   "sample": {
+    "incumbents": 40,
+    "candidates": 216
+   },
+   "name": "Business breakdowns",
+   "risk": "medium",
+   "rpm_band": "Business $2.01 [A]; $5-22 [B]",
+   "style_fit": "swiss-motion",
+   "report_score": 4,
+   "trend": null,
+   "history": "not enough history yet"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{ "layout": "split", "ground": "page",
+  "headline": "SAME $2 TICKET",
+  "before": { "label": "JACKPOT ODDS · BEFORE", "pre": "1 IN", "value": "175M" },
+  "after":  { "label": "AFTER OCT 2015", "pre": "1 IN", "value": "*292M*" } }

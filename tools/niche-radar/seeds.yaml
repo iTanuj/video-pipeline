@@ -1,0 +1,292 @@
+# Niche Radar seeds: one entry per candidate niche.
+#
+# USER-EDITABLE. These are the niches the radar measures every week; add, remove or
+# rephrase them freely. The studio UI will edit this file later, so keep the shape
+# flat and the key names stable (id, name, seeds, rpm_band, risk, style_fit,
+# report_score). `seeds` are viewer-phrased search queries, not channel names.
+#
+# Sources: research/niches/report.md (RPM band, risk, score) and
+# research/multi-niche-plan.md §3 (style mapping). style_fit is an approved
+# harness/style/<slug> slug when one exists, else the lemo-opuscar base style the
+# plan suggests, else null.
+#
+# `keywords` is optional: 8-15 strong topic words for the relevance gate. A harvested
+# video counts for the niche only when its title shares a word with the seeds, the
+# expanded queries or these keywords, so words that are too broad (money, video) let
+# off-topic trending videos through.
+
+niches:
+  - id: science-whatifs
+    name: Science what-ifs
+    seeds:
+      - what if you fell into a black hole
+      - what if earth stopped spinning
+      - what happens if the sun disappeared
+      - how deep is the ocean really
+      - what if all the ice melted
+      - how big is the universe really
+      - what if you stopped sleeping
+    keywords:
+      - space
+      - physics
+      - gravity
+      - planet
+      - star
+      - moon
+      - orbit
+      - atom
+      - matter
+      - energy
+      - light
+      - universe
+      - earth
+      - ocean
+      - ice
+    rpm_band: "Edu & Sci median $10.22 [A]"
+    risk: low
+    style_fit: iso-infographic
+    report_score: 3
+
+  - id: health-body-facts
+    name: Health myths & body facts
+    seeds:
+      - what happens if you eat moldy food
+      - is cracking your knuckles bad
+      - what happens when you stop eating sugar
+      - why do you shiver when you pee
+      - do you really need 8 hours of sleep
+      - what happens if you never brush your teeth
+      - why do mosquitoes bite some people more
+    keywords:
+      - body
+      - health
+      - sleep
+      - sugar
+      - teeth
+      - knuckles
+      - mold
+      - mosquito
+      - brain
+      - gut
+      - skin
+      - muscle
+      - blood
+      - bacteria
+      - diet
+    rpm_band: "Health & Sport $1.23 [A]; $3-14 [B]"
+    risk: high
+    style_fit: iso-infographic
+    report_score: 2
+
+  - id: money-psychology
+    name: Money psychology
+    seeds:
+      - why you can't save money
+      - psychology of spending
+      - why you buy things you don't need
+      - why lottery winners go broke
+      - how stores make you spend more
+      - why you feel poorer every year
+      - the subscription trap
+    keywords:
+      - money
+      - spending
+      - save
+      - saving
+      - budget
+      - debt
+      - rich
+      - wealth
+      - frugal
+      - impulse
+      - habit
+      - broke
+      - lottery
+      - price
+      - subscription
+    rpm_band: "Finance $2.01 [A] vs $6-40 [B][C]"
+    risk: medium
+    style_fit: lt-money
+    report_score: 4
+
+  - id: macro-finance
+    name: Macro & finance explainers
+    seeds:
+      - why is housing so expensive
+      - how inflation actually works
+      - why every country wants chip factories
+      - what happens when a country runs out of workers
+      - how banks create money
+      - why some countries stay poor
+    keywords:
+      - inflation
+      - housing
+      - economy
+      - banks
+      - workers
+      - chip
+      - factories
+      - interest
+      - rates
+      - wages
+      - prices
+      - gdp
+      - currency
+      - recession
+      - tax
+    rpm_band: "Finance $2.01 [A] vs $6-40 [B][C]"
+    risk: medium
+    style_fit: lt-money
+    report_score: 3
+
+  - id: psychology-behaviour
+    name: Psychology & behaviour
+    seeds:
+      - why you rehearse conversations
+      - psychology of procrastination
+      - why you feel guilty for resting
+      - why we hate being watched
+      - why boredom feels dangerous
+      - how groups make bad decisions
+    keywords:
+      - psychology
+      - procrastination
+      - brain
+      - groups
+      - decisions
+      - boredom
+      - guilt
+      - resting
+      - watched
+      - habit
+      - emotion
+      - anxiety
+      - memory
+      - attention
+      - motivation
+    rpm_band: "Education $2.50-12 [B]"
+    risk: low
+    style_fit: pictogram-motion
+    report_score: 2
+
+  - id: history-whatifs
+    name: History what-ifs
+    seeds:
+      - what if rome never fell
+      - what if the ottomans took vienna
+      - what if the library of alexandria never burned
+      - alternate history of world war 1
+      - what if the berlin wall never fell
+      - what if the printing press was never invented
+    keywords:
+      - history
+      - rome
+      - empire
+      - war
+      - ottoman
+      - vienna
+      - alexandria
+      - berlin
+      - wall
+      - printing
+      - alternate
+      - century
+      - ancient
+      - medieval
+      - invasion
+    rpm_band: "Edu & Sci $10.22 [A]"
+    risk: medium
+    style_fit: iso-infographic
+    report_score: 4
+
+  - id: scams-consumer
+    name: Scams & consumer protection
+    seeds:
+      - how scams actually work
+      - anatomy of a fake job offer
+      - why investment scams look real
+      - how free phone contracts work
+      - subscription cancellation traps
+      - how ponzi schemes work
+      - fake reviews explained
+    keywords:
+      - scam
+      - fraud
+      - fake
+      - ponzi
+      - scheme
+      - subscription
+      - contract
+      - review
+      - investment
+      - cancellation
+      - phishing
+      - identity
+      - theft
+      - refund
+      - warranty
+    rpm_band: "Entertainment $2.43 [A]; Finance if filed as such"
+    risk: medium
+    style_fit: lt-scams
+    report_score: 5
+
+  - id: engineering-logistics
+    name: Engineering & logistics
+    seeds:
+      - how does a port work
+      - why are dams curved
+      - how do water towers work
+      - why can't trains climb steep hills
+      - how airports work
+      - why bridges collapse
+      - how elevators work
+    keywords:
+      - engineering
+      - port
+      - dam
+      - water
+      - tower
+      - train
+      - rail
+      - bridge
+      - airport
+      - elevator
+      - logistics
+      - cargo
+      - container
+      - ship
+      - crane
+    rpm_band: "Transport $5.69 [A]"
+    risk: low
+    style_fit: lt-engineering
+    report_score: 5
+
+  - id: business-breakdowns
+    name: Business breakdowns
+    seeds:
+      - why is this company worth billions
+      - how does this business make money
+      - why startups fail
+      - how free apps make money
+      - business model explained
+      - why airlines overbook
+    keywords:
+      - business
+      - company
+      - startup
+      - revenue
+      - profit
+      - airlines
+      - overbook
+      - app
+      - market
+      - brand
+      - customer
+      - pricing
+      - growth
+      - valuation
+      - subscription
+    rpm_band: "Business $2.01 [A]; $5-22 [B]"
+    risk: medium
+    style_fit: swiss-motion
+    report_score: 4

@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-24",
+  "source_report": "research/niche-scan-2026-11-24.md",
+  "document_errors": [],
+  "premises": [
+    {
+      "id": "wood-frog-freezes-solid",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "gauge_pair",
+        "diagram_plate",
+        "box_topdown"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "pistol-shrimp-snap",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "box_topdown",
+        "gauge_pair",
+        "diagram_plate"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "honeybee-dance-in-the-dark",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "box_topdown",
+        "diagram_plate"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": true,
+      "flags": [
+        "new cast kit plus 2 effective new templates"
+      ]
+    },
+    {
+      "id": "octopus-matches-every-color",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, flip_transition, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "diagram_plate",
+        "box_topdown"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "flip_transition",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": true,
+      "flags": [
+        "new cast kit plus 2 effective new templates"
+      ]
+    },
+    {
+      "id": "fingertip-grows-back",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "diagram_plate",
+        "gauge_pair",
+        "box_topdown"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "baby-skull-seam-closes",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "box_topdown",
+        "diagram_plate",
+        "gauge_pair"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "seal-sleeps-half-awake",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, flip_transition, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "diagram_plate",
+        "box_topdown"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "flip_transition",
+        "end_card"
+      ],
+      "effective_new_templates": 2,
+      "needs_new_cast": true,
+      "flags": [
+        "new cast kit plus 2 effective new templates"
+      ]
+    },
+    {
+      "id": "camel-hump-without-water",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "diagram_plate",
+        "gauge_pair",
+        "box_topdown"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "soap-bubble-freezes",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "box_topdown",
+        "diagram_plate",
+        "gauge_pair"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    },
+    {
+      "id": "tardigrade-dries-out",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "needs refactor: wide_diver, end_card"
+      ],
+      "new_templates": [],
+      "topic_specific_templates": [
+        "box_topdown",
+        "diagram_plate",
+        "gauge_pair"
+      ],
+      "refactor_templates": [
+        "wide_diver",
+        "end_card"
+      ],
+      "effective_new_templates": 3,
+      "needs_new_cast": true,
+      "flags": [
+        "3 effective new templates (0 NEW + 3 topic-specific, budget 2)",
+        "new cast kit plus 3 effective new templates"
+      ]
+    }
+  ],
+  "ok": true
+}

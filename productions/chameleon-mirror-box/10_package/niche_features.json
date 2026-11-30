@@ -1,0 +1,33 @@
+{
+  "slug": "chameleon-mirror-box",
+  "mode": "no-llm",
+  "srt_cue_count": 50,
+  "srt_mismatches": [],
+  "niche": {
+    "source": "/Users/tanuj/Projects/video-pipeline/.cache/niche-scan/harvest-2026-11-21-month.jsonl",
+    "rows": 20145,
+    "tokens": 65752
+  },
+  "reference_title": {
+    "title": "What If You Put a Chameleon Inside a Mirror Box?",
+    "chars": 48,
+    "words": 10,
+    "front_loaded": true,
+    "starts_with_what_if": true,
+    "niche_overlap": 10.7372,
+    "niche_overlap_raw": 10.7372,
+    "matched_terms": [
+      "put",
+      "inside",
+      "mirror",
+      "box"
+    ],
+    "banned_hits": [],
+    "duplicate_of_hook": false
+  },
+  "credits": [
+    "\"Smoking Gun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 - http://creativecommons.org/licenses/by/4.0/",
+    "Ambience: \"Windy Ambient Noise\" by Some Weirdo, CC0 1.0 (no credit required; given anyway)."
+  ],
+  "out_dir": "/Users/tanuj/Projects/video-pipeline-v2/productions/chameleon-mirror-box/10_package"
+}

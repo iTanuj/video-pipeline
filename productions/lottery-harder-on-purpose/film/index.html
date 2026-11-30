@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Lever Theory · lt-money · "They Made the Jackpot Harder to Win on Purpose" (long-form film, 1920×1080, 24 fps).
+     Picture is a pure function of t, built to the measured word times in brief/words.json. Everything drawn in code. -->
+<style>
+@font-face { font-family: 'Archivo'; src: url('Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+* { margin: 0; padding: 0; }
+html, body { width: 100vw; height: 100vh; overflow: hidden; background: #EAE8E3; }
+#stage { position: absolute; left: 0; top: 0; width: 100vw; height: 100vh; }
+text { font-family: 'Archivo', sans-serif; font-variant-numeric: tabular-nums; }
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="logos.js"></script>
+<script type="module">
+import { C, el, loadData, buildScenes, renderScenes, buildStatements, renderStatements, captionLayer, badge, SCENES, EV, setEndCard, END_CARD, fr } from './src/engine.js';
+import { defs as gdefs } from './parts/swiss.js';
+import { STMT, CHAPTER_LABELS, END_AT, TAIL } from './src/script.js';
+import './src/sA.js'; import './src/sB.js'; import './src/sC.js'; import './src/sD.js'; import './src/sE.js'; import './src/sF.js';
+
+for (const w of ['800 420px', '800 56px', '500 28px', '700 24px']) await document.fonts.load(`${w} 'Archivo'`);
+await document.fonts.ready;
+await loadData();
+const svg = document.getElementById('stage');
+gdefs(svg);
+setEndCard(END_AT);
+const world = el('g', {}, svg);
+const stmt = el('g', {}, svg), caps = el('g', {}, svg);
+// scene modules register on import; their builders run now that the data is loaded
+const { registerAll } = await import('./src/registry.js'); registerAll();
+buildScenes(world);
+buildStatements(stmt, STMT);
+const figs = SCENES.filter(s => s.fig).map(s => [s.t0, s.fig]);
+const drawCaps = captionLayer(caps, CHAPTER_LABELS, figs);
+const drawBadge = badge(svg);
+window.DUR = fr(END_AT + TAIL);
+window.render = t => { renderScenes(t); renderStatements(t); drawCaps(t); drawBadge(t); };
+window.EV = EV;
+window.SCENES = SCENES.map(s => ({ id: s.id, t0: s.t0, t1: s.t1 }));
+render(0); window.READY = true;
+</script>
+</body></html>

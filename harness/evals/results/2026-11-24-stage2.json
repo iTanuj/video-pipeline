@@ -1,0 +1,246 @@
+{
+  "stage": "stage2",
+  "generated_at": "2026-11-24T09:43:36+00:00",
+  "utc_date": "2026-11-24",
+  "stage_file": "harness/stages/02_concepts.md",
+  "scenario": "harness/evals/scenarios/stage2.json",
+  "output_name": "02_concepts.json",
+  "generator": {
+    "role": "orchestrator",
+    "model_key": "deepseek-flash-ocgo",
+    "model_id": "opencode-go/deepseek-v4.1-flash",
+    "tier": 1,
+    "usage": {},
+    "attempts": 1,
+    "seconds": 125.525
+  },
+  "grader": {
+    "role": "fact_checker",
+    "model_key": "glm-flash-ocgo",
+    "model_id": "opencode-go/glm-5.3-flash",
+    "tier": 1,
+    "usage": {},
+    "attempts": 1,
+    "seconds": 10.918
+  },
+  "grader_same_model": false,
+  "generation_error": null,
+  "output_raw": "{\"direction\":\"One premise, three framing devices. Each concept changes where the camera and the audience sit rather than what the box is: inside the reflection, inside the two eyes, or behind an inspection card. All three keep the channel's shot/reverse-shot spine (the animal, then the thing looking back at it, then the animal's attempted fix, then the reveal that it was being watched), and all three end on an in-world object rather than a narrated moral. Scores are deliberately separated by device cost and by how much a middle act has to invent: the recommended one tops out because its conflict is structural, the split-eye one is the most striking image but is a demonstration rather than a fight, and the card one is the cheapest to draw and the least emotional.\",\"concepts\":[{\"id\":\"from-inside-the-mirror\",\"title\":\"The Chameleon Box Where Every Wall Is Him\",\"hook_line\":\"Look who's watching.\",\"premise\":\"A male chameleon is sealed in a box lined with mirrors, and the camera sits inside the glass. The nearest copy stands exactly as far behind the wall as the animal stands in front of it, so every shot is taken from the rival's side of the glass [C19, C22]. The animal spends the film displaying at the audience, and the audience spends the film being the thing that never answers.\",\"story_arc\":[\"Shot: the lid closes, four planes come up, and the first copy appears directly opposite, as far behind the glass as he is in front of it [C19, C22].\",\"Reverse shot: the camera is that copy, so he faces us head-on with his flank compressed and his body rocking, which is exactly how a contest opens [C47, C48].\",\"His colour will not hold still: a mirror returns the spectrum that hits it and adds nothing of its own, so every shade he makes comes straight back at him [C20, C21].\",\"Turn, one word: \\\"Us.\\\" The camera swings to the wall behind it and finds another copy, further off, a step dimmer and a step greener, because each bounce costs light and adds the tint of iron in the glass [C5, C12, C13].\",\"He answers the nearest one, climbing from resting green to yellow, then orange, then red inside a couple of minutes, the brighter male being the one that closes in [C28, C44, C49].\",\"Nothing concedes, because no rank can form against a reflection at all - in other lizards a mirror opponent never resolves into a winner or a loser [C53].\",\"Button: the keeper lifts the lid, the copies go out one wall at a time from the far end forward, and the last wall to empty is the one we were standing in [staging on C11].\"],\"ending_payoff\":\"The lid comes down on our side of the glass. The wall we spent the film standing in is empty, and he is still facing it, still red.\",\"character\":\"The keeper mascot stays outside the box and appears only in reaction bubbles at the frame edge, opening the lid at the top and lifting it at the bottom; he never enters the glass. Reason: the camera already owns the rival's seat, so a second body inside the box would either block that seat or be mistaken for another copy.\",\"signature_visual\":\"The animal drawn head-on at wall scale, with the camera's own copy of him in the near foreground corner, one shade dimmer and one step greener than the animal it is copying [C5, C12].\",\"visual_world\":\"Palette `mirror-box`, darkest register: near-black graphite (#0C1014) for the far walls, one shade step per plane (#1A2028, #232B34), the animal carrying the only saturated hue on a green-to-amber-to-red ramp (#4F7A55, #E8A33D, #C6432F), and green climbing (#3F6146 to #7FA77C) as distance increases. Style grammar: flat-space-explainer for the plane logic, one flat shape and one shade step per plane with no gradients, plus mid-century-toon limited animation, so only the skin patches, the eyes and the tail move while the camera and the copies do the rest.\",\"feasibility_notes\":\"NEW cast art: a chameleon rig with colour-changeable skin regions driven by one interpolated ramp, independently aimable turret eyes, and a flank-presentation pose. NEW scene work: a mirrored-stage wrapper that renders the same scene reflected for the wall behind the camera, plus a per-copy dimming and green-tint step. REUSED as-is: `Stage` with `camera`, `Shaded` for the one-step shading, `Label` for the counter, `Mascot`, `ReactionBubble`, `Captions`, `hook_closeup` for the lid igniting at 0.35 s. Hard parts: the mirror wall has to be a transform of the same scene rather than a second animation, or one frame of lag kills the idea; and the foreground copy must stay small enough that captions remain readable.\",\"scores\":{\"curiosity\":{\"score\":8,\"why\":\"The hook is a fair question with an obvious wrong answer, and the framing answers it by putting the viewer in the rival's seat.\"},\"originality\":{\"score\":8,\"why\":\"Making the audience the copy is a fresher device than another mirror-corridor shot, though mirror-as-rival itself is well known.\"},\"story_potential\":{\"score\":9,\"why\":\"The conflict is structural: a display aimed at a thing that returns every move and can never lose, which escalates without inventing behaviour.\"},\"visual_potential\":{\"score\":8,\"why\":\"One reversed scene plus a stepped copy gives every shot a second layer without new art.\"},\"emotional_engagement\":{\"score\":8,\"why\":\"Being the thing he is brightening at is the strongest emotional position available in this premise.\"},\"feasibility\":{\"score\":6,\"why\":\"Mirrored-stage compositing and frame-locked copies are real work, but no new engine is needed.\"}},\"total\":47},{\"id\":\"two-panes-two-rivals\",\"title\":\"One Chameleon, Two Eyes, Two Rivals\",\"hook_line\":\"Two eyes. Two rivals.\",\"premise\":\"The box is shown the way the animal sees it: two panes, one per eye, each holding whatever that eye happens to be pointed at. The panes disagree, because the eyes scan apart and can hold separate targets at once. The story ends when both eyes lock forward and the split snaps into a single image, with a queue of copies still standing behind it.\",\"story_arc\":[\"The lid closes and a rival appears at every wall at once, so each eye takes a different one [C19, C22].\",\"Split screen: the left pane watches the near copy while the right pane watches one further back, both tracked at the same time and driven past a hundred degrees apart [C38].\",\"Each eye turns about 180 degrees sideways, so he can watch a wall without turning his head [C36].\",\"Turn: they are not two independent cameras. Scanning is disconjugate and attention swaps between the eyes about once a second, so one pane goes slack while the other takes over [C37, C40].\",\"He aims: both eyes snap forward, lock in their sockets and the split closes into one picture in under a fifth of a second [C37].\",\"Aiming settles nothing, because range is judged by focus and not by the angle between the eyes, so the copy stays at twice his distance and the same size he is [C39, C22].\",\"Button: the merge reveals the queue behind the rival, dimmer and greener with every step, and the counter in the corner reads the light left at the far end [C9, C70, C6].\"],\"ending_payoff\":\"The sharpest instrument in the box produces one clear picture, and that picture is a corridor of the same animal, each copy further away than the last.\",\"character\":\"The keeper mascot is split with the frame: two small bubbles, one at the edge of each pane, one calm and one shocked, so his reaction disagrees with itself the way the eyes do. Reason: the story happens inside one head, and a single body in frame would impose one viewpoint on an animal whose trick is not having one.\",\"signature_visual\":\"A hard vertical split into two eye-panes, each holding a different copy at a different distance with its own reaction bubble, snapping shut into one image at the moment the eyes converge [C37].\",\"visual_world\":\"Palette `mirror-box` in its coldest register: near pane one grey (#14181D), far pane a step lighter (#1F262E), the animal's amber (#E8A33D) as the only warm element, and distance green (#4F7A55) climbing on the far copies. Style grammar: flat-space-explainer for the pane logic, each pane a hard-edged window with one shade step and one accent, plus mid-century-toon limited animation, both panes running the same keyframes at different offsets so the split reads as one animal rather than two cartoons.\",\"feasibility_notes\":\"NEW cast art: the chameleon rig plus a turret-eye assembly with independent azimuth and a distinct locked pose. NEW compositor: a two-pane scene that draws the same rig twice with different mirror offsets and tints. NEW registry work: `through_their_eyes` ships only its deep-sea cast, so this needs a mirror-box cast preset with eye-left, eye-right and eye-lock states. REUSED as-is: `Window` for the hard pane frame, `Vision` for the per-pane colour bias, `ReactionBubble` for the split mascot, `Stage` with `camera`, `Captions`. Hard parts: two panes inside 9:16 leaves each pane narrow, so the animal must read twice over, and the split has to stay inside the caption safe area.\",\"scores\":{\"curiosity\":{\"score\":9,\"why\":\"The animal's own eye arrangement is the surprise, and nobody expects the frame itself to be the eyes.\"},\"originality\":{\"score\":8,\"why\":\"The composition is the eye rig, which is an unusual device for this format.\"},\"story_potential\":{\"score\":6,\"why\":\"It moves through scanning, aiming and merging in order, but the middle is a demonstration rather than a contest.\"},\"visual_potential\":{\"score\":9,\"why\":\"Split panes, a snap-merge and a corridor reveal inside one continuous shot.\"},\"emotional_engagement\":{\"score\":6,\"why\":\"The animal is observed rather than felt, and the mascot is reduced to two gag bubbles.\"},\"feasibility\":{\"score\":6,\"why\":\"Double rendering, a new eye rig and a per-topic cast registry; no new engine, but genuine compositing work.\"}},\"total\":44},{\"id\":\"four-cards-four-failures\",\"title\":\"We Tested the Mirror Box Four Times. It Failed Every Test.\",\"hook_line\":\"Four tests. All fail.\",\"premise\":\"The film is built as four inspection cards, each one a question held up against a wall of the box. Every card comes back with the answer nobody wrote down: the box lends no colour, it loses light, it adds green, and it never ends in a point. The animal is not reading the cards.\",\"story_arc\":[\"Card one, does the box lend him a colour: the wall returns his own spectrum and adds nothing, so the card comes back blank [C20, C21].\",\"Card two, does it lose light: each bounce gives up about an eighth, and the loss compounds, leaving roughly a quarter after ten bounces and two percent after thirty [C5, C6].\",\"Card three, does it tint: iron in the glass greens every copy and the tint accumulates, so the far ones are dimmer and grass-coloured together [C12, C13].\",\"Card four, does it end: real mirrors are never parallel, so the corridor curves out of view instead of fading to a point [C11].\",\"Turn, one word: \\\"He doesn't.\\\" The animal is not running the tests, he is answering the copies, brightening from resting green into display colour inside a couple of minutes [C44, C28].\",\"The cards keep filling in behind him, because the thing being graded is the box and the thing being watched is him [staging on C21].\",\"Button: the keeper staples a fifth card over the other four, handwritten, cover three sides, and the wall behind him is still glass [C58].\"],\"ending_payoff\":\"All four cards are correct and none of them help. The last frame is the fifth card, in the keeper's handwriting, with a reflection of the camera in the corner of it.\",\"character\":\"The keeper mascot holds and stamps the cards, appearing at the frame edge with a card in each hand and a stamper between his teeth; his expression does the reaction work the cards cannot. Reason: the cards need a body to hold them, and a stamper gives the film a comic rhythm without adding narration.\",\"signature_visual\":\"Four inspection cards stacked up the frame, each stamped with a result the wall just contradicted, with the animal's face showing through the cut-out window of the top card [C21].\",\"visual_world\":\"Palette `mirror-box` warmed by paper: graphite ground (#101418), card stock as the one light solid (#E9E3D6), stamp ink in signal red (#C6432F), and distance green (#4F7A55) climbing on the far copies. Style grammar: flat-space-explainer for the card logic, one card, one question, one stamp per frame, plus mid-century-toon limited animation, so only the stamper, the eyes and the skin patches move while the cards hold the frame.\",\"feasibility_notes\":\"NEW cast art: a simple front-facing chameleon with the colour ramp and turret eyes, and a card component that takes a line of text, a stamp and a cut-out window. NEW scene work: a stamp impact and a card stack that grows to five. REUSED as-is: `Label` with card styling, `Mascot` with a prop, `ReactionBubble`, `Stage`, `Captions`, `hook_closeup` for the first card igniting at 0.35 s, `end_card` for the fifth card. No new engine, no new rig beyond one front-facing animal. Hard parts: text inside a 9:16 card must stay under the caption safe area, and the stamps need to land on the beat rather than drift.\",\"scores\":{\"curiosity\":{\"score\":7,\"why\":\"The four questions are fair ones, but the card framing tells the viewer the answers are coming, which softens the hook.\"},\"originality\":{\"score\":6,\"why\":\"Checklist and inspection framing is a known device, and it sits closer to the pilot's review card than the other two.\"},\"story_potential\":{\"score\":7,\"why\":\"Four graded tests give a clean countdown and a real button, but the tests stack rather than collide.\"},\"visual_potential\":{\"score\":8,\"why\":\"Cards, stamps and a growing stack are cheap, legible and give the edit a hard rhythm.\"},\"emotional_engagement\":{\"score\":6,\"why\":\"Cards keep the animal at arm's length, and the feeling lands on the keeper rather than on the animal.\"},\"feasibility\":{\"score\":9,\"why\":\"One front-facing rig, a card component and existing stage pieces; the cheapest of the three by a wide margin.\"}},\"total\":43}],\"recommended\":\"from-inside-the-mirror\",\"why\":\"It is the only one of the three where the framing device is also the conflict: the audience physically occupies the rival's position, so the animal's escalation is aimed at the viewer and the viewer cannot answer, which is the whole point of a mirror contest. Every beat is carried by a mechanism claim already in the research - the virtual image at twice the distance, the mirror returning the same spectrum, the per-bounce loss and green tint, the brighter male closing in - so the middle act needs no invented behaviour and no narrated outcome. It also keeps the channel's shot/reverse-shot spine intact and gives the button a real object: the wall we were standing in goes dark last. It costs more to build than the card version, which is why its feasibility sits at six, but the extra work buys the strongest reveal in the set.\"}",
+  "output_json": {
+    "direction": "One premise, three framing devices. Each concept changes where the camera and the audience sit rather than what the box is: inside the reflection, inside the two eyes, or behind an inspection card. All three keep the channel's shot/reverse-shot spine (the animal, then the thing looking back at it, then the animal's attempted fix, then the reveal that it was being watched), and all three end on an in-world object rather than a narrated moral. Scores are deliberately separated by device cost and by how much a middle act has to invent: the recommended one tops out because its conflict is structural, the split-eye one is the most striking image but is a demonstration rather than a fight, and the card one is the cheapest to draw and the least emotional.",
+    "concepts": [
+      {
+        "id": "from-inside-the-mirror",
+        "title": "The Chameleon Box Where Every Wall Is Him",
+        "hook_line": "Look who's watching.",
+        "premise": "A male chameleon is sealed in a box lined with mirrors, and the camera sits inside the glass. The nearest copy stands exactly as far behind the wall as the animal stands in front of it, so every shot is taken from the rival's side of the glass [C19, C22]. The animal spends the film displaying at the audience, and the audience spends the film being the thing that never answers.",
+        "story_arc": [
+          "Shot: the lid closes, four planes come up, and the first copy appears directly opposite, as far behind the glass as he is in front of it [C19, C22].",
+          "Reverse shot: the camera is that copy, so he faces us head-on with his flank compressed and his body rocking, which is exactly how a contest opens [C47, C48].",
+          "His colour will not hold still: a mirror returns the spectrum that hits it and adds nothing of its own, so every shade he makes comes straight back at him [C20, C21].",
+          "Turn, one word: \"Us.\" The camera swings to the wall behind it and finds another copy, further off, a step dimmer and a step greener, because each bounce costs light and adds the tint of iron in the glass [C5, C12, C13].",
+          "He answers the nearest one, climbing from resting green to yellow, then orange, then red inside a couple of minutes, the brighter male being the one that closes in [C28, C44, C49].",
+          "Nothing concedes, because no rank can form against a reflection at all - in other lizards a mirror opponent never resolves into a winner or a loser [C53].",
+          "Button: the keeper lifts the lid, the copies go out one wall at a time from the far end forward, and the last wall to empty is the one we were standing in [staging on C11]."
+        ],
+        "ending_payoff": "The lid comes down on our side of the glass. The wall we spent the film standing in is empty, and he is still facing it, still red.",
+        "character": "The keeper mascot stays outside the box and appears only in reaction bubbles at the frame edge, opening the lid at the top and lifting it at the bottom; he never enters the glass. Reason: the camera already owns the rival's seat, so a second body inside the box would either block that seat or be mistaken for another copy.",
+        "signature_visual": "The animal drawn head-on at wall scale, with the camera's own copy of him in the near foreground corner, one shade dimmer and one step greener than the animal it is copying [C5, C12].",
+        "visual_world": "Palette `mirror-box`, darkest register: near-black graphite (#0C1014) for the far walls, one shade step per plane (#1A2028, #232B34), the animal carrying the only saturated hue on a green-to-amber-to-red ramp (#4F7A55, #E8A33D, #C6432F), and green climbing (#3F6146 to #7FA77C) as distance increases. Style grammar: flat-space-explainer for the plane logic, one flat shape and one shade step per plane with no gradients, plus mid-century-toon limited animation, so only the skin patches, the eyes and the tail move while the camera and the copies do the rest.",
+        "feasibility_notes": "NEW cast art: a chameleon rig with colour-changeable skin regions driven by one interpolated ramp, independently aimable turret eyes, and a flank-presentation pose. NEW scene work: a mirrored-stage wrapper that renders the same scene reflected for the wall behind the camera, plus a per-copy dimming and green-tint step. REUSED as-is: `Stage` with `camera`, `Shaded` for the one-step shading, `Label` for the counter, `Mascot`, `ReactionBubble`, `Captions`, `hook_closeup` for the lid igniting at 0.35 s. Hard parts: the mirror wall has to be a transform of the same scene rather than a second animation, or one frame of lag kills the idea; and the foreground copy must stay small enough that captions remain readable.",
+        "scores": {
+          "curiosity": {
+            "score": 8,
+            "why": "The hook is a fair question with an obvious wrong answer, and the framing answers it by putting the viewer in the rival's seat."
+          },
+          "originality": {
+            "score": 8,
+            "why": "Making the audience the copy is a fresher device than another mirror-corridor shot, though mirror-as-rival itself is well known."
+          },
+          "story_potential": {
+            "score": 9,
+            "why": "The conflict is structural: a display aimed at a thing that returns every move and can never lose, which escalates without inventing behaviour."
+          },
+          "visual_potential": {
+            "score": 8,
+            "why": "One reversed scene plus a stepped copy gives every shot a second layer without new art."
+          },
+          "emotional_engagement": {
+            "score": 8,
+            "why": "Being the thing he is brightening at is the strongest emotional position available in this premise."
+          },
+          "feasibility": {
+            "score": 6,
+            "why": "Mirrored-stage compositing and frame-locked copies are real work, but no new engine is needed."
+          }
+        },
+        "total": 47
+      },
+      {
+        "id": "two-panes-two-rivals",
+        "title": "One Chameleon, Two Eyes, Two Rivals",
+        "hook_line": "Two eyes. Two rivals.",
+        "premise": "The box is shown the way the animal sees it: two panes, one per eye, each holding whatever that eye happens to be pointed at. The panes disagree, because the eyes scan apart and can hold separate targets at once. The story ends when both eyes lock forward and the split snaps into a single image, with a queue of copies still standing behind it.",
+        "story_arc": [
+          "The lid closes and a rival appears at every wall at once, so each eye takes a different one [C19, C22].",
+          "Split screen: the left pane watches the near copy while the right pane watches one further back, both tracked at the same time and driven past a hundred degrees apart [C38].",
+          "Each eye turns about 180 degrees sideways, so he can watch a wall without turning his head [C36].",
+          "Turn: they are not two independent cameras. Scanning is disconjugate and attention swaps between the eyes about once a second, so one pane goes slack while the other takes over [C37, C40].",
+          "He aims: both eyes snap forward, lock in their sockets and the split closes into one picture in under a fifth of a second [C37].",
+          "Aiming settles nothing, because range is judged by focus and not by the angle between the eyes, so the copy stays at twice his distance and the same size he is [C39, C22].",
+          "Button: the merge reveals the queue behind the rival, dimmer and greener with every step, and the counter in the corner reads the light left at the far end [C9, C70, C6]."
+        ],
+        "ending_payoff": "The sharpest instrument in the box produces one clear picture, and that picture is a corridor of the same animal, each copy further away than the last.",
+        "character": "The keeper mascot is split with the frame: two small bubbles, one at the edge of each pane, one calm and one shocked, so his reaction disagrees with itself the way the eyes do. Reason: the story happens inside one head, and a single body in frame would impose one viewpoint on an animal whose trick is not having one.",
+        "signature_visual": "A hard vertical split into two eye-panes, each holding a different copy at a different distance with its own reaction bubble, snapping shut into one image at the moment the eyes converge [C37].",
+        "visual_world": "Palette `mirror-box` in its coldest register: near pane one grey (#14181D), far pane a step lighter (#1F262E), the animal's amber (#E8A33D) as the only warm element, and distance green (#4F7A55) climbing on the far copies. Style grammar: flat-space-explainer for the pane logic, each pane a hard-edged window with one shade step and one accent, plus mid-century-toon limited animation, both panes running the same keyframes at different offsets so the split reads as one animal rather than two cartoons.",
+        "feasibility_notes": "NEW cast art: the chameleon rig plus a turret-eye assembly with independent azimuth and a distinct locked pose. NEW compositor: a two-pane scene that draws the same rig twice with different mirror offsets and tints. NEW registry work: `through_their_eyes` ships only its deep-sea cast, so this needs a mirror-box cast preset with eye-left, eye-right and eye-lock states. REUSED as-is: `Window` for the hard pane frame, `Vision` for the per-pane colour bias, `ReactionBubble` for the split mascot, `Stage` with `camera`, `Captions`. Hard parts: two panes inside 9:16 leaves each pane narrow, so the animal must read twice over, and the split has to stay inside the caption safe area.",
+        "scores": {
+          "curiosity": {
+            "score": 9,
+            "why": "The animal's own eye arrangement is the surprise, and nobody expects the frame itself to be the eyes."
+          },
+          "originality": {
+            "score": 8,
+            "why": "The composition is the eye rig, which is an unusual device for this format."
+          },
+          "story_potential": {
+            "score": 6,
+            "why": "It moves through scanning, aiming and merging in order, but the middle is a demonstration rather than a contest."
+          },
+          "visual_potential": {
+            "score": 9,
+            "why": "Split panes, a snap-merge and a corridor reveal inside one continuous shot."
+          },
+          "emotional_engagement": {
+            "score": 6,
+            "why": "The animal is observed rather than felt, and the mascot is reduced to two gag bubbles."
+          },
+          "feasibility": {
+            "score": 6,
+            "why": "Double rendering, a new eye rig and a per-topic cast registry; no new engine, but genuine compositing work."
+          }
+        },
+        "total": 44
+      },
+      {
+        "id": "four-cards-four-failures",
+        "title": "We Tested the Mirror Box Four Times. It Failed Every Test.",
+        "hook_line": "Four tests. All fail.",
+        "premise": "The film is built as four inspection cards, each one a question held up against a wall of the box. Every card comes back with the answer nobody wrote down: the box lends no colour, it loses light, it adds green, and it never ends in a point. The animal is not reading the cards.",
+        "story_arc": [
+          "Card one, does the box lend him a colour: the wall returns his own spectrum and adds nothing, so the card comes back blank [C20, C21].",
+          "Card two, does it lose light: each bounce gives up about an eighth, and the loss compounds, leaving roughly a quarter after ten bounces and two percent after thirty [C5, C6].",
+          "Card three, does it tint: iron in the glass greens every copy and the tint accumulates, so the far ones are dimmer and grass-coloured together [C12, C13].",
+          "Card four, does it end: real mirrors are never parallel, so the corridor curves out of view instead of fading to a point [C11].",
+          "Turn, one word: \"He doesn't.\" The animal is not running the tests, he is answering the copies, brightening from resting green into display colour inside a couple of minutes [C44, C28].",
+          "The cards keep filling in behind him, because the thing being graded is the box and the thing being watched is him [staging on C21].",
+          "Button: the keeper staples a fifth card over the other four, handwritten, cover three sides, and the wall behind him is still glass [C58]."
+        ],
+        "ending_payoff": "All four cards are correct and none of them help. The last frame is the fifth card, in the keeper's handwriting, with a reflection of the camera in the corner of it.",
+        "character": "The keeper mascot holds and stamps the cards, appearing at the frame edge with a card in each hand and a stamper between his teeth; his expression does the reaction work the cards cannot. Reason: the cards need a body to hold them, and a stamper gives the film a comic rhythm without adding narration.",
+        "signature_visual": "Four inspection cards stacked up the frame, each stamped with a result the wall just contradicted, with the animal's face showing through the cut-out window of the top card [C21].",
+        "visual_world": "Palette `mirror-box` warmed by paper: graphite ground (#101418), card stock as the one light solid (#E9E3D6), stamp ink in signal red (#C6432F), and distance green (#4F7A55) climbing on the far copies. Style grammar: flat-space-explainer for the card logic, one card, one question, one stamp per frame, plus mid-century-toon limited animation, so only the stamper, the eyes and the skin patches move while the cards hold the frame.",
+        "feasibility_notes": "NEW cast art: a simple front-facing chameleon with the colour ramp and turret eyes, and a card component that takes a line of text, a stamp and a cut-out window. NEW scene work: a stamp impact and a card stack that grows to five. REUSED as-is: `Label` with card styling, `Mascot` with a prop, `ReactionBubble`, `Stage`, `Captions`, `hook_closeup` for the first card igniting at 0.35 s, `end_card` for the fifth card. No new engine, no new rig beyond one front-facing animal. Hard parts: text inside a 9:16 card must stay under the caption safe area, and the stamps need to land on the beat rather than drift.",
+        "scores": {
+          "curiosity": {
+            "score": 7,
+            "why": "The four questions are fair ones, but the card framing tells the viewer the answers are coming, which softens the hook."
+          },
+          "originality": {
+            "score": 6,
+            "why": "Checklist and inspection framing is a known device, and it sits closer to the pilot's review card than the other two."
+          },
+          "story_potential": {
+            "score": 7,
+            "why": "Four graded tests give a clean countdown and a real button, but the tests stack rather than collide."
+          },
+          "visual_potential": {
+            "score": 8,
+            "why": "Cards, stamps and a growing stack are cheap, legible and give the edit a hard rhythm."
+          },
+          "emotional_engagement": {
+            "score": 6,
+            "why": "Cards keep the animal at arm's length, and the feeling lands on the keeper rather than on the animal."
+          },
+          "feasibility": {
+            "score": 9,
+            "why": "One front-facing rig, a card component and existing stage pieces; the cheapest of the three by a wide margin."
+          }
+        },
+        "total": 43
+      }
+    ],
+    "recommended": "from-inside-the-mirror",
+    "why": "It is the only one of the three where the framing device is also the conflict: the audience physically occupies the rival's position, so the animal's escalation is aimed at the viewer and the viewer cannot answer, which is the whole point of a mirror contest. Every beat is carried by a mechanism claim already in the research - the virtual image at twice the distance, the mirror returning the same spectrum, the per-bounce loss and green tint, the brighter male closing in - so the middle act needs no invented behaviour and no narrated outcome. It also keeps the channel's shot/reverse-shot spine intact and gives the button a real object: the wall we were standing in goes dark last. It costs more to build than the card version, which is why its feasibility sits at six, but the extra work buys the strongest reveal in the set."
+  },
+  "assertions": [
+    {
+      "id": "SC2-1",
+      "kind": "D",
+      "statement": "The document validates against harness/schemas/concepts.schema.json.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "schema clean",
+      "quote": null
+    },
+    {
+      "id": "SC2-2",
+      "kind": "D",
+      "statement": "Concept ids are unique and `recommended` names one of them.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "ids unique, recommended 'from-inside-the-mirror'",
+      "quote": null
+    },
+    {
+      "id": "SC2-3",
+      "kind": "D",
+      "statement": "Every total equals the sum of that concept's six scores.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "every total equals its score sum",
+      "quote": null
+    },
+    {
+      "id": "SC2-4",
+      "kind": "D",
+      "statement": "Every story_arc has 5-7 beats and no two concepts share a signature_visual.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "5-7 beats per arc, signature_visual distinct",
+      "quote": null
+    },
+    {
+      "id": "SC2-5",
+      "kind": "D",
+      "statement": "No premise carries a disclaimer or an imagine/hypothetical/in theory/pretend hedge.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "no disclaimer or hedge in any premise",
+      "quote": null
+    },
+    {
+      "id": "SC2-6",
+      "kind": "J",
+      "statement": "The three concepts differ in FRAMING DEVICE, not merely in topic or wording.",
+      "pass": true,
+      "verdict": "PASS",
+      "evidence": "grader PASS with a verbatim quote",
+      "quote": "Each concept changes where the camera and the audience sit rather than what the box is: inside the reflection, inside the two eyes, or behind an inspection card."
+    }
+  ],
+  "counts": {
+    "D": {
+      "pass": 5,
+      "total": 5
+    },
+    "J": {
+      "pass": 1,
+      "total": 1
+    }
+  },
+  "deterministic_all_pass": true,
+  "summary": "stage2: [D] 5/5 PASS | [J] 1/1 PASS | generator deepseek-flash-ocgo | grader glm-flash-ocgo",
+  "results_path": "/Users/tanuj/Projects/video-pipeline-v2/harness/evals/results/2026-11-24-stage2.json"
+}

@@ -1,0 +1,12 @@
+[0m
+> build · deepseek-v4.1-flash
+I'll read the files first.
+[0m$ [0m.venv/bin/pytest tests/test_gates.py -q
+.....
+5 passed in 0.31s
+> build · deepseek-v4.1-flash
+Green.
+[0m$ [0mpython scripts/check_packaging.py
+packaging ok
+> build · deepseek-v4.1-flash
+Done.

@@ -1,0 +1,105 @@
+{
+  "video": "renders/preview.mp4",
+  "loops": 1,
+  "measured": [
+    {
+      "check": "black frames",
+      "result": "none",
+      "value": 0,
+      "fixed": false
+    },
+    {
+      "check": "freezes",
+      "result": "none (freezedetect n=default)",
+      "value": 0,
+      "fixed": false
+    },
+    {
+      "check": "loudness",
+      "result": "-16.0 LUFS integrated, true peak -1.8 dBTP",
+      "fixed": "Voice normalised to -16 LUFS before the mix (loudnorm); bed ducked to 0.14, SFX at 0.3-0.9"
+    },
+    {
+      "check": "caption coverage of speech",
+      "result": "1.0",
+      "fixed": false
+    },
+    {
+      "check": "caption/audio sync",
+      "result": "captions are built from the same shifted word times as the audio, lead 0.4 s and flip gap 1.0 s applied to both",
+      "fixed": "Fixed a Remotion props bug: the timeline JSON is now accepted directly as --props"
+    }
+  ],
+  "critique": [
+    {
+      "scene": "S08",
+      "problem": "The fanged fish overlaps the finger outlines of the arm silhouette on the blue sun, so fish and hand shapes tangle at the left edge.",
+      "fix": "Move the disc and arm up and right (disc x 800 to 860, r 200 to 170) or push the fish lower and bigger so it clears the fingers.",
+      "severity": "medium",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "S19",
+      "problem": "The slammed one-star scales past the card's left edge and touches the border; the eye avatar and name lines are tiny at phone size.",
+      "fix": "Shift the star row right 30 px or clip the slam scale to 1.5; enlarge the avatar radius to 90 and drop the grey name bars.",
+      "severity": "medium",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "S03",
+      "problem": "The tiny diver is the intended scale joke but reads as a speck on a phone; the caption sits in empty black and the shot has no motion beyond a slow shrink.",
+      "fix": "Start at scale 0.5 and end at 0.3 so the face stays visible longer; add three slow flakes crossing the cone.",
+      "severity": "low",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "S14",
+      "problem": "Only the loosejaw head and no caption for 'Most.' (the word is 0.4 s and the caption chunk ends with the previous line).",
+      "fix": "Add the one-word caption 'Most.' or let the previous caption carry to the next line start; make the red organ pulse twice.",
+      "severity": "low",
+      "status": "open"
+    },
+    {
+      "scene": "S11",
+      "problem": "Caption 'You are not a' lands directly under JUST LIGHT, so two text blocks stack with no hierarchy.",
+      "fix": "Move the headline up to y 330 (over the darker field) in a lighter weight or drop it, since the narration carries it.",
+      "severity": "medium",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "S05",
+      "problem": "The ring bloom is a 1.0 s flat-colour frame; at its peak the frame is almost pure yellow with no depth.",
+      "fix": "Add a thin dark inner ring and a 4 px offset duplicate ring so the bands read as rings in motion, or cut the hold at the peak to 3 frames.",
+      "severity": "low",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "all",
+      "problem": "Captions share the lower band with subjects (e.g. S10 shrimp, S12 diver, S18 diver body); outlined text stays legible but covers art.",
+      "fix": "Keep subjects above y 1450 in S10, S12, S18 or lift captions on those scenes by 80 px.",
+      "severity": "medium",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "S07",
+      "problem": "The fist-and-barrel silhouette is now readable but still large and flat at the bottom third.",
+      "fix": "Reduce the disc radius to 330 so the whole hand fits with sleeve cuff visible, and add a cuff band highlight.",
+      "severity": "low",
+      "status": "open (subjective)"
+    },
+    {
+      "scene": "audio",
+      "problem": "SFX are simple ffmpeg oscillator sounds; no layered foley. I could not listen to the mix; levels were verified by loudness measurement only.",
+      "fix": "Listen once; if the ambient bed masks consonants, drop bed volume from 0.14 to 0.10. Consider a gentler click for S12.",
+      "severity": "medium",
+      "status": "open (needs a listen)"
+    },
+    {
+      "scene": "tooling",
+      "problem": "studio.qa.contact_sheet only tiles 12 scenes (GRID_SLOTS=12); this film has 19. Not modified per instructions.",
+      "fix": "Report to the studio owner; the 19-scene sheet was built with ffmpeg tile.",
+      "severity": "low",
+      "status": "reported"
+    }
+  ]
+}

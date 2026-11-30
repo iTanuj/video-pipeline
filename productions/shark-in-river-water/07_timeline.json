@@ -1,0 +1,6480 @@
+{
+ "version": 1,
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationSeconds": 257.76,
+ "audio": {
+  "src": "shark-in-river-water/voice.wav"
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "template": "WideGillWall",
+   "start": 0.0,
+   "end": 1.36,
+   "props": {
+    "setup": "rack",
+    "water": "river",
+    "band": "off",
+    "salt": "none",
+    "state": "open",
+    "crossAt": 0.28,
+    "title": "What Happens If You Put a Shark in River Water"
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     520,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "template": "WideRiverBank",
+   "start": 1.36,
+   "end": 5.49,
+   "props": {
+    "setup": "bank_wide",
+    "lamp": "on",
+    "shark": "released",
+    "front": "none",
+    "card": "",
+    "enterAt": 1.14
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     310,
+     285,
+     1420,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "template": "WideGillWall",
+   "start": 5.49,
+   "end": 10.63,
+   "props": {
+    "setup": "wall",
+    "water": "river",
+    "band": "off",
+    "salt": "none",
+    "state": "open",
+    "sheetAt": 1.22,
+    "otherAt": 2.86
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     860,
+     240,
+     220,
+     600
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "template": "WideGillWall",
+   "start": 10.63,
+   "end": 16.17,
+   "props": {
+    "setup": "wall_blood",
+    "water": "river",
+    "band": "thin",
+    "salt": "packed",
+    "state": "open",
+    "crossAt": 3.48
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     430,
+     360,
+     380,
+     360
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "template": "WideGillWall",
+   "start": 16.17,
+   "end": 21.01,
+   "props": {
+    "setup": "wall",
+    "water": "river",
+    "band": "steady",
+    "salt": "packed",
+    "state": "open",
+    "bandAt": 0.14,
+    "holdAt": 2.8
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     300,
+     300,
+     420
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "template": "WideGillWall",
+   "start": 21.01,
+   "end": 26.09,
+   "props": {
+    "setup": "wall_sea",
+    "water": "sea",
+    "band": "thin",
+    "salt": "none",
+    "state": "open",
+    "outAt": 2.08
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     1150,
+     380,
+     340,
+     320
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "template": "WideGillWall",
+   "start": 26.09,
+   "end": 32.07,
+   "props": {
+    "setup": "wall_press",
+    "water": "river",
+    "band": "press",
+    "salt": "thin",
+    "state": "held",
+    "floodAt": 0.34,
+    "pressAt": 4.9
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     830,
+     280,
+     280,
+     480
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "template": "WideGillWall",
+   "start": 32.07,
+   "end": 40.56,
+   "props": {
+    "setup": "filament",
+    "water": "river",
+    "band": "press",
+    "salt": "thin",
+    "state": "held",
+    "directionAt": 0.8,
+    "sizeAt": 2.18,
+    "pushAt": 5.59
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     980,
+     180,
+     380,
+     520
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "template": "WideGillWall",
+   "start": 40.56,
+   "end": 46.13,
+   "props": {
+    "setup": "wall_seam",
+    "water": "river",
+    "band": "steady",
+    "salt": "packed",
+    "state": "open",
+    "thinAt": 0.56
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     380,
+     60,
+     1000,
+     760
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "template": "WideGillWall",
+   "start": 46.13,
+   "end": 52.34,
+   "props": {
+    "setup": "wall_sheet",
+    "water": "river",
+    "band": "solid",
+    "salt": "packed",
+    "state": "solid",
+    "bareAt": 0.48,
+    "nonAt": 4.06,
+    "throughAt": 5.1
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     620,
+     240,
+     720,
+     560
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "template": "WideGillWall",
+   "start": 52.34,
+   "end": 60.52,
+   "props": {
+    "setup": "wall_blood",
+    "water": "river",
+    "band": "press",
+    "salt": "packed",
+    "state": "held",
+    "holdAt": 0.88,
+    "turnAt": 6.7
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     520,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "template": "WideBodyCutaway",
+   "start": 60.52,
+   "end": 66.34,
+   "props": {
+    "setup": "body_wide",
+    "grain": "full",
+    "depth": "deep",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "packAt": 1.48,
+    "drawAt": 4.12
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     340,
+     520,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S13",
+   "template": "WideBodyCutaway",
+   "start": 66.34,
+   "end": 71.22,
+   "props": {
+    "setup": "channel_mid",
+    "grain": "half",
+    "depth": "deep",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "halfAt": 1.0
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     760,
+     360,
+     460,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S14",
+   "template": "WideBodyCutaway",
+   "start": 71.22,
+   "end": 75.9,
+   "props": {
+    "setup": "blood_macro",
+    "grain": "thin",
+    "depth": "pale",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "saltAt": 0.38,
+    "lightAt": 2.84
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     380,
+     400,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S15",
+   "template": "WideBodyCutaway",
+   "start": 75.9,
+   "end": 80.35,
+   "props": {
+    "setup": "pair_wide",
+    "grain": "thin",
+    "depth": "pale",
+    "hand": "none",
+    "shark": "none",
+    "duct": "idle",
+    "pairAt": 1.26
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     260,
+     300,
+     540,
+     460
+    ]
+   }
+  },
+  {
+   "id": "S16",
+   "template": "WideBodyCutaway",
+   "start": 80.35,
+   "end": 88.95,
+   "props": {
+    "setup": "dial_mid",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "river",
+    "shark": "none",
+    "duct": "idle",
+    "settleAt": 0.36,
+    "handAt": 6.02,
+    "stayAt": 7.54
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     380,
+     420,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S17",
+   "template": "WideBodyCutaway",
+   "start": 88.95,
+   "end": 90.79,
+   "props": {
+    "setup": "dial_shark",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "on_dial",
+    "duct": "idle",
+    "turnAt": 0.38
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     460,
+     420,
+     300
+    ]
+   }
+  },
+  {
+   "id": "S18",
+   "template": "WideOrganCloseup",
+   "start": 90.79,
+   "end": 99.57,
+   "props": {
+    "setup": "liver",
+    "outlet": "open",
+    "stack": "none",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "makeAt": 0.74,
+    "openAt": 7.16
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     800,
+     380,
+     600,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S19",
+   "template": "WideOrganCloseup",
+   "start": 99.57,
+   "end": 107.71,
+   "props": {
+    "setup": "liver_measure",
+    "outlet": "narrow",
+    "stack": "sea",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "stackAt": 0.66,
+    "downAt": 6.94
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     120,
+     100,
+     1680,
+     780
+    ]
+   }
+  },
+  {
+   "id": "S20",
+   "template": "WideOrganCloseup",
+   "start": 107.71,
+   "end": 111.92,
+   "props": {
+    "setup": "liver_loop",
+    "outlet": "narrow",
+    "stack": "none",
+    "float": "river",
+    "loop": "closed",
+    "water": "river",
+    "loopAt": 0.88
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     520,
+     260,
+     880,
+     480
+    ]
+   }
+  },
+  {
+   "id": "S21",
+   "template": "WideBodyCutaway",
+   "start": 111.92,
+   "end": 117.0,
+   "props": {
+    "setup": "kidney_wide",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "leaveAt": 2.16
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     400,
+     620,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S22",
+   "template": "WideBodyCutaway",
+   "start": 117.0,
+   "end": 122.03,
+   "props": {
+    "setup": "kidney_macro",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "returnAt": 2.8,
+    "backAt": 3.88
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     360,
+     480,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S23",
+   "template": "WideBodyCutaway",
+   "start": 122.03,
+   "end": 126.89,
+   "props": {
+    "setup": "stream_mid",
+    "grain": "thin",
+    "depth": "held",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "trickleAt": 2.8,
+    "streamAt": 3.68
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     880,
+     440,
+     240,
+     470
+    ]
+   }
+  },
+  {
+   "id": "S24",
+   "template": "WideBodyCutaway",
+   "start": 126.89,
+   "end": 131.2,
+   "props": {
+    "setup": "gland_mid",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "gland",
+    "workAt": 2.96
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     300,
+     400,
+     440
+    ]
+   }
+  },
+  {
+   "id": "S25",
+   "template": "WideOrganCloseup",
+   "start": 131.2,
+   "end": 134.4,
+   "props": {
+    "setup": "gland_ease",
+    "outlet": "narrow",
+    "stack": "none",
+    "float": "river",
+    "loop": "open",
+    "water": "river",
+    "easeAt": 0.3,
+    "fallAt": 1.82
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     840,
+     300,
+     420,
+     440
+    ]
+   }
+  },
+  {
+   "id": "S26",
+   "template": "WideBodyCutaway",
+   "start": 134.4,
+   "end": 140.14,
+   "props": {
+    "setup": "outlets",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "gland",
+    "fallAt": 2.24,
+    "climbAt": 3.28,
+    "crossAt": 4.52
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     620,
+     400,
+     720,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S27",
+   "template": "WideBodyCutaway",
+   "start": 140.14,
+   "end": 144.47,
+   "props": {
+    "setup": "duct_wide",
+    "grain": "none",
+    "depth": "salt",
+    "hand": "none",
+    "shark": "none",
+    "duct": "kidney",
+    "takeAt": 0.4,
+    "downAt": 2.66
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     420,
+     560,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S28",
+   "template": "WideSinkScale",
+   "start": 144.47,
+   "end": 153.14,
+   "props": {
+    "setup": "scale_hang",
+    "load": "river",
+    "float": "river",
+    "tail": "slow",
+    "charge": "none",
+    "priceAt": 0.98,
+    "heavyAt": 5.7
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     200,
+     420,
+     520
+    ]
+   }
+  },
+  {
+   "id": "S29",
+   "template": "WideSinkScale",
+   "start": 153.14,
+   "end": 157.4,
+   "props": {
+    "setup": "float",
+    "load": "river",
+    "float": "lift",
+    "tail": "slow",
+    "charge": "none",
+    "liftAt": 0.14
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     820,
+     300,
+     460,
+     400
+    ]
+   }
+  },
+  {
+   "id": "S30",
+   "template": "WideSinkScale",
+   "start": 157.4,
+   "end": 162.55,
+   "props": {
+    "setup": "float_scale",
+    "load": "river",
+    "float": "big",
+    "tail": "slow",
+    "charge": "none",
+    "growAt": 2.66,
+    "depthAt": 4.08
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     240,
+     800,
+     460
+    ]
+   }
+  },
+  {
+   "id": "S31",
+   "template": "WideSinkScale",
+   "start": 162.55,
+   "end": 164.77,
+   "props": {
+    "setup": "float_back",
+    "load": "river",
+    "float": "river",
+    "tail": "slow",
+    "charge": "none",
+    "backAt": 0.12
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     900,
+     300,
+     380,
+     360
+    ]
+   }
+  },
+  {
+   "id": "S32",
+   "template": "WideSinkScale",
+   "start": 164.77,
+   "end": 168.67,
+   "props": {
+    "setup": "float_light",
+    "load": "river",
+    "float": "pale",
+    "tail": "slow",
+    "charge": "none",
+    "paleAt": 1.06,
+    "riseAt": 2.32
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     860,
+     300,
+     420,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S33",
+   "template": "WideSinkScale",
+   "start": 168.67,
+   "end": 176.2,
+   "props": {
+    "setup": "swim_charge",
+    "load": "gone",
+    "float": "river",
+    "tail": "fast",
+    "charge": "swim",
+    "saltOutAt": 2.06,
+    "swimAt": 3.8,
+    "goneAt": 6.02
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     420,
+     560,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S34",
+   "template": "WideColdWater",
+   "start": 176.2,
+   "end": 184.78,
+   "props": {
+    "setup": "front",
+    "front": "sliding",
+    "shark": "three",
+    "place": "river",
+    "ice": "none",
+    "frontAt": 2.48,
+    "holdAt": 3.58,
+    "yearsAt": 6.88
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     40,
+     372,
+     1240,
+     250
+    ]
+   }
+  },
+  {
+   "id": "S35",
+   "template": "WideColdWater",
+   "start": 184.78,
+   "end": 190.72,
+   "props": {
+    "setup": "lagoon_fill",
+    "front": "pressing",
+    "shark": "three",
+    "place": "lagoon",
+    "ice": "forming",
+    "winterAt": 0.24,
+    "coldAt": 3.82
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     330,
+     292,
+     900,
+     260
+    ],
+    "hold_reason": "calm lagoon shot: user-approved hold while the cold fills the water"
+   }
+  },
+  {
+   "id": "S36",
+   "template": "WideColdWater",
+   "start": 190.72,
+   "end": 194.72,
+   "props": {
+    "setup": "lagoon_after",
+    "front": "set",
+    "shark": "still",
+    "place": "lagoon",
+    "ice": "set",
+    "stillAt": 0.6
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     430,
+     300,
+     1130,
+     300
+    ],
+    "hold_reason": "the cold stops the three sharks: approved deliberate freeze on the kill"
+   }
+  },
+  {
+   "id": "S37",
+   "template": "WideColdWater",
+   "start": 194.72,
+   "end": 201.38,
+   "props": {
+    "setup": "inlet",
+    "front": "sharp",
+    "shark": "split",
+    "place": "inlet",
+    "ice": "none",
+    "snapAt": 0.5,
+    "splitAt": 2.66
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     290,
+     1200,
+     380
+    ]
+   }
+  },
+  {
+   "id": "S38",
+   "template": "WideColdWater",
+   "start": 201.38,
+   "end": 209.25,
+   "props": {
+    "setup": "mouth",
+    "front": "line",
+    "shark": "held",
+    "place": "mouth",
+    "ice": "none",
+    "lineAt": 0.94,
+    "limitAt": 4.26
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     360,
+     900,
+     300
+    ]
+   }
+  },
+  {
+   "id": "S39",
+   "template": "WideColdWater",
+   "start": 209.25,
+   "end": 214.52,
+   "props": {
+    "setup": "river",
+    "front": "edge",
+    "shark": "none",
+    "place": "river",
+    "ice": "none",
+    "unbrokenAt": 0.68,
+    "coldAt": 3.94
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     60,
+     220,
+     900,
+     520
+    ]
+   }
+  },
+  {
+   "id": "S40",
+   "template": "WideRiverBank",
+   "start": 214.52,
+   "end": 218.67,
+   "props": {
+    "setup": "bank_lamp",
+    "lamp": "on",
+    "shark": "gone",
+    "front": "far",
+    "card": "",
+    "seeAt": 0.26
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     200,
+     95,
+     830,
+     430
+    ]
+   }
+  },
+  {
+   "id": "S41",
+   "template": "WideRiverBank",
+   "start": 218.67,
+   "end": 222.79,
+   "props": {
+    "setup": "bank_water",
+    "lamp": "on",
+    "shark": "gone",
+    "front": "none",
+    "card": "",
+    "standAt": 0.24,
+    "closeAt": 2.88
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     215,
+     20,
+     460,
+     390
+    ]
+   }
+  },
+  {
+   "id": "S42",
+   "template": "WideLampCone",
+   "start": 222.79,
+   "end": 231.11,
+   "props": {
+    "setup": "cone_sweep",
+    "reach": "meter",
+    "beam": "steady",
+    "fin": "far",
+    "metreAt": 1.46,
+    "sweepAt": 3.84,
+    "finAt": 6.54
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     1230,
+     136,
+     690,
+     234
+    ],
+    "hold_reason": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+   }
+  },
+  {
+   "id": "S43",
+   "template": "WideSharkSenses",
+   "start": 231.11,
+   "end": 236.06,
+   "props": {
+    "setup": "line",
+    "channel": "pressure",
+    "pores": "closed",
+    "eye": "small",
+    "fin": "none",
+    "lineAt": 0.46
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     520,
+     400,
+     860,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S44",
+   "template": "WideSharkSenses",
+   "start": 236.06,
+   "end": 241.54,
+   "props": {
+    "setup": "pores",
+    "channel": "electric",
+    "pores": "open",
+    "eye": "small",
+    "fin": "none",
+    "fieldAt": 1.52,
+    "buriedAt": 3.6
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     700,
+     380,
+     520,
+     360
+    ]
+   }
+  },
+  {
+   "id": "S45",
+   "template": "WideSharkSenses",
+   "start": 241.54,
+   "end": 246.64,
+   "props": {
+    "setup": "eyes",
+    "channel": "sight",
+    "pores": "lit",
+    "eye": "compare",
+    "fin": "none",
+    "smallAt": 0.68,
+    "lessAt": 3.56
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     560,
+     360,
+     840,
+     320
+    ]
+   }
+  },
+  {
+   "id": "S46",
+   "template": "WideLampCone",
+   "start": 246.64,
+   "end": 250.34,
+   "props": {
+    "setup": "split_lamp",
+    "reach": "meter",
+    "beam": "split",
+    "fin": "far",
+    "plainAt": 0.76,
+    "blankAt": 2.22
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     872,
+     136,
+     880,
+     234
+    ],
+    "hold_reason": "calm night shot: user-approved quiet hold on the lamp and the far fin"
+   }
+  },
+  {
+   "id": "S47",
+   "template": "WideSharkSenses",
+   "start": 250.34,
+   "end": 255.12,
+   "props": {
+    "setup": "fin",
+    "channel": "surface",
+    "pores": "closed",
+    "eye": "small",
+    "fin": "cut",
+    "cutAt": 0.42,
+    "pastAt": 2.72
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     150,
+     180,
+     1660,
+     340
+    ]
+   }
+  },
+  {
+   "id": "S48",
+   "template": "WideRiverBank",
+   "start": 255.12,
+   "end": 257.76,
+   "props": {
+    "setup": "bank_dark",
+    "lamp": "off",
+    "shark": "gone",
+    "front": "none",
+    "card": "NOT LOST",
+    "climbAt": 0.14,
+    "offAt": 1.28,
+    "cardAt": 2.24
+   },
+   "caption": "low",
+   "qa": {
+    "subject_rect": [
+     295,
+     70,
+     270,
+     420
+    ],
+    "hold_reason": "end card: user-approved deliberate hold on the closing title"
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "Water gets in.",
+   "start": 0.0,
+   "end": 0.86,
+   "words": [
+    {
+     "w": "Water",
+     "s": 0.0,
+     "e": 0.28
+    },
+    {
+     "w": "gets",
+     "s": 0.28,
+     "e": 0.48
+    },
+    {
+     "w": "in.",
+     "s": 0.48,
+     "e": 0.86,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "You lower a bull shark into river water",
+   "start": 1.36,
+   "end": 3.38,
+   "words": [
+    {
+     "w": "You",
+     "s": 1.36,
+     "e": 1.48
+    },
+    {
+     "w": "lower",
+     "s": 1.48,
+     "e": 1.76
+    },
+    {
+     "w": "a",
+     "s": 1.76,
+     "e": 1.96
+    },
+    {
+     "w": "bull",
+     "s": 1.96,
+     "e": 2.14
+    },
+    {
+     "w": "shark",
+     "s": 2.14,
+     "e": 2.5
+    },
+    {
+     "w": "into",
+     "s": 2.5,
+     "e": 2.76
+    },
+    {
+     "w": "river",
+     "s": 2.76,
+     "e": 3.02
+    },
+    {
+     "w": "water",
+     "s": 3.02,
+     "e": 3.38
+    }
+   ]
+  },
+  {
+   "text": "and step back to watch.",
+   "start": 3.38,
+   "end": 4.6,
+   "words": [
+    {
+     "w": "and",
+     "s": 3.38,
+     "e": 3.66
+    },
+    {
+     "w": "step",
+     "s": 3.66,
+     "e": 3.88
+    },
+    {
+     "w": "back",
+     "s": 3.88,
+     "e": 4.14
+    },
+    {
+     "w": "to",
+     "s": 4.14,
+     "e": 4.36
+    },
+    {
+     "w": "watch.",
+     "s": 4.36,
+     "e": 4.6
+    }
+   ]
+  },
+  {
+   "text": "On one side of the gill sits the river,",
+   "start": 5.49,
+   "end": 7.55,
+   "words": [
+    {
+     "w": "On",
+     "s": 5.49,
+     "e": 5.65
+    },
+    {
+     "w": "one",
+     "s": 5.65,
+     "e": 5.93
+    },
+    {
+     "w": "side",
+     "s": 5.93,
+     "e": 6.17
+    },
+    {
+     "w": "of",
+     "s": 6.17,
+     "e": 6.31
+    },
+    {
+     "w": "the",
+     "s": 6.31,
+     "e": 6.41
+    },
+    {
+     "w": "gill",
+     "s": 6.41,
+     "e": 6.71
+    },
+    {
+     "w": "sits",
+     "s": 6.71,
+     "e": 7.01
+    },
+    {
+     "w": "the",
+     "s": 7.01,
+     "e": 7.27
+    },
+    {
+     "w": "river,",
+     "s": 7.27,
+     "e": 7.55
+    }
+   ]
+  },
+  {
+   "text": "and on the other side sits the blood.",
+   "start": 7.89,
+   "end": 9.91,
+   "words": [
+    {
+     "w": "and",
+     "s": 7.89,
+     "e": 8.13
+    },
+    {
+     "w": "on",
+     "s": 8.13,
+     "e": 8.23
+    },
+    {
+     "w": "the",
+     "s": 8.23,
+     "e": 8.35
+    },
+    {
+     "w": "other",
+     "s": 8.35,
+     "e": 8.59
+    },
+    {
+     "w": "side",
+     "s": 8.59,
+     "e": 9.05
+    },
+    {
+     "w": "sits",
+     "s": 9.05,
+     "e": 9.37
+    },
+    {
+     "w": "the",
+     "s": 9.37,
+     "e": 9.63
+    },
+    {
+     "w": "blood.",
+     "s": 9.63,
+     "e": 9.91
+    }
+   ]
+  },
+  {
+   "text": "The blood carries more salt than the river",
+   "start": 10.63,
+   "end": 12.73,
+   "words": [
+    {
+     "w": "The",
+     "s": 10.63,
+     "e": 10.81
+    },
+    {
+     "w": "blood",
+     "s": 10.81,
+     "e": 11.11
+    },
+    {
+     "w": "carries",
+     "s": 11.11,
+     "e": 11.51
+    },
+    {
+     "w": "more",
+     "s": 11.51,
+     "e": 11.79
+    },
+    {
+     "w": "salt",
+     "s": 11.79,
+     "e": 12.21
+    },
+    {
+     "w": "than",
+     "s": 12.21,
+     "e": 12.41
+    },
+    {
+     "w": "the",
+     "s": 12.41,
+     "e": 12.51
+    },
+    {
+     "w": "river",
+     "s": 12.51,
+     "e": 12.73
+    }
+   ]
+  },
+  {
+   "text": "does, so water crosses the wall inward.",
+   "start": 12.73,
+   "end": 15.41,
+   "words": [
+    {
+     "w": "does,",
+     "s": 12.73,
+     "e": 13.15
+    },
+    {
+     "w": "so",
+     "s": 13.41,
+     "e": 13.73
+    },
+    {
+     "w": "water",
+     "s": 13.73,
+     "e": 14.11
+    },
+    {
+     "w": "crosses",
+     "s": 14.11,
+     "e": 14.57
+    },
+    {
+     "w": "the",
+     "s": 14.57,
+     "e": 14.81
+    },
+    {
+     "w": "wall",
+     "s": 14.81,
+     "e": 15.05
+    },
+    {
+     "w": "inward.",
+     "s": 15.05,
+     "e": 15.41
+    }
+   ]
+  },
+  {
+   "text": "It keeps crossing for as long",
+   "start": 16.17,
+   "end": 17.67,
+   "words": [
+    {
+     "w": "It",
+     "s": 16.17,
+     "e": 16.31
+    },
+    {
+     "w": "keeps",
+     "s": 16.31,
+     "e": 16.53
+    },
+    {
+     "w": "crossing",
+     "s": 16.53,
+     "e": 16.93
+    },
+    {
+     "w": "for",
+     "s": 16.93,
+     "e": 17.23
+    },
+    {
+     "w": "as",
+     "s": 17.23,
+     "e": 17.41
+    },
+    {
+     "w": "long",
+     "s": 17.41,
+     "e": 17.67
+    }
+   ]
+  },
+  {
+   "text": "as the two sides hold",
+   "start": 17.67,
+   "end": 18.97,
+   "words": [
+    {
+     "w": "as",
+     "s": 17.67,
+     "e": 17.89
+    },
+    {
+     "w": "the",
+     "s": 17.89,
+     "e": 18.05
+    },
+    {
+     "w": "two",
+     "s": 18.05,
+     "e": 18.27
+    },
+    {
+     "w": "sides",
+     "s": 18.27,
+     "e": 18.69
+    },
+    {
+     "w": "hold",
+     "s": 18.69,
+     "e": 18.97
+    }
+   ]
+  },
+  {
+   "text": "different amounts of salt.",
+   "start": 18.97,
+   "end": 20.17,
+   "words": [
+    {
+     "w": "different",
+     "s": 18.97,
+     "e": 19.37
+    },
+    {
+     "w": "amounts",
+     "s": 19.37,
+     "e": 19.65
+    },
+    {
+     "w": "of",
+     "s": 19.65,
+     "e": 19.93
+    },
+    {
+     "w": "salt.",
+     "s": 19.93,
+     "e": 20.17
+    }
+   ]
+  },
+  {
+   "text": "At sea, the same blood sits",
+   "start": 21.01,
+   "end": 22.79,
+   "words": [
+    {
+     "w": "At",
+     "s": 21.01,
+     "e": 21.19
+    },
+    {
+     "w": "sea,",
+     "s": 21.19,
+     "e": 21.53
+    },
+    {
+     "w": "the",
+     "s": 21.83,
+     "e": 21.91
+    },
+    {
+     "w": "same",
+     "s": 21.91,
+     "e": 22.23
+    },
+    {
+     "w": "blood",
+     "s": 22.23,
+     "e": 22.53
+    },
+    {
+     "w": "sits",
+     "s": 22.53,
+     "e": 22.79
+    }
+   ]
+  },
+  {
+   "text": "a little below the saltiness",
+   "start": 22.79,
+   "end": 24.21,
+   "words": [
+    {
+     "w": "a",
+     "s": 22.79,
+     "e": 22.95
+    },
+    {
+     "w": "little",
+     "s": 22.95,
+     "e": 23.09
+    },
+    {
+     "w": "below",
+     "s": 23.09,
+     "e": 23.47
+    },
+    {
+     "w": "the",
+     "s": 23.47,
+     "e": 23.67
+    },
+    {
+     "w": "saltiness",
+     "s": 23.67,
+     "e": 24.21
+    }
+   ]
+  },
+  {
+   "text": "of the water around it.",
+   "start": 24.21,
+   "end": 25.49,
+   "words": [
+    {
+     "w": "of",
+     "s": 24.21,
+     "e": 24.41
+    },
+    {
+     "w": "the",
+     "s": 24.41,
+     "e": 24.53
+    },
+    {
+     "w": "water",
+     "s": 24.53,
+     "e": 24.79
+    },
+    {
+     "w": "around",
+     "s": 24.79,
+     "e": 25.15
+    },
+    {
+     "w": "it.",
+     "s": 25.15,
+     "e": 25.49
+    }
+   ]
+  },
+  {
+   "text": "The river drops far below the blood,",
+   "start": 26.09,
+   "end": 27.95,
+   "words": [
+    {
+     "w": "The",
+     "s": 26.09,
+     "e": 26.21
+    },
+    {
+     "w": "river",
+     "s": 26.21,
+     "e": 26.43
+    },
+    {
+     "w": "drops",
+     "s": 26.43,
+     "e": 26.83
+    },
+    {
+     "w": "far",
+     "s": 26.83,
+     "e": 27.19
+    },
+    {
+     "w": "below",
+     "s": 27.19,
+     "e": 27.47
+    },
+    {
+     "w": "the",
+     "s": 27.47,
+     "e": 27.65
+    },
+    {
+     "w": "blood,",
+     "s": 27.65,
+     "e": 27.95
+    }
+   ]
+  },
+  {
+   "text": "and the crossing now",
+   "start": 28.31,
+   "end": 29.33,
+   "words": [
+    {
+     "w": "and",
+     "s": 28.31,
+     "e": 28.51
+    },
+    {
+     "w": "the",
+     "s": 28.51,
+     "e": 28.63
+    },
+    {
+     "w": "crossing",
+     "s": 28.63,
+     "e": 28.99
+    },
+    {
+     "w": "now",
+     "s": 28.99,
+     "e": 29.33
+    }
+   ]
+  },
+  {
+   "text": "runs the other way, much harder.",
+   "start": 29.33,
+   "end": 31.27,
+   "words": [
+    {
+     "w": "runs",
+     "s": 29.33,
+     "e": 29.67
+    },
+    {
+     "w": "the",
+     "s": 29.67,
+     "e": 29.89
+    },
+    {
+     "w": "other",
+     "s": 29.89,
+     "e": 30.11
+    },
+    {
+     "w": "way,",
+     "s": 30.11,
+     "e": 30.53
+    },
+    {
+     "w": "much",
+     "s": 30.79,
+     "e": 30.99
+    },
+    {
+     "w": "harder.",
+     "s": 30.99,
+     "e": 31.27
+    }
+   ]
+  },
+  {
+   "text": "The fear has the direction right,",
+   "start": 32.07,
+   "end": 33.59,
+   "words": [
+    {
+     "w": "The",
+     "s": 32.07,
+     "e": 32.21
+    },
+    {
+     "w": "fear",
+     "s": 32.21,
+     "e": 32.49
+    },
+    {
+     "w": "has",
+     "s": 32.49,
+     "e": 32.71
+    },
+    {
+     "w": "the",
+     "s": 32.71,
+     "e": 32.87
+    },
+    {
+     "w": "direction",
+     "s": 32.87,
+     "e": 33.19
+    },
+    {
+     "w": "right,",
+     "s": 33.19,
+     "e": 33.59
+    }
+   ]
+  },
+  {
+   "text": "and the size of it wrong.",
+   "start": 33.59,
+   "end": 35.05,
+   "words": [
+    {
+     "w": "and",
+     "s": 33.59,
+     "e": 34.13
+    },
+    {
+     "w": "the",
+     "s": 34.13,
+     "e": 34.25
+    },
+    {
+     "w": "size",
+     "s": 34.25,
+     "e": 34.53
+    },
+    {
+     "w": "of",
+     "s": 34.53,
+     "e": 34.71
+    },
+    {
+     "w": "it",
+     "s": 34.71,
+     "e": 34.81
+    },
+    {
+     "w": "wrong.",
+     "s": 34.81,
+     "e": 35.05
+    }
+   ]
+  },
+  {
+   "text": "So follow the water to the wall,",
+   "start": 36.3,
+   "end": 37.96,
+   "words": [
+    {
+     "w": "So",
+     "s": 36.3,
+     "e": 36.5
+    },
+    {
+     "w": "follow",
+     "s": 36.5,
+     "e": 36.82
+    },
+    {
+     "w": "the",
+     "s": 36.82,
+     "e": 37.04
+    },
+    {
+     "w": "water",
+     "s": 37.04,
+     "e": 37.32
+    },
+    {
+     "w": "to",
+     "s": 37.32,
+     "e": 37.54
+    },
+    {
+     "w": "the",
+     "s": 37.54,
+     "e": 37.66
+    },
+    {
+     "w": "wall,",
+     "s": 37.66,
+     "e": 37.96
+    }
+   ]
+  },
+  {
+   "text": "and look at what kind of wall it is.",
+   "start": 38.2,
+   "end": 39.9,
+   "words": [
+    {
+     "w": "and",
+     "s": 38.2,
+     "e": 38.46
+    },
+    {
+     "w": "look",
+     "s": 38.46,
+     "e": 38.6
+    },
+    {
+     "w": "at",
+     "s": 38.6,
+     "e": 38.72
+    },
+    {
+     "w": "what",
+     "s": 38.72,
+     "e": 38.92
+    },
+    {
+     "w": "kind",
+     "s": 38.92,
+     "e": 39.08
+    },
+    {
+     "w": "of",
+     "s": 39.08,
+     "e": 39.24
+    },
+    {
+     "w": "wall",
+     "s": 39.24,
+     "e": 39.42
+    },
+    {
+     "w": "it",
+     "s": 39.42,
+     "e": 39.58
+    },
+    {
+     "w": "is.",
+     "s": 39.58,
+     "e": 39.9
+    }
+   ]
+  },
+  {
+   "text": "It is one thin sheet of tissue,",
+   "start": 40.56,
+   "end": 42.5,
+   "words": [
+    {
+     "w": "It",
+     "s": 40.56,
+     "e": 40.66
+    },
+    {
+     "w": "is",
+     "s": 40.66,
+     "e": 40.78
+    },
+    {
+     "w": "one",
+     "s": 40.78,
+     "e": 41.12
+    },
+    {
+     "w": "thin",
+     "s": 41.12,
+     "e": 41.54
+    },
+    {
+     "w": "sheet",
+     "s": 41.54,
+     "e": 41.96
+    },
+    {
+     "w": "of",
+     "s": 41.96,
+     "e": 42.12
+    },
+    {
+     "w": "tissue,",
+     "s": 42.12,
+     "e": 42.5
+    }
+   ]
+  },
+  {
+   "text": "with river on one face",
+   "start": 42.9,
+   "end": 44.26,
+   "words": [
+    {
+     "w": "with",
+     "s": 42.9,
+     "e": 43.08
+    },
+    {
+     "w": "river",
+     "s": 43.08,
+     "e": 43.38
+    },
+    {
+     "w": "on",
+     "s": 43.38,
+     "e": 43.66
+    },
+    {
+     "w": "one",
+     "s": 43.66,
+     "e": 43.9
+    },
+    {
+     "w": "face",
+     "s": 43.9,
+     "e": 44.26
+    }
+   ]
+  },
+  {
+   "text": "and blood on the other.",
+   "start": 44.26,
+   "end": 45.34,
+   "words": [
+    {
+     "w": "and",
+     "s": 44.26,
+     "e": 44.6
+    },
+    {
+     "w": "blood",
+     "s": 44.6,
+     "e": 44.84
+    },
+    {
+     "w": "on",
+     "s": 44.84,
+     "e": 45.08
+    },
+    {
+     "w": "the",
+     "s": 45.08,
+     "e": 45.18
+    },
+    {
+     "w": "other.",
+     "s": 45.18,
+     "e": 45.34
+    }
+   ]
+  },
+  {
+   "text": "This one bare sheet is what",
+   "start": 46.13,
+   "end": 47.63,
+   "words": [
+    {
+     "w": "This",
+     "s": 46.13,
+     "e": 46.35
+    },
+    {
+     "w": "one",
+     "s": 46.35,
+     "e": 46.61
+    },
+    {
+     "w": "bare",
+     "s": 46.61,
+     "e": 46.85
+    },
+    {
+     "w": "sheet",
+     "s": 46.85,
+     "e": 47.21
+    },
+    {
+     "w": "is",
+     "s": 47.21,
+     "e": 47.47
+    },
+    {
+     "w": "what",
+     "s": 47.47,
+     "e": 47.63
+    }
+   ]
+  },
+  {
+   "text": "separates the two sides here.",
+   "start": 47.63,
+   "end": 49.17,
+   "words": [
+    {
+     "w": "separates",
+     "s": 47.63,
+     "e": 48.09
+    },
+    {
+     "w": "the",
+     "s": 48.09,
+     "e": 48.37
+    },
+    {
+     "w": "two",
+     "s": 48.37,
+     "e": 48.55
+    },
+    {
+     "w": "sides",
+     "s": 48.55,
+     "e": 48.83
+    },
+    {
+     "w": "here.",
+     "s": 48.83,
+     "e": 49.17
+    }
+   ]
+  },
+  {
+   "text": "There is no door in it and no shutter.",
+   "start": 49.73,
+   "end": 51.51,
+   "words": [
+    {
+     "w": "There",
+     "s": 49.73,
+     "e": 49.81
+    },
+    {
+     "w": "is",
+     "s": 49.81,
+     "e": 49.93
+    },
+    {
+     "w": "no",
+     "s": 49.93,
+     "e": 50.19
+    },
+    {
+     "w": "door",
+     "s": 50.19,
+     "e": 50.45
+    },
+    {
+     "w": "in",
+     "s": 50.45,
+     "e": 50.65
+    },
+    {
+     "w": "it",
+     "s": 50.65,
+     "e": 50.85
+    },
+    {
+     "w": "and",
+     "s": 50.85,
+     "e": 51.05
+    },
+    {
+     "w": "no",
+     "s": 51.05,
+     "e": 51.23
+    },
+    {
+     "w": "shutter.",
+     "s": 51.23,
+     "e": 51.51
+    }
+   ]
+  },
+  {
+   "text": "The shark does not fight at the wall,",
+   "start": 52.34,
+   "end": 54.0,
+   "words": [
+    {
+     "w": "The",
+     "s": 52.34,
+     "e": 52.48
+    },
+    {
+     "w": "shark",
+     "s": 52.48,
+     "e": 52.74
+    },
+    {
+     "w": "does",
+     "s": 52.74,
+     "e": 52.98
+    },
+    {
+     "w": "not",
+     "s": 52.98,
+     "e": 53.22
+    },
+    {
+     "w": "fight",
+     "s": 53.22,
+     "e": 53.46
+    },
+    {
+     "w": "at",
+     "s": 53.46,
+     "e": 53.62
+    },
+    {
+     "w": "the",
+     "s": 53.62,
+     "e": 53.74
+    },
+    {
+     "w": "wall,",
+     "s": 53.74,
+     "e": 54.0
+    }
+   ]
+  },
+  {
+   "text": "and the wall does not change.",
+   "start": 54.2,
+   "end": 55.56,
+   "words": [
+    {
+     "w": "and",
+     "s": 54.2,
+     "e": 54.32
+    },
+    {
+     "w": "the",
+     "s": 54.32,
+     "e": 54.44
+    },
+    {
+     "w": "wall",
+     "s": 54.44,
+     "e": 54.72
+    },
+    {
+     "w": "does",
+     "s": 54.72,
+     "e": 54.94
+    },
+    {
+     "w": "not",
+     "s": 54.94,
+     "e": 55.2
+    },
+    {
+     "w": "change.",
+     "s": 55.2,
+     "e": 55.56
+    }
+   ]
+  },
+  {
+   "text": "The answer is not at the wall, then.",
+   "start": 56.3,
+   "end": 57.94,
+   "words": [
+    {
+     "w": "The",
+     "s": 56.3,
+     "e": 56.42
+    },
+    {
+     "w": "answer",
+     "s": 56.42,
+     "e": 56.74
+    },
+    {
+     "w": "is",
+     "s": 56.74,
+     "e": 56.96
+    },
+    {
+     "w": "not",
+     "s": 56.96,
+     "e": 57.16
+    },
+    {
+     "w": "at",
+     "s": 57.16,
+     "e": 57.3
+    },
+    {
+     "w": "the",
+     "s": 57.3,
+     "e": 57.4
+    },
+    {
+     "w": "wall,",
+     "s": 57.4,
+     "e": 57.64
+    },
+    {
+     "w": "then.",
+     "s": 57.64,
+     "e": 57.94
+    }
+   ]
+  },
+  {
+   "text": "It is in the blood.",
+   "start": 58.36,
+   "end": 59.26,
+   "words": [
+    {
+     "w": "It",
+     "s": 58.36,
+     "e": 58.6
+    },
+    {
+     "w": "is",
+     "s": 58.6,
+     "e": 58.78
+    },
+    {
+     "w": "in",
+     "s": 58.78,
+     "e": 58.94
+    },
+    {
+     "w": "the",
+     "s": 58.94,
+     "e": 59.04
+    },
+    {
+     "w": "blood.",
+     "s": 59.04,
+     "e": 59.26
+    }
+   ]
+  },
+  {
+   "text": "Behind the wall, the blood",
+   "start": 60.52,
+   "end": 61.84,
+   "words": [
+    {
+     "w": "Behind",
+     "s": 60.52,
+     "e": 60.82
+    },
+    {
+     "w": "the",
+     "s": 60.82,
+     "e": 60.98
+    },
+    {
+     "w": "wall,",
+     "s": 60.98,
+     "e": 61.28
+    },
+    {
+     "w": "the",
+     "s": 61.5,
+     "e": 61.62
+    },
+    {
+     "w": "blood",
+     "s": 61.62,
+     "e": 61.84
+    }
+   ]
+  },
+  {
+   "text": "is holding urea and salt,",
+   "start": 61.84,
+   "end": 63.44,
+   "words": [
+    {
+     "w": "is",
+     "s": 61.84,
+     "e": 62.0
+    },
+    {
+     "w": "holding",
+     "s": 62.0,
+     "e": 62.36
+    },
+    {
+     "w": "urea",
+     "s": 62.36,
+     "e": 62.8
+    },
+    {
+     "w": "and",
+     "s": 62.8,
+     "e": 63.08
+    },
+    {
+     "w": "salt,",
+     "s": 63.08,
+     "e": 63.44
+    }
+   ]
+  },
+  {
+   "text": "and both of them draw water in.",
+   "start": 63.96,
+   "end": 65.56,
+   "words": [
+    {
+     "w": "and",
+     "s": 63.96,
+     "e": 64.12
+    },
+    {
+     "w": "both",
+     "s": 64.12,
+     "e": 64.3
+    },
+    {
+     "w": "of",
+     "s": 64.3,
+     "e": 64.44
+    },
+    {
+     "w": "them",
+     "s": 64.44,
+     "e": 64.64
+    },
+    {
+     "w": "draw",
+     "s": 64.64,
+     "e": 64.88
+    },
+    {
+     "w": "water",
+     "s": 64.88,
+     "e": 65.24
+    },
+    {
+     "w": "in.",
+     "s": 65.24,
+     "e": 65.56
+    }
+   ]
+  },
+  {
+   "text": "In the river the shark lowers the urea",
+   "start": 66.34,
+   "end": 68.44,
+   "words": [
+    {
+     "w": "In",
+     "s": 66.34,
+     "e": 66.46
+    },
+    {
+     "w": "the",
+     "s": 66.46,
+     "e": 66.56
+    },
+    {
+     "w": "river",
+     "s": 66.56,
+     "e": 66.76
+    },
+    {
+     "w": "the",
+     "s": 66.96,
+     "e": 67.08
+    },
+    {
+     "w": "shark",
+     "s": 67.08,
+     "e": 67.34
+    },
+    {
+     "w": "lowers",
+     "s": 67.34,
+     "e": 67.84
+    },
+    {
+     "w": "the",
+     "s": 67.84,
+     "e": 68.08
+    },
+    {
+     "w": "urea",
+     "s": 68.08,
+     "e": 68.44
+    }
+   ]
+  },
+  {
+   "text": "to about half of what it carries at sea.",
+   "start": 68.44,
+   "end": 70.48,
+   "words": [
+    {
+     "w": "to",
+     "s": 68.44,
+     "e": 68.68
+    },
+    {
+     "w": "about",
+     "s": 68.68,
+     "e": 68.94
+    },
+    {
+     "w": "half",
+     "s": 68.94,
+     "e": 69.32,
+     "emph": true
+    },
+    {
+     "w": "of",
+     "s": 69.32,
+     "e": 69.52
+    },
+    {
+     "w": "what",
+     "s": 69.52,
+     "e": 69.62
+    },
+    {
+     "w": "it",
+     "s": 69.62,
+     "e": 69.74
+    },
+    {
+     "w": "carries",
+     "s": 69.74,
+     "e": 70.0
+    },
+    {
+     "w": "at",
+     "s": 70.0,
+     "e": 70.26
+    },
+    {
+     "w": "sea.",
+     "s": 70.26,
+     "e": 70.48
+    }
+   ]
+  },
+  {
+   "text": "The salts come down with it,",
+   "start": 71.22,
+   "end": 72.62,
+   "words": [
+    {
+     "w": "The",
+     "s": 71.22,
+     "e": 71.34
+    },
+    {
+     "w": "salts",
+     "s": 71.34,
+     "e": 71.6
+    },
+    {
+     "w": "come",
+     "s": 71.6,
+     "e": 71.9
+    },
+    {
+     "w": "down",
+     "s": 71.9,
+     "e": 72.16
+    },
+    {
+     "w": "with",
+     "s": 72.16,
+     "e": 72.36
+    },
+    {
+     "w": "it,",
+     "s": 72.36,
+     "e": 72.62
+    }
+   ]
+  },
+  {
+   "text": "so the blood grows less salty than it was.",
+   "start": 72.78,
+   "end": 75.16,
+   "words": [
+    {
+     "w": "so",
+     "s": 72.78,
+     "e": 73.04
+    },
+    {
+     "w": "the",
+     "s": 73.04,
+     "e": 73.2
+    },
+    {
+     "w": "blood",
+     "s": 73.2,
+     "e": 73.48
+    },
+    {
+     "w": "grows",
+     "s": 73.48,
+     "e": 73.78
+    },
+    {
+     "w": "less",
+     "s": 73.78,
+     "e": 74.06
+    },
+    {
+     "w": "salty",
+     "s": 74.06,
+     "e": 74.5
+    },
+    {
+     "w": "than",
+     "s": 74.5,
+     "e": 74.74
+    },
+    {
+     "w": "it",
+     "s": 74.74,
+     "e": 74.86
+    },
+    {
+     "w": "was.",
+     "s": 74.86,
+     "e": 75.16
+    }
+   ]
+  },
+  {
+   "text": "The blood does not go the whole",
+   "start": 75.9,
+   "end": 77.4,
+   "words": [
+    {
+     "w": "The",
+     "s": 75.9,
+     "e": 76.06
+    },
+    {
+     "w": "blood",
+     "s": 76.06,
+     "e": 76.38
+    },
+    {
+     "w": "does",
+     "s": 76.38,
+     "e": 76.6
+    },
+    {
+     "w": "not",
+     "s": 76.6,
+     "e": 76.84
+    },
+    {
+     "w": "go",
+     "s": 76.84,
+     "e": 77.02
+    },
+    {
+     "w": "the",
+     "s": 77.02,
+     "e": 77.16
+    },
+    {
+     "w": "whole",
+     "s": 77.16,
+     "e": 77.4
+    }
+   ]
+  },
+  {
+   "text": "way down to the river's own saltiness.",
+   "start": 77.4,
+   "end": 79.48,
+   "words": [
+    {
+     "w": "way",
+     "s": 77.4,
+     "e": 77.62
+    },
+    {
+     "w": "down",
+     "s": 77.62,
+     "e": 77.86
+    },
+    {
+     "w": "to",
+     "s": 77.86,
+     "e": 78.06
+    },
+    {
+     "w": "the",
+     "s": 78.06,
+     "e": 78.16
+    },
+    {
+     "w": "river's",
+     "s": 78.16,
+     "e": 78.6
+    },
+    {
+     "w": "own",
+     "s": 78.6,
+     "e": 78.94
+    },
+    {
+     "w": "saltiness.",
+     "s": 78.94,
+     "e": 79.48
+    }
+   ]
+  },
+  {
+   "text": "The blood stops at a point",
+   "start": 80.35,
+   "end": 81.67,
+   "words": [
+    {
+     "w": "The",
+     "s": 80.35,
+     "e": 80.49
+    },
+    {
+     "w": "blood",
+     "s": 80.49,
+     "e": 80.71
+    },
+    {
+     "w": "stops",
+     "s": 80.71,
+     "e": 81.05
+    },
+    {
+     "w": "at",
+     "s": 81.05,
+     "e": 81.29
+    },
+    {
+     "w": "a",
+     "s": 81.29,
+     "e": 81.47
+    },
+    {
+     "w": "point",
+     "s": 81.47,
+     "e": 81.67
+    }
+   ]
+  },
+  {
+   "text": "the animal can hold,",
+   "start": 81.67,
+   "end": 82.93,
+   "words": [
+    {
+     "w": "the",
+     "s": 81.67,
+     "e": 81.91
+    },
+    {
+     "w": "animal",
+     "s": 81.91,
+     "e": 82.25
+    },
+    {
+     "w": "can",
+     "s": 82.25,
+     "e": 82.51
+    },
+    {
+     "w": "hold,",
+     "s": 82.51,
+     "e": 82.93
+    }
+   ]
+  },
+  {
+   "text": "well above the water outside.",
+   "start": 83.23,
+   "end": 84.77,
+   "words": [
+    {
+     "w": "well",
+     "s": 83.23,
+     "e": 83.47
+    },
+    {
+     "w": "above",
+     "s": 83.47,
+     "e": 83.73
+    },
+    {
+     "w": "the",
+     "s": 83.73,
+     "e": 83.95
+    },
+    {
+     "w": "water",
+     "s": 83.95,
+     "e": 84.25
+    },
+    {
+     "w": "outside.",
+     "s": 84.25,
+     "e": 84.77
+    }
+   ]
+  },
+  {
+   "text": "The river did not decide",
+   "start": 85.57,
+   "end": 86.75,
+   "words": [
+    {
+     "w": "The",
+     "s": 85.57,
+     "e": 85.67
+    },
+    {
+     "w": "river",
+     "s": 85.67,
+     "e": 85.89
+    },
+    {
+     "w": "did",
+     "s": 85.89,
+     "e": 86.13
+    },
+    {
+     "w": "not",
+     "s": 86.13,
+     "e": 86.37
+    },
+    {
+     "w": "decide",
+     "s": 86.37,
+     "e": 86.75
+    }
+   ]
+  },
+  {
+   "text": "how salty the blood stays.",
+   "start": 86.75,
+   "end": 88.27,
+   "words": [
+    {
+     "w": "how",
+     "s": 86.75,
+     "e": 87.03
+    },
+    {
+     "w": "salty",
+     "s": 87.03,
+     "e": 87.45
+    },
+    {
+     "w": "the",
+     "s": 87.45,
+     "e": 87.69
+    },
+    {
+     "w": "blood",
+     "s": 87.69,
+     "e": 87.89
+    },
+    {
+     "w": "stays.",
+     "s": 87.89,
+     "e": 88.27
+    }
+   ]
+  },
+  {
+   "text": "The shark did.",
+   "start": 88.95,
+   "end": 89.67,
+   "words": [
+    {
+     "w": "The",
+     "s": 88.95,
+     "e": 89.09
+    },
+    {
+     "w": "shark",
+     "s": 89.09,
+     "e": 89.33,
+     "emph": true
+    },
+    {
+     "w": "did.",
+     "s": 89.33,
+     "e": 89.67
+    }
+   ]
+  },
+  {
+   "text": "The urea is made in one organ,",
+   "start": 90.79,
+   "end": 92.57,
+   "words": [
+    {
+     "w": "The",
+     "s": 90.79,
+     "e": 90.91
+    },
+    {
+     "w": "urea",
+     "s": 90.91,
+     "e": 91.21
+    },
+    {
+     "w": "is",
+     "s": 91.21,
+     "e": 91.53
+    },
+    {
+     "w": "made",
+     "s": 91.53,
+     "e": 91.77
+    },
+    {
+     "w": "in",
+     "s": 91.77,
+     "e": 92.01
+    },
+    {
+     "w": "one",
+     "s": 92.01,
+     "e": 92.19
+    },
+    {
+     "w": "organ,",
+     "s": 92.19,
+     "e": 92.57
+    }
+   ]
+  },
+  {
+   "text": "and that organ is the shark's liver.",
+   "start": 92.97,
+   "end": 94.85,
+   "words": [
+    {
+     "w": "and",
+     "s": 92.97,
+     "e": 93.11
+    },
+    {
+     "w": "that",
+     "s": 93.11,
+     "e": 93.29
+    },
+    {
+     "w": "organ",
+     "s": 93.29,
+     "e": 93.77
+    },
+    {
+     "w": "is",
+     "s": 93.77,
+     "e": 94.07
+    },
+    {
+     "w": "the",
+     "s": 94.07,
+     "e": 94.27
+    },
+    {
+     "w": "shark's",
+     "s": 94.27,
+     "e": 94.63
+    },
+    {
+     "w": "liver.",
+     "s": 94.63,
+     "e": 94.85
+    }
+   ]
+  },
+  {
+   "text": "Send the shark back to the sea,",
+   "start": 95.59,
+   "end": 97.01,
+   "words": [
+    {
+     "w": "Send",
+     "s": 95.59,
+     "e": 95.77
+    },
+    {
+     "w": "the",
+     "s": 95.77,
+     "e": 95.93
+    },
+    {
+     "w": "shark",
+     "s": 95.93,
+     "e": 96.15
+    },
+    {
+     "w": "back",
+     "s": 96.15,
+     "e": 96.43
+    },
+    {
+     "w": "to",
+     "s": 96.43,
+     "e": 96.61
+    },
+    {
+     "w": "the",
+     "s": 96.61,
+     "e": 96.73
+    },
+    {
+     "w": "sea,",
+     "s": 96.73,
+     "e": 97.01
+    }
+   ]
+  },
+  {
+   "text": "and its liver opens up again.",
+   "start": 97.35,
+   "end": 98.77,
+   "words": [
+    {
+     "w": "and",
+     "s": 97.35,
+     "e": 97.51
+    },
+    {
+     "w": "its",
+     "s": 97.51,
+     "e": 97.67
+    },
+    {
+     "w": "liver",
+     "s": 97.67,
+     "e": 97.95
+    },
+    {
+     "w": "opens",
+     "s": 97.95,
+     "e": 98.31
+    },
+    {
+     "w": "up",
+     "s": 98.31,
+     "e": 98.51
+    },
+    {
+     "w": "again.",
+     "s": 98.51,
+     "e": 98.77
+    }
+   ]
+  },
+  {
+   "text": "It makes nearly three times as much urea",
+   "start": 99.57,
+   "end": 101.63,
+   "words": [
+    {
+     "w": "It",
+     "s": 99.57,
+     "e": 99.71
+    },
+    {
+     "w": "makes",
+     "s": 99.71,
+     "e": 99.89
+    },
+    {
+     "w": "nearly",
+     "s": 99.89,
+     "e": 100.23
+    },
+    {
+     "w": "three",
+     "s": 100.23,
+     "e": 100.59
+    },
+    {
+     "w": "times",
+     "s": 100.59,
+     "e": 100.89,
+     "emph": true
+    },
+    {
+     "w": "as",
+     "s": 100.89,
+     "e": 101.11
+    },
+    {
+     "w": "much",
+     "s": 101.11,
+     "e": 101.35
+    },
+    {
+     "w": "urea",
+     "s": 101.35,
+     "e": 101.63
+    }
+   ]
+  },
+  {
+   "text": "there as it makes here.",
+   "start": 101.63,
+   "end": 102.63,
+   "words": [
+    {
+     "w": "there",
+     "s": 101.63,
+     "e": 101.87
+    },
+    {
+     "w": "as",
+     "s": 101.87,
+     "e": 102.05
+    },
+    {
+     "w": "it",
+     "s": 102.05,
+     "e": 102.15
+    },
+    {
+     "w": "makes",
+     "s": 102.15,
+     "e": 102.33
+    },
+    {
+     "w": "here.",
+     "s": 102.33,
+     "e": 102.63
+    }
+   ]
+  },
+  {
+   "text": "So in the river the same",
+   "start": 103.23,
+   "end": 104.91,
+   "words": [
+    {
+     "w": "So",
+     "s": 103.23,
+     "e": 103.51
+    },
+    {
+     "w": "in",
+     "s": 103.51,
+     "e": 103.69
+    },
+    {
+     "w": "the",
+     "s": 103.69,
+     "e": 103.79
+    },
+    {
+     "w": "river",
+     "s": 103.79,
+     "e": 104.03
+    },
+    {
+     "w": "the",
+     "s": 104.53,
+     "e": 104.59
+    },
+    {
+     "w": "same",
+     "s": 104.59,
+     "e": 104.91
+    }
+   ]
+  },
+  {
+   "text": "organ is turning that output down.",
+   "start": 104.91,
+   "end": 106.87,
+   "words": [
+    {
+     "w": "organ",
+     "s": 104.91,
+     "e": 105.27
+    },
+    {
+     "w": "is",
+     "s": 105.27,
+     "e": 105.49
+    },
+    {
+     "w": "turning",
+     "s": 105.49,
+     "e": 105.83
+    },
+    {
+     "w": "that",
+     "s": 105.83,
+     "e": 106.11
+    },
+    {
+     "w": "output",
+     "s": 106.11,
+     "e": 106.51
+    },
+    {
+     "w": "down.",
+     "s": 106.51,
+     "e": 106.87
+    }
+   ]
+  },
+  {
+   "text": "So this one organ sets",
+   "start": 107.71,
+   "end": 109.01,
+   "words": [
+    {
+     "w": "So",
+     "s": 107.71,
+     "e": 107.85
+    },
+    {
+     "w": "this",
+     "s": 107.85,
+     "e": 107.99
+    },
+    {
+     "w": "one",
+     "s": 107.99,
+     "e": 108.23
+    },
+    {
+     "w": "organ",
+     "s": 108.23,
+     "e": 108.59
+    },
+    {
+     "w": "sets",
+     "s": 108.59,
+     "e": 109.01
+    }
+   ]
+  },
+  {
+   "text": "how much urea that blood holds.",
+   "start": 109.01,
+   "end": 110.61,
+   "words": [
+    {
+     "w": "how",
+     "s": 109.01,
+     "e": 109.27
+    },
+    {
+     "w": "much",
+     "s": 109.27,
+     "e": 109.49
+    },
+    {
+     "w": "urea",
+     "s": 109.49,
+     "e": 109.77
+    },
+    {
+     "w": "that",
+     "s": 109.77,
+     "e": 110.07
+    },
+    {
+     "w": "blood",
+     "s": 110.07,
+     "e": 110.27
+    },
+    {
+     "w": "holds.",
+     "s": 110.27,
+     "e": 110.61
+    }
+   ]
+  },
+  {
+   "text": "The water that crossed the gill",
+   "start": 111.92,
+   "end": 113.34,
+   "words": [
+    {
+     "w": "The",
+     "s": 111.92,
+     "e": 112.04
+    },
+    {
+     "w": "water",
+     "s": 112.04,
+     "e": 112.32
+    },
+    {
+     "w": "that",
+     "s": 112.32,
+     "e": 112.6
+    },
+    {
+     "w": "crossed",
+     "s": 112.6,
+     "e": 112.86
+    },
+    {
+     "w": "the",
+     "s": 112.86,
+     "e": 113.1
+    },
+    {
+     "w": "gill",
+     "s": 113.1,
+     "e": 113.34
+    }
+   ]
+  },
+  {
+   "text": "still has to leave,",
+   "start": 113.34,
+   "end": 114.44,
+   "words": [
+    {
+     "w": "still",
+     "s": 113.34,
+     "e": 113.62
+    },
+    {
+     "w": "has",
+     "s": 113.62,
+     "e": 113.88
+    },
+    {
+     "w": "to",
+     "s": 113.88,
+     "e": 114.08
+    },
+    {
+     "w": "leave,",
+     "s": 114.08,
+     "e": 114.44
+    }
+   ]
+  },
+  {
+   "text": "and it leaves through the kidney.",
+   "start": 114.78,
+   "end": 116.18,
+   "words": [
+    {
+     "w": "and",
+     "s": 114.78,
+     "e": 114.96
+    },
+    {
+     "w": "it",
+     "s": 114.96,
+     "e": 115.08
+    },
+    {
+     "w": "leaves",
+     "s": 115.08,
+     "e": 115.4
+    },
+    {
+     "w": "through",
+     "s": 115.4,
+     "e": 115.68
+    },
+    {
+     "w": "the",
+     "s": 115.68,
+     "e": 115.84
+    },
+    {
+     "w": "kidney.",
+     "s": 115.84,
+     "e": 116.18
+    }
+   ]
+  },
+  {
+   "text": "Two flat kidneys filter",
+   "start": 117.0,
+   "end": 118.4,
+   "words": [
+    {
+     "w": "Two",
+     "s": 117.0,
+     "e": 117.24
+    },
+    {
+     "w": "flat",
+     "s": 117.24,
+     "e": 117.62
+    },
+    {
+     "w": "kidneys",
+     "s": 117.62,
+     "e": 118.0
+    },
+    {
+     "w": "filter",
+     "s": 118.0,
+     "e": 118.4
+    }
+   ]
+  },
+  {
+   "text": "it out of the blood,",
+   "start": 118.4,
+   "end": 119.28,
+   "words": [
+    {
+     "w": "it",
+     "s": 118.4,
+     "e": 118.66
+    },
+    {
+     "w": "out",
+     "s": 118.66,
+     "e": 118.8
+    },
+    {
+     "w": "of",
+     "s": 118.8,
+     "e": 118.92
+    },
+    {
+     "w": "the",
+     "s": 118.92,
+     "e": 119.0
+    },
+    {
+     "w": "blood,",
+     "s": 119.0,
+     "e": 119.28
+    }
+   ]
+  },
+  {
+   "text": "and most of the urea comes back.",
+   "start": 119.62,
+   "end": 121.28,
+   "words": [
+    {
+     "w": "and",
+     "s": 119.62,
+     "e": 119.8
+    },
+    {
+     "w": "most",
+     "s": 119.8,
+     "e": 120.02
+    },
+    {
+     "w": "of",
+     "s": 120.02,
+     "e": 120.18
+    },
+    {
+     "w": "the",
+     "s": 120.18,
+     "e": 120.3
+    },
+    {
+     "w": "urea",
+     "s": 120.3,
+     "e": 120.58
+    },
+    {
+     "w": "comes",
+     "s": 120.58,
+     "e": 120.88
+    },
+    {
+     "w": "back.",
+     "s": 120.88,
+     "e": 121.28
+    }
+   ]
+  },
+  {
+   "text": "In the river the kidney",
+   "start": 122.03,
+   "end": 122.99,
+   "words": [
+    {
+     "w": "In",
+     "s": 122.03,
+     "e": 122.15
+    },
+    {
+     "w": "the",
+     "s": 122.15,
+     "e": 122.25
+    },
+    {
+     "w": "river",
+     "s": 122.25,
+     "e": 122.47
+    },
+    {
+     "w": "the",
+     "s": 122.59,
+     "e": 122.69
+    },
+    {
+     "w": "kidney",
+     "s": 122.69,
+     "e": 122.99
+    }
+   ]
+  },
+  {
+   "text": "lets more water go,",
+   "start": 122.99,
+   "end": 124.21,
+   "words": [
+    {
+     "w": "lets",
+     "s": 122.99,
+     "e": 123.25
+    },
+    {
+     "w": "more",
+     "s": 123.25,
+     "e": 123.55
+    },
+    {
+     "w": "water",
+     "s": 123.55,
+     "e": 123.87
+    },
+    {
+     "w": "go,",
+     "s": 123.87,
+     "e": 124.21
+    }
+   ]
+  },
+  {
+   "text": "so a trickle becomes a stream.",
+   "start": 124.49,
+   "end": 126.11,
+   "words": [
+    {
+     "w": "so",
+     "s": 124.49,
+     "e": 124.69
+    },
+    {
+     "w": "a",
+     "s": 124.69,
+     "e": 124.83
+    },
+    {
+     "w": "trickle",
+     "s": 124.83,
+     "e": 125.11
+    },
+    {
+     "w": "becomes",
+     "s": 125.11,
+     "e": 125.53
+    },
+    {
+     "w": "a",
+     "s": 125.53,
+     "e": 125.71
+    },
+    {
+     "w": "stream.",
+     "s": 125.71,
+     "e": 126.11
+    }
+   ]
+  },
+  {
+   "text": "The other organ is the salt gland,",
+   "start": 126.89,
+   "end": 128.67,
+   "words": [
+    {
+     "w": "The",
+     "s": 126.89,
+     "e": 127.03
+    },
+    {
+     "w": "other",
+     "s": 127.03,
+     "e": 127.27
+    },
+    {
+     "w": "organ",
+     "s": 127.27,
+     "e": 127.63
+    },
+    {
+     "w": "is",
+     "s": 127.63,
+     "e": 127.87
+    },
+    {
+     "w": "the",
+     "s": 127.87,
+     "e": 128.03
+    },
+    {
+     "w": "salt",
+     "s": 128.03,
+     "e": 128.29
+    },
+    {
+     "w": "gland,",
+     "s": 128.29,
+     "e": 128.67
+    }
+   ]
+  },
+  {
+   "text": "and in the sea it works hard.",
+   "start": 129.11,
+   "end": 130.43,
+   "words": [
+    {
+     "w": "and",
+     "s": 129.11,
+     "e": 129.31
+    },
+    {
+     "w": "in",
+     "s": 129.31,
+     "e": 129.43
+    },
+    {
+     "w": "the",
+     "s": 129.43,
+     "e": 129.55
+    },
+    {
+     "w": "sea",
+     "s": 129.55,
+     "e": 129.71
+    },
+    {
+     "w": "it",
+     "s": 129.71,
+     "e": 129.85
+    },
+    {
+     "w": "works",
+     "s": 129.85,
+     "e": 130.07
+    },
+    {
+     "w": "hard.",
+     "s": 130.07,
+     "e": 130.43
+    }
+   ]
+  },
+  {
+   "text": "Here it eases, and the salt",
+   "start": 131.2,
+   "end": 132.46,
+   "words": [
+    {
+     "w": "Here",
+     "s": 131.2,
+     "e": 131.36
+    },
+    {
+     "w": "it",
+     "s": 131.36,
+     "e": 131.5
+    },
+    {
+     "w": "eases,",
+     "s": 131.5,
+     "e": 131.82
+    },
+    {
+     "w": "and",
+     "s": 131.82,
+     "e": 132.1
+    },
+    {
+     "w": "the",
+     "s": 132.1,
+     "e": 132.24
+    },
+    {
+     "w": "salt",
+     "s": 132.24,
+     "e": 132.46
+    }
+   ]
+  },
+  {
+   "text": "it sends out falls with it.",
+   "start": 132.46,
+   "end": 133.88,
+   "words": [
+    {
+     "w": "it",
+     "s": 132.46,
+     "e": 132.6
+    },
+    {
+     "w": "sends",
+     "s": 132.6,
+     "e": 132.82
+    },
+    {
+     "w": "out",
+     "s": 132.82,
+     "e": 133.02
+    },
+    {
+     "w": "falls",
+     "s": 133.02,
+     "e": 133.34
+    },
+    {
+     "w": "with",
+     "s": 133.34,
+     "e": 133.58
+    },
+    {
+     "w": "it.",
+     "s": 133.58,
+     "e": 133.88
+    }
+   ]
+  },
+  {
+   "text": "Watch the two organs:",
+   "start": 134.4,
+   "end": 135.4,
+   "words": [
+    {
+     "w": "Watch",
+     "s": 134.4,
+     "e": 134.64
+    },
+    {
+     "w": "the",
+     "s": 134.64,
+     "e": 134.86
+    },
+    {
+     "w": "two",
+     "s": 134.86,
+     "e": 135.04
+    },
+    {
+     "w": "organs:",
+     "s": 135.04,
+     "e": 135.4
+    }
+   ]
+  },
+  {
+   "text": "the gland's work falls",
+   "start": 135.92,
+   "end": 137.02,
+   "words": [
+    {
+     "w": "the",
+     "s": 135.92,
+     "e": 136.04
+    },
+    {
+     "w": "gland's",
+     "s": 136.04,
+     "e": 136.28
+    },
+    {
+     "w": "work",
+     "s": 136.28,
+     "e": 136.64
+    },
+    {
+     "w": "falls",
+     "s": 136.64,
+     "e": 137.02
+    }
+   ]
+  },
+  {
+   "text": "while the kidney's climbs.",
+   "start": 137.02,
+   "end": 138.1,
+   "words": [
+    {
+     "w": "while",
+     "s": 137.02,
+     "e": 137.3
+    },
+    {
+     "w": "the",
+     "s": 137.3,
+     "e": 137.42
+    },
+    {
+     "w": "kidney's",
+     "s": 137.42,
+     "e": 137.68
+    },
+    {
+     "w": "climbs.",
+     "s": 137.68,
+     "e": 138.1
+    }
+   ]
+  },
+  {
+   "text": "They cross.",
+   "start": 138.7,
+   "end": 139.18,
+   "words": [
+    {
+     "w": "They",
+     "s": 138.7,
+     "e": 138.92
+    },
+    {
+     "w": "cross.",
+     "s": 138.92,
+     "e": 139.18,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "The kidney takes the work,",
+   "start": 140.14,
+   "end": 141.3,
+   "words": [
+    {
+     "w": "The",
+     "s": 140.14,
+     "e": 140.3
+    },
+    {
+     "w": "kidney",
+     "s": 140.3,
+     "e": 140.54
+    },
+    {
+     "w": "takes",
+     "s": 140.54,
+     "e": 140.84
+    },
+    {
+     "w": "the",
+     "s": 140.84,
+     "e": 141.04
+    },
+    {
+     "w": "work,",
+     "s": 141.04,
+     "e": 141.3
+    }
+   ]
+  },
+  {
+   "text": "and the salt gland stands down.",
+   "start": 141.64,
+   "end": 143.2,
+   "words": [
+    {
+     "w": "and",
+     "s": 141.64,
+     "e": 141.76
+    },
+    {
+     "w": "the",
+     "s": 141.76,
+     "e": 141.9
+    },
+    {
+     "w": "salt",
+     "s": 141.9,
+     "e": 142.12
+    },
+    {
+     "w": "gland",
+     "s": 142.12,
+     "e": 142.48
+    },
+    {
+     "w": "stands",
+     "s": 142.48,
+     "e": 142.8
+    },
+    {
+     "w": "down.",
+     "s": 142.8,
+     "e": 143.2
+    }
+   ]
+  },
+  {
+   "text": "This trade has a price,",
+   "start": 144.47,
+   "end": 145.81,
+   "words": [
+    {
+     "w": "This",
+     "s": 144.47,
+     "e": 144.71
+    },
+    {
+     "w": "trade",
+     "s": 144.71,
+     "e": 145.07
+    },
+    {
+     "w": "has",
+     "s": 145.07,
+     "e": 145.31
+    },
+    {
+     "w": "a",
+     "s": 145.31,
+     "e": 145.45
+    },
+    {
+     "w": "price,",
+     "s": 145.45,
+     "e": 145.81
+    }
+   ]
+  },
+  {
+   "text": "and the river charges it in lift.",
+   "start": 146.13,
+   "end": 147.75,
+   "words": [
+    {
+     "w": "and",
+     "s": 146.13,
+     "e": 146.33
+    },
+    {
+     "w": "the",
+     "s": 146.33,
+     "e": 146.45
+    },
+    {
+     "w": "river",
+     "s": 146.45,
+     "e": 146.69
+    },
+    {
+     "w": "charges",
+     "s": 146.69,
+     "e": 147.09
+    },
+    {
+     "w": "it",
+     "s": 147.09,
+     "e": 147.31
+    },
+    {
+     "w": "in",
+     "s": 147.31,
+     "e": 147.47
+    },
+    {
+     "w": "lift.",
+     "s": 147.47,
+     "e": 147.75
+    }
+   ]
+  },
+  {
+   "text": "In river water the animal is heavier,",
+   "start": 148.53,
+   "end": 150.57,
+   "words": [
+    {
+     "w": "In",
+     "s": 148.53,
+     "e": 148.65
+    },
+    {
+     "w": "river",
+     "s": 148.65,
+     "e": 148.95
+    },
+    {
+     "w": "water",
+     "s": 148.95,
+     "e": 149.29
+    },
+    {
+     "w": "the",
+     "s": 149.49,
+     "e": 149.55
+    },
+    {
+     "w": "animal",
+     "s": 149.55,
+     "e": 149.91
+    },
+    {
+     "w": "is",
+     "s": 149.91,
+     "e": 150.17
+    },
+    {
+     "w": "heavier,",
+     "s": 150.17,
+     "e": 150.57
+    }
+   ]
+  },
+  {
+   "text": "so it swims to hold its depth.",
+   "start": 150.87,
+   "end": 152.47,
+   "words": [
+    {
+     "w": "so",
+     "s": 150.87,
+     "e": 151.07
+    },
+    {
+     "w": "it",
+     "s": 151.07,
+     "e": 151.23
+    },
+    {
+     "w": "swims",
+     "s": 151.23,
+     "e": 151.73
+    },
+    {
+     "w": "to",
+     "s": 151.73,
+     "e": 151.83
+    },
+    {
+     "w": "hold",
+     "s": 151.83,
+     "e": 152.01
+    },
+    {
+     "w": "its",
+     "s": 152.01,
+     "e": 152.23
+    },
+    {
+     "w": "depth.",
+     "s": 152.23,
+     "e": 152.47
+    }
+   ]
+  },
+  {
+   "text": "The lift comes from the liver,",
+   "start": 153.14,
+   "end": 154.38,
+   "words": [
+    {
+     "w": "The",
+     "s": 153.14,
+     "e": 153.28
+    },
+    {
+     "w": "lift",
+     "s": 153.28,
+     "e": 153.48
+    },
+    {
+     "w": "comes",
+     "s": 153.48,
+     "e": 153.76
+    },
+    {
+     "w": "from",
+     "s": 153.76,
+     "e": 154.0
+    },
+    {
+     "w": "the",
+     "s": 154.0,
+     "e": 154.12
+    },
+    {
+     "w": "liver,",
+     "s": 154.12,
+     "e": 154.38
+    }
+   ]
+  },
+  {
+   "text": "and from how light that organ is.",
+   "start": 154.38,
+   "end": 156.72,
+   "words": [
+    {
+     "w": "and",
+     "s": 154.38,
+     "e": 154.92
+    },
+    {
+     "w": "from",
+     "s": 154.92,
+     "e": 155.08
+    },
+    {
+     "w": "how",
+     "s": 155.08,
+     "e": 155.38
+    },
+    {
+     "w": "light",
+     "s": 155.38,
+     "e": 155.68
+    },
+    {
+     "w": "that",
+     "s": 155.68,
+     "e": 155.94
+    },
+    {
+     "w": "organ",
+     "s": 155.94,
+     "e": 156.28
+    },
+    {
+     "w": "is.",
+     "s": 156.28,
+     "e": 156.72
+    }
+   ]
+  },
+  {
+   "text": "Hold the liver at this density,",
+   "start": 157.4,
+   "end": 158.8,
+   "words": [
+    {
+     "w": "Hold",
+     "s": 157.4,
+     "e": 157.6
+    },
+    {
+     "w": "the",
+     "s": 157.6,
+     "e": 157.76
+    },
+    {
+     "w": "liver",
+     "s": 157.76,
+     "e": 157.96
+    },
+    {
+     "w": "at",
+     "s": 157.96,
+     "e": 158.16
+    },
+    {
+     "w": "this",
+     "s": 158.16,
+     "e": 158.34
+    },
+    {
+     "w": "density,",
+     "s": 158.34,
+     "e": 158.8
+    }
+   ]
+  },
+  {
+   "text": "and it would need to be eight",
+   "start": 159.2,
+   "end": 160.3,
+   "words": [
+    {
+     "w": "and",
+     "s": 159.2,
+     "e": 159.38
+    },
+    {
+     "w": "it",
+     "s": 159.38,
+     "e": 159.48
+    },
+    {
+     "w": "would",
+     "s": 159.48,
+     "e": 159.58
+    },
+    {
+     "w": "need",
+     "s": 159.58,
+     "e": 159.78
+    },
+    {
+     "w": "to",
+     "s": 159.78,
+     "e": 159.9
+    },
+    {
+     "w": "be",
+     "s": 159.9,
+     "e": 160.06
+    },
+    {
+     "w": "eight",
+     "s": 160.06,
+     "e": 160.3,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "times bigger to hold depth.",
+   "start": 160.3,
+   "end": 161.78,
+   "words": [
+    {
+     "w": "times",
+     "s": 160.3,
+     "e": 160.7
+    },
+    {
+     "w": "bigger",
+     "s": 160.7,
+     "e": 161.02
+    },
+    {
+     "w": "to",
+     "s": 161.02,
+     "e": 161.26
+    },
+    {
+     "w": "hold",
+     "s": 161.26,
+     "e": 161.48
+    },
+    {
+     "w": "depth.",
+     "s": 161.48,
+     "e": 161.78
+    }
+   ]
+  },
+  {
+   "text": "It does not grow a bigger liver.",
+   "start": 162.55,
+   "end": 164.15,
+   "words": [
+    {
+     "w": "It",
+     "s": 162.55,
+     "e": 162.67
+    },
+    {
+     "w": "does",
+     "s": 162.67,
+     "e": 162.81
+    },
+    {
+     "w": "not",
+     "s": 162.81,
+     "e": 163.05
+    },
+    {
+     "w": "grow",
+     "s": 163.05,
+     "e": 163.31
+    },
+    {
+     "w": "a",
+     "s": 163.31,
+     "e": 163.57
+    },
+    {
+     "w": "bigger",
+     "s": 163.57,
+     "e": 163.81
+    },
+    {
+     "w": "liver.",
+     "s": 163.81,
+     "e": 164.15
+    }
+   ]
+  },
+  {
+   "text": "What changes is the density,",
+   "start": 164.77,
+   "end": 166.27,
+   "words": [
+    {
+     "w": "What",
+     "s": 164.77,
+     "e": 164.93
+    },
+    {
+     "w": "changes",
+     "s": 164.93,
+     "e": 165.31
+    },
+    {
+     "w": "is",
+     "s": 165.31,
+     "e": 165.67
+    },
+    {
+     "w": "the",
+     "s": 165.67,
+     "e": 165.83
+    },
+    {
+     "w": "density,",
+     "s": 165.83,
+     "e": 166.27
+    }
+   ]
+  },
+  {
+   "text": "which comes down instead.",
+   "start": 166.63,
+   "end": 167.83,
+   "words": [
+    {
+     "w": "which",
+     "s": 166.63,
+     "e": 166.81
+    },
+    {
+     "w": "comes",
+     "s": 166.81,
+     "e": 167.09
+    },
+    {
+     "w": "down",
+     "s": 167.09,
+     "e": 167.39
+    },
+    {
+     "w": "instead.",
+     "s": 167.39,
+     "e": 167.83
+    }
+   ]
+  },
+  {
+   "text": "So the river does not charge",
+   "start": 168.67,
+   "end": 170.01,
+   "words": [
+    {
+     "w": "So",
+     "s": 168.67,
+     "e": 168.83
+    },
+    {
+     "w": "the",
+     "s": 168.83,
+     "e": 168.97
+    },
+    {
+     "w": "river",
+     "s": 168.97,
+     "e": 169.19
+    },
+    {
+     "w": "does",
+     "s": 169.19,
+     "e": 169.43
+    },
+    {
+     "w": "not",
+     "s": 169.43,
+     "e": 169.69
+    },
+    {
+     "w": "charge",
+     "s": 169.69,
+     "e": 170.01
+    }
+   ]
+  },
+  {
+   "text": "the shark in salt.",
+   "start": 170.01,
+   "end": 171.09,
+   "words": [
+    {
+     "w": "the",
+     "s": 170.01,
+     "e": 170.27
+    },
+    {
+     "w": "shark",
+     "s": 170.27,
+     "e": 170.53
+    },
+    {
+     "w": "in",
+     "s": 170.53,
+     "e": 170.73
+    },
+    {
+     "w": "salt.",
+     "s": 170.73,
+     "e": 171.09
+    }
+   ]
+  },
+  {
+   "text": "It charges it in swimming.",
+   "start": 171.63,
+   "end": 172.81,
+   "words": [
+    {
+     "w": "It",
+     "s": 171.63,
+     "e": 171.77
+    },
+    {
+     "w": "charges",
+     "s": 171.77,
+     "e": 172.09
+    },
+    {
+     "w": "it",
+     "s": 172.09,
+     "e": 172.31
+    },
+    {
+     "w": "in",
+     "s": 172.31,
+     "e": 172.47
+    },
+    {
+     "w": "swimming.",
+     "s": 172.47,
+     "e": 172.81
+    }
+   ]
+  },
+  {
+   "text": "The bill is paid out of sight.",
+   "start": 173.47,
+   "end": 174.91,
+   "words": [
+    {
+     "w": "The",
+     "s": 173.47,
+     "e": 173.59
+    },
+    {
+     "w": "bill",
+     "s": 173.59,
+     "e": 173.81
+    },
+    {
+     "w": "is",
+     "s": 173.81,
+     "e": 174.01
+    },
+    {
+     "w": "paid",
+     "s": 174.01,
+     "e": 174.33
+    },
+    {
+     "w": "out",
+     "s": 174.33,
+     "e": 174.55
+    },
+    {
+     "w": "of",
+     "s": 174.55,
+     "e": 174.69
+    },
+    {
+     "w": "sight.",
+     "s": 174.69,
+     "e": 174.91
+    }
+   ]
+  },
+  {
+   "text": "So what finally drives a bull",
+   "start": 176.2,
+   "end": 177.92,
+   "words": [
+    {
+     "w": "So",
+     "s": 176.2,
+     "e": 176.4
+    },
+    {
+     "w": "what",
+     "s": 176.4,
+     "e": 176.6
+    },
+    {
+     "w": "finally",
+     "s": 176.6,
+     "e": 177.06
+    },
+    {
+     "w": "drives",
+     "s": 177.06,
+     "e": 177.54
+    },
+    {
+     "w": "a",
+     "s": 177.54,
+     "e": 177.74
+    },
+    {
+     "w": "bull",
+     "s": 177.74,
+     "e": 177.92
+    }
+   ]
+  },
+  {
+   "text": "shark out of a river?",
+   "start": 177.92,
+   "end": 178.94,
+   "words": [
+    {
+     "w": "shark",
+     "s": 177.92,
+     "e": 178.24
+    },
+    {
+     "w": "out",
+     "s": 178.24,
+     "e": 178.5
+    },
+    {
+     "w": "of",
+     "s": 178.5,
+     "e": 178.6
+    },
+    {
+     "w": "a",
+     "s": 178.6,
+     "e": 178.68
+    },
+    {
+     "w": "river?",
+     "s": 178.68,
+     "e": 178.94
+    }
+   ]
+  },
+  {
+   "text": "Not the fresh water.",
+   "start": 179.5,
+   "end": 180.96,
+   "words": [
+    {
+     "w": "Not",
+     "s": 179.5,
+     "e": 179.64
+    },
+    {
+     "w": "the",
+     "s": 179.64,
+     "e": 179.78
+    },
+    {
+     "w": "fresh",
+     "s": 179.78,
+     "e": 180.37
+    },
+    {
+     "w": "water.",
+     "s": 180.37,
+     "e": 180.96
+    }
+   ]
+  },
+  {
+   "text": "A young bull shark can live",
+   "start": 180.96,
+   "end": 182.38,
+   "words": [
+    {
+     "w": "A",
+     "s": 180.96,
+     "e": 181.1
+    },
+    {
+     "w": "young",
+     "s": 181.1,
+     "e": 181.36
+    },
+    {
+     "w": "bull",
+     "s": 181.36,
+     "e": 181.62
+    },
+    {
+     "w": "shark",
+     "s": 181.62,
+     "e": 181.94
+    },
+    {
+     "w": "can",
+     "s": 181.94,
+     "e": 182.18
+    },
+    {
+     "w": "live",
+     "s": 182.18,
+     "e": 182.38
+    }
+   ]
+  },
+  {
+   "text": "in a river for years at a time.",
+   "start": 182.38,
+   "end": 183.98,
+   "words": [
+    {
+     "w": "in",
+     "s": 182.38,
+     "e": 182.52
+    },
+    {
+     "w": "a",
+     "s": 182.52,
+     "e": 182.62
+    },
+    {
+     "w": "river",
+     "s": 182.62,
+     "e": 182.82
+    },
+    {
+     "w": "for",
+     "s": 182.82,
+     "e": 183.08
+    },
+    {
+     "w": "years",
+     "s": 183.08,
+     "e": 183.36
+    },
+    {
+     "w": "at",
+     "s": 183.36,
+     "e": 183.6
+    },
+    {
+     "w": "a",
+     "s": 183.6,
+     "e": 183.72
+    },
+    {
+     "w": "time.",
+     "s": 183.72,
+     "e": 183.98
+    }
+   ]
+  },
+  {
+   "text": "One winter in the nineteen seventies,",
+   "start": 184.78,
+   "end": 187.16,
+   "words": [
+    {
+     "w": "One",
+     "s": 184.78,
+     "e": 185.02
+    },
+    {
+     "w": "winter",
+     "s": 185.02,
+     "e": 185.34
+    },
+    {
+     "w": "in",
+     "s": 185.34,
+     "e": 185.58
+    },
+    {
+     "w": "the",
+     "s": 185.58,
+     "e": 185.68
+    },
+    {
+     "w": "nineteen",
+     "s": 185.68,
+     "e": 186.42
+    },
+    {
+     "w": "seventies,",
+     "s": 186.42,
+     "e": 187.16
+    }
+   ]
+  },
+  {
+   "text": "a Florida lagoon fell",
+   "start": 187.16,
+   "end": 188.4,
+   "words": [
+    {
+     "w": "a",
+     "s": 187.16,
+     "e": 187.24
+    },
+    {
+     "w": "Florida",
+     "s": 187.24,
+     "e": 187.6
+    },
+    {
+     "w": "lagoon",
+     "s": 187.6,
+     "e": 188.14
+    },
+    {
+     "w": "fell",
+     "s": 188.14,
+     "e": 188.4
+    }
+   ]
+  },
+  {
+   "text": "to four degrees Celsius.",
+   "start": 188.4,
+   "end": 189.78,
+   "words": [
+    {
+     "w": "to",
+     "s": 188.4,
+     "e": 188.6
+    },
+    {
+     "w": "four",
+     "s": 188.6,
+     "e": 188.92
+    },
+    {
+     "w": "degrees",
+     "s": 188.92,
+     "e": 189.32
+    },
+    {
+     "w": "Celsius.",
+     "s": 189.32,
+     "e": 189.78
+    }
+   ]
+  },
+  {
+   "text": "That cold killed some of the bull",
+   "start": 190.72,
+   "end": 192.42,
+   "words": [
+    {
+     "w": "That",
+     "s": 190.72,
+     "e": 190.94
+    },
+    {
+     "w": "cold",
+     "s": 190.94,
+     "e": 191.32
+    },
+    {
+     "w": "killed",
+     "s": 191.32,
+     "e": 191.7
+    },
+    {
+     "w": "some",
+     "s": 191.7,
+     "e": 191.98
+    },
+    {
+     "w": "of",
+     "s": 191.98,
+     "e": 192.1
+    },
+    {
+     "w": "the",
+     "s": 192.1,
+     "e": 192.2
+    },
+    {
+     "w": "bull",
+     "s": 192.2,
+     "e": 192.42
+    }
+   ]
+  },
+  {
+   "text": "sharks living in the lagoon.",
+   "start": 192.42,
+   "end": 193.98,
+   "words": [
+    {
+     "w": "sharks",
+     "s": 192.42,
+     "e": 192.8
+    },
+    {
+     "w": "living",
+     "s": 192.8,
+     "e": 193.2
+    },
+    {
+     "w": "in",
+     "s": 193.2,
+     "e": 193.46
+    },
+    {
+     "w": "the",
+     "s": 193.46,
+     "e": 193.56
+    },
+    {
+     "w": "lagoon.",
+     "s": 193.56,
+     "e": 193.98
+    }
+   ]
+  },
+  {
+   "text": "A cold snap in twenty ten killed",
+   "start": 194.72,
+   "end": 196.78,
+   "words": [
+    {
+     "w": "A",
+     "s": 194.72,
+     "e": 194.86
+    },
+    {
+     "w": "cold",
+     "s": 194.86,
+     "e": 195.22
+    },
+    {
+     "w": "snap",
+     "s": 195.22,
+     "e": 195.6
+    },
+    {
+     "w": "in",
+     "s": 195.6,
+     "e": 195.84
+    },
+    {
+     "w": "twenty",
+     "s": 195.84,
+     "e": 196.08
+    },
+    {
+     "w": "ten",
+     "s": 196.08,
+     "e": 196.32
+    },
+    {
+     "w": "killed",
+     "s": 196.32,
+     "e": 196.78
+    }
+   ]
+  },
+  {
+   "text": "or displaced the young",
+   "start": 196.78,
+   "end": 198.36,
+   "words": [
+    {
+     "w": "or",
+     "s": 196.78,
+     "e": 197.38
+    },
+    {
+     "w": "displaced",
+     "s": 197.38,
+     "e": 197.82
+    },
+    {
+     "w": "the",
+     "s": 197.82,
+     "e": 198.1
+    },
+    {
+     "w": "young",
+     "s": 198.1,
+     "e": 198.36
+    }
+   ]
+  },
+  {
+   "text": "in Florida's Shark River estuary.",
+   "start": 198.36,
+   "end": 200.48,
+   "words": [
+    {
+     "w": "in",
+     "s": 198.36,
+     "e": 198.64
+    },
+    {
+     "w": "Florida's",
+     "s": 198.64,
+     "e": 199.26
+    },
+    {
+     "w": "Shark",
+     "s": 199.26,
+     "e": 199.52
+    },
+    {
+     "w": "River",
+     "s": 199.52,
+     "e": 199.9
+    },
+    {
+     "w": "estuary.",
+     "s": 199.9,
+     "e": 200.48
+    }
+   ]
+  },
+  {
+   "text": "At the Mississippi's mouth, twenty-four",
+   "start": 201.38,
+   "end": 203.52,
+   "words": [
+    {
+     "w": "At",
+     "s": 201.38,
+     "e": 201.52
+    },
+    {
+     "w": "the",
+     "s": 201.52,
+     "e": 201.64
+    },
+    {
+     "w": "Mississippi's",
+     "s": 201.64,
+     "e": 202.32
+    },
+    {
+     "w": "mouth,",
+     "s": 202.32,
+     "e": 202.54
+    },
+    {
+     "w": "twenty-four",
+     "s": 202.54,
+     "e": 203.52
+    }
+   ]
+  },
+  {
+   "text": "degrees Celsius is the suggested limit",
+   "start": 203.52,
+   "end": 206.08,
+   "words": [
+    {
+     "w": "degrees",
+     "s": 203.52,
+     "e": 203.9
+    },
+    {
+     "w": "Celsius",
+     "s": 203.9,
+     "e": 204.5
+    },
+    {
+     "w": "is",
+     "s": 204.5,
+     "e": 205.04
+    },
+    {
+     "w": "the",
+     "s": 205.04,
+     "e": 205.22
+    },
+    {
+     "w": "suggested",
+     "s": 205.22,
+     "e": 205.64
+    },
+    {
+     "w": "limit",
+     "s": 205.64,
+     "e": 206.08
+    }
+   ]
+  },
+  {
+   "text": "on how far upriver bull sharks go.",
+   "start": 206.08,
+   "end": 208.48,
+   "words": [
+    {
+     "w": "on",
+     "s": 206.08,
+     "e": 206.48
+    },
+    {
+     "w": "how",
+     "s": 206.48,
+     "e": 206.68
+    },
+    {
+     "w": "far",
+     "s": 206.68,
+     "e": 207.08
+    },
+    {
+     "w": "upriver",
+     "s": 207.08,
+     "e": 207.5
+    },
+    {
+     "w": "bull",
+     "s": 207.5,
+     "e": 207.82
+    },
+    {
+     "w": "sharks",
+     "s": 207.82,
+     "e": 208.16
+    },
+    {
+     "w": "go.",
+     "s": 208.16,
+     "e": 208.48
+    }
+   ]
+  },
+  {
+   "text": "So the river is not what",
+   "start": 209.25,
+   "end": 210.29,
+   "words": [
+    {
+     "w": "So",
+     "s": 209.25,
+     "e": 209.39
+    },
+    {
+     "w": "the",
+     "s": 209.39,
+     "e": 209.51
+    },
+    {
+     "w": "river",
+     "s": 209.51,
+     "e": 209.71
+    },
+    {
+     "w": "is",
+     "s": 209.71,
+     "e": 209.93
+    },
+    {
+     "w": "not",
+     "s": 209.93,
+     "e": 210.13
+    },
+    {
+     "w": "what",
+     "s": 210.13,
+     "e": 210.29
+    }
+   ]
+  },
+  {
+   "text": "ends a bull shark's time in fresh water.",
+   "start": 210.29,
+   "end": 212.49,
+   "words": [
+    {
+     "w": "ends",
+     "s": 210.29,
+     "e": 210.55
+    },
+    {
+     "w": "a",
+     "s": 210.55,
+     "e": 210.71
+    },
+    {
+     "w": "bull",
+     "s": 210.71,
+     "e": 210.93
+    },
+    {
+     "w": "shark's",
+     "s": 210.93,
+     "e": 211.37
+    },
+    {
+     "w": "time",
+     "s": 211.37,
+     "e": 211.61
+    },
+    {
+     "w": "in",
+     "s": 211.61,
+     "e": 211.85
+    },
+    {
+     "w": "fresh",
+     "s": 211.85,
+     "e": 212.07
+    },
+    {
+     "w": "water.",
+     "s": 212.07,
+     "e": 212.49
+    }
+   ]
+  },
+  {
+   "text": "Cold is.",
+   "start": 213.19,
+   "end": 213.65,
+   "words": [
+    {
+     "w": "Cold",
+     "s": 213.19,
+     "e": 213.33
+    },
+    {
+     "w": "is.",
+     "s": 213.33,
+     "e": 213.65
+    }
+   ]
+  },
+  {
+   "text": "That leaves the water itself,",
+   "start": 214.52,
+   "end": 215.94,
+   "words": [
+    {
+     "w": "That",
+     "s": 214.52,
+     "e": 214.78
+    },
+    {
+     "w": "leaves",
+     "s": 214.78,
+     "e": 215.06
+    },
+    {
+     "w": "the",
+     "s": 215.06,
+     "e": 215.28
+    },
+    {
+     "w": "water",
+     "s": 215.28,
+     "e": 215.52
+    },
+    {
+     "w": "itself,",
+     "s": 215.52,
+     "e": 215.94
+    }
+   ]
+  },
+  {
+   "text": "and what you can see in it.",
+   "start": 216.4,
+   "end": 217.5,
+   "words": [
+    {
+     "w": "and",
+     "s": 216.4,
+     "e": 216.56
+    },
+    {
+     "w": "what",
+     "s": 216.56,
+     "e": 216.68
+    },
+    {
+     "w": "you",
+     "s": 216.68,
+     "e": 216.82
+    },
+    {
+     "w": "can",
+     "s": 216.82,
+     "e": 216.96
+    },
+    {
+     "w": "see",
+     "s": 216.96,
+     "e": 217.2
+    },
+    {
+     "w": "in",
+     "s": 217.2,
+     "e": 217.34
+    },
+    {
+     "w": "it.",
+     "s": 217.34,
+     "e": 217.5
+    }
+   ]
+  },
+  {
+   "text": "Now stand on the bank with the lamp,",
+   "start": 218.67,
+   "end": 220.37,
+   "words": [
+    {
+     "w": "Now",
+     "s": 218.67,
+     "e": 218.91
+    },
+    {
+     "w": "stand",
+     "s": 218.91,
+     "e": 219.23
+    },
+    {
+     "w": "on",
+     "s": 219.23,
+     "e": 219.43
+    },
+    {
+     "w": "the",
+     "s": 219.43,
+     "e": 219.53
+    },
+    {
+     "w": "bank",
+     "s": 219.53,
+     "e": 219.75
+    },
+    {
+     "w": "with",
+     "s": 219.75,
+     "e": 219.93
+    },
+    {
+     "w": "the",
+     "s": 219.93,
+     "e": 220.07
+    },
+    {
+     "w": "lamp,",
+     "s": 220.07,
+     "e": 220.37
+    }
+   ]
+  },
+  {
+   "text": "in the same brown water.",
+   "start": 220.37,
+   "end": 222.01,
+   "words": [
+    {
+     "w": "in",
+     "s": 220.37,
+     "e": 220.75
+    },
+    {
+     "w": "the",
+     "s": 220.75,
+     "e": 220.91
+    },
+    {
+     "w": "same",
+     "s": 220.91,
+     "e": 221.21
+    },
+    {
+     "w": "brown",
+     "s": 221.21,
+     "e": 221.55
+    },
+    {
+     "w": "water.",
+     "s": 221.55,
+     "e": 222.01
+    }
+   ]
+  },
+  {
+   "text": "In this water you see about a meter,",
+   "start": 222.79,
+   "end": 224.45,
+   "words": [
+    {
+     "w": "In",
+     "s": 222.79,
+     "e": 222.93
+    },
+    {
+     "w": "this",
+     "s": 222.93,
+     "e": 223.13
+    },
+    {
+     "w": "water",
+     "s": 223.13,
+     "e": 223.43
+    },
+    {
+     "w": "you",
+     "s": 223.43,
+     "e": 223.65
+    },
+    {
+     "w": "see",
+     "s": 223.65,
+     "e": 223.89
+    },
+    {
+     "w": "about",
+     "s": 223.89,
+     "e": 224.11
+    },
+    {
+     "w": "a",
+     "s": 224.11,
+     "e": 224.25
+    },
+    {
+     "w": "meter,",
+     "s": 224.25,
+     "e": 224.45,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "text": "and past that the lamp shows more brown.",
+   "start": 224.45,
+   "end": 226.93,
+   "words": [
+    {
+     "w": "and",
+     "s": 224.45,
+     "e": 225.03
+    },
+    {
+     "w": "past",
+     "s": 225.03,
+     "e": 225.35
+    },
+    {
+     "w": "that",
+     "s": 225.35,
+     "e": 225.55
+    },
+    {
+     "w": "the",
+     "s": 225.55,
+     "e": 225.73
+    },
+    {
+     "w": "lamp",
+     "s": 225.73,
+     "e": 225.95
+    },
+    {
+     "w": "shows",
+     "s": 225.95,
+     "e": 226.33
+    },
+    {
+     "w": "more",
+     "s": 226.33,
+     "e": 226.63
+    },
+    {
+     "w": "brown.",
+     "s": 226.63,
+     "e": 226.93
+    }
+   ]
+  },
+  {
+   "text": "Your light is not what the shark",
+   "start": 227.79,
+   "end": 229.33,
+   "words": [
+    {
+     "w": "Your",
+     "s": 227.79,
+     "e": 227.95
+    },
+    {
+     "w": "light",
+     "s": 227.95,
+     "e": 228.25
+    },
+    {
+     "w": "is",
+     "s": 228.25,
+     "e": 228.55
+    },
+    {
+     "w": "not",
+     "s": 228.55,
+     "e": 228.77
+    },
+    {
+     "w": "what",
+     "s": 228.77,
+     "e": 228.95
+    },
+    {
+     "w": "the",
+     "s": 228.95,
+     "e": 229.09
+    },
+    {
+     "w": "shark",
+     "s": 229.09,
+     "e": 229.33
+    }
+   ]
+  },
+  {
+   "text": "follows in this water.",
+   "start": 229.33,
+   "end": 230.47,
+   "words": [
+    {
+     "w": "follows",
+     "s": 229.33,
+     "e": 229.75
+    },
+    {
+     "w": "in",
+     "s": 229.75,
+     "e": 230.01
+    },
+    {
+     "w": "this",
+     "s": 230.01,
+     "e": 230.15
+    },
+    {
+     "w": "water.",
+     "s": 230.15,
+     "e": 230.47
+    }
+   ]
+  },
+  {
+   "text": "It reads pressure down a line of tubes",
+   "start": 231.11,
+   "end": 233.25,
+   "words": [
+    {
+     "w": "It",
+     "s": 231.11,
+     "e": 231.25
+    },
+    {
+     "w": "reads",
+     "s": 231.25,
+     "e": 231.57
+    },
+    {
+     "w": "pressure",
+     "s": 231.57,
+     "e": 231.99
+    },
+    {
+     "w": "down",
+     "s": 231.99,
+     "e": 232.35
+    },
+    {
+     "w": "a",
+     "s": 232.35,
+     "e": 232.51
+    },
+    {
+     "w": "line",
+     "s": 232.51,
+     "e": 232.71
+    },
+    {
+     "w": "of",
+     "s": 232.71,
+     "e": 232.87
+    },
+    {
+     "w": "tubes",
+     "s": 232.87,
+     "e": 233.25
+    }
+   ]
+  },
+  {
+   "text": "that runs from its head to its tail.",
+   "start": 233.25,
+   "end": 235.21,
+   "words": [
+    {
+     "w": "that",
+     "s": 233.25,
+     "e": 233.61
+    },
+    {
+     "w": "runs",
+     "s": 233.61,
+     "e": 233.87
+    },
+    {
+     "w": "from",
+     "s": 233.87,
+     "e": 234.15
+    },
+    {
+     "w": "its",
+     "s": 234.15,
+     "e": 234.29
+    },
+    {
+     "w": "head",
+     "s": 234.29,
+     "e": 234.49
+    },
+    {
+     "w": "to",
+     "s": 234.49,
+     "e": 234.75
+    },
+    {
+     "w": "its",
+     "s": 234.75,
+     "e": 234.93
+    },
+    {
+     "w": "tail.",
+     "s": 234.93,
+     "e": 235.21
+    }
+   ]
+  },
+  {
+   "text": "Pores on its head pick up weak electric",
+   "start": 236.06,
+   "end": 238.44,
+   "words": [
+    {
+     "w": "Pores",
+     "s": 236.06,
+     "e": 236.36
+    },
+    {
+     "w": "on",
+     "s": 236.36,
+     "e": 236.56
+    },
+    {
+     "w": "its",
+     "s": 236.56,
+     "e": 236.68
+    },
+    {
+     "w": "head",
+     "s": 236.68,
+     "e": 237.0
+    },
+    {
+     "w": "pick",
+     "s": 237.26,
+     "e": 237.4
+    },
+    {
+     "w": "up",
+     "s": 237.4,
+     "e": 237.58
+    },
+    {
+     "w": "weak",
+     "s": 237.58,
+     "e": 237.96
+    },
+    {
+     "w": "electric",
+     "s": 237.96,
+     "e": 238.44
+    }
+   ]
+  },
+  {
+   "text": "fields from animals buried in the sand.",
+   "start": 238.44,
+   "end": 240.68,
+   "words": [
+    {
+     "w": "fields",
+     "s": 238.44,
+     "e": 238.96
+    },
+    {
+     "w": "from",
+     "s": 238.96,
+     "e": 239.16
+    },
+    {
+     "w": "animals",
+     "s": 239.16,
+     "e": 239.66
+    },
+    {
+     "w": "buried",
+     "s": 239.66,
+     "e": 240.02
+    },
+    {
+     "w": "in",
+     "s": 240.02,
+     "e": 240.28
+    },
+    {
+     "w": "the",
+     "s": 240.28,
+     "e": 240.36
+    },
+    {
+     "w": "sand.",
+     "s": 240.36,
+     "e": 240.68
+    }
+   ]
+  },
+  {
+   "text": "Its eyes are smaller than those",
+   "start": 241.54,
+   "end": 243.18,
+   "words": [
+    {
+     "w": "Its",
+     "s": 241.54,
+     "e": 241.64
+    },
+    {
+     "w": "eyes",
+     "s": 241.64,
+     "e": 242.0
+    },
+    {
+     "w": "are",
+     "s": 242.0,
+     "e": 242.22
+    },
+    {
+     "w": "smaller",
+     "s": 242.22,
+     "e": 242.62
+    },
+    {
+     "w": "than",
+     "s": 242.62,
+     "e": 242.92
+    },
+    {
+     "w": "those",
+     "s": 242.92,
+     "e": 243.18
+    }
+   ]
+  },
+  {
+   "text": "of its close relatives,",
+   "start": 243.18,
+   "end": 244.26,
+   "words": [
+    {
+     "w": "of",
+     "s": 243.18,
+     "e": 243.36
+    },
+    {
+     "w": "its",
+     "s": 243.36,
+     "e": 243.5
+    },
+    {
+     "w": "close",
+     "s": 243.5,
+     "e": 243.78
+    },
+    {
+     "w": "relatives,",
+     "s": 243.78,
+     "e": 244.26
+    }
+   ]
+  },
+  {
+   "text": "and they matter less here.",
+   "start": 244.72,
+   "end": 245.96,
+   "words": [
+    {
+     "w": "and",
+     "s": 244.72,
+     "e": 244.98
+    },
+    {
+     "w": "they",
+     "s": 244.98,
+     "e": 245.1
+    },
+    {
+     "w": "matter",
+     "s": 245.1,
+     "e": 245.38
+    },
+    {
+     "w": "less",
+     "s": 245.38,
+     "e": 245.66
+    },
+    {
+     "w": "here.",
+     "s": 245.66,
+     "e": 245.96
+    }
+   ]
+  },
+  {
+   "text": "So the river is plain to its skin",
+   "start": 246.64,
+   "end": 248.52,
+   "words": [
+    {
+     "w": "So",
+     "s": 246.64,
+     "e": 246.8
+    },
+    {
+     "w": "the",
+     "s": 246.8,
+     "e": 246.94
+    },
+    {
+     "w": "river",
+     "s": 246.94,
+     "e": 247.14
+    },
+    {
+     "w": "is",
+     "s": 247.14,
+     "e": 247.4
+    },
+    {
+     "w": "plain",
+     "s": 247.4,
+     "e": 247.68
+    },
+    {
+     "w": "to",
+     "s": 247.68,
+     "e": 247.92
+    },
+    {
+     "w": "its",
+     "s": 247.92,
+     "e": 248.1
+    },
+    {
+     "w": "skin",
+     "s": 248.1,
+     "e": 248.52
+    }
+   ]
+  },
+  {
+   "text": "and blank to your lamp.",
+   "start": 248.52,
+   "end": 249.64,
+   "words": [
+    {
+     "w": "and",
+     "s": 248.52,
+     "e": 248.86
+    },
+    {
+     "w": "blank",
+     "s": 248.86,
+     "e": 249.06
+    },
+    {
+     "w": "to",
+     "s": 249.06,
+     "e": 249.28
+    },
+    {
+     "w": "your",
+     "s": 249.28,
+     "e": 249.38
+    },
+    {
+     "w": "lamp.",
+     "s": 249.38,
+     "e": 249.64
+    }
+   ]
+  },
+  {
+   "text": "The fin cuts the surface,",
+   "start": 250.34,
+   "end": 251.78,
+   "words": [
+    {
+     "w": "The",
+     "s": 250.34,
+     "e": 250.5
+    },
+    {
+     "w": "fin",
+     "s": 250.5,
+     "e": 250.76
+    },
+    {
+     "w": "cuts",
+     "s": 250.76,
+     "e": 251.14
+    },
+    {
+     "w": "the",
+     "s": 251.14,
+     "e": 251.38
+    },
+    {
+     "w": "surface,",
+     "s": 251.38,
+     "e": 251.78
+    }
+   ]
+  },
+  {
+   "text": "and it keeps going",
+   "start": 252.36,
+   "end": 253.06,
+   "words": [
+    {
+     "w": "and",
+     "s": 252.36,
+     "e": 252.4
+    },
+    {
+     "w": "it",
+     "s": 252.4,
+     "e": 252.52
+    },
+    {
+     "w": "keeps",
+     "s": 252.52,
+     "e": 252.72
+    },
+    {
+     "w": "going",
+     "s": 252.72,
+     "e": 253.06
+    }
+   ]
+  },
+  {
+   "text": "past the end of your beam.",
+   "start": 253.06,
+   "end": 254.24,
+   "words": [
+    {
+     "w": "past",
+     "s": 253.06,
+     "e": 253.34
+    },
+    {
+     "w": "the",
+     "s": 253.34,
+     "e": 253.64
+    },
+    {
+     "w": "end",
+     "s": 253.64,
+     "e": 253.8
+    },
+    {
+     "w": "of",
+     "s": 253.8,
+     "e": 253.94
+    },
+    {
+     "w": "your",
+     "s": 253.94,
+     "e": 254.04
+    },
+    {
+     "w": "beam.",
+     "s": 254.04,
+     "e": 254.24
+    }
+   ]
+  },
+  {
+   "text": "You climb out and click the lamp off.",
+   "start": 255.12,
+   "end": 256.7,
+   "words": [
+    {
+     "w": "You",
+     "s": 255.12,
+     "e": 255.26
+    },
+    {
+     "w": "climb",
+     "s": 255.26,
+     "e": 255.46
+    },
+    {
+     "w": "out",
+     "s": 255.46,
+     "e": 255.66
+    },
+    {
+     "w": "and",
+     "s": 255.66,
+     "e": 255.82
+    },
+    {
+     "w": "click",
+     "s": 255.82,
+     "e": 256.0
+    },
+    {
+     "w": "the",
+     "s": 256.0,
+     "e": 256.18
+    },
+    {
+     "w": "lamp",
+     "s": 256.18,
+     "e": 256.4
+    },
+    {
+     "w": "off.",
+     "s": 256.4,
+     "e": 256.7
+    }
+   ]
+  },
+  {
+   "text": "Not lost.",
+   "start": 257.14,
+   "end": 257.7,
+   "words": [
+    {
+     "w": "Not",
+     "s": 257.14,
+     "e": 257.36
+    },
+    {
+     "w": "lost.",
+     "s": 257.36,
+     "e": 257.7
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/plip.wav",
+   "at": 0.28,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 2.5,
+   "volume": 0.55
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 14.11,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 23.09,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 26.43,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 37.66,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 51.23,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 59.04,
+   "volume": 0.35
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 64.64,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/whoosh.wav",
+   "at": 77.16,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 86.37,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/tick.wav",
+   "at": 89.33,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 97.95,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 108.59,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 114.08,
+   "volume": 0.45
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 125.71,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 137.68,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 150.17,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 161.48,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 172.47,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 178.68,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 205.64,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/plip.wav",
+   "at": 229.33,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 231.57,
+   "volume": 0.3
+  },
+  {
+   "src": "sfx/hum.wav",
+   "at": 239.66,
+   "volume": 0.25
+  },
+  {
+   "src": "sfx/swell.wav",
+   "at": 250.76,
+   "volume": 0.5
+  },
+  {
+   "src": "sfx/click_off.wav",
+   "at": 256.4,
+   "volume": 0.5
+  }
+ ],
+ "bed": {
+  "src": "sfx/ambient_bed.mp3",
+  "volume": 0.06,
+  "open": 0.12,
+  "duck": [
+   [
+    0.0,
+    4.74
+   ],
+   [
+    5.49,
+    20.26
+   ],
+   [
+    21.01,
+    31.32
+   ],
+   [
+    32.07,
+    35.1
+   ],
+   [
+    36.3,
+    45.38
+   ],
+   [
+    46.13,
+    51.59
+   ],
+   [
+    52.34,
+    59.32
+   ],
+   [
+    60.52,
+    70.47
+   ],
+   [
+    71.22,
+    79.6
+   ],
+   [
+    80.35,
+    89.59
+   ],
+   [
+    90.79,
+    98.82
+   ],
+   [
+    99.57,
+    106.96
+   ],
+   [
+    107.71,
+    110.72
+   ],
+   [
+    111.92,
+    121.28
+   ],
+   [
+    122.03,
+    130.45
+   ],
+   [
+    131.2,
+    139.39
+   ],
+   [
+    140.14,
+    143.27
+   ],
+   [
+    144.47,
+    152.39
+   ],
+   [
+    153.14,
+    161.8
+   ],
+   [
+    162.55,
+    167.92
+   ],
+   [
+    168.67,
+    175.0
+   ],
+   [
+    176.2,
+    184.03
+   ],
+   [
+    184.78,
+    193.97
+   ],
+   [
+    194.72,
+    208.5
+   ],
+   [
+    209.25,
+    213.77
+   ],
+   [
+    214.52,
+    217.47
+   ],
+   [
+    218.67,
+    227.04
+   ],
+   [
+    227.79,
+    235.29
+   ],
+   [
+    236.04,
+    245.89
+   ],
+   [
+    246.64,
+    254.37
+   ],
+   [
+    255.12,
+    257.86
+   ]
+  ]
+ },
+ "palette": "river",
+ "captionStyle": "none",
+ "callouts": [
+  {
+   "start": 2.14,
+   "end": 4.74,
+   "text": "BULL SHARK",
+   "x": 1020,
+   "y": 210,
+   "anim": "slide"
+  },
+  {
+   "start": 11.79,
+   "end": 14.19,
+   "text": "MORE SALT",
+   "x": 1022,
+   "y": 540,
+   "anim": "slide"
+  },
+  {
+   "start": 41.54,
+   "end": 44.14,
+   "text": "ONE THIN SHEET",
+   "x": 880,
+   "y": 895,
+   "anim": "slide"
+  },
+  {
+   "start": 62.36,
+   "end": 65.16,
+   "text": "UREA AND SALT",
+   "x": 960,
+   "y": 930,
+   "anim": "slide"
+  },
+  {
+   "start": 68.94,
+   "end": 71.14,
+   "text": "HALF THE UREA",
+   "x": 522,
+   "y": 550,
+   "anim": "slide"
+  },
+  {
+   "start": 94.63,
+   "end": 97.03,
+   "text": "THE LIVER",
+   "x": 1250,
+   "y": 960,
+   "anim": "slide"
+  },
+  {
+   "start": 108.23,
+   "end": 110.63,
+   "text": "SETS THE UREA",
+   "x": 1000,
+   "y": 960,
+   "anim": "slide"
+  },
+  {
+   "start": 122.69,
+   "end": 125.29,
+   "text": "KIDNEY",
+   "x": 707,
+   "y": 675,
+   "anim": "slide"
+  },
+  {
+   "start": 128.29,
+   "end": 130.89,
+   "text": "SALT GLAND",
+   "x": 595,
+   "y": 520,
+   "anim": "slide"
+  },
+  {
+   "start": 135.04,
+   "end": 137.44,
+   "text": "TWO ORGANS",
+   "x": 1560,
+   "y": 140,
+   "anim": "slide"
+  },
+  {
+   "start": 153.28,
+   "end": 155.48,
+   "text": "LIFT",
+   "x": 1450,
+   "y": 130,
+   "anim": "slide"
+  },
+  {
+   "start": 160.06,
+   "end": 162.46,
+   "text": "8\u00d7 BIGGER",
+   "x": 1600,
+   "y": 190,
+   "anim": "slide"
+  },
+  {
+   "start": 181.1,
+   "end": 183.9,
+   "text": "YEARS IN A RIVER",
+   "x": 1583,
+   "y": 497,
+   "anim": "slide"
+  },
+  {
+   "start": 190.94,
+   "end": 193.34,
+   "text": "THE COLD",
+   "x": 995,
+   "y": 225,
+   "anim": "slide"
+  },
+  {
+   "start": 202.54,
+   "end": 205.34,
+   "text": "24 \u00b0C LIMIT",
+   "x": 1000,
+   "y": 170,
+   "anim": "slide"
+  },
+  {
+   "start": 224.25,
+   "end": 226.85,
+   "text": "ABOUT A METER",
+   "x": 966,
+   "y": 253,
+   "anim": "slide"
+  },
+  {
+   "start": 237.96,
+   "end": 240.56,
+   "text": "ELECTRIC FIELDS",
+   "x": 1510,
+   "y": 560,
+   "anim": "slide"
+  },
+  {
+   "start": 250.5,
+   "end": 252.7,
+   "text": "THE FIN",
+   "x": 980,
+   "y": 595,
+   "anim": "slide"
+  }
+ ],
+ "music": {
+  "src": "music/stem.wav",
+  "volume": 1.0,
+  "open": 1.0,
+  "duck": []
+ },
+ "music_plan": {
+  "tracks": {
+   "main": "assets/music/slowly-running/slowly_running.mp3"
+  },
+  "crossfade": 1.5,
+  "duck": {
+   "under_voice_db": -10,
+   "attack": 0.12,
+   "release": 0.4
+  },
+  "sections": [
+   {
+    "id": "open",
+    "track": "main",
+    "from": 0.0,
+    "to": 32.82,
+    "src_offset": 0.0,
+    "level_db": 6,
+    "fade_in": 2.0,
+    "fade_out": 1.5
+   },
+   {
+    "id": "science_a",
+    "track": "main",
+    "from": 31.32,
+    "to": 100.32,
+    "src_offset": 31.32,
+    "level_db": 4,
+    "fade_in": 1.5,
+    "fade_out": 1.5
+   },
+   {
+    "id": "science_b",
+    "track": "main",
+    "from": 98.82,
+    "to": 176.95,
+    "src_offset": 98.82,
+    "level_db": 0,
+    "fade_in": 1.5,
+    "fade_out": 1.5
+   },
+   {
+    "id": "cold",
+    "track": "main",
+    "from": 175.45,
+    "to": 223.54,
+    "src_offset": 175.45,
+    "level_db": -3,
+    "lowpass_hz": 700,
+    "fade_in": 1.5,
+    "fade_out": 1.5
+   },
+   {
+    "id": "night",
+    "track": "main",
+    "from": 222.04,
+    "to": 257.76,
+    "src_offset": 222.04,
+    "level_db": -3,
+    "fade_in": 1.5,
+    "fade_out": 12.0
+   }
+  ],
+  "accents": [
+   {
+    "at": 213.19,
+    "type": "drop",
+    "dur": 0.6
+   },
+   {
+    "at": 221.59,
+    "type": "swell",
+    "dur": 2.0
+   }
+  ]
+ }
+}

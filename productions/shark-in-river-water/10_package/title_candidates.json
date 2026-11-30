@@ -1,0 +1,191 @@
+[
+  {
+    "title": "The Real Reason a Bull Shark Leaves a River",
+    "features": {
+      "chars": 43,
+      "words": 9,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.9027,
+      "niche_overlap_raw": 12.2375,
+      "matched_terms": [
+        "real",
+        "reason"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 8,
+      "clarity": 8,
+      "accuracy": 8,
+      "mean": 8.0,
+      "reason": "Cold is named outright as the driver; strong hook with no invented feeling"
+    },
+    "score": 0.8857,
+    "rank": 1,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "What Happens If You Put a Shark in River Water",
+    "features": {
+      "chars": 46,
+      "words": 10,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.3666,
+      "niche_overlap_raw": 4.9698,
+      "matched_terms": [
+        "happens",
+        "water"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 7,
+      "clarity": 9,
+      "accuracy": 9,
+      "mean": 8.33,
+      "reason": "Plain statement of the film's exact premise; pays off fully but reads generic in a feed"
+    },
+    "score": 0.7667,
+    "rank": 2,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "Cold, Not Fresh Water, Ends a Young Shark's River Years",
+    "features": {
+      "chars": 55,
+      "words": 10,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 1.0,
+      "niche_overlap_raw": 13.5565,
+      "matched_terms": [
+        "water",
+        "years"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 6,
+      "clarity": 8,
+      "accuracy": 8,
+      "mean": 7.33,
+      "reason": "Accurate but gives away the answer early and misses the film's final beat"
+    },
+    "score": 0.73,
+    "rank": 3,
+    "top_3": true,
+    "judged": true
+  },
+  {
+    "title": "What Does a River Do to a Shark's Blood?",
+    "features": {
+      "chars": 40,
+      "words": 9,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.2263,
+      "niche_overlap_raw": 3.0681,
+      "matched_terms": [
+        "blood"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 7,
+      "clarity": 8,
+      "accuracy": 8,
+      "mean": 7.67,
+      "reason": "Blood is the spine, but the film also turns on cold and sight"
+    },
+    "score": 0.7016,
+    "rank": 4,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "The River Charges a Shark in Swimming, Not Salt",
+    "features": {
+      "chars": 47,
+      "words": 9,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.0,
+      "niche_overlap_raw": 0.0,
+      "matched_terms": [],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 8,
+      "clarity": 7,
+      "accuracy": 9,
+      "mean": 8.0,
+      "reason": "Taken almost verbatim from the script's own closing argument on cost"
+    },
+    "score": 0.66,
+    "rank": 5,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "This Shark Rewrites Its Own Blood to Live in Rivers",
+    "features": {
+      "chars": 51,
+      "words": 10,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.4435,
+      "niche_overlap_raw": 6.0125,
+      "matched_terms": [
+        "blood",
+        "live"
+      ],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 8,
+      "clarity": 8,
+      "accuracy": 8,
+      "mean": 8.0,
+      "reason": "Shark sets its own blood chemistry; rewrites is metaphor but earned"
+    },
+    "score": 0.6209,
+    "rank": 6,
+    "top_3": false,
+    "judged": true
+  },
+  {
+    "title": "You Put a Shark in a River. You're the One Who Leaves",
+    "features": {
+      "chars": 53,
+      "words": 12,
+      "front_loaded": true,
+      "starts_with_what_if": false,
+      "niche_overlap": 0.0,
+      "niche_overlap_raw": 0.0,
+      "matched_terms": [],
+      "banned_hits": [],
+      "duplicate_of_hook": false
+    },
+    "judge": {
+      "curiosity": 9,
+      "clarity": 7,
+      "accuracy": 9,
+      "mean": 8.33,
+      "reason": "Delivers the reversal beat where you climb out and kill the lamp"
+    },
+    "score": 0.525,
+    "rank": 7,
+    "top_3": false,
+    "judged": true
+  }
+]

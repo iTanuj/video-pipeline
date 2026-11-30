@@ -1,0 +1,512 @@
+{
+  "date": "2026-11-24",
+  "source_digest": "productions/_scout/2026-11-24/00_digest.md",
+  "premises": [
+    {
+      "id": "hair-loses-its-colour",
+      "title": "What Happens If a Hair Turns Grey",
+      "topic": "human body hypotheticals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "TNPPcgO_Jvo",
+          "channel": "Wander Why",
+          "views": 381000,
+          "multiple": 353,
+          "title": "What If You Had Two Hearts?"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "_4UaoCZFXsQ",
+          "channel": "What If Effect",
+          "views": 1100000,
+          "multiple": 276,
+          "title": "What If You Were Born With Infinite IQ?"
+        }
+      ],
+      "subject": "a single grey hair",
+      "change": "the colour leaving the shaft",
+      "mechanism_claim": "A hair grows out grey when the pigment-making cells at the base of its follicle are no longer renewed, so the shaft keeps building with nothing colouring it.",
+      "scenes": [
+        {
+          "beat": "Hook: one hair stands in a lamp's beam, dark at the root and pale at the tip.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "A cut-away of the bulb under the skin, the cells that colour the shaft sitting dark and quiet.",
+          "template": "NEW:follicle_cut"
+        },
+        {
+          "beat": "You hold the hair up in a huge dark room, one thread against the light.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Torchlight runs down the shaft, and the pale length throws it back instead of soaking it up.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "You pull a fresh hair and the root comes out pale too: nothing is being coloured at the source.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Still hair.' and it is set down beside the strand.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "One hair fills the frame from root to tip, its lower half packed with dark pigment specks and its tip grown out pale and empty."
+    },
+    {
+      "id": "owl-hears-the-exact-spot",
+      "title": "What Happens When an Owl Hears a Mouse Move",
+      "topic": "brain & perception",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "J0_1A9BHlQg",
+          "channel": "CORPUS",
+          "views": 531000,
+          "multiple": 415,
+          "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+        },
+        {
+          "kind": "breakout",
+          "video_id": "2fDVRWoc6vk",
+          "channel": "The If Lab",
+          "views": 742000,
+          "multiple": 473,
+          "title": "What If You Could Read Minds?"
+        }
+      ],
+      "subject": "an owl",
+      "change": "where its head snaps",
+      "mechanism_claim": "An owl's two ear openings sit at different heights on its skull, so one sound arrives at the two ears a moment apart and at different loudness, and the owl turns its head until that difference disappears.",
+      "scenes": [
+        {
+          "beat": "Hook: an owl's head in near-darkness, its round face holding the last of the light.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "One skull in cut-away, the two ear openings at different heights, two arcs of the same sound landing on them a moment apart.",
+          "template": "NEW:ear_offset_plate"
+        },
+        {
+          "beat": "You stand in a black room with a lamp, small, your beam finding nothing.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Through the owl's eyes the room is a dark field with one thin ring of sound coming off the floor.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Back to your eye: you turn toward the same sound and it stays a sound with no direction.",
+          "template": "flip_transition"
+        },
+        {
+          "beat": "The owl's head snaps to that exact bearing and stops, both ears level with the source.",
+          "template": "NEW:head_turn"
+        },
+        {
+          "beat": "The mouse stops moving and the head stays locked on the spot it stopped in.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Heard you.' and the light clicks off on it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "An owl in profile in near-darkness, its head turned almost level with its own back, one ear patch catching a thin light."
+    },
+    {
+      "id": "red-cell-folds-into-crescent",
+      "title": "What Happens When a Red Blood Cell Turns Crescent",
+      "topic": "micro world / cells",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 330000,
+          "multiple": null,
+          "title": "micro world / cells"
+        }
+      ],
+      "subject": "a red blood cell",
+      "change": "its disc folding into a crescent",
+      "mechanism_claim": "A red blood cell turns crescent-shaped when the oxygen-carrying protein inside it carries a variant that links up with its neighbours into stiff rods once the cell has given up its oxygen.",
+      "scenes": [
+        {
+          "beat": "Hook: a red blood cell spins in the beam, one side of its disc denting inward.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Close on the surface while rods stack up inside the cell and push the disc out of shape.",
+          "template": "NEW:cell_surface"
+        },
+        {
+          "beat": "You look down a narrow vessel, your beam on the cells drifting past.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "You take the oxygen away and the cell in front of you changes.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "The disc folds into a crescent, stiff, with both ends hooked.",
+          "template": "NEW:cell_surface"
+        },
+        {
+          "beat": "Oxygen comes back and the crescent rounds out into a disc again.",
+          "template": "NEW:cell_surface"
+        },
+        {
+          "beat": "The next crescent reaches a vessel too narrow for it and stops dead in the flow.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Won't fit.' and a cell slides it out of the way.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A single red blood cell in close-up, its smooth disc denting on one side and folding into a crescent, the rest of the frame empty."
+    },
+    {
+      "id": "nautilus-fills-its-chambers",
+      "title": "What Happens When a Nautilus Fills Its Shell",
+      "topic": "deep sea / ocean",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 186000,
+          "multiple": null,
+          "title": "deep sea / ocean"
+        }
+      ],
+      "subject": "a nautilus",
+      "change": "gas filling the empty chambers",
+      "mechanism_claim": "A nautilus changes depth by moving gas and fluid between the sealed chambers of its shell and the rest of the animal, which changes how much water the shell pushes aside.",
+      "scenes": [
+        {
+          "beat": "Hook: a spiral shell turns in the beam, its chambers dark behind the body.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Cut-away of the shell: the sealed chambers behind the animal, one of them empty, gas gathering inside it.",
+          "template": "NEW:chamber_cut"
+        },
+        {
+          "beat": "You hang in open water below it, small, your beam ending in nothing.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Through the nautilus's eye the surface far above is one pale smear.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "You follow it up and it rises past you without a stroke.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Near the top the gas goes back out of the chamber and the shell begins to sink.",
+          "template": "NEW:chamber_cut"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Rose too fast.' and it drifts down past the card.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A nautilus in cut-away, its spiral shell divided into chambers, gas gathered in the newest empty chamber while the animal hangs beneath it."
+    },
+    {
+      "id": "slinky-bottom-hangs",
+      "title": "What Happens If You Drop a Slinky",
+      "topic": "physics thought experiments",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 125000,
+          "multiple": null,
+          "title": "physics thought experiments"
+        }
+      ],
+      "subject": "a slinky",
+      "change": "the bottom end hanging in the air",
+      "mechanism_claim": "A hanging spring's bottom end stays where it is when the spring is released, because the release has to travel down the coils as a wave before that end can feel that nothing is holding it.",
+      "scenes": [
+        {
+          "beat": "Hook: a coil of spring hangs from a hand at the top of frame, its bottom end swinging.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "You hold it up in a stairwell, small under a long stretched spring.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You open your hand.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "The top coils bunch and collapse while the bottom end still hangs in open air.",
+          "template": "NEW:spring_fall"
+        },
+        {
+          "beat": "The kink reaches the bottom, and only then does that end drop.",
+          "template": "NEW:spring_fall"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Fell late.' and the coils fold onto it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A metal spring hanging from a hand at the top of frame, stretched long, its bottom end still hanging in open air while the upper coils are bunched together."
+    },
+    {
+      "id": "kangaroo-rat-breathes-out-water",
+      "title": "What Happens When a Kangaroo Rat Breathes Out",
+      "topic": "survival / extreme",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "EEB0TJLpL-o",
+          "channel": "Outlast History",
+          "views": 923000,
+          "multiple": 343,
+          "title": "How Long Would Your Dog Survive in Every Prehistoric Era? (NO AI)"
+        }
+      ],
+      "subject": "a kangaroo rat",
+      "change": "water beading inside its nose",
+      "mechanism_claim": "A kangaroo rat keeps its water by breathing out through long, cool nasal passages, where the moisture condenses on the walls and is carried back in on the next breath.",
+      "scenes": [
+        {
+          "beat": "Hook: a long snout rests in dry sand at night, one whisker in the beam.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "You cross a flat of sand with no water in sight, small under a wide sky.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Cut-away of the long nasal passage: breath going out, moisture beading on the walls behind it.",
+          "template": "NEW:nose_passage"
+        },
+        {
+          "beat": "You set a dish of water down in front of it.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Through its eyes the dish is a pale shape and the seed beside it is the thing worth crossing to.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "It breathes in, and the beads run back down the passage and into it.",
+          "template": "NEW:nose_passage"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Didn't drink.' and it is left standing in the sand.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A kangaroo rat in profile on dry sand at night, its long snout near the lens and a bead of moisture forming inside one nostril."
+    },
+    {
+      "id": "fly-sees-you-swing",
+      "title": "What If a Fly Watched You Swing",
+      "topic": "brain & perception",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "J0_1A9BHlQg",
+          "channel": "CORPUS",
+          "views": 531000,
+          "multiple": 415,
+          "title": "Your Brain Will Fail These 16 Tests (Score Yourself)"
+        }
+      ],
+      "subject": "a housefly",
+      "change": "your hand stuttering into stills",
+      "mechanism_claim": "A fly resolves movement in finer steps than a human eye because the light-catching cells in its eye recover faster, so a fast hand reads to it as separate positions instead of one blur.",
+      "scenes": [
+        {
+          "beat": "Hook: a fly sits on the rim of a cup, its faceted eye catching the beam.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "Your hand coming down, drawn as three separate frozen positions with dark between them.",
+          "template": "NEW:flicker_plate"
+        },
+        {
+          "beat": "Through the fly's eyes the same swing steps forward in crisp separate frames.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "You stand in the room, small, your hand still raised over the cup.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You swing again, slower this time.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Back to your eye: the hand you felt move is one long blur.",
+          "template": "flip_transition"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Too slow.' and the fly walks off the edge of it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A fly on the rim of a cup, its faceted eye filling one side of the frame, and above it a hand frozen in three separate positions."
+    },
+    {
+      "id": "moon-keeps-one-face",
+      "title": "What Happens If the Moon Stopped Turning",
+      "topic": "space scale & simulation",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "6qIJI38aTmE",
+          "channel": "IfYou Films",
+          "views": 2100000,
+          "multiple": 248,
+          "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Full Story)"
+        }
+      ],
+      "subject": "the moon",
+      "change": "the face it keeps toward you",
+      "mechanism_claim": "The moon turns exactly once for every orbit it makes, so the same half stays pointed at the earth, and the far side is hidden by that locked turn rather than by the moon holding still.",
+      "scenes": [
+        {
+          "beat": "Hook: a moon disc in a dark frame, its dark patches turning into the light.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "One disc travels round a ring, turning once as it goes, the same half always facing the centre.",
+          "template": "NEW:spin_orbit_plate"
+        },
+        {
+          "beat": "You stand on a hill, small, the moon over your shoulder.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "You shine a torch at the far side and nothing comes back.",
+          "template": "pov_beam"
+        },
+        {
+          "beat": "Take the turn away and the far side swings round into view.",
+          "template": "NEW:spin_orbit_plate"
+        },
+        {
+          "beat": "The turn comes back and the same patches settle where they were.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Same face.' and the light goes out on it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A pale moon disc centred in a dark frame, one half marked with dark patches and the other smooth, a thin orbit line curving behind it."
+    },
+    {
+      "id": "dung-beetle-loses-the-sky",
+      "title": "What Happens When a Dung Beetle Loses the Sky",
+      "topic": "evolution & animals",
+      "evidence": [
+        {
+          "kind": "breakout",
+          "video_id": "4gbXPSrve2k",
+          "channel": "AreYouInterested",
+          "views": 473000,
+          "multiple": 657,
+          "title": "What Happens If You Spray Vinegar on an Ant Colony?"
+        }
+      ],
+      "subject": "a dung beetle",
+      "change": "its straight line curling into a circle",
+      "mechanism_claim": "A dung beetle holds a straight line away from a dung pile by reading the pattern of polarised light across the sky, which stays fixed even as the sun moves across it.",
+      "scenes": [
+        {
+          "beat": "Hook: a dung beetle stands on top of its ball, a bar of sky above it.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "The whole sky overhead drawn as a band of pale stripes, fixed in place.",
+          "template": "NEW:sky_band"
+        },
+        {
+          "beat": "A straight dotted trail runs out behind the ball across flat ground.",
+          "template": "NEW:ball_track"
+        },
+        {
+          "beat": "You follow it across the flat, small behind a rolling ball.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "The trail behind the ball curls into a closed circle.",
+          "template": "NEW:ball_track"
+        },
+        {
+          "beat": "You step out from under the leaves and the trail straightens again.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "Through its eyes the sky band sits bright over the edge of the leaves.",
+          "template": "through_their_eyes"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Went in circles.' and the ball rolls over it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A dung beetle on top of a rolling ball of dung, small on a wide dark ground, a band of sky above it streaked with pale stripes."
+    },
+    {
+      "id": "watch-climbs-a-mountain",
+      "title": "What If You Carried a Watch Up a Mountain",
+      "topic": "black holes / relativity",
+      "evidence": [
+        {
+          "kind": "topic",
+          "video_id": null,
+          "channel": "topic row",
+          "views": 233000,
+          "multiple": null,
+          "title": "black holes / relativity"
+        }
+      ],
+      "subject": "a wristwatch",
+      "change": "the tick running fast",
+      "mechanism_claim": "A clock that sits higher in the earth's gravitational field runs faster than an identical clock lower down, because gravity slows time more the deeper the clock sits in it.",
+      "scenes": [
+        {
+          "beat": "Hook: a watch face lies on a rock, its second hand stepping.",
+          "template": "hook_closeup"
+        },
+        {
+          "beat": "You stand on a ridge with the valley far below, small against the drop.",
+          "template": "wide_diver"
+        },
+        {
+          "beat": "Two watch faces sit side by side on two rock shelves, one needle a step ahead of the other.",
+          "template": "NEW:two_clocks_plate"
+        },
+        {
+          "beat": "You carry the high one back down and set it beside the one that stayed.",
+          "template": "diver_moment"
+        },
+        {
+          "beat": "The one that climbed is still ahead, and it stays ahead.",
+          "template": "NEW:two_clocks_plate"
+        },
+        {
+          "beat": "Button: a one-star card reads 'Early. Forever.' and the lid closes on it.",
+          "template": "end_card"
+        }
+      ],
+      "one_still": "A wristwatch lying open on a rock in the foreground with a mountain ridge behind it, one hand stepping forward."
+    }
+  ]
+}

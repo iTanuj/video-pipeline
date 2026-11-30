@@ -1,0 +1,20 @@
+wi-crayon kit (harness/style/wi-crayon/kit): credits and licences
+
+IMAGES, FOOTAGE, MODELS
+- None. "you", Stub, the 7 settings and the 20 props are three.js primitives (spheres, boxes, cylinders, cones, tori,
+  capsules) in js/you.js and js/world.js, redrawn in crayon by code. Faces, comedy doodles, the callout, captions, the cover
+  title and the transitions are drawn by code (js/kit.js). No photographs, scans, AI-generated images or 3D model files.
+- "you" and Stub are original characters made for this channel; they resemble no franchise character.
+
+CODE
+- engine/ (a link to ../frame/engine): npr.js, crayon.js, gl.js, copied from Lemo-Opuscar styles/crayon-world/demo/engine
+  (MIT; style and demo by 2nd1st, https://github.com/2nd1st, library commit 439b98a); only frame sizes changed (see ../frame/CREDITS).
+- three.js (MIT) and playwright-core (Apache-2.0) from the Lemo-Opuscar node_modules; rendering by its core/render/still.mjs,
+  video.mjs and mux.sh (used read-only).
+
+FONTS (SIL Open Font License 1.1)
+- Patrick Hand (c) Patrick Wagesreiter: captions, callout labels, cover title, catalog labels. fonts/ is a link to
+  ../frame/fonts (PatrickHand-Regular.ttf from github.com/google/fonts, ofl/patrickhand; licence fonts/OFL-patrickhand.txt).
+
+AUDIO
+- None shipped. The demo is silent; render.sh --audio muxes the production's own narration.

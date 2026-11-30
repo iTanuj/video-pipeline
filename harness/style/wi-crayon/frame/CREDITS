@@ -1,0 +1,15 @@
+What-if Crayon World (wi-crayon) style frames: "What if you could breathe underwater?"
+
+IMAGES, FOOTAGE, MODELS
+- None. The sea, the kelp, the fish and "you" are three.js primitives in scene.js, redrawn in crayon by code
+  (engine/npr.js, engine/crayon.js, engine/gl.js). No photographs, no scans, no AI-generated images, no 3D model files.
+- "you" is an original character made for this channel.
+
+CODE
+- engine/npr.js, engine/crayon.js, engine/gl.js: copied from Lemo-Opuscar styles/crayon-world/demo/engine (MIT; style and demo
+  by 2nd1st, https://github.com/2nd1st, library commit 439b98a). Changed only: frame and analysis sizes for 1080x1920.
+- three.js (MIT) and playwright-core, from the Lemo-Opuscar node_modules; rendering by its core/render/still.mjs.
+
+FONTS (SIL Open Font License 1.1)
+- Patrick Hand (c) Patrick Wagesreiter: captions, callout labels, cover title. fonts/PatrickHand-Regular.ttf from
+  github.com/google/fonts (ofl/patrickhand). Licence: fonts/OFL-patrickhand.txt

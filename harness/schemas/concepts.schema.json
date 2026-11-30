@@ -1,0 +1,130 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "02_concepts.json",
+  "type": "object",
+  "required": [
+    "concepts",
+    "recommended",
+    "why"
+  ],
+  "properties": {
+    "direction": {
+      "type": "string"
+    },
+    "recommended": {
+      "type": "string"
+    },
+    "why": {
+      "type": "string"
+    },
+    "selected": {
+      "type": "object",
+      "required": [
+        "id",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "concepts": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "hook_line",
+          "premise",
+          "story_arc",
+          "ending_payoff",
+          "character",
+          "signature_visual",
+          "visual_world",
+          "feasibility_notes",
+          "scores",
+          "total"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "hook_line": {
+            "type": "string"
+          },
+          "premise": {
+            "type": "string"
+          },
+          "story_arc": {
+            "type": "array",
+            "minItems": 5,
+            "maxItems": 7,
+            "items": {
+              "type": "string"
+            }
+          },
+          "ending_payoff": {
+            "type": "string"
+          },
+          "character": {
+            "type": "string"
+          },
+          "signature_visual": {
+            "type": "string"
+          },
+          "visual_world": {
+            "type": "string"
+          },
+          "feasibility_notes": {
+            "type": "string"
+          },
+          "scores": {
+            "type": "object",
+            "required": [
+              "curiosity",
+              "originality",
+              "story_potential",
+              "visual_potential",
+              "emotional_engagement",
+              "feasibility"
+            ],
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "score",
+                "why"
+              ],
+              "properties": {
+                "score": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 10
+                },
+                "why": {
+                  "type": "string",
+                  "minLength": 5
+                }
+              }
+            }
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 6,
+            "maximum": 60
+          }
+        }
+      }
+    }
+  }
+}

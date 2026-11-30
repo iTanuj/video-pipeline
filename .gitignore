@@ -1,0 +1,62 @@
+# Media never goes into git: scripts/fetch_audio.py downloads the audio, renders are rebuilt.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[oO][gG][gG]
+*.[fF][lL][aA][cC]
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.raw
+*.npy
+
+# Installed or generated
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+ui/dist/
+*.tsbuildinfo
+.remotion/
+.cache/
+render/out/
+render/public/
+harness/style/*/kit/.run/
+productions/_trash/
+productions/*/renders/
+.DS_Store
+
+# Local working state (only the shared worker rules are kept)
+.work/*
+!.work/prompts/
+.work/prompts/*
+!.work/prompts/_common.md
+
+# Secrets and credentials
+.env
+.env.*
+client_secret*.json
+yt_token.json
+*.pem
+*.key
+
+# Private channel numbers (the written summary FINDINGS.md is kept)
+research/channel-audit/api/
+research/channel-audit/analytics/
+research/channel-audit/public/
+research/channel-audit/inbox/
+research/channel-audit/work/
+
+# Tool caches
+**/.impeccable/hook.cache.json
+
+# Audio inventory: assets/audio_hashes.json (sha256 of every local audio file) is a
+# build input kept in git; scripts/fetch_audio.py reads assets/audio_manifest.json,
+# which adds a source URL, licence and credit to every one of those rows.

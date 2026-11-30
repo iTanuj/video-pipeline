@@ -1,0 +1,148 @@
+{
+  "direction": "Three framing devices, one premise. A) A duel across the glass: every shot of the animal is answered by a reverse shot from the rival's side, so the split frame is the plot. B) Two eye-panes that merge when the eyes lock: the reverse shot is whatever each eye is pointed at, and the audience is the animal's own visual system. C) A descent down the corridor of copies with a light-loss counter: the reverse shots travel outward, and the last one looks back at a very small animal. All three keep the chameleon as protagonist, take the box as given with no disclaimer, and use the code-drawn keeper only where his presence earns its place (reason given in `character`).",
+  "concepts": [
+    {
+      "id": "the-rival-in-the-glass",
+      "title": "He Picked a Fight With the Only Rival He Can't Beat",
+      "hook_line": "He's not alone.",
+      "premise": "A male chameleon is sealed inside a box whose four walls, floor and lid are mirrors, and the nearest wall hands him a rival standing directly opposite, twice as far from him as he is from that wall. He answers it the way a male answers a stranger, because the copy brightens, darkens, rocks and gapes on exactly his own beat. It is a fight against an opponent who cannot lose, and the last move belongs to the animal rather than the box.",
+      "story_arc": [
+        "The lid closes and the facing mirror builds a rival at twice his distance to that wall [C19, C22].",
+        "He answers as a male does: flatten sideways, darken, then rock and gape at the stranger [C47, C66].",
+        "Reverse shot from behind the glass: the rival flattens, darkens, rocks, every move on the same instant, because its image is built from his own outgoing light [C18, C20].",
+        "He brightens to settle it, since brightness is what these contests are decided on and a male that brightens is far more likely to close in [C49, C50]. The rival brightens by exactly as much.",
+        "Turn: against a mirror no rank can be settled at all, because the loser never concedes and the winner never gains anything [C53].",
+        "The losing colour never gets used, because it exists to convince a rival who can be convinced, and this one hands it straight back [C33, C45, C21].",
+        "Button: he shuts his eyes, and for the first time inside the box the rival is gone [staging on C18]."
+      ],
+      "ending_payoff": "He wins by not looking. The lid opens and the keeper finds him still holding the full display with his eyes shut, the only animal in the box that ever got the last word.",
+      "character": "The keeper mascot, present outside the glass: he seals the lid, presses a face to the lid window at the worst possible moment, and opens it at the end, with `prop: none` and no torch. He is on screen because someone has to own the box and because his helpless face is the audience's reaction; he never intervenes, because the fight happens on the inside of the glass.",
+      "signature_visual": "One frame split by the glass line: the animal in profile on the near side, its copy on the far side one shade dimmer and a step greener, both caught mid-rock on the same frame [C5, C12].",
+      "visual_world": "Palette `mirror-box`: graphite-silver ground (#101418), mirror plane one shade up (#1A2028), glass one more (#2A3340). The animal carries the only warm hue, amber-ochre (#E8A33D) for display and a flat olive (#4B4A2E) for the losing colour, while the tint green (#4F7A55) climbs one step per copy. Style grammar: flat-space-explainer for the frame logic, meaning one shade step per plane, no gradients, a single accent that means look here; plus the mid-century-toon limited-animation rule that only the eyes, the skin patches and the tail move.",
+      "feasibility_notes": "NEW cast art: a chameleon rig with separately aimable turret eyes and pupils, a prehensile tail, a casque profile that still reads at hook size, and skin regions that swap between a small flat set of states (resting green, display amber, submissive olive) plus a one-step darkening for the brightness channel [C26-C29, C32]; a mirror plane drawn as a hard split with a reflected copy offset and tinted; a mirrored lid and box interior. REUSED as-is: `Mascot` (prop none), `ReactionBubble`, `Stage` with `camera`, `Captions`, `Label`. The hook needs a new hero node passed into `hook_closeup`, which already accepts any ReactNode, so the premise object can be a single mirror tile igniting at 0.35 s. Hard part: the copy must read as the same beat, not as a one-frame lag, so build it as a mirrored transform of the same rig rather than a second animated character. No new engine, no 3D.",
+      "scores": {
+        "curiosity": {
+          "score": 8,
+          "why": "A rival who cannot be beaten is an instant question, and the answer is physical rather than verbal."
+        },
+        "originality": {
+          "score": 7,
+          "why": "The mirror-duel framing is new for this channel, though animal-versus-mirror is a known biology demo."
+        },
+        "story_potential": {
+          "score": 8,
+          "why": "Real escalation through the display stages into a stalemate, with a clean button built into the premise."
+        },
+        "visual_potential": {
+          "score": 8,
+          "why": "The glass split gives every shot a second character for free, and the tint ramp adds depth without effect work."
+        },
+        "emotional_engagement": {
+          "score": 9,
+          "why": "The animal loses a fight that never happens, and its only exit is to stop looking at it."
+        },
+        "feasibility": {
+          "score": 7,
+          "why": "One new rig plus a mirrored transform of it; no new engine, but the copy has to stay frame-locked."
+        }
+      },
+      "total": 47
+    },
+    {
+      "id": "two-eyes-two-frames",
+      "title": "One Chameleon, Two Eyes, Two Rivals",
+      "hook_line": "Two eyes. Two rivals.",
+      "premise": "The box is shown the way the animal sees it: two panes, one per eye, each pane holding whatever that eye happens to be pointed at. The panes disagree, because a chameleon scans with the eyes moving apart and can hold two separate targets at once. The story ends when both eyes lock forward and the split screen snaps into a single image, with a queue of copies still standing behind it.",
+      "story_arc": [
+        "The lid closes and a rival appears at every wall at once, so each eye takes a different one [C19, C22].",
+        "Split screen: the left pane watches the copy at the left wall while the right pane watches the one behind, both tracked at the same time and driven past a hundred degrees apart [C38].",
+        "Each eye turns through about 180 degrees sideways, so the animal can watch a wall without turning its head [C36].",
+        "Turn: they are not two independent cameras. Scanning is disconjugate and attention swaps between the eyes about once a second, so one pane goes blank while the other takes over [C37, C40].",
+        "He aims: both eyes snap forward, lock in their sockets, and the split closes into one image in under a fifth of a second [C37].",
+        "Aiming settles nothing, because range is judged by focus rather than by the angle between the eyes, so the copy is still exactly twice his distance from the wall and the same size he is [C39, C22].",
+        "Button: the merge reveals the queue, the two rivals line up into one copy, and behind it another, dimmer and greener with every step [C9, C10, C70]."
+      ],
+      "ending_payoff": "The best instrument in the box is also the one that cannot tell him the rival is him: it finally produces one clear picture, and that picture is a corridor of the same animal, each copy further away than the last [C55, C9].",
+      "character": "The keeper mascot appears only in reaction bubbles, and the split is applied to him too: two small bubbles, one at the edge of each pane, one calm and one shocked, so his reaction disagrees with itself exactly as the eyes do. Reason for keeping him out of the box: the story happens inside one head, and a body in frame would impose a single viewpoint on an animal whose whole trick is not having one.",
+      "signature_visual": "A hard vertical split into two eye-panes, each holding its own copy of the animal at a different distance with its own reaction bubble, snapping shut into one image at the moment the eyes converge [C37].",
+      "visual_world": "Palette `mirror-box` in its coldest register: two greys (#14181D near pane, #1F262E far pane), the animal's amber (#E8A33D) as the only warm element, tint green (#4F7A55) reserved for distance. Style grammar: flat-space-explainer for the pane logic, each pane a hard-edged window with one shade step and one accent, combined with mid-century-toon limited animation, where nothing moves except the eyes, the skin patches and the tail tip and both panes run the same keyframes at different offsets.",
+      "feasibility_notes": "NEW cast art: the chameleon rig from concept one, plus a turret-eye assembly with independent azimuth and a distinct lock pose, and a two-pane compositor that draws the same rig twice with different mirror offsets and tints. NEW registry work: `through_their_eyes` only ships the `deep-sea` cast, so this needs `kit/cast/mirror-box/presets.tsx` with `eye_left`, `eye_right` and `eye_lock`. REUSED as-is: `Window` (hard-edged frame per pane), `Vision` for the per-pane colour bias, `ReactionBubble` for the split mascot, `Stage` with `camera`, `Captions`. Hard part: two panes inside a 9:16 frame leaves each pane narrow, so the animal has to read at hook scale twice over, and the split has to stay inside the caption safe area or the text becomes unreadable.",
+      "scores": {
+        "curiosity": {
+          "score": 9,
+          "why": "The animal's own eye arrangement is the surprise here, and nobody expects the frame to be the eyes."
+        },
+        "originality": {
+          "score": 9,
+          "why": "The composition itself is the eye rig, which is a genuinely unusual device for this format."
+        },
+        "story_potential": {
+          "score": 7,
+          "why": "It escalates through scanning, aiming and merging, but the middle stretch is a demonstration."
+        },
+        "visual_potential": {
+          "score": 9,
+          "why": "Split panes, a snap-merge and a corridor reveal inside one continuous shot."
+        },
+        "emotional_engagement": {
+          "score": 6,
+          "why": "The animal is observed rather than felt, and the mascot is reduced to two gag bubbles."
+        },
+        "feasibility": {
+          "score": 6,
+          "why": "Double rendering, a new eye rig and a per-topic cast registry; no new engine, but real compositing work."
+        }
+      },
+      "total": 46
+    },
+    {
+      "id": "the-corridor-of-copies",
+      "title": "The Box Copies Him Until the Light Runs Out",
+      "hook_line": "Count the copies.",
+      "premise": "The camera travels down the corridor of copies the box keeps building, from the rival standing opposite to the ones that are barely there. Every step outward costs light and adds green, and the walls are never quite parallel, so the corridor bends out of view instead of fading to a point. The animal stays at the near end the whole time, holding a display for a queue that gets further away with every bounce.",
+      "story_arc": [
+        "The lid closes and the nearest copy stands directly opposite at twice his distance from that wall, the only one with light to spare [C19, C22, C17].",
+        "Every step down the corridor adds twice the gap between the walls, so the queue marches away instead of shrinking [C9, C23].",
+        "Every bounce costs light, roughly an eighth of it in a modelled household mirror, and the loss compounds: ten bounces leave about a quarter, thirty about two percent [C5, C6].",
+        "Every bounce also adds green, because iron in the glass tints each reflection, so the far copies are dimmer and grass-coloured at the same time [C12, C13, C70].",
+        "Turn: the corridor does not end in a point. Real mirrors are never parallel, so the images curve out of view long before the light is gone [C11].",
+        "Reverse shot from the far end: from down there the animal is the small, dim, slightly green one, still displaying at a queue that can no longer reach him [staging on C10].",
+        "Button: the counter reads about two percent, the keeper lifts the lid, and the whole corridor swings out of frame in one movement, one lid and zero copies [staging on C11, C6]."
+      ],
+      "ending_payoff": "The box runs out of copies before it runs out of corridor, and the only rival with any light left to spend is the one he can actually reach. The final image is the near copy, alone and bright, with the corridor gone.",
+      "character": "The keeper mascot is on screen only at the two moments the box is open, sealing the lid at the top and lifting it at the bottom, plus one cut-away with his face against the glass. Reason: the middle of this story is a place rather than a conversation, and a companion in frame would soften the one thing the corridor exists to say, which is distance.",
+      "signature_visual": "A receding row of identical animals down a bending corridor, each one a step dimmer and a step greener, with a light-loss counter ticking down in the corner [C5, C12].",
+      "visual_world": "Palette `mirror-box` at its coldest: near-black graphite (#0C0F13) for the far corridor, one shade per copy (#1A2028, #232B34, #2E3843), the near animal in amber (#E8A33D), and tint green climbing the ramp (#3F6146 to #7FA77C) as brightness falls. Style grammar: flat-space-explainer's ruler-and-counter logic, where a receding corridor is itself a scale, one accent colour and one idea per frame, no gradients; the copies are the same flat silhouette repeated with a decreasing shade step, so the depth stays drawn rather than faked with blur.",
+      "feasibility_notes": "NEW cast art: one detailed near-end chameleon rig plus a single flat distance silhouette that can be repeated, a corridor scene that duplicates that silhouette with a per-copy shade and tint step and a geometric offset (no perspective engine, no blur), and a light-loss counter as a `Label` variant. REUSED as-is: `Stage` with `camera` for the travelling move, `Label`, `Shaded` for the one-step shading, `Mascot` at both ends, `end_card` if the lid-lift needs a punchline card. No new engine. Hard parts: repeating one drawing nine or ten times inside a 9:16 frame without it reading as wallpaper, so the offsets and the bend have to carry the depth; and pacing the counter so it ticks in step with the narration instead of drifting.",
+      "scores": {
+        "curiosity": {
+          "score": 7,
+          "why": "A corridor of yourself is a strong image, and how far it goes is a fair question."
+        },
+        "originality": {
+          "score": 6,
+          "why": "Infinite-mirror corridors are a familiar visual, which makes this the most conventional of the three."
+        },
+        "story_potential": {
+          "score": 7,
+          "why": "It escalates cleanly down the corridor and reverses at the end, but there is no conflict to resolve."
+        },
+        "visual_potential": {
+          "score": 9,
+          "why": "The cheapest strong image in the set: one silhouette, repeated and stepped, does the whole job."
+        },
+        "emotional_engagement": {
+          "score": 6,
+          "why": "The far-end reversal lands, but nothing in the middle makes you feel anything for the animal."
+        },
+        "feasibility": {
+          "score": 8,
+          "why": "Repeated flat silhouettes and an existing camera move; only one detailed rig to draw."
+        }
+      },
+      "total": 43
+    }
+  ],
+  "recommended": "the-rival-in-the-glass",
+  "why": "The Rival in the Glass is the only concept where shot and reverse-shot are the plot rather than the camera: every shot of the animal is answered by the same animal from the other side of the glass, so the format and the facts point at the same thing. It also sits on the strongest evidence in the research, staged male contests where brightness predicts who closes in and the finding that a mirror settles no rank, and it lands on an ending the animal performs instead of one the box performs. The build is one new rig plus a mirrored transform of that rig, so 47 is earned rather than generous. If the copy cannot be kept frame-locked with the original, fall back to Two Eyes, Two Rivals, whose snap-merge reveal needs no second character at all."
+}

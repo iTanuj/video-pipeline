@@ -1,0 +1,465 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "07_timeline.json",
+  "type": "object",
+  "required": [
+    "version",
+    "fps",
+    "width",
+    "height",
+    "durationSeconds",
+    "scenes"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "fps": {
+      "const": 30
+    },
+    "width": {
+      "enum": [
+        1080,
+        1920
+      ]
+    },
+    "height": {
+      "enum": [
+        1080,
+        1920
+      ]
+    },
+    "durationSeconds": {
+      "type": "number"
+    },
+    "audio": {
+      "type": "object",
+      "required": [
+        "src"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "template",
+          "start",
+          "end",
+          "props"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "template": {
+            "type": "string"
+          },
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number"
+          },
+          "props": {
+            "type": "object"
+          },
+          "caption": {
+            "anyOf": [
+              {
+                "enum": [
+                  "low",
+                  "high",
+                  "none"
+                ]
+              },
+              {
+                "type": "number"
+              }
+            ]
+          },
+          "qa": {
+            "type": "object",
+            "properties": {
+              "subject_rect": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "hold_reason": {
+                "type": "string",
+                "minLength": 15
+              }
+            }
+          }
+        }
+      }
+    },
+    "captions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "start",
+          "end",
+          "words"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "w",
+                "s",
+                "e"
+              ],
+              "properties": {
+                "w": {
+                  "type": "string"
+                },
+                "s": {
+                  "type": "number"
+                },
+                "e": {
+                  "type": "number"
+                },
+                "emph": {
+                  "type": "boolean",
+                  "description": "at most one per caption line"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "captionStyle": {
+      "enum": [
+        "doc",
+        "karaoke",
+        "card",
+        "none"
+      ],
+      "description": "Landscape caption look; \"none\" means the timeline's callouts carry the on-screen text and captions.srt is the CC track"
+    },
+    "callouts": {
+      "type": "array",
+      "description": "Pill labels at absolute programme seconds; centre (x, y) in frame px",
+      "items": {
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text",
+          "x",
+          "y"
+        ],
+        "properties": {
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 22
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "anim": {
+            "enum": [
+              "slide",
+              "type"
+            ]
+          }
+        }
+      }
+    },
+    "sfx": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "src",
+          "at"
+        ],
+        "properties": {
+          "src": {
+            "type": "string"
+          },
+          "at": {
+            "type": "number",
+            "minimum": 0
+          },
+          "volume": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "bed": {
+      "type": "object",
+      "required": [
+        "src",
+        "volume",
+        "open",
+        "duck"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "number"
+        },
+        "open": {
+          "type": "number"
+        },
+        "duck": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "src",
+        "volume",
+        "open",
+        "duck"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "number"
+        },
+        "open": {
+          "type": "number"
+        },
+        "duck": {
+          "type": "array"
+        }
+      }
+    },
+    "music_plan": {
+      "type": "object",
+      "required": [
+        "tracks",
+        "sections"
+      ],
+      "properties": {
+        "tracks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "crossfade": {
+          "type": "number"
+        },
+        "duck": {
+          "type": "object",
+          "properties": {
+            "under_voice_db": {
+              "type": "number",
+              "maximum": 0
+            },
+            "attack": {
+              "type": "number"
+            },
+            "release": {
+              "type": "number"
+            }
+          }
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "track",
+              "from",
+              "to"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "track": {
+                "type": "string"
+              },
+              "from": {
+                "type": "number"
+              },
+              "to": {
+                "type": "number"
+              },
+              "src_offset": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "level_db": {
+                "type": "number"
+              },
+              "fade_in": {
+                "type": "number"
+              },
+              "fade_out": {
+                "type": "number"
+              },
+              "lowpass_hz": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "accents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "at",
+              "type"
+            ],
+            "properties": {
+              "at": {
+                "type": "number"
+              },
+              "type": {
+                "enum": [
+                  "drop",
+                  "swell"
+                ]
+              },
+              "dur": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "palette": {
+      "type": "string",
+      "description": "topic palette name in render/src/kit/palettes (default deep-sea)"
+    }
+  },
+  "allOf": [
+    {
+      "oneOf": [
+        {
+          "properties": {
+            "width": {
+              "const": 1080
+            },
+            "height": {
+              "const": 1920
+            }
+          }
+        },
+        {
+          "properties": {
+            "width": {
+              "const": 1920
+            },
+            "height": {
+              "const": 1080
+            }
+          }
+        }
+      ]
+    },
+    {
+      "if": {
+        "properties": {
+          "width": {
+            "const": 1080
+          },
+          "height": {
+            "const": 1920
+          }
+        },
+        "required": [
+          "width",
+          "height"
+        ]
+      },
+      "then": {
+        "properties": {
+          "durationSeconds": {
+            "minimum": 20,
+            "maximum": 90
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "width": {
+            "const": 1920
+          },
+          "height": {
+            "const": 1080
+          }
+        },
+        "required": [
+          "width",
+          "height"
+        ]
+      },
+      "then": {
+        "properties": {
+          "durationSeconds": {
+            "minimum": 60,
+            "maximum": 600
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "wi-crayon/kit/SCENE_SCHEMA.json",
+ "title": "wi-crayon kit scene list",
+ "description": "One Short as a list of beats. Names come from catalog.json (this file is generated from it). validate.py adds the checks a schema cannot express: beats tile the timeline, the opener at 0 s, nothing in the caption band, callout targets present, feelings match expressions, a funny reaction every 6-8 s, reading time, no em or en dashes.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "cover",
+  "beats"
+ ],
+ "properties": {
+  "title": {
+   "type": "string",
+   "description": "the Short's title (not drawn)"
+  },
+  "note": {
+   "type": "string"
+  },
+  "cover": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "words",
+    "expression"
+   ],
+   "properties": {
+    "lead": {
+     "type": "string",
+     "default": "What if you could",
+     "description": "indigo line above the subject words"
+    },
+    "words": {
+     "type": "string",
+     "description": "the subject in up to 4 words, printed in red capitals, e.g. BREATHE UNDERWATER?"
+    },
+    "expression": {
+     "enum": [
+      "neutral",
+      "eyes-pop",
+      "jaw-drop",
+      "dizzy",
+      "cross-eyed",
+      "smug",
+      "wobbly-lip",
+      "steam-ears",
+      "sweat-sprinkler",
+      "starry-eyed",
+      "suspicious",
+      "big-grin",
+      "teeth-chatter",
+      "puffer-cheeks"
+     ],
+     "description": "your face on the cover still"
+    },
+    "in_video": {
+     "type": "boolean",
+     "default": true,
+     "description": "also print the title over the first beat (then you.y must leave the top paper free)"
+    }
+   }
+  },
+  "beats": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "t_start",
+     "t_end",
+     "setting",
+     "variant",
+     "feeling",
+     "you"
+    ],
+    "properties": {
+     "t_start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "t_end": {
+      "type": "number",
+      "exclusiveMinimum": 0
+     },
+     "line": {
+      "type": "string",
+      "description": "narration line id (e.g. L4); copied into callouts.json"
+     },
+     "note": {
+      "type": "string"
+     },
+     "setting": {
+      "enum": [
+       "underwater",
+       "space",
+       "body",
+       "street",
+       "bedroom",
+       "lab-kitchen",
+       "sky",
+       "paper"
+      ]
+     },
+     "variant": {
+      "type": "string",
+      "description": "one of the setting's variants in catalog.json"
+     },
+     "feeling": {
+      "enum": [
+       "calm",
+       "curious",
+       "surprise",
+       "shock",
+       "awe",
+       "delight",
+       "pride",
+       "smug",
+       "confusion",
+       "silly",
+       "sad",
+       "worry",
+       "angry",
+       "nervous",
+       "fear",
+       "panic",
+       "cold",
+       "effort",
+       "suspicion"
+      ],
+      "description": "the feeling of this beat's line; the expression must list it"
+     },
+     "transition": {
+      "enum": [
+       "cut",
+       "scribble-wipe",
+       "iris",
+       "eraser-swipe"
+      ],
+      "default": "cut",
+      "description": "transition INTO this beat"
+     },
+     "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "move": {
+        "enum": [
+         "hold",
+         "drift",
+         "push-in",
+         "pull-out",
+         "rise",
+         "truck-left",
+         "truck-right",
+         "shake"
+        ],
+        "default": "hold"
+       }
+      }
+     },
+     "you": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "expression",
+       "x",
+       "y"
+      ],
+      "properties": {
+       "expression": {
+        "enum": [
+         "neutral",
+         "eyes-pop",
+         "jaw-drop",
+         "dizzy",
+         "cross-eyed",
+         "smug",
+         "wobbly-lip",
+         "steam-ears",
+         "sweat-sprinkler",
+         "starry-eyed",
+         "suspicious",
+         "big-grin",
+         "teeth-chatter",
+         "puffer-cheeks"
+        ]
+       },
+       "move": {
+        "enum": [
+         "idle",
+         "swim",
+         "walk",
+         "point",
+         "what-if-boing",
+         "double-take",
+         "noodle-flail",
+         "jelly-land",
+         "freeze-scream",
+         "sneaky-tiptoe",
+         "head-spin",
+         "rubber-snap",
+         "faint-bounce",
+         "victory-dance",
+         "spit-take"
+        ],
+        "default": "idle"
+       },
+       "move_at": {
+        "type": "number",
+        "minimum": 0,
+        "default": 0,
+        "description": "seconds into the beat the move starts"
+       },
+       "x": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "your head centre, fraction of the 1080x1920 frame, 0 = left/top"
+       },
+       "y": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "your head centre, fraction of the 1080x1920 frame, 0 = left/top"
+       },
+       "scale": {
+        "type": "number",
+        "minimum": 0.4,
+        "maximum": 1.8,
+        "description": "1 = whole body about 1000 px tall, head radius 153 px"
+       },
+       "facing": {
+        "enum": [
+         "front",
+         "left",
+         "right"
+        ],
+        "default": "front"
+       },
+       "mods": {
+        "type": "array",
+        "items": {
+         "enum": [
+          "gills",
+          "big-ears"
+         ]
+        },
+        "uniqueItems": true
+       }
+      }
+     },
+     "sidekick": {
+      "type": "object",
+      "description": "NOT USED IN SHORTS: validate.py rejects any beat that names Stub. The code is kept for long-form scenes only.",
+      "additionalProperties": false,
+      "required": [
+       "mood",
+       "x",
+       "y"
+      ],
+      "properties": {
+       "mood": {
+        "enum": [
+         "idle",
+         "unimpressed",
+         "panic",
+         "shocked",
+         "cheer",
+         "sleepy"
+        ]
+       },
+       "x": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Stub's centre"
+       },
+       "y": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Stub's centre"
+       },
+       "scale": {
+        "type": "number",
+        "minimum": 0.4,
+        "maximum": 3,
+        "description": "1 = about 210 px tall"
+       }
+      }
+     },
+     "props": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "name",
+        "x",
+        "y"
+       ],
+       "properties": {
+        "name": {
+         "enum": [
+          "glass-of-water",
+          "clock",
+          "phone",
+          "rocket",
+          "brain",
+          "ear",
+          "eye",
+          "heart",
+          "lungs",
+          "coin",
+          "bed",
+          "car",
+          "tree",
+          "planet",
+          "sun",
+          "moon",
+          "lightbulb",
+          "magnifier",
+          "thermometer",
+          "xray"
+         ]
+        },
+        "x": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1,
+         "description": "prop centre"
+        },
+        "y": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1,
+         "description": "prop centre"
+        },
+        "scale": {
+         "type": "number",
+         "minimum": 0.3,
+         "maximum": 4,
+         "description": "1 = catalog height"
+        },
+        "anim": {
+         "enum": [
+          "none",
+          "bob",
+          "spin",
+          "wobble",
+          "shake",
+          "pop"
+         ],
+         "default": "none"
+        }
+       }
+      }
+     },
+     "callout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "target",
+       "label"
+      ],
+      "properties": {
+       "target": {
+        "type": "string",
+        "pattern": "^(you\\.head|you\\.eyes|you\\.ears|you\\.mouth|you\\.hair|you\\.neck|you\\.gills|you\\.chest|you\\.belly|you\\.arm|you\\.legs|sidekick|prop:(glass-of-water|clock|phone|rocket|brain|ear|eye|heart|lungs|coin|bed|car|tree|planet|sun|moon|lightbulb|magnifier|thermometer|xray))$"
+       },
+       "label": {
+        "type": "string",
+        "pattern": "^\\S+( \\S+){0,2}$",
+        "description": "1 to 3 words the narration says"
+       }
+      }
+     },
+     "caption": {
+      "oneOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 2,
+        "items": {
+         "type": "string",
+         "maxLength": 30
+        }
+       }
+      ],
+      "description": "one or two lines, at most 30 characters a line; a string is wrapped for you"
+     }
+    }
+   }
+  }
+ }
+}

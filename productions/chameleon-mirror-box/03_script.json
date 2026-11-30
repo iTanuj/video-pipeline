@@ -1,0 +1,518 @@
+{
+ "title": "What If You Put a Chameleon Inside a Mirror Box?",
+ "target_seconds": 56,
+ "word_count": 137,
+ "voice": {
+  "provider": "kokoro",
+  "voice": "af_heart"
+ },
+ "subject": "chameleon",
+ "structure": "Top-down POV on the box through the ramp, one push through the glass at L12 so the second half is seen from the copy's side, then a pull-back that ends on the copies.",
+ "lines": [
+  {
+   "id": "L01",
+   "text": "What color are mirrors?",
+   "shot": "POV",
+   "visual_intent": "Frame zero: one mirror tile fills the frame and the lid drops onto it; by 0.35 s the tile lights and a green flank slides across it; the premise title sits on the lid.",
+   "claim_ids": [],
+   "block": "A1",
+   "state": {
+    "hue": "green",
+    "signal": "rest",
+    "copies": "single"
+   },
+   "sfx_hint": "lid slam, glass ignite",
+   "on_screen_text": "WHAT IF… YOU PUT A CHAMELEON INSIDE A MIRROR BOX?"
+  },
+  {
+   "id": "L02",
+   "text": "Seal a chameleon in a mirror box, and you'd expect silver.",
+   "shot": "POV",
+   "visual_intent": "Top-down: the animal centered on a graphite floor between four mirror walls; a flat gray swatch in one corner stands for the silver everyone expects.",
+   "claim_ids": [
+    "C74"
+   ],
+   "block": "A2",
+   "pause_before": 1.0,
+   "state": {
+    "hue": "green",
+    "signal": "rest",
+    "copies": "single"
+   }
+  },
+  {
+   "id": "L03",
+   "text": "He stays green.",
+   "shot": "POV",
+   "visual_intent": "Close on the flank at resting green; all four walls hold the same green, none of them gray; the corner swatch flips from gray to green.",
+   "claim_ids": [
+    "C28"
+   ],
+   "block": "A2",
+   "state": {
+    "hue": "green",
+    "signal": "rest",
+    "copies": "single"
+   },
+   "emph": [
+    "green"
+   ]
+  },
+  {
+   "id": "L04",
+   "text": "The walls have no color to lend.",
+   "shot": "OTHER",
+   "visual_intent": "Hard split frame: the wall drawn as an empty plane with no fill on the left, the animal's eye on the right, one arrow leaving the skin and striking the plane.",
+   "claim_ids": [
+    "C20",
+    "C21"
+   ],
+   "block": "A2",
+   "state": {
+    "hue": "green",
+    "signal": "rest",
+    "copies": "single"
+   }
+  },
+  {
+   "id": "L05",
+   "text": "They hand back his own color, one step weaker.",
+   "shot": "OTHER",
+   "visual_intent": "The arrow bends off the plane and lands on the flank one shade dimmer; inside the wall there are no shapes at all, only flat graphite.",
+   "claim_ids": [
+    "C20",
+    "C21",
+    "C1"
+   ],
+   "block": "A2",
+   "state": {
+    "hue": "green",
+    "signal": "rest",
+    "copies": "single"
+   }
+  },
+  {
+   "id": "L06",
+   "text": "That color is mostly a message.",
+   "shot": "POV",
+   "visual_intent": "The skin patches under the chin flare one band up the ramp; the wall copy flares one shade behind; no leaf, twig or background shape anywhere in the box.",
+   "claim_ids": [
+    "C31",
+    "C32"
+   ],
+   "block": "A3",
+   "state": {
+    "hue": "green",
+    "signal": "show",
+    "copies": "single"
+   }
+  },
+  {
+   "id": "L07",
+   "text": "So the box reads as a crowd.",
+   "shot": "POV",
+   "visual_intent": "Three walls each hold a copy of him on the same frame, the keeper's face pressed to the lid outside the glass with a calm reaction bubble.",
+   "claim_ids": [
+    "C68"
+   ],
+   "block": "A3",
+   "state": {
+    "hue": "green",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L08",
+   "text": "Up from green he goes yellow.",
+   "shot": "POV",
+   "visual_intent": "Flank drawn as a color ruler: the green band slides up to yellow and fills; the wall band follows one step behind.",
+   "claim_ids": [
+    "C28",
+    "C44"
+   ],
+   "block": "B1",
+   "state": {
+    "hue": "yellow",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L09",
+   "text": "Then orange.",
+   "shot": "POV",
+   "visual_intent": "The yellow band slides to orange across the whole flank; the wall band follows one step behind.",
+   "claim_ids": [
+    "C44"
+   ],
+   "block": "B1",
+   "state": {
+    "hue": "orange",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L10",
+   "text": "Then red.",
+   "shot": "POV",
+   "visual_intent": "Orange steps to red across the flank; the wall copy goes red one shade back and stays there.",
+   "claim_ids": [
+    "C44"
+   ],
+   "block": "B1",
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   },
+   "emph": [
+    "red"
+   ]
+  },
+  {
+   "id": "L11",
+   "text": "The change takes a couple of minutes.",
+   "shot": "POV",
+   "visual_intent": "The flank holds red; one short arc in the corner of frame sweeps out and stops, marking the couple of minutes, with no digits drawn.",
+   "claim_ids": [
+    "C28"
+   ],
+   "block": "B1",
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L12",
+   "text": "Now look back from inside the glass.",
+   "shot": "OTHER",
+   "visual_intent": "Camera pushes through the glass; the keeper's face recedes behind the plane; we end inside the mirror looking out at the animal.",
+   "claim_ids": [],
+   "block": "C1",
+   "pause_before": 0.5,
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   },
+   "sfx_hint": "glass whoosh"
+  },
+  {
+   "id": "L13",
+   "text": "Same red. Same shape. Same instant.",
+   "shot": "REVERSE:the copy",
+   "visual_intent": "Reverse: the copy stands head-on at the far side, the same red and the same proportions, tail at the same angle; the wall behind it holds another copy, which is further away and so drawn smaller.",
+   "claim_ids": [
+    "C18",
+    "C19",
+    "C20"
+   ],
+   "block": "C2",
+   "pause_before": 0.4,
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L14",
+   "text": "Him.",
+   "shot": "REVERSE:the copy",
+   "visual_intent": "Tight on the copy's eye, a flat red disc; behind it the wall holds another eye, smaller and dimmer, at the same angle.",
+   "claim_ids": [
+    "C20"
+   ],
+   "block": "C3",
+   "pause_before": 0.6,
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   },
+   "emph": [
+    "Him"
+   ]
+  },
+  {
+   "id": "L15",
+   "text": "Brightness runs on its own channel.",
+   "shot": "REVERSE:the copy",
+   "visual_intent": "Two separate gauges beside his flank: the hue gauge pinned at red and still, the brightness gauge climbing.",
+   "claim_ids": [
+    "C29"
+   ],
+   "block": "D1",
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L16",
+   "text": "In contests, brighter males close in.",
+   "shot": "OTHER",
+   "visual_intent": "Cut outside the box to a flat diagram: two male silhouettes facing off, the brighter of the two stepping forward while the other holds its ground.",
+   "claim_ids": [
+    "C49"
+   ],
+   "block": "D1",
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L17",
+   "text": "So he pushes the display brighter.",
+   "shot": "POV",
+   "visual_intent": "Wide on the box: his stripe flares one step brighter, the flank flat and broad at signal red, tail curled; the wall copies red on the same frame, each one a step back.",
+   "claim_ids": [
+    "C29"
+   ],
+   "block": "D2",
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L18",
+   "text": "The copy brightens on the same frame.",
+   "shot": "REVERSE:the copy",
+   "visual_intent": "Push in as his flare finishes: the copy's gauge rises on the same frame and lands one notch under his (one bounce returns about seven eighths, C5).",
+   "claim_ids": [
+    "C18",
+    "C20"
+   ],
+   "block": "D3",
+   "pause_before": 0.55,
+   "state": {
+    "hue": "red",
+    "signal": "show",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L19",
+   "text": "He cannot drive his rival away.",
+   "shot": "POV",
+   "visual_intent": "Hard split through the glass: the near red panel flares and the far panel flares the same on the same frame; the corner gauge stays pinned at the top of its travel.",
+   "claim_ids": [
+    "C18",
+    "C20"
+   ],
+   "block": "D4",
+   "pause_before": 0.5,
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "crowd"
+   },
+   "sfx_hint": "held tone"
+  },
+  {
+   "id": "L20",
+   "text": "In other lizards, a mirror settles nothing.",
+   "shot": "OTHER",
+   "visual_intent": "Cut outside the box to a flat diagram: one lizard silhouette facing its copy with a crossed-out rank ladder between them; then the box returns.",
+   "claim_ids": [
+    "C53"
+   ],
+   "block": "D5",
+   "pause_before": 0.4,
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "crowd"
+   }
+  },
+  {
+   "id": "L21",
+   "text": "There is no mirror color to find.",
+   "shot": "POV",
+   "visual_intent": "Pull back over the whole box: four lit walls, each carrying only a copy of him and no flat background color of its own; the animal a small red shape in the middle.",
+   "claim_ids": [
+    "C21"
+   ],
+   "block": "D6",
+   "pause_before": 0.5,
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "crowd"
+   },
+   "emph": [
+    "no"
+   ]
+  },
+  {
+   "id": "L22",
+   "text": "Every wall is only ever him.",
+   "shot": "REVERSE:the copy",
+   "visual_intent": "Push in on one wall: the copy is his exact silhouette in his exact red, and behind it another, dimmer.",
+   "claim_ids": [
+    "C20",
+    "C21"
+   ],
+   "block": "D6",
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "crowd"
+   },
+   "emph": [
+    "him"
+   ]
+  },
+  {
+   "id": "L23",
+   "text": "Copies behind copies, each step dimmer.",
+   "shot": "OTHER",
+   "visual_intent": "Top-down again: copies recede toward every corner, each one a step dimmer and a step further off, every one of them the same hue.",
+   "claim_ids": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "block": "E1",
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "many"
+   }
+  },
+  {
+   "id": "L24",
+   "text": "All red.",
+   "shot": "OTHER",
+   "visual_intent": "Hard cut to the box full of red copies, each one dimmer than the last; three frames to black.",
+   "claim_ids": [
+    "C20",
+    "C44"
+   ],
+   "block": "E2",
+   "pause_before": 0.4,
+   "state": {
+    "hue": "red",
+    "signal": "stall",
+    "copies": "many"
+   },
+   "sfx_hint": "click-off",
+   "emph": [
+    "red"
+   ]
+  }
+ ],
+ "self_check": {
+  "all_factual_lines_mapped": true,
+  "weak_claims": [
+   {
+    "line": "L02",
+    "issue": "C74 is H, and the myth is spoken as an expectation ('you'd expect silver'), so the line owns the wrong answer the mirror breaks instead of asserting it."
+   },
+   {
+    "line": "L05",
+    "issue": "C1 (H) licenses 'one step weaker' only as a direction: C5, the 0.877 per-bounce figure, is M and modelled, so the line stays qualitative and speaks no percentage. Derivation: one bounce returns roughly seven-eighths of the light, so the copy is dimmer, never equal."
+   },
+   {
+    "line": "L06",
+    "issue": "C31/C32 are H but measured across 21 lineages of southern African dwarf chameleons, not the panther chameleons of C26-C30, and C31 puts the MAIN job of hue change at signalling. The line keeps the hedge 'mostly' and claims no scope over all chameleons."
+   },
+   {
+    "line": "L08-L10",
+    "issue": "C28 (H) is a measured panther chameleon shift from baseline green toward yellow and orange; C44 (M) is an expert quotation listing 'yellow, orange or even red' as alternatives, not a measured order. The ramp is one reading of that list and speaks no seconds."
+   },
+   {
+    "line": "L11",
+    "issue": "C28 is H and near-verbatim: 'within a couple of minutes'. The line gives the timing alone, in words, with no digits; the on-screen arc is a drawing, not a timer reading."
+   },
+   {
+    "line": "L13",
+    "issue": "W5 derivation, recomputable: C19 puts a plane-mirror image as far behind the glass as the object is in front of it, so with the animal a distance d from the wall the rival sits about 2d away. C18 says the image is undistorted, so its proportions match his (same shape). 'Same size' is deliberately NOT spoken: at twice the distance the copy subtends a smaller angle from where he stands, which is the exact wording that failed in video #2. 'Same instant' is C18 plus a continuous reflection, not a measured latency."
+   },
+   {
+    "line": "L16",
+    "issue": "C49 is H but scoped to 10 adult male veiled chameleons in 45 staged contests; the words 'in contests' carry that limit into the spoken line, and the 71 and 83 percent figures are not spoken."
+   },
+   {
+    "line": "L17-L18",
+    "issue": "Inference, not a trial. L17 (display pushed brighter) is staging on C29 (H, brightness is a separate pigment channel that moves fast) and C49 (H, a brightness gradient in contests); no source states a maximum the animal reaches, so no level and no number are spoken. L18 (the copy already shines that bright) is C20 (H, the mirror returns the current spectrum) applied to C49, so the copy is at least as bright on the same frame. No source watched a chameleon watch its reflection brighten."
+   },
+   {
+    "line": "L19",
+    "issue": "The mechanism is C18/C20 (H): the copy returns exactly the display he gives it, so nothing he shows can out-shine it. C72 is the M synthesis behind the idea and is deliberately NOT cited, because the box has never been tested and the line must not claim the animal holds out or gives up."
+   },
+   {
+    "line": "L20",
+    "issue": "C53 is H but is a GREEN ANOLE result in a different family. The line says 'in other lizards', never implies chameleons were tested, and makes no claim about what this animal will do."
+   },
+   {
+    "line": "L21",
+    "issue": "C21 (H): a mirror cannot invent a background color, so the box contains no mirror color at all. The line states the surface's property, not a fact about the animal's mind, so no self-recognition claim is made and C75 is not cited. It answers the hook's question directly ('What color are mirrors?' -> none)."
+   },
+   {
+    "line": "L22",
+    "issue": "C20/C21 (H) are the optics: every surface returns only his own current spectrum. The count of copies is not stated, because no source measures how many copies a chameleon resolves."
+   },
+   {
+    "line": "L23",
+    "issue": "C1 (H) says every bounce dims the copy; C9 (H) says each successive image sits twice the mirror gap further off; C6 is my arithmetic on the modelled 0.877 per bounce (0.877^10 is about 0.27, 0.877^30 about 0.02). The line keeps 'each step dimmer' qualitative and speaks no percentage and no copy count."
+   },
+   {
+    "line": "L24",
+    "issue": "'All red' is true of the staging because the animal reaches red at L10 and no line takes it back down; the hue rests on C44 (M, quotation) and the sameness of every copy on C20 (H)."
+   }
+  ],
+  "absolutes": [
+   {
+    "line": "L19",
+    "word": "cannot",
+    "licence": "C20 (H) and C18 (H): a mirror returns exactly the spectrum that hits it and adds nothing, so the copy's display is always equal to his. A mechanism, not an observed outcome; who wins or gives up is never stated."
+   },
+   {
+    "line": "L20",
+    "word": "nothing",
+    "licence": "C53 (H), read directly: against a mirror image 'no social rank or role can be established'. Scoped to other lizards inside the same line."
+   },
+   {
+    "line": "L21",
+    "word": "no",
+    "licence": "C21 (H): a mirror returns only the spectrum that hits it and adds nothing, so no mirror color exists in the box. A property of the surface, read directly from the optics claim; nothing is claimed about what the animal can learn or recognise."
+   },
+   {
+    "line": "L22",
+    "word": "Every / only",
+    "licence": "C20 (H) plus C21 (H): every plane returns the incoming spectrum and adds nothing of its own, so each wall can carry only his image. Optics, not synthesis."
+   },
+   {
+    "line": "L24",
+    "word": "All",
+    "licence": "C20 (H): every copy returns his current spectrum and he is red from L10 onward, so every copy in the box is red. Nothing is claimed about how many copies there are."
+   }
+  ],
+  "added_beats": [
+   "The keeper mascot seen through the lid (from the concept's `character` note, which is not one of its story_arc beats).",
+   "The push through the glass at L12 and the REVERSE shots after it (the shot/reverse-shot grammar of STORYTELLING_RULES §2, not a beat of the selected story_arc)."
+  ],
+  "whole_script": {
+   "continuity": "Yes. Tracked keys, decided before writing: hue (green, yellow, orange, red), signal (rest, show, stall), copies (single, crowd, many). Hue only steps up: green L01-L07, yellow L08, orange L09, red L10 onward, and the last line names it ('All red.'). Signal goes rest to show at L06, show to stall at L19. Copies goes single to crowd at L07 (the walls start returning him) and crowd to many at L23 (the copies recede). No line names a colour the story has left, and no line names a count the story has not reached. The hook asks 'What color are mirrors?' and L21 answers it: none.",
+   "subject_spoken_at": "L02, 'Seal a chameleon in a mirror box': the noun is spoken before any he/his/him at L03 and later. L01 is a question about mirrors and carries no pronoun.",
+   "repetition": "Pairs checked. L13 ('same red, same shape, same instant') and L17-L18 were both about the copy matching him: L13 now covers the still image and L17-L18 covers only the brightness change, a different claim (C29/C49). A first draft had both 'the copy brightens with him' and 'the copy already shines that bright'; the former was cut, because one idea cannot own two lines (W6). L22 ('every wall is only ever him') and L23 ('copies behind copies') both carry copies-of-him: L22 is one wall pushed in, L23 is the recession and the count going to many, and the shared idea was cut from L22.",
+   "narration_vs_visual": "Every line checked against its own visual_intent. L13 says 'same shape' and its deeper copy is drawn smaller because it is further away, so the words are true of the near copy only. L11 says 'a couple of minutes' over an undigitised arc, not a timer reading. L07 says 'a crowd' over three walls each holding a copy. L20's diagram sits outside the box, matching 'in other lizards'. L21's words 'no mirror color to find' sit over four walls that carry only copies, with no flat fill anywhere in frame. L23 says 'each step dimmer' over copies drawn the same hue, one shade weaker per plane. No line describes a shape or a colour its frame does not contain.",
+   "outcomes": "Behaviour or outcomes narrated inside the premise: L03 he comes out green (C28, measured baseline); L08-L10 the ramp (C28 measured, C44 quoted list); L17 the display pushed to its peak (staging on C29/C49, no level named); L18 the copy already as bright (C18/C20 optics applied to C49); L19 he cannot drive the rival away (C18/C20 optics, not an observed contest); L21 no mirror color exists (C21, a property of the surface). Nothing states who wins, who gives up, or how long the display lasts: C28 says the change is reversible, so no line says the red holds forever."
+  }
+ },
+ "ending_note": "Hue reaches red at L10 and never steps back; the last frame is the box full of red copies, each dimmer per plane, then three frames to black that match frame zero so the Short loops.",
+ "flip_note": "L12 is the flip: the camera passes through the glass, so L13 onward is seen from the copy's side of the mirror plane, and L14 'Him.' lands the identification before the brightness escalation.",
+ "voice_blocks_note": "Paragraph mode: lines sharing a block are one Kokoro call. Pauses sit only on the first line of a block (A2 1.0 hook gap, C1 0.5, C2 0.4, C3 0.6 on 'Him.', D3 0.55, D4 0.5, D5 0.4, D6 0.5, E2 0.4).",
+ "revision": "Revision 4 (stage-3 rewrite under the whole-script harness). W1: added a `state` ledger to every line with the keys hue/signal/copies, fixed before writing, so the ending names the state the story ends in and no line can name a colour the ramp has left. W3: added top-level `subject` and moved the spoken noun to L02 (the old script said 'Seal him in' while the animal was named only on the title). W2: L19 now cites the optics it rests on (C18, C20) instead of the M synthesis C72, and every absolute-bearing line is licensed in self_check.absolutes. W4: `added_beats` declares the keeper and the reverse-shot flip. W5: L13 drops 'same size' (the video #2 failure) and the derivation is written out for the checker to recompute. W6: the copy-matches-him idea was cut from three lines to two. W7: L13's visual draws the deeper copy smaller so 'same shape' stays true of the near copy. Rule 2: hook kept at four words; 'Then orange.', 'Then red.', 'Him.' and 'All red.' are the punches. Rule 5: flip line L12, reveal pair L13-L14, turn 'Him.', return from the fix at L18, reveal-then-scope at L21-L22, button 'All red.'. Rule 7: pauses moved to block heads only. US spelling ('color', 'gray'); 'isn't camouflage' replaced by the hedged 'mostly a message'. Kept from the old script: the green-yellow-orange-red ramp, the copy matching every shade, the contest that cannot be settled, the box full of red copies, the hook, the flip and the 'In other lizards' scoping. Revision 5 (user decisions at gate 2, applied by the orchestrator): L03 'He stays green.' (was 'comes out', read as leaving the box); L12 topic-specific flip 'Now look back from inside the glass.' (was the pilot's line verbatim); L18 'The copy brightens on the same frame.' (was 'already shines that bright', false against L05 'one step weaker'; GLM script_pass).",
+ "reveal_note": "L13 is the reveal pair's first half (the copy's three properties) and L14 'Him.' is the second half and the turn: the same beat both shows what the thing is and names it. The flip at L12 puts the camera on the copy's side first, so 'Him.' lands as identification, not as information the viewer already had."
+}

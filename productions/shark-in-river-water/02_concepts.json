@@ -1,0 +1,152 @@
+{
+ "direction": "Landscape pilot (16:9, four to five minutes) for a channel that takes the premise as given: you put a bull shark in river water, and the film answers what the water does next. The research correction is the creative spine — a bull shark is not in danger in a river; it is a resident that holds a salinity band, and the real limits are cold and low oxygen (C25, C26, C29). So the three concepts differ in framing device rather than in topic: a measured journey upriver (space), a descent into the animal (scale), and one year at one bend (time). The first is the full reversal the brief asked for, the second keeps the audience's danger fear alive and answers it with the animal's own chemistry, and the third puts the danger where the sources actually put it, in the cold. Every arc is cut into seven chapter beats of 30-60 seconds of narration, each with its own turn, and no arc uses a swelling shark or a survival deadline, because neither has a source (section F).",
+ "concepts": [
+  {
+   "id": "the-river-was-already-its-home",
+   "title": "The River Was Already Its Home",
+   "hook_line": "The shark lives here.",
+   "premise": "You put a bull shark into a river and wait for it to make the mistake everyone expects. The river turns out to be a place the animal already knows how to use: a nursery, a summer route, and for one species a second home that runs thousands of kilometres inland [C6, C28, C8]. The shot is yours, waist-deep with a lamp; the reverse shot is the same water read by a shark's skin, and that is where the film turns.",
+   "story_arc": [
+    "Chapter one is the salt line, and the frame is cut through the water so the fresh lens floats over the heavier sea while a distance ruler starts at zero along the top of the plate [C3]. A bull shark crosses without turning, because its tolerance runs from open sea to nearly no salt at all, and the river mouth is the shallow end of a range it already covers [C3]. You wade in behind it with the lamp and the ruler starts to climb. The turn: the bar everyone treats as a boundary is a door.",
+    "Chapter two is the first marker, 345 km inland at Lake Nicaragua, where the animals were described as a species of their own, named for the lake, and later shown to be bull sharks coming up through about 175 km of rapids from the sea [C12]. The lake population is recruited from the sea rather than landlocked, which is the pattern the museum gives for every freshwater shark it lists: there is always a route back [C12, C7]. The turn: the most famous freshwater shark in the world is not a freshwater species. It is a commuter.",
+    "Chapter three is the Zambezi, where the animal carries the river's name because of records like Chirundu, 1,120 km from the sea [C11]. The reach used to run further: the Kariba dam closed in 1959 and Cabora Bassa in 1974, and the upstream limit now sits at roughly 640 km [C11]. The turn: the first hard limit in this film is concrete, not salt. People shortened this shark's river.",
+    "Chapter four is the record that made the legend: a single bull shark caught at Alton, Illinois, in September 1937, about 2,800 km from the ocean, in river water near 27 °C while the mouth of the river was near 24 °C [C9]. The only other upper-Mississippi record in the twentieth century is a poorly documented animal from 1995, so this is two specimens in a hundred years rather than a population [C9]. The turn: what stopped it was temperature, and the 24 °C at the mouth has been read as the limit on how far up the river a shark will go [C9, C25].",
+    "Chapter five runs the ruler to its far end: about 5,080 km up the Amazon and Ucayali system, the longest documented run of the species, on a record that different pages still disagree about by more than a thousand kilometres [C8, C10]. The marker is drawn thin because it is one animal's position, not a range [C10]. The turn: a record is where one shark got to, and it says nothing about where the animal lives.",
+    "Chapter six drops the ruler and shows the ordinary case, which is not extreme at all. In two Australian rivers where the salt swung from nothing to full sea, newborn and juvenile bull sharks held a band of six to ten parts per thousand for the whole thirty months of tracking [C29]. In the Brisbane River they stay as long as five years, in a Florida estuary three to five [C28], and six sharks cut off by a flood in a golf-course lake lived there seventeen years and reached maturity [C31]. The turn: this is not endurance, it is address. The animal is holding a band inside the river, and the one thing that ends the stay is cold water, not fresh water [C25, C29].",
+    "Chapter seven is the reversal, and it happens at your eye level. In the Louisiana water the records come from, visibility runs from a tenth of a metre to two metres, and catch rates in South African waters are highest below one metre, with the review itself warning that a catch rate is not a habitat preference [C34]. The animal does not need the lamp: it reads pressure and moving water along a lateral line that runs head to tail, and weak electric fields through pores on its head [C35], and its eyes are smaller than its close relatives' because in this water they matter least [C33]. The turn: the river is legible to its skin and almost blind to yours, so the one who has to leave is you."
+   ],
+   "ending_payoff": "The ruler reaches the top of the river and the answer is not a death. The animal holds its band, reads water you cannot see through, and stays. The last shot is your lamp clicking off over brown water while the fin keeps cutting the surface, and the one-star card reads 'Not lost.'",
+   "character": "The mascot is the YOU half of the shot/reverse-shot and nothing else: he wades in at each distance marker with the lamp, gets smaller against the plate as the ruler climbs, and never changes the outcome. Every reverse shot — the sense field, the band, the gill — is the same frame handed to the animal. His last action is the click that turns the lamp off, which is the film admitting that the light was never the instrument that mattered.",
+   "signature_visual": "One continuous cut-through of the river running the full width of a landscape frame, with a kilometre ruler along the top and a single shark held at a marker while the plate travels beneath it [C8].",
+   "visual_world": "Palette `river`, built for 1920x1080: a silt ladder rather than a blue one — bank mud #2A2117, shallows #4A3D28, channel #211C14, surface #6E6142 — with one warm accent carried over from the kit (#E8A33D) for the lamp and the card, and a single pale salt line (#D9D2BC) used only where fresh water meets sea. Style grammar: flat-space-explainer, one flat shape per idea and one shade step per plane, no gradients, plus the cross-section grammar the kit's Window already implies — every interior is a cut plate with a rim, so the gill, the lake and the river are the same drawing at three scales. Camera rule: the plate travels and the shark holds its position in frame, so distance is read from the ruler rather than from the animal.",
+   "feasibility_notes": "NEW landscape templates (three): `river_profile` — a long cut-through plate with a kilometre ruler, a salt line and one shark held at a marker while a frame-driven camera track moves under it; `gill_window` — a macro gill wall with water arrows crossing inward (shared with the body-descent concept); `sense_field` — a shark head drawn as pressure contours along the lateral line plus a short-range electric field at the pores, all flat line work. REUSED: `Mascot` (wading, lamp, reaction bubbles), `Window` (rim and ground for every cut plate), `Vision` (the sense field's desaturated pass), `Beam` (the brown-water lamp cone), `Label` (ruler ticks), `ReactionBubble`, `end_card`, `palettes`. The pilot's landscape re-authors of `hook_closeup`, `wide`, `pov_beam`, `diver_moment` and `end_card` are a fixed cost shared by all three concepts and are not counted here. Hard parts: the ruler has to climb five thousand kilometres without the shark shrinking to a dot, so the plate cuts between segments instead of zooming continuously, and the ruler ticks carry digits on screen while the title stays digit-free. CLAIMS THE ARC RELIES ON: C3, C6, C7, C8, C9, C10, C11, C12, C25, C28, C29, C31, C33, C34, C35. SCRIPT WARNINGS: C10 — say 'about 5,080 km', never present it as exact, and never pair it with the museum's lower Amazon figure; C34 — the review itself says a catch rate is not a habitat preference, so no line may claim the shark prefers muddy water; C31 is M (abstract-only), so the seventeen years is stated as a record, not as proof of tolerance; C33 licenses 'smaller than its close relatives', not 'blind'. No chapter uses a swelling shark or a survival deadline; neither has a source (F).",
+   "scores": {
+    "curiosity": {
+     "score": 8,
+     "why": "The premise's own question is a trap: the film's first promise is that the animal is not lost, the opposite of what the thumbnail implies."
+    },
+    "originality": {
+     "score": 8,
+     "why": "A distance ruler carried five thousand kilometres upriver is a device this kit has never had, and the closing reversal is aimed at the viewer rather than the animal."
+    },
+    "story_potential": {
+     "score": 7,
+     "why": "Seven markers give a clean spine with a real argument, but four of them are records, and records drift toward a list."
+    },
+    "visual_potential": {
+     "score": 8,
+     "why": "One long cross-section plate travelling under a static camera is landscape-native and gives the whole film a single continuous image."
+    },
+    "emotional_engagement": {
+     "score": 7,
+     "why": "The reversal lands as a small, funny insult to the viewer, but there is no individual animal to lose."
+    },
+    "feasibility": {
+     "score": 7,
+     "why": "Three new landscape templates, all flat SVG, plus the shared base re-authors; the long plate is the only genuinely hard build."
+    }
+   },
+   "total": 45
+  },
+  {
+   "id": "the-shark-rewrites-its-own-blood",
+   "title": "The Shark Rewrites Its Own Blood",
+   "hook_line": "A shark rewrites itself.",
+   "premise": "You put a bull shark in river water and watch for it to take on water and swell. What the animal does instead is quieter and stranger: it rebuilds its own blood, cutting the molecules that hold water in it, opening the drain and standing its salt gland down [C16, C18, C19]. The film follows that rebuild inward, one organ at a time, and ends outside the animal, where nothing visible has changed.",
+   "story_arc": [
+    "Chapter one takes the fear seriously and draws it in the right direction. A river on one side of a gill wall, blood on the other, and water crossing inward for as long as the difference lasts [C15]. In the sea the same animal sits a little below the water's own concentration, so the river is the first place the difference runs this hard in this direction [C4]. The turn: the sign of the fear is right and the size of it is wrong, because the animal is about to re-set its own chemistry.",
+    "Chapter two goes to the surface itself, drawn as one thin wall with river on one side and blood on the other, and the water crossing inward [C15]. The wall is not defended; it is the exchange surface the animal lives by, and the answer comes from deeper in the body [C15, C14]. The turn: the river's whole attack arrives through one membrane, and the shark does not fight at the membrane. It changes what is behind it.",
+    "Chapter three goes into the blood, which is where the re-set happens. The animal walks its own urea down from about 293 to 151 millimoles per litre and its TMAO from about 47 to 19, and its sodium and chloride fall with them, 289 to 208 and 296 to 203 [C16, C5]. The river does not set those numbers; the animal does, and it holds them while the water outside sits at almost nothing [C5, C4]. The turn: the blood is not diluted to river strength. It is re-tuned to a setting the animal can hold.",
+    "Chapter four goes to the organ that makes the molecule. Urea is built in the liver, and moving back to salt water opens that production 2.7-fold [C17]. Read the same tap the other way and the river chapter is the tap closing: the molecule that holds water in the blood is made on demand rather than carried as a fixed load [C17, C14]. The turn: how salty a shark is, is decided by an organ inside the shark.",
+    "Chapter five is the drain and the handover. Urine flow rises twenty- to fifty-fold in dilute water while the kidney keeps reclaiming most of the urea it filters, between seventy and ninety-nine percent [C18]. The rectal gland, the main salt-excretion organ in seawater, drops its pump activity from about 9.2 to 5.6 while the kidney's climbs from 3.3 to 8.4, and the two needles on the plate cross as it happens [C19, C21]. The turn: the organs trade jobs. The one built to dump salt stands down, and the one built to save water takes the work.",
+    "Chapter six sends the bill. Fresh water makes a bull shark two to three times more negatively buoyant, and holding the same submerged weight would need a liver three to four times larger, or eight times larger if the liver's density stayed the same [C23]. What the animal actually does is keep a liver of similar size and lower density [C24]. The turn: the river never charges this animal in salt. It charges it in lift, and the animal pays by swimming.",
+    "Chapter seven cuts back outside, to the bank where you have been standing with the lamp the whole time. Blood volume and haematocrit show no measurable change between fresh water and sea water, so the animal that comes past you looks exactly like the one that went in [C22]. Everything the film just showed happened where no one could see it. The turn: the river's effect on a bull shark is total, real and invisible, and the one-star card reads 'Nothing to see.'"
+   ],
+   "ending_payoff": "The last frame is the same shark, the same brown water and the same lamp, and nothing on the outside has changed. The card reads 'Nothing to see.' and the click-off lands on a fish carrying more weight through the water than it did at the river mouth.",
+   "character": "The mascot is the outside half of the shot/reverse-shot: he stands on the bank with the lamp, and every cut inside the animal leaves him holding a light that shows nothing. His reaction bubbles carry the audience's fear at the gill, the relief that never quite arrives at the drain, and the shrug that sets up the card. He is deliberately useless, because the film's point is that the interesting event is the one he cannot see.",
+   "signature_visual": "A shark in landscape cut-away with one organ burning at a time, while two needles — rectal gland and kidney — cross each other on the same plate as the animal switches over [C19, C21].",
+   "visual_world": "Palette `river` in its interior register: the water is the only cool element, silt #4A3D28 at the surface falling to #211C14 at depth, while the body is drawn in warm bone (#D9C9A8), organ ivory (#EFE3C6) and one saturated blood red (#8E2F2A) that stays inside the cut-away. Style grammar: flat-space-explainer carrying the cut-away grammar the kit's Window already gives you — one organ lit per plate, everything else held one shade down, no gradients, no outline thicker than one shade step. The crossing needles are the only continuous motion in the film besides the water arrows.",
+   "feasibility_notes": "NEW landscape templates (three): `gill_window` (shared with the upriver concept), `body_cutaway` — the shark in cut-away with one organ lit at a time and a push-in that replaces a separate organ template, and `lift_scale` — a vertical buoyancy plate where the animal's drawn weight sinks against a water column. REUSED: `Gauge` (the two crossing needles, drawn with the existing kit component), `Mascot`, `Window`, `Vision` (the desaturated outside pass), `Beam` (the lamp on the bank), `ReactionBubble`, `end_card`, `palettes`. The pilot's landscape re-authors of `hook_closeup`, `wide`, `pov_beam`, `diver_moment` and `end_card` are a shared fixed cost and are not counted here. No new engine, no 3D. Hard parts: the anatomy has to read with no labels at all, so every organ is identified by shape, position and what it does rather than by a name card; and the two needles must stay legible at landscape width without turning the film into a dashboard, which is the exact failure the old pipeline shipped. CLAIMS THE ARC RELIES ON: C4, C5, C14, C15, C16, C17, C18, C19, C21, C22, C23, C24. SCRIPT WARNINGS: C4, C21, C23 and C24 are M (abstract-only), so no absolute line may rest on them; C4 and C15 pull in opposite directions about the sea, so the script takes the sea number from C4 and never repeats the 'saltier than the sea' phrasing; C19's gland-weight figure and C20's sevenfold gill cells are freshwater stingray results and are deliberately unused. The arc contains no swelling and no deadline, per F.",
+   "scores": {
+    "curiosity": {
+     "score": 9,
+     "why": "It answers the exact fear the premise sells, and the answer is stranger than the fear: the animal edits itself."
+    },
+    "originality": {
+     "score": 7,
+     "why": "Body-descent is an established grammar, though two organ needles crossing is an image no explainer in this niche uses."
+    },
+    "story_potential": {
+     "score": 8,
+     "why": "Every chapter is one system handing over to the next, so the chain carries the runtime without needing a list."
+    },
+    "visual_potential": {
+     "score": 8,
+     "why": "A cut-away shark with one organ lit at a time is the strongest single plate in the set."
+    },
+    "emotional_engagement": {
+     "score": 6,
+     "why": "The animal is a machine here, the fear is ours, and the film deliberately never gives the shark a face."
+    },
+    "feasibility": {
+     "score": 6,
+     "why": "Three new landscape templates including a full body cut-away, and the anatomy has to read with no labels at all."
+    }
+   },
+   "total": 44
+  },
+  {
+   "id": "the-river-empties-when-the-water-cools",
+   "title": "The River Empties When the Water Cools",
+   "hook_line": "Winter takes the sharks.",
+   "premise": "You release a bull shark into a warm river and the river answers with a calendar: the temperature, not the salt, decides how long the animal can stay [C25, C3]. Over one year at one bend the water goes from a flood that carries sharks into places they should not be, to a summer the young spend inside a single chosen band of salinity, to a cold snap that empties the bend [C38, C29, C25]. The shot stays on the bank with you; the reverse shot is the same water measured by the animal's body, and the two disagree about what winter means.",
+   "story_arc": [
+    "Chapter one is the release, in summer, at a bend the camera will not leave for the rest of the film. The shark goes into water it can take, because a bull shark's tolerance runs from open sea to nearly no salt at all [C3], and the warm end of that range is on record: a shark reached Illinois in water at about 27 °C [C9]. A thermometer stands at the edge of the frame from the first shot. The turn: the salt is not the lock on this river. The temperature is, and in summer the door is open.",
+    "Chapter two is the flood, which is how a river shark ends up where nobody expects one. In the 2010-11 Queensland floods a bull shark was filmed swimming down a flooded Brisbane street and several were seen in a main street at Goodna; cyclone Debbie washed sharks out of the Burdekin onto a nearby road in 2017 [C38]. The same kind of flood is what cut six sharks off in a golf-course lake in 1996 [C31]. The turn: the river's worst weather is what carries the animal furthest from the sea.",
+    "Chapter three is the band. In two Australian rivers where the salt swung from nothing to full sea across the study, newborn and juvenile bull sharks held a band of six to ten parts per thousand for the whole thirty months they were tracked [C29]. They were not parked where the current left them: the river moved and they stayed inside a range [C29]. The turn: the young are not just surviving the swing. They are holding a line inside it, and the line is the point.",
+    "Chapter four is the nursery, and the numbers are small. A female carries one to thirteen pups for ten to eleven months, and they are born at 56 to 81 cm [C32, C2]. A pup's blood chemistry tracks its mother's and changes as she crosses between fresh and salt water, so a newborn can live in either from its first day [C27]. The species can even breed in fresh water, though a birth has never been watched in the wild [C37]. The turn: the river is not a hazard the young endure. It is where they spend their first years.",
+    "Chapter five is the long stay. Juvenile bull sharks hold rivers and estuaries for years: as long as five in the Brisbane River, three to five in a Florida estuary [C28]. And six sharks cut off by a flood in a golf-course lake near Brisbane lived there seventeen years, reached maturity, and were still there when a second flood came in 2013 [C31]. The turn: the record for living in low salt is not a record of toughness. It is a record of a door that closed behind them.",
+    "Chapter six is the cold. A winter that took a Florida lagoon down to 4 °C killed bull sharks there; a 2010 cold snap with a minimum of 9.1 °C killed or permanently displaced juveniles in a Florida estuary; and 24 °C at the mouth of the Mississippi has been read as the limit on how far upstream the animals go [C25]. The turn: the fear in the premise was salt, and the killing in the record is cold.",
+    "Chapter seven is the empty bend. The water cools, the sharks are gone, and the river is left to what can take it — and in the shallows the other limit shows up, because a 1978 fish kill took bull sharks when dissolved oxygen fell below twenty percent of saturation, and tracked juveniles move up and down the river with the oxygen [C26]. The turn: the river did not reject them. The calendar did, and the bend looks like this at this temperature."
+   ],
+   "ending_payoff": "The last frame is the same wide bend as the first, from the same camera position, with the thermometer at the bottom of its travel and no fin on the water. The card reads 'Too cold.' and the click-off lands on an empty river that is not empty because anything went wrong.",
+   "character": "The mascot is the one who released the shark, and he is the film's clock: same bank, same wide shot, four visits, and the only things that change about him are his coat and the light. He is the YOU half of the shot/reverse-shot — you look at the water, and the reverse shot is the same water measured by the animal's body — and his arc is the audience's: certain in summer, quiet in the cold, last seen putting the lamp down on an empty bend.",
+   "signature_visual": "One river bend held in a fixed landscape shot and repeated in four states, from flood to ice, with a thermometer column standing at the frame edge and its level doing all the acting [C25, C38].",
+   "visual_world": "Palette `river` used as a seasonal ladder rather than a mood: the same five silt tones in every shot (#2A2117 bank, #4A3D28 shallows, #211C14 channel, #6E6142 surface, #D9D2BC salt line), re-weighted by season so summer sits at the warm end and winter at the grey end, with one cold accent (#7FA3B8) reserved for water that is actually cold. Style grammar: flat-space-explainer at landscape width — one flat shape per idea, one shade step per plane, no gradients — plus a fixed-camera rule, because the bend is the same drawing four times and only the water, the light and the thermometer change.",
+   "feasibility_notes": "NEW landscape templates (two): `bend_year` — one wide bend plate with seasonal time keys for water level, colour weight, bank growth and ice at the edges, plus a thermometer column at the frame edge; and `band_window` — a shallow-water cut with a salinity band drawn as a horizontal range and pups held inside it. REUSED: `Mascot` (four coats, one pose), `Window` (the band cut and the underwater reverse shots), `Vision` (the cold pass), `Beam` (the lamp on the bank and under the surface), `ReactionBubble`, `Label` (thermometer ticks), `end_card`, `palettes`, plus the landscape re-authors of `hook_closeup` and `wide`, which are a shared fixed cost. No new engine, no 3D. Hard parts: four seasons from one plate must be time keys on one drawing rather than four artboards, or the film reads as a slideshow; and the thermometer has to carry the turn without becoming an educational label. CLAIMS THE ARC RELIES ON: C2, C3, C9, C25, C26, C27, C28, C29, C31, C32, C37, C38. SCRIPT WARNINGS: C38 is news-reported, so it is described as filmed or seen and never as a measured figure; C31 is M, so the seventeen years is stated as a record, not as proof of tolerance; C37 says a birth has never been observed in the wild, so the film may say the species can breed in fresh water but never that it gives birth in the river; C25's 24 °C is a suggested limit and the line must keep the hedge. No chapter uses a survival deadline; the only clock is temperature, which is sourced.",
+   "scores": {
+    "curiosity": {
+     "score": 8,
+     "why": "The title promises a cause that is not the one in the premise, which is a real question for a viewer who came for salt."
+    },
+    "originality": {
+     "score": 7,
+     "why": "A year at one bend is a familiar nature-documentary shape, though the flat-vector thermometer spine and the fixed bank shot are new for this kit."
+    },
+    "story_potential": {
+     "score": 8,
+     "why": "It is the only arc where the audience has something to lose: pups, a trapped lake, then a cold snap that empties the bend."
+    },
+    "visual_potential": {
+     "score": 8,
+     "why": "One landscape plate in four states, with a thermometer doing all the acting, is cheap and unmistakable."
+    },
+    "emotional_engagement": {
+     "score": 8,
+     "why": "The mascot is the one who released the shark, so the cold chapter has a person in it who has to watch."
+    },
+    "feasibility": {
+     "score": 8,
+     "why": "Two new landscape templates on top of the shared base, both plain SVG with time keys instead of new rigs."
+    }
+   },
+   "total": 47
+  }
+ ],
+ "recommended": "the-river-empties-when-the-water-cools",
+ "why": "The River Empties When the Water Cools is the recommendation. It is the only arc where the audience has something to lose, and it keeps the premise literal — you put the shark in — while paying it off with the cause nobody in the comments will have guessed: temperature, not salt. It is also the cheapest of the three to draw, with two new landscape templates against three, so the budget goes into one four-season plate instead of into anatomy. The risk is that a year-cycle drifts into a nature documentary, which is why every season chapter carries a turn and the camera never leaves the bank.",
+ "selected": {
+  "id": "the-shark-rewrites-its-own-blood",
+  "description": "User pick (2026-11-25): concept B spine, with concept C's (the-river-was-already-its-home) ending: its chapter seven reversal (the shark reads this water, you are nearly blind in it, so you are the one who leaves; claims C33, C34, C35) replaces B's chapter seven ending. Title overridden to the gate-0 title: 'What Happens If You Put a Shark in River Water'. Everything the film needs from C is that last beat only. B's feasibility note on a reusable Gauge kit component is unverified: treat as new."
+ }
+}

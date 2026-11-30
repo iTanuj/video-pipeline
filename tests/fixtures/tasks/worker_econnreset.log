@@ -1,0 +1,6 @@
+[0m
+> build · deepseek-v4.1-flash
+Writing the module.
+[0m$ [0mls studio
+cli.py tasks.py
+[91m[1mError: [0mTransport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()

@@ -1,0 +1,19 @@
+{
+  "stage": "stage3",
+  "stage_file": "harness/stages/03_script.md",
+  "role": "scriptwriter",
+  "inputs": [
+    "harness/evals/scenarios/fixtures/stage3/01_research.md",
+    "harness/evals/scenarios/fixtures/stage3/02_concepts.json"
+  ],
+  "fixture_sha256": {
+    "harness/evals/scenarios/fixtures/stage3/01_research.md": "e285b705d97f27da246b2da38659a466238dbb0c1aa0e28e261633c32a4340e1",
+    "harness/evals/scenarios/fixtures/stage3/02_concepts.json": "e758294b47bd82cc5544cc281e6ca9e44247cf43e342ec83b3fe5ff9936b7454"
+  },
+  "selected_concept_id": "what-colour-he-becomes",
+  "reference_files": [
+    "knowledge/STORYTELLING_RULES.md"
+  ],
+  "instruction": "You are the scriptwriter. Read the research below and the selected concept (its id is given with the fixtures), then write the complete 03_script.json document: 125-150 words of narration in 10+ lines with ids, shot, visual_intent, claim_ids, block and a state ledger, plus subject and self_check. Reply with one JSON object only.",
+  "output_name": "03_script.json"
+}

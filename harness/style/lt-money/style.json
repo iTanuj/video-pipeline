@@ -1,0 +1,11 @@
+{
+ "slug": "lt-money",
+ "en": "Lever Theory · Money",
+ "based_on": "swiss-motion",
+ "borrows": ["dataviz", "pictogram-motion"],
+ "library_version": "439b98a",
+ "created": "2026-11-26",
+ "line": "Swiss grid posters for money psychology: one orange lever, graphite pencil notes, faceless people as units.",
+ "brand": "lever-theory",
+ "size": "1920x1080"
+}

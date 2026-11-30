@@ -1,0 +1,16 @@
+{
+  "stage": "stage2",
+  "stage_file": "harness/stages/02_concepts.md",
+  "role": "orchestrator",
+  "inputs": [
+    "harness/evals/scenarios/fixtures/stage2/01_research.md"
+  ],
+  "fixture_sha256": {
+    "harness/evals/scenarios/fixtures/stage2/01_research.md": "e285b705d97f27da246b2da38659a466238dbb0c1aa0e28e261633c32a4340e1"
+  },
+  "reference_files": [
+    "knowledge/STORYTELLING_RULES.md"
+  ],
+  "instruction": "You are the orchestrator. Read the research below and write the complete 02_concepts.json document: exactly 3 genuinely different concepts for this topic, each with every required field, honest 1-10 scores with a one-line why each, a total equal to the sum, and a recommended concept explained in 3-4 sentences. Reply with one JSON object only.",
+  "output_name": "02_concepts.json"
+}
