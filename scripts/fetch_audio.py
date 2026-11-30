@@ -20,11 +20,13 @@ Standard library only, so it runs before the venv exists.
 from __future__ import annotations
 
 import argparse
+import http.client
 import hashlib
 import json
 import os
 import shutil
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -36,6 +38,8 @@ if str(ROOT) not in sys.path:
 USER_AGENT = "studio-fetch/1.0"
 AUDIO_EXT = {".wav", ".mp3", ".ogg", ".flac", ".m4a", ".aiff", ".aif"}
 TIMEOUT = 120
+ATTEMPTS = 4
+RETRY_SECONDS = float(os.environ.get("FETCH_RETRY_SECONDS", "3"))
 CHUNK = 1 << 16
 
 
@@ -79,27 +83,46 @@ def accepted_hashes(row: dict) -> list[str]:
     return hashes
 
 
-def download(url: str, target: Path, accept: list[str]) -> str:
-    """Download to a temporary file, keep it only on a hash match. Returns the hash seen."""
+def download(url: str, target: Path, accept: list[str], *, attempts: int = ATTEMPTS) -> str:
+    """Download to a temporary file, keep it only on a hash match. Returns the hash seen.
+
+    A short or different download is usually transient (a cut connection, a busy host),
+    so it is retried. The size received is printed so a persistent failure shows why.
+    """
     parsed = urllib.parse.urlparse(url)
     if parsed.scheme != "https":
         raise BadRow(f"only https downloads are allowed: {url}")
     target.parent.mkdir(parents=True, exist_ok=True)
     partial = target.with_name(target.name + ".part")
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-            with partial.open("wb") as handle:
-                shutil.copyfileobj(response, handle, CHUNK)
-        seen = sha256_file(partial)
-        if seen not in accept:
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                expected = (getattr(response, "headers", None) or {}).get("Content-Length")
+                with partial.open("wb") as handle:
+                    shutil.copyfileobj(response, handle, CHUNK)
+            seen = sha256_file(partial)
+            if seen in accept:
+                os.replace(partial, target)
+                return seen
+            got = partial.stat().st_size
             partial.unlink()
-            return seen
-        os.replace(partial, target)
-        return seen
-    except BaseException:
-        partial.unlink(missing_ok=True)
-        raise
+            print(
+                f"retry    {target.name}: attempt {attempt}/{attempts} got {got} bytes"
+                f" (server said {expected or 'unknown'}), sha256 {seen[:12]} does not match"
+            )
+            if attempt == attempts:
+                return seen
+        except (OSError, http.client.HTTPException) as exc:
+            partial.unlink(missing_ok=True)
+            print(f"retry    {target.name}: attempt {attempt}/{attempts} failed: {exc}")
+            if attempt == attempts:
+                raise
+        except BaseException:
+            partial.unlink(missing_ok=True)
+            raise
+        time.sleep(RETRY_SECONDS * attempt)
+    raise BadRow("attempts must be at least 1")
 
 
 def hash_index(folder: Path) -> dict[str, Path]:

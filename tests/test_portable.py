@@ -130,6 +130,7 @@ def test_a_bad_download_is_deleted_and_a_good_one_is_kept(
     def fake_urlopen(request: Any, timeout: float = 0) -> Response:  # noqa: ARG001
         return Response(served["body"])
 
+    monkeypatch.setattr(fetch, "RETRY_SECONDS", 0)
     monkeypatch.setattr(fetch.urllib.request, "urlopen", fake_urlopen)
     target = tmp_path / "assets" / "music" / "tone.mp3"
 
@@ -264,3 +265,28 @@ def test_the_setup_scripts_are_present_and_parse() -> None:
         assert path.is_file(), f"{script} is missing"
         done = subprocess.run(["sh", "-n", str(path)], capture_output=True, text=True)
         assert done.returncode == 0, f"{script}: {done.stderr}"
+
+
+def test_a_cut_download_is_retried_until_it_matches(tmp_path, monkeypatch, capsys) -> None:
+    """Seen on a real fresh clone: two files arrived wrong once, then fine."""
+    import hashlib
+    import importlib.util
+    import io
+
+    path = Path(__file__).resolve().parent.parent / "scripts" / "fetch_audio.py"
+    spec = importlib.util.spec_from_file_location("fetch_audio_retry", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    monkeypatch.setattr(module, "RETRY_SECONDS", 0)
+    good = b"fLaC" + b"x" * 100
+    bodies = [good[:20], good]
+
+    class Response(io.BytesIO):
+        headers = {"Content-Length": str(len(good))}
+
+    monkeypatch.setattr(module.urllib.request, "urlopen", lambda *a, **k: Response(bodies.pop(0)))
+    target = tmp_path / "a.flac"
+    digest = hashlib.sha256(good).hexdigest()
+    assert module.download("https://example.org/a.flac", target, [digest]) == digest
+    assert target.read_bytes() == good and not (tmp_path / "a.flac.part").exists()
+    assert "attempt 1/4 got 20 bytes" in capsys.readouterr().out
