@@ -118,6 +118,11 @@ def _audio_state(root: Path) -> tuple[int, list[str]]:
     return good, problems
 
 
+# espeak-ng keeps its data path in a 160-byte buffer and silently falls back to the path it
+# was compiled with. The data sits about 70 characters below the repo root.
+MAX_ROOT_CHARS = 80
+
+
 def checks(root: Path | None = None) -> list[Check]:
     base = Path(root or paths.ROOT).resolve()
     out: list[Check] = []
@@ -134,6 +139,17 @@ def checks(root: Path | None = None) -> list[Check]:
                 "This repo targets Apple Silicon macOS: Kokoro runs on mlx, the renderer needs Metal.",
             )
         )
+
+    length = len(str(base))
+    out.append(
+        Check(
+            "folder path length",
+            "PASS" if length <= MAX_ROOT_CHARS else "FAIL",
+            f"{length} characters (limit {MAX_ROOT_CHARS})",
+            "The voice engine (espeak-ng) cannot open files on very long paths. "
+            "Clone into a shorter folder, such as ~/video-pipeline, and run setup again.",
+        )
+    )
 
     brew = shutil.which("brew")
     out.append(

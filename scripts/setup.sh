@@ -31,6 +31,8 @@ step "checking this machine"
 [ "$(uname -s)" = "Darwin" ] || die "this setup is for macOS only (found $(uname -s))."
 [ "$(uname -m)" = "arm64" ] || die "this setup is for Apple Silicon (found $(uname -m)). Kokoro's mlx voice needs it."
 echo "macOS on arm64: ok"
+# espeak-ng (the voice) fails on very long paths; stop before installing anything.
+[ "${#ROOT}" -le 80 ] || die "this folder's path is ${#ROOT} characters; the voice engine needs 80 or fewer. Move the clone to a shorter folder, such as ~/video-pipeline."
 if [ "$SKIP_BREW" = "0" ]; then
   command -v brew >/dev/null 2>&1 || die "Homebrew is not installed. Install it from https://brew.sh, then run this again."
   echo "Homebrew: $(command -v brew)"

@@ -28,6 +28,8 @@ This file is the guide for setting the project up on a second Mac.
 
 ## First setup
 
+Clone into a short folder such as `~/video-pipeline`: the voice engine fails if the folder path is longer than 80 characters.
+
 ```sh
 git clone https://github.com/your-org/video-pipeline-v2.git
 cd video-pipeline-v2
